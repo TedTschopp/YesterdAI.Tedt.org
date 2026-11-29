@@ -1,0 +1,43 @@
+{
+  "reviewed_at": "2026-11-29T13:04:27.454001Z",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass_completed": true,
+  "headline_style": "AP sentence-style per current user instruction",
+  "articles": [
+    {
+      "article_id": "art_03951bb4964bcf36",
+      "words": 294,
+      "opening": "Concrete system dependency, measured payment activity or meaning-changing edit.",
+      "reasoning": "Source observation, scope and limitations lead to the article-specific decision.",
+      "consequence": "Construction staffing evidence; merchant denominator; editorial review and provider context.",
+      "factual_check": "Original dates, units, comparisons and version-specific claims rechecked against sources. No independent reproduction or personal review claimed."
+    },
+    {
+      "article_id": "art_e3dd661c300d4bce",
+      "words": 276,
+      "opening": "Concrete system dependency, measured payment activity or meaning-changing edit.",
+      "reasoning": "Source observation, scope and limitations lead to the article-specific decision.",
+      "consequence": "Construction staffing evidence; merchant denominator; editorial review and provider context.",
+      "factual_check": "Original dates, units, comparisons and version-specific claims rechecked against sources. No independent reproduction or personal review claimed."
+    },
+    {
+      "article_id": "art_ff49d7bf35b170fb",
+      "words": 288,
+      "opening": "Concrete system dependency, measured payment activity or meaning-changing edit.",
+      "reasoning": "Source observation, scope and limitations lead to the article-specific decision.",
+      "consequence": "Construction staffing evidence; merchant denominator; editorial review and provider context.",
+      "factual_check": "Original dates, units, comparisons and version-specific claims rechecked against sources. No independent reproduction or personal review claimed."
+    }
+  ],
+  "voice_checks": [
+    "Removed generic scene setting and filler.",
+    "Read complete drafts as continuous prose; kept different mechanisms and endings.",
+    "CNBC local wage account and construction-wide estimate remain qualified.",
+    "Stripe comparisons keep distinct baselines and the Link sample restriction.",
+    "Scarlet release is distinct from project launch and existing features.",
+    "No invented Ted experiences, opinions, review or hands-on testing.",
+    "Publication byline and footer/About AI disclosure preserved."
+  ]
+}

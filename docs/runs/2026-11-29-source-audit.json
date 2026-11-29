@@ -1,0 +1,402 @@
+{
+  "recorded_at": "2026-11-29T13:04:27.454001Z",
+  "edition_date": "2026-11-29",
+  "reader_contract_version": "2.0.3",
+  "article_contract": 2,
+  "headline_override": "Current user AP sentence-style capitalization applies to new publication headlines; checked-in title-case policies and historical titles are preserved.",
+  "cutoff": "2026-11-29T05:00:00-08:00",
+  "window_start": "2026-11-28T01:00:00Z",
+  "discovery": {
+    "feeds": {
+      "curated": {
+        "url": "https://rss.tedt.org/ai_rss_feed.json",
+        "usable_records": 232,
+        "ingestion_exclusions": []
+      },
+      "top": {
+        "url": "https://rss.tedt.org/feeds/top.json",
+        "usable_records": 200,
+        "ingestion_exclusions": []
+      }
+    },
+    "fetched_at": "2026-11-29T12:57:47.673327Z",
+    "total_usable_records": 432
+  },
+  "deduplication": {
+    "days": [
+      "2026-11-28",
+      "2026-11-27",
+      "2026-11-26",
+      "2026-11-25",
+      "2026-11-24",
+      "2026-11-23",
+      "2026-11-22"
+    ],
+    "complete_articles_read": 20,
+    "includes_unpublished_checkpoints": true,
+    "prior_developments": [
+      {
+        "date": "2026-11-28",
+        "article_id": "art_f3acd91c9b1ccd5f",
+        "title": "A turbotap update makes phone actions and limits more explicit",
+        "source_urls": [
+          "https://github.com/Maxteabag/turbotap/releases/tag/v1.6.7",
+          "https://github.com/Maxteabag/turbotap/blob/v1.6.7/README.md"
+        ]
+      },
+      {
+        "date": "2026-11-28",
+        "article_id": "art_6e7f3043173d1a0e",
+        "title": "Doctorow asks who gains control when a company adopts AI",
+        "source_urls": [
+          "https://pluralistic.net/2026/11/27/taylor-made/"
+        ]
+      },
+      {
+        "date": "2026-11-28",
+        "article_id": "art_8a7bedc20d3b6ed3",
+        "title": "Q.ANT’s photonic energy savings still need a hardware demonstration",
+        "source_urls": [
+          "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
+        ]
+      },
+      {
+        "date": "2026-11-27",
+        "article_id": "art_8b957f41f9e04790",
+        "title": "CA-RAG links evidence retrieval to a document’s required clauses",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.33497",
+          "https://arxiv.org/html/2611.33497v1"
+        ]
+      },
+      {
+        "date": "2026-11-27",
+        "article_id": "art_f5160be78c9a6a70",
+        "title": "A skill-loading gate can score its own good luck",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.33943",
+          "https://arxiv.org/html/2611.33943v1"
+        ]
+      },
+      {
+        "date": "2026-11-27",
+        "article_id": "art_67c9e709c0576805",
+        "title": "Partial routing changes the cost of agent handoffs",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.33402",
+          "https://arxiv.org/html/2611.33402v1"
+        ]
+      },
+      {
+        "date": "2026-11-26",
+        "article_id": "art_77b97ec96375532d",
+        "title": "A confidence gate needs more than a reassuring score",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.33394",
+          "https://arxiv.org/html/2611.33394v1"
+        ]
+      },
+      {
+        "date": "2026-11-26",
+        "article_id": "art_26ec0c2b091305ef",
+        "title": "LEGOSpec separates better drafts from faster model serving",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.33004",
+          "https://arxiv.org/html/2611.33004v2"
+        ]
+      },
+      {
+        "date": "2026-11-26",
+        "article_id": "art_07faf2fc1a583cf3",
+        "title": "An image comparison can succeed without comparing images",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.32316",
+          "https://arxiv.org/html/2611.32316v2"
+        ]
+      },
+      {
+        "date": "2026-11-25",
+        "article_id": "art_571d403a33bb8b92",
+        "title": "Chat adaptation can preserve an attacker’s influence between turns",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.29532",
+          "https://arxiv.org/html/2611.29532v1"
+        ]
+      },
+      {
+        "date": "2026-11-25",
+        "article_id": "art_3c8e329cde91a369",
+        "title": "NoeVera keeps serving experiments tied to their tested conditions",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.29255",
+          "https://arxiv.org/html/2611.29255v1"
+        ]
+      },
+      {
+        "date": "2026-11-25",
+        "article_id": "art_9186f9efe7b3fd4b",
+        "title": "CivilTime-Bench separates a valid timestamp from a correct answer",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.29972",
+          "https://arxiv.org/html/2611.29972v1"
+        ]
+      },
+      {
+        "date": "2026-11-24",
+        "article_id": "art_3c6568122962981f",
+        "title": "PULSE tests whether an agent knows what work remains open",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.28374",
+          "https://arxiv.org/html/2611.28374v1"
+        ]
+      },
+      {
+        "date": "2026-11-24",
+        "article_id": "art_4f81071420d385cd",
+        "title": "Coding-agent training needs tests that reward the right fix",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.30207",
+          "https://arxiv.org/html/2611.30207v1"
+        ]
+      },
+      {
+        "date": "2026-11-24",
+        "article_id": "art_9936cfef39212e87",
+        "title": "AI judges can choose winners their rubrics do not support",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.28940",
+          "https://arxiv.org/html/2611.28940v1"
+        ]
+      },
+      {
+        "date": "2026-11-23",
+        "article_id": "art_b3dd5830b7fd0237",
+        "title": "Financial drafts can copy the numbers and invent the explanation",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.26968",
+          "https://arxiv.org/html/2611.26968v1"
+        ]
+      },
+      {
+        "date": "2026-11-23",
+        "article_id": "art_14dcac9f333a385d",
+        "title": "ToRA shares model computation with a streaming safety checker",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.26975",
+          "https://arxiv.org/html/2611.26975v1"
+        ]
+      },
+      {
+        "date": "2026-11-23",
+        "article_id": "art_df4811993c7b853f",
+        "title": "A correct approval can mislead an agent’s next decision",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.27216",
+          "https://arxiv.org/html/2611.27216v1"
+        ]
+      },
+      {
+        "date": "2026-11-22",
+        "article_id": "art_ecfc027c8d3ea97c",
+        "title": "Muru’s new alpha changes how served files are opened",
+        "source_urls": [
+          "https://github.com/muruhq/muru/releases/tag/v0.1.0-alpha.34",
+          "https://github.com/muruhq/muru/issues/847"
+        ]
+      },
+      {
+        "date": "2026-11-22",
+        "article_id": "art_adc69365bcb6d7ff",
+        "title": "AiDotNet replaces temporary vectors in a costly training loop",
+        "source_urls": [
+          "https://github.com/ooples/AiDotNet/pull/2612",
+          "https://github.com/ooples/AiDotNet/commit/b392db1277f7abb1713b0485c6fd126f5bae5d30"
+        ]
+      }
+    ],
+    "selected_developments_distinct": true
+  },
+  "detailed_reviews": [
+    {
+      "development": "devices",
+      "outcome": "selected",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "source_published_at": "2026-11-28T14:00:01Z",
+      "reason": "Original CNBC article:published_time and dateCreated are 2026-11-28T14:00:01+0000; visible published time is November 28, 09:00 EST. The original modification time agrees. Read the full reporting, distinguishing local contractor accounts, the industry-wide labor estimate and proposed training from measured AI capacity delivery."
+    },
+    {
+      "development": "stripe",
+      "outcome": "selected",
+      "url": "https://x.com/ernietedeschi/status/2126761033972727947",
+      "source_published_at": "2026-11-28T19:31:58Z",
+      "reason": "The original X post/article has article:published_time 2026-11-28T19:31:58.000Z and visible November 28 publication. Read the complete article. It identifies Link data as one slice of Stripe’s total agentic transactions and separates the prior-peak-day and prior-Friday comparisons. The Decoder’s November 29 derivative date is not used for eligibility."
+    },
+    {
+      "development": "scarlet",
+      "outcome": "selected",
+      "url": "https://github.com/Forward-Future/scarlet/releases/tag/v0.1.694",
+      "source_published_at": "2026-11-28T01:22:55Z",
+      "reason": "GitHub’s publisher release API reports published_at 2026-11-28T01:22:55Z for v0.1.694, distinct from created_at 01:01:17Z. Read the pinned changelog and README at this release. The comparison against v0.1.576 includes commit e09fb16a09738dd7b85842c7e8f7423f27f902b6, making the three-column layout default and always reviewing dictation; its earlier November 27 merge is preserved as context. This is coverage of the packaged release, not a new-project launch."
+    },
+    {
+      "development": "quota",
+      "outcome": "outside_window",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source_published_at": "2026-11-26T05:49:44Z",
+      "reason": "Original GitHub issue created November 26; closed November 27 at 21:40:55Z. The later updated_at and ranked feed timestamp do not establish a verified new substantive development."
+    },
+    {
+      "development": "ozaki",
+      "outcome": "outside_window",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "source_published_at": "2026-09-29T14:36:16Z",
+      "reason": "The arXiv submission history contains version one on September 29 and no later version; a November 29 feed appearance does not renew the paper."
+    },
+    {
+      "development": "nature",
+      "outcome": "outside_window",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6",
+      "source_published_at": "2026-11-26",
+      "reason": "Original Nature visible date, dc.date and prism.publicationDate are November 26, outside the window even allowing any timezone."
+    },
+    {
+      "development": "schneier",
+      "outcome": "outside_window",
+      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
+      "source_published_at": "2026-11-25T12:07:21Z",
+      "reason": "Original article:published_time is November 25; modified time is the same day, 12:08:12Z."
+    },
+    {
+      "development": "workday",
+      "outcome": "outside_window",
+      "url": "https://www.reco.ai/blog/inside-a-machine-speed-workday-payroll-diversion-campaign",
+      "source_published_at": "2026-11-24T11:00:00Z",
+      "reason": "Reco original published November 24 at 06:00-05:00, with modification one second later. A fresh feed date is not a new disclosure."
+    },
+    {
+      "development": "safety-eval",
+      "outcome": "outside_window",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "source_published_at": "2026-11-23",
+      "reason": "The original AISI blog visibly dates itself November 23. Its paper was deposited November 25. The Decoder’s November 28 report does not establish a new original or substantive update."
+    },
+    {
+      "development": "uber",
+      "outcome": "outside_window",
+      "url": "https://x.com/UberEng/status/2125008806249930999?s=19",
+      "source_published_at": "2026-11-23T23:29:14Z",
+      "reason": "Actual feed-linked Uber X original retrieved; article:published_time is November 23, not the curated November 25 date-only placeholder."
+    },
+    {
+      "development": "rocket",
+      "outcome": "outside_window",
+      "url": "https://microsoft.ai/news/rl-infrastructure-at-microsoft-ai/",
+      "source_published_at": "2026-11-23T17:24:32Z",
+      "reason": "Original visible time element is November 23 at 12:24:32-05:00; November 24 modified time is also outside the window."
+    },
+    {
+      "development": "harvey",
+      "outcome": "outside_window",
+      "url": "https://www.harvey.ai/blog/applying-the-harvey-tenet-training-recipe-to-us-open-weight-models",
+      "source_published_at": "2026-11-24T15:58:00Z",
+      "reason": "Original Harvey BlogPosting JSON-LD published and modified times agree on November 24."
+    },
+    {
+      "development": "claude",
+      "outcome": "outside_window",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "source_published_at": "2026-11-23",
+      "reason": "Claude Ship original article:published_time is November 23; curated midnight November 25 is only a feed placeholder."
+    },
+    {
+      "development": "working",
+      "outcome": "outside_window",
+      "url": "https://www.anthropic.com/research/working-with-ai",
+      "source_published_at": "2026-11-23T00:00:00Z",
+      "reason": "Anthropic original published November 23; same-day modification does not reach this window."
+    },
+    {
+      "development": "harness",
+      "outcome": "original_date_unverified",
+      "url": "https://vhaudiquet.fr/blog/building-my-ai-harness-2026/",
+      "reason": "The full practitioner article and its WebPage JSON-LD provide no original publication date. A November 29 feed appearance is insufficient."
+    },
+    {
+      "development": "wikiclones",
+      "outcome": "original_date_unverified",
+      "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
+      "reason": "Visible time is November 27 at 14:02 without an evidenced timezone. The source date does not establish eligibility; the raw response reached the fetch cap, so content completeness is not claimed."
+    },
+    {
+      "development": "parliament",
+      "outcome": "original_date_unverified",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "reason": "The linked parliamentary letter is dated November 27, but its original public publication time has not been verified. The Decoder’s November 28 derivative date alone cannot establish eligibility. No policy article is drafted from it."
+    },
+    {
+      "development": "restaurants",
+      "outcome": "not_selected",
+      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "source_published_at": "2026-11-28T08:00:34Z",
+      "reason": "Original Guardian timestamp and reporting read. Eligible sector-specific reporting reserved in favor of the three selected developments with clearer capacity, merchant-measurement and product-review decisions. This was not split from the separate Stripe observation or promoted to an extra article to increase count."
+    }
+  ],
+  "review_counts": {
+    "selected": 3,
+    "outside_window": 11,
+    "original_date_unverified": 3,
+    "not_selected": 1
+  },
+  "detailed_developments_reviewed": 18,
+  "selection": {
+    "target_minimum": 3,
+    "target_maximum": 5,
+    "selected_count": 3,
+    "shortfall": 0,
+    "stopped_because": "Three distinct supported articles were verified after reviewing 18 developments. Viable candidates were not exhausted; unreviewed feed records are not claimed to be verified exclusions.",
+    "articles": [
+      {
+        "article_id": "art_03951bb4964bcf36",
+        "slug": "ai-capacity-construction-workers",
+        "title": "AI capacity plans depend on construction workers",
+        "words": 294,
+        "format": "brief",
+        "hero": "omitted; focused brief chosen before drafting",
+        "url": "https://yesterdai.tedt.org/articles/ai-capacity-construction-workers/"
+      },
+      {
+        "article_id": "art_e3dd661c300d4bce",
+        "slug": "stripe-agent-shopping-denominator",
+        "title": "Stripe’s agent shopping growth still needs a denominator",
+        "words": 276,
+        "format": "brief",
+        "hero": "omitted; focused brief chosen before drafting",
+        "url": "https://yesterdai.tedt.org/articles/stripe-agent-shopping-denominator/"
+      },
+      {
+        "article_id": "art_ff49d7bf35b170fb",
+        "slug": "scarlet-video-review-workflow",
+        "title": "Scarlet’s new release keeps review beside the video",
+        "words": 288,
+        "format": "brief",
+        "hero": "omitted; focused brief chosen before drafting",
+        "url": "https://yesterdai.tedt.org/articles/scarlet-video-review-workflow/"
+      }
+    ],
+    "explicit_lead": "art_03951bb4964bcf36",
+    "lead_reason": "Construction labor is a concrete delivery dependency for enterprise AI capacity; chosen independently of section order.",
+    "analyses": 0,
+    "quick_hits": 0,
+    "new_heroes": 0,
+    "image_generation_attempts": 0,
+    "hero_decision": "Three focused briefs selected before drafting. No new heroes required; all existing images preserved."
+  },
+  "preparation": {
+    "prepared_at": "2026-11-29T13:04:27.454001Z",
+    "source_dates_separate_from_preparation": true,
+    "publication_outcome": "Prepared and all deterministic preflight/local readback checks passed; guarded ship and hosted/public verification pending.",
+    "required_action": "Complete deterministic preflight, guarded ship, exact-commit deployment and direct public readback.",
+    "local_readback_checks": 311,
+    "protected_prior_files": 153
+  }
+}

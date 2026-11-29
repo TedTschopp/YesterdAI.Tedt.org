@@ -1,0 +1,7 @@
+{
+  "checked_at": "2026-11-29T13:05:09.239400+00:00",
+  "python": "Python 3.14.10",
+  "node": "v26.12.1",
+  "ruby": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]",
+  "dependencies": "Ignored Python and Node dependency directories reuse prior-run entries; no lockfile or application changes. Bundler uses the existing Ruby 3.2.9 and Addressable GEM_PATH cache."
+}
