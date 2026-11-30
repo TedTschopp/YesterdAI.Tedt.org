@@ -1,0 +1,832 @@
+[
+  {
+    "name": "hbr",
+    "url": "https://hbr.org/2026/11/gen-ai-is-giving-superstar-companies-an-even-bigger-edge",
+    "fetched_at": "2026-11-30T12:59:25.263447+00:00",
+    "status": 200,
+    "final_url": "https://hbr.org/2026/11/gen-ai-is-giving-superstar-companies-an-even-bigger-edge",
+    "bytes": 126945,
+    "metadata": [
+      {
+        "name": "description",
+        "content": "Despite hopes that AI would democratize competitive advantage, the market appears to be betting on incumbents instead. New research finds that superstar companies with AI-exposed workforces, deep data talent, and operational know-how outperformed peers by 19 points in the first year after ChatGPT’s launch, and this advantage doubled by year two. For companies still defining their relationship to AI should benchmark their exposure before investing in new tools, build data expertise over time, and deploy AI where information-heavy work happens, such as summarization and cross-unit communication.",
+        "data-testid": "meta"
+      },
+      {
+        "property": "article:publisher",
+        "content": "https://www.facebook.com/HBR",
+        "data-testid": "meta"
+      },
+      {
+        "property": "og:description",
+        "content": "Despite hopes that AI would democratize competitive advantage, the market appears to be betting on incumbents instead. New research finds that superstar companies with AI-exposed workforces, deep data talent, and operational know-how outperformed peers by 19 points in the first year after ChatGPT’s launch, and this advantage doubled by year two. For companies still defining their relationship to AI should benchmark their exposure before investing in new tools, build data expertise over time, and deploy AI where information-heavy work happens, such as summarization and cross-unit communication.",
+        "data-testid": "meta"
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-11-27T13:15:39.000+00:00",
+        "data-testid": "meta"
+      },
+      {
+        "property": "article:modified_time",
+        "data-testid": "meta"
+      }
+    ],
+    "times": [],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Gen AI Is Giving Superstar Companies an Even Bigger Edge\",\"description\":\"New research shows that big firms’ AI-ready workforces, data expertise, and operational-know-how have further widened the gap between superstars and their competitors.\",\"abstract\":\"Despite hopes that AI would democratize competitive advantage, the market appears to be betting on incumbents instead. New research finds that superstar companies with AI-exposed workforces, deep data talent, and operational know-how outperformed peers by 19 points in the first year after ChatGPT’s launch, and this advantage doubled by year two. For companies still defining their relationship to AI should benchmark their exposure before investing in new tools, build data expertise over time, and deploy AI where information-heavy work happens, such as summarization and cross-unit communication.\",\"image\":\"https://hbr.org/resources/images/article_assets/2026/11/Nov26_25_2226530379.jpg\",\"datePublished\":\"2026-11-27T13:15:39.000+00:00\",\"url\":\"https://hbr.org/2026/11/gen-ai-is-giving-superstar-companies-an-even-bigger-edge\",\"articleBody\":\"This article was produced by Harvard Business School Working Knowledge and features the insights of faculty member Suraj Srinivasan. One of generative AI’s biggest promises is the idea that it can help smaller companies and startups take on established firms by providing access to advanced capabilities. Yet since the introduction of ChatGPT in 2022, investors have placed their biggest bets on the more dominant companies—those they saw as best positioned to benefit from the new technology, according to research by Harvard Business School Professor Suraj Srinivasan. And they were rewarded: these companies’ returns outperformed their peers’ by 19 percentage points in the year following the platform’s launch. Subscribe to the Working Knowledge newsletter to get their research coverage in your inbox every week. ChatGPT sparked the imaginations of leaders at companies of every size and industry when it emerged four years ago, with investors watching closely. So far, large organizations have made more progress on adopting AI agents than smaller firms, according to a McKinsey survey. Srinivasan’s findings—detailed in the working paper “Generative AI and Market Expectations of Superstar Firms”—shed light on why. While “lean organizations might adopt the new technologies faster; complex ones have more friction to remove, and thus greater benefits from adopting these technologies,” says Srinivasan, the Philip J. Stomberg Professor of Business Administration. Srinivasan coauthored the paper, updated in September, with Wilbur Chen, a professor at the Hong Kong University of Science and Technology, and Bullipe R. Chintha, a professor at the Singapore Institute of Technology. Does Innovation Topple Leaders—Or Strengthen Them? The researchers set out to test a question raised by French economist Philippe Aghion in his 2025 Nobel Prize lecture: does a major technological shift topple dominant firms—or lock them in? The answer they arrived at—that the market favors complex organizations already doing work AI is best at—surprised Srinivasan and his colleagues. “In hindsight, the economics make sense,” he says. “A large superstar firm is, among other things, an expensive machine for moving information.” But the premium wasn’t just about organizational complexity. The study found that these companies also gained from their research and operational know-how, and deep benches of data talent. The gen AI premium ran 28 and 29 points among firms rich in these two categories of intangible assets, respectively, and was absent among firms without them. What sets superstar AI companies apart To answer Aghion’s question, Srinivasan and his team analyzed 2,596 U.S. companies, leveraging data from Compustat and the Center for Research in Security Prices. The researchers were particularly interested in “superstars,” which they defined as the top 10% of companies by market value relative to their invested tangible and intangible capital. They calculated that relationship using an adjusted version of Tobin’s Q, a widely used valuation measure. To identify firms that are more likely to be affected by generative AI, the team used occupational data from Revelio Labs to measure their workforce exposure to the technology. Firms scoring above the sample’s median were classified as “highly exposed” to the technology. After mapping the companies across those dimensions, “we then tracked their returns in the months following ChatGPT’s release as a measure of investors’ revised expectations about their future performance,” Srinivasan says. The researchers were surprised to see “how sharply the market separated the GenAI-aligned superstars from others,” Srinivasan says. At the two-year mark, the study found that the market’s conviction in its judgment only got stronger: the higher return of superstar firms highly engaged with AI’s best side had doubled to 39 points from the first-year premium. Do superstars always win? Srinivasan and his team considered other potential explanations for why investors may have favored highly AI-exposed superstar companies over their peers. First, they ran the identical analysis on companies as they existed before ChatGPT’s introduction, finding that the combination of superstar status with high exposure in AI produced essentially no benefit in that time frame. “The superstars-always-win logic fails,” Srinivasan says. “If this were generic momentum, all superstars should have kept rising; instead, the premium appears concentrated where dominance meets a gen AI-exposed workforce.” But, he says, “both classifications were fixed before ChatGPT existed.” Similarly, the researchers wanted to know whether they were seeing effects of general software-driven automation, rather than a surge from generative AI. So they ran the analysis again, this time using a broader measure of exposure to general purpose software technology, rather than one specific to gen AI. That test flipped the script: companies that combined dominance with general software technology exposure underperformed what those two traits would have gained on their own, by a statistically significant 9.8 percentage points. “The gap that widened is not between big companies and everyone else,” Srinivasan says. “It’s between superstar companies that are more likely to benefit from generative AI and everyone else.” What it Takes to Succeed with AI Srinivasan says their study’s findings offer several lessons for companies still defining their relationship to AI: Benchmark your company first. Determine where you register on the scale of size and performance (i.e., superstar companies) and gen AI exposure before developing a strategy. “Think about what share of your workforce is involved in knowledge work that gen AI can actually do well,” Srinivasan says. “Your position should [set] the budget—for genuinely low-exposure firms, gen AI doesn’t need to be at the center of the capital plan.” He cites Chipotle as an example of a low-exposure superstar: the restaurant company focused on mechanical automation initiatives, such as an avocado-processing prototype, rather than a gen AI-centric strategy—in Srinivasan’s view, “the right read of its position.” Bulk up on data knowledge and talent. Superstar companies such as Visa and ServiceNow carried roughly one data-management employee for every 11 workers into the ChatGPT era, compared to one in 40 at the typical firm, Srinivasan says. “Any firm navigating an AI investment plan should work that lever through attrition and hiring and should think of this as a long-term investment,” he says. “Tilting your workforce toward data- and AI-heavy roles compounds over time and prepares you for the evolving generations of this technology.” Target AI for functions that thrive on information. “One managerial instinct could be to deploy generative AI on visible individual work like coding or customer service,” Srinivasan says. But gen AI’s demonstrated strengths in translation, summarization, and synthesis “mean the gains come easier at the layers of the organization, in status updates, project summaries, and communication between units,” he says.\",\"isAccessibleForFree\":false,\"publisher\":{\"name\":\"Harvard Business Review\",\"url\":\"https://hbr.org/\"},\"author\":[{\"@type\":\"Person\",\"name\":\"Ben Rand\"}]}"
+    ]
+  },
+  {
+    "name": "cognition",
+    "url": "https://cognition.com/blog/swe-2-1",
+    "fetched_at": "2026-11-30T12:59:25.263712+00:00",
+    "status": 200,
+    "final_url": "https://cognition.com/blog/swe-2-1",
+    "bytes": 731697,
+    "metadata": [
+      {
+        "property": "article:published_time",
+        "content": "2026-11-24T08:00:00-08:00"
+      }
+    ],
+    "times": [
+      "<time datetime=\"2026-11-24T08:00:00-08:00\">2026.11.24</time>"
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Cognition\",\"alternateName\":\"Cognition AI\",\"url\":\"https://cognition.com\",\"logo\":\"https://cognition.com/apple-icon.png\",\"description\":\"Cognition builds Devin, the autonomous software engineering agent, and developer tools for AI-driven software creation.\",\"sameAs\":[\"https://x.com/cognition\",\"https://www.linkedin.com/company/cognition-ai-labs\"]}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Cognition\",\"url\":\"https://cognition.com\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Cognition\",\"url\":\"https://cognition.com\"}}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"Introducing SWE-2.1\",\"description\":\"We’re releasing SWE-2.1, a major upgrade over SWE-2. Like its predecessor, it is trained with pure reinforcement learning on Kimi K3.\",\"url\":\"https://cognition.com/blog/swe-2-1\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://cognition.com/blog/swe-2-1\"},\"datePublished\":\"2026-11-24T08:00:00-08:00\",\"inLanguage\":\"en-US\",\"articleSection\":[\"Announcements\",\"Devin\"],\"keywords\":\"Announcements, Devin\",\"image\":\"https://cognition.com/images/swe-2-1/cover.jpg\",\"author\":{\"@type\":\"Person\",\"name\":\"The Cognition Team\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Cognition\",\"url\":\"https://cognition.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://cognition.com/apple-icon.png\"}}}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://cognition.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://cognition.com/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Introducing SWE-2.1\",\"item\":\"https://cognition.com/blog/swe-2-1\"}]}"
+    ]
+  },
+  {
+    "name": "artifacts",
+    "url": "https://claude.com/resources/articles/install-as-app",
+    "fetched_at": "2026-11-30T12:59:25.263799+00:00",
+    "status": 200,
+    "final_url": "https://claude.com/resources/articles/install-as-app",
+    "bytes": 532676,
+    "metadata": [
+      {
+        "property": "article:published_time",
+        "content": "2026-11-24"
+      }
+    ],
+    "times": [],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://claude.com/#website\",\"name\":\"Claude\",\"url\":\"https://claude.com\",\"publisher\":{\"@id\":\"https://www.anthropic.com/#organization\"}},{\"@type\":\"Organization\",\"@id\":\"https://www.anthropic.com/#organization\",\"name\":\"Anthropic\",\"legalName\":\"Anthropic PBC\",\"url\":\"https://www.anthropic.com\",\"logo\":\"https://claude.com/icon.png\",\"sameAs\":[\"https://www.anthropic.com\",\"https://en.wikipedia.org/wiki/Anthropic\",\"https://www.linkedin.com/company/anthropicresearch\",\"https://x.com/AnthropicAI\",\"https://github.com/anthropics\",\"https://www.youtube.com/@anthropic-ai\"]},{\"@type\":\"Brand\",\"@id\":\"https://claude.com/#brand\",\"name\":\"Claude\",\"url\":\"https://claude.com\",\"sameAs\":[\"https://x.com/claudeai\",\"https://www.linkedin.com/showcase/claude/\",\"https://www.instagram.com/claudeai\",\"https://www.youtube.com/@claude\"]}]}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"Turn artifacts into Mac and Windows apps\",\"description\":\"Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.\",\"datePublished\":\"2026-11-24\",\"url\":\"https://claude.com/resources/articles/install-as-app\",\"mainEntityOfPage\":\"https://claude.com/resources/articles/install-as-app\",\"inLanguage\":\"en\",\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.anthropic.com/#organization\",\"name\":\"Anthropic\"}}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Resources\",\"item\":\"https://claude.com/resources\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Articles\",\"item\":\"https://claude.com/resources/articles\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Turn artifacts into Mac and Windows apps\"}]}"
+    ]
+  },
+  {
+    "name": "curative",
+    "url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
+    "fetched_at": "2026-11-30T12:59:25.263854+00:00",
+    "status": 200,
+    "final_url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
+    "bytes": 553766,
+    "metadata": [
+      {
+        "name": "description",
+        "content": "How Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025."
+      },
+      {
+        "property": "og:description",
+        "content": "How Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025."
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-11-10"
+      },
+      {
+        "name": "twitter:description",
+        "content": "How Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025."
+      }
+    ],
+    "times": [],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://claude.com/#website\",\"name\":\"Claude\",\"url\":\"https://claude.com\",\"publisher\":{\"@id\":\"https://www.anthropic.com/#organization\"}},{\"@type\":\"Organization\",\"@id\":\"https://www.anthropic.com/#organization\",\"name\":\"Anthropic\",\"legalName\":\"Anthropic PBC\",\"url\":\"https://www.anthropic.com\",\"logo\":\"https://claude.com/icon.png\",\"sameAs\":[\"https://www.anthropic.com\",\"https://en.wikipedia.org/wiki/Anthropic\",\"https://www.linkedin.com/company/anthropicresearch\",\"https://x.com/AnthropicAI\",\"https://github.com/anthropics\",\"https://www.youtube.com/@anthropic-ai\"]},{\"@type\":\"Brand\",\"@id\":\"https://claude.com/#brand\",\"name\":\"Claude\",\"url\":\"https://claude.com\",\"sameAs\":[\"https://x.com/claudeai\",\"https://www.linkedin.com/showcase/claude/\",\"https://www.instagram.com/claudeai\",\"https://www.youtube.com/@claude\"]}]}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"How Curative is building a national provider network with agents on Claude\",\"description\":\"How Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025.\",\"datePublished\":\"2026-11-10\",\"url\":\"https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude\",\"mainEntityOfPage\":\"https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude\",\"inLanguage\":\"en\",\"author\":[{\"@type\":\"Person\",\"name\":\"Camy Pearson\"},{\"@type\":\"Person\",\"name\":\"Michael Segner\"}],\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://www.anthropic.com/#organization\",\"name\":\"Anthropic\"}}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Resources\",\"item\":\"https://claude.com/resources\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Articles\",\"item\":\"https://claude.com/resources/articles\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How Curative is building a national provider network with agents on Claude\"}]}"
+    ]
+  },
+  {
+    "name": "bcg",
+    "url": "https://www.bcg.com/publications/2026/ai-reshaping-corporate-growth-strategy",
+    "fetched_at": "2026-11-30T12:59:25.263903+00:00",
+    "status": 200,
+    "final_url": "https://www.bcg.com/publications/2026/ai-reshaping-corporate-growth-strategy",
+    "bytes": 1027045,
+    "metadata": [
+      {
+        "property": "article:author",
+        "content": "https://www.bcg.com/about/people/experts/justin-manly"
+      },
+      {
+        "property": "article:author",
+        "content": "https://www.bcg.com/about/people/experts/jeremy-kuriloff"
+      },
+      {
+        "property": "article:author",
+        "content": "https://www.bcg.com/about/people/experts/ketil-gjerstad"
+      },
+      {
+        "property": "article:author",
+        "content": "https://www.bcg.com/about/people/experts/vladimir-lukic"
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-11-19T19:17:25.223"
+      },
+      {
+        "property": "article:modified_time",
+        "content": "2026-11-24T20:21:54.128"
+      }
+    ],
+    "times": [
+      "<time datetime=\"2026-11-19T19:17:25.223Z\" itemprop=\"datePublished\">November 25, 2026</time>"
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"dateModified\":\"2026-11-24\",\"datePublished\":\"2026-11-25\",\"hasPart\":{\"@type\":\"WebPageElement\",\"@id\":\"https://www.bcg.com/publications/2026/ai-reshaping-corporate-growth-strategy#key-takeaways\",\"name\":\"Key Takeaways\",\"text\":\"\",\"about\":{\"@type\":\"ItemList\",\"name\":\"Key Takeaways\",\"itemListOrder\":\"https://schema.org/ItemListOrderAscending\",\"numberOfItems\":3,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@type\":\"Thing\",\"name\":\"AI, like all disruptive technologies, can present both tailwinds and challenges, making it essential to reevaluate growth strategies.\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@type\":\"Thing\",\"name\":\"From 2023 through 2025, companies that delivered above-average growth discussed AI in connection with growth nearly three times more than companies that underperformed.\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@type\":\"Thing\",\"name\":\"A company’s AI strategic context matters. Leaders should take inspiration from four context-driven growth strategy approaches.\"}}]}},\"headline\":\"How Will AI Shake Up Your Growth Strategy?\",\"image\":[{\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"contentUrl\":\"https://web-assets.bcg.com/36/06/5871b2744f079da1cfccb126949d/how-will-ai-shake-up-your-growth-strategy-ex01.png\",\"height\":2056,\"width\":3600},{\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"contentUrl\":\"https://web-assets.bcg.com/a7/f2/58cd928941b8b2d95e878bdb6e97/how-will-ai-shake-up-your-growth-strategy-ex02.png\",\"height\":2387,\"width\":3600},{\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"contentUrl\":\"https://web-assets.bcg.com/bc/3f/8c30047a479bb8db039abf40e449/how-will-ai-shake-up-your-growth-strategy-ex03.png\",\"height\":1886,\"width\":3600}],\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.bcg.com/publications/2026/ai-reshaping-corporate-growth-strategy\"},\"author\":[{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"description\":\"Justin Manly, of the Chicago office, leads growth and innovation for BCG globally, and is a core member of the firm's Consumer, Public Sector, Corporate Finance & Strategy, and Marketing, Sales & Pricing practices.\",\"jobTitle\":\"Managing Director & Senior Partner\",\"name\":\"Justin Manly\",\"url\":\"https://www.bcg.com/about/people/experts/justin-manly\"},{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"description\":\"Consumer Products IndustryCorporate Finance and StrategyPricing and Revenue Management\",\"jobTitle\":\"Managing Director & Partner\",\"name\":\"Jeremy Kuriloff\",\"url\":\"https://www.bcg.com/about/people/experts/jeremy-kuriloff\"},{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"description\":\"Ketil Gjerstad, of the Oslo office, is the leader of Boston Consulting Group´s strategy business, one of the three business lines in the firm's Corporate Finance & Strategy (CFS) practice.\",\"jobTitle\":\"Managing Director & Senior Partner\",\"name\":\"Ketil Gjerstad\",\"url\":\"https://www.bcg.com/about/people/experts/ketil-gjerstad\"},{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"jobTitle\":\"Principal\",\"name\":\"Stepan Andriyakhin\"},{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"description\":\"Vladimir Lukić, of the Boston office, is the global leader for Boston Consulting Group’s Tech and Digital Advantage practice, including BCG Platinion.\",\"jobTitle\":\"Managing Director & Senior Partner; Global Leader, Tech and Digital Advantage\",\"name\":\"Vladimir Lukic\",\"url\":\"https://www.bcg.com/about/people/experts/vladimir-lukic\"}],\"publisher\":{\"@id\":\"https://www.bcg.com/publications/2026/ai-reshaping-corporate-growth-strategy/#organization\"}},{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"address\":{\"postalCode\":\"02210\",\"@type\":\"PostalAddress\",\"addressLocality\":\"Boston\",\"addressCountry\":\"US\",\"streetAddress\":\"200 Pier 4 Boulevard\",\"addressRegion\":\"MA\"},\"alternateName\":[\"BCG\",\"The Boston Consulting Group\"],\"description\":\"Boston Consulting Group is a global consulting firm partnering with leaders in business and society to solve key challenges—combining strategic clarity with applied AI to multiply our clients’ impact.\",\"founder\":{\"@type\":\"Person\",\"name\":\"Bruce Henderson\"},\"foundingDate\":\"1963\",\"@id\":\"https://www.bcg.com/#organization\",\"logo\":\"https://web-assets.bcg.com/b7/a0/539fb16e45f4bcd0c8caeafb1802/bcg-logo.png\",\"name\":\"Boston Consulting Group\",\"sameAs\":[\"https://www.linkedin.com/company/boston-consulting-group\",\"https://www.facebook.com/BostonConsultingGroup\",\"https://x.com/BCG\",\"https://www.youtube.com/user/TheBCGVideo\",\"https://www.tiktok.com/@bcg_careers\",\"https://en.wikipedia.org/wiki/Boston_Consulting_Group\"],\"telephone\":\"+1-617-973-1200\",\"url\":\"https://www.bcg.com\"},{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"description\":\"Boston Consulting Group is a global consulting firm partnering with leaders in business and society to solve key challenges—combining strategic clarity with applied AI to multiply our clients’ impact.\",\"@id\":\"https://www.bcg.com/#website\",\"inLanguage\":\"en-US\",\"name\":\"Boston Consulting Group\",\"publisher\":{\"@id\":\"https://www.bcg.com/#organization\"},\"url\":\"https://www.bcg.com\"},{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"potentialAction\":[{\"@context\":\"https://schema.org\",\"@type\":\"ReadAction\",\"target\":\"https://www.bcg.com/publications/2026/ai-reshaping-corporate-growth-strategy\"}],\"description\":\"Above-average growers mention AI nearly 3x more than laggards. BCG’s analysis of 3,600+ public companies finds four growth strategy approaches for the AI era.\",\"@id\":\"https://www.bcg.com/publications/2026/ai-reshaping-corporate-growth-strategy/#webpage\",\"inLanguage\":\"en-US\",\"name\":\"How AI Is Reshaping Corporate Growth Strategy | BCG\",\"isPartOf\":{\"@id\":\"https://www.bcg.com/#website\"},\"url\":\"https://www.bcg.com/publications/2026/ai-reshaping-corporate-growth-strategy\"}]}"
+    ]
+  },
+  {
+    "name": "bank",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
+    "fetched_at": "2026-11-30T12:59:25.263946+00:00",
+    "status": 200,
+    "final_url": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
+    "bytes": 1580356,
+    "metadata": [
+      {
+        "property": "og:updated_time",
+        "content": "2026-11-20T12:37:31-08:00"
+      },
+      {
+        "property": "article:publisher",
+        "content": "https://www.facebook.com/amazonwebservices"
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-11-20T12:37:31-08:00"
+      },
+      {
+        "property": "article:modified_time",
+        "content": "2026-11-20T12:37:31-08:00"
+      }
+    ],
+    "times": [
+      "<time datetime=\"2026-11-20T12:37:31-08:00\" property=\"datePublished\">20 NOV 2026</time>"
+    ],
+    "jsonld": []
+  },
+  {
+    "name": "rba",
+    "url": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
+    "fetched_at": "2026-11-30T12:59:25.263988+00:00",
+    "status": 200,
+    "final_url": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
+    "bytes": 99343,
+    "metadata": [
+      {
+        "name": "dc.date",
+        "content": "2026-11-30"
+      },
+      {
+        "name": "dcterms.publisher",
+        "content": "scheme=AGLSTERMS.AglsAgent; corporateName=Reserve Bank of Australia"
+      },
+      {
+        "name": "dcterms.creator",
+        "content": "scheme=AGLSTERMS.AglsAgent; authorName=Noone, Clare"
+      },
+      {
+        "name": "AGLSTERMS.mandate",
+        "content": "Reserve Bank Act 1959 (Cth)"
+      }
+    ],
+    "times": [
+      "<time datetime=\"2026-11-30T13:20+11:00\">30 November 2026</time>"
+    ],
+    "jsonld": []
+  },
+  {
+    "name": "rbanews",
+    "url": "https://www.rba.gov.au/news/index.html",
+    "fetched_at": "2026-11-30T12:59:25.264026+00:00",
+    "status": 200,
+    "final_url": "https://www.rba.gov.au/news/index.html",
+    "bytes": 310443,
+    "metadata": [
+      {
+        "name": "dcterms.publisher",
+        "content": "scheme=AGLSTERMS.AglsAgent; corporateName=Reserve Bank of Australia"
+      },
+      {
+        "name": "AGLSTERMS.mandate",
+        "content": "Reserve Bank Act 1959 (Cth)"
+      }
+    ],
+    "times": [
+      "<time class=\"datetime\" datetime=\"2026-11-30T13:20+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">30 November 2026</span>\n<span class=\"time\">1.20 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-30T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">30 November 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-11-27T16:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">27 November 2026</span>\n<span class=\"time\">4.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-11-27T15:15+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">27 November 2026</span>\n<span class=\"time\">3.15 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-26T11:30+11:00\">\n<span class=\"date\">26 November 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-11-25T10:50+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">25 November 2026</span>\n<span class=\"time\">10.50 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-20T11:15+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">20 November 2026</span>\n<span class=\"time\">11.15 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-19T14:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 November 2026</span>\n<span class=\"time\">2.30 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-17T11:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">17 November 2026</span>\n<span class=\"time\">11.30 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-17T09:50+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">17 November 2026</span>\n<span class=\"time\">9.50 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-16T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">16 November 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-11-09T09:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">9 November 2026</span>\n<span class=\"time\">9.30 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-06T10:45+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">6 November 2026</span>\n<span class=\"time\">10.45 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-05T17:45+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">5 November 2026</span>\n<span class=\"time\">5.45 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-04T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">4 November 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-11-03T15:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 November 2026</span>\n<span class=\"time\">3.30 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-03T14:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 November 2026</span>\n<span class=\"time\">2.30 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-03T14:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 November 2026</span>\n<span class=\"time\">2.30 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-11-02T16:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">2 November 2026</span>\n<span class=\"time\">4.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-10-30T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">30 October 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-10-28T11:15+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">28 October 2026</span>\n<span class=\"time\">11.15 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-10-26T08:10+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">26 October 2026</span>\n<span class=\"time\">8.10 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-10-25T20:40+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">25 October 2026</span>\n<span class=\"time\">8.40 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-10-23T11:15+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">23 October 2026</span>\n<span class=\"time\">11.15 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-10-22T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">22 October 2026</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-10-21T08:45+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">21 October 2026</span>\n<span class=\"time\">8.45 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-10-20T09:50+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">20 October 2026</span>\n<span class=\"time\">9.50 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-10-19T10:05+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 October 2026</span>\n<span class=\"time\">10.05 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-10-18T11:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">18 October 2026</span>\n<span class=\"time\">11.00 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-10-16T11:30:00+11:00\">\n<span class=\"date\">16 October 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-10-15T15:30:00+11:00\">\n<span class=\"date\">15 October 2026</span>\n<span class=\"time\">3.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-10-14T14:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">14 October 2026</span>\n<span class=\"time\">2.00 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-10-13T11:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">13 October 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-10-08T16:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">8 October 2026</span>\n<span class=\"time\">4.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-10-06T11:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">6 October 2026</span>\n<span class=\"time\">11.30 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-10-01T16:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 October 2026</span>\n<span class=\"time\">4.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-10-01T11:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 October 2026</span>\n<span class=\"time\">11.30 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-10-01T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 October 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-09-29T15:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">29 September 2026</span>\n<span class=\"time\">3.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-29T14:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">29 September 2026</span>\n<span class=\"time\">2.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-23T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">23 September 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-09-23T11:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">23 September 2026</span>\n<span class=\"time\">11.30 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-22T17:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">22 September 2026</span>\n<span class=\"time\">5.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-22T13:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">22 September 2026</span>\n<span class=\"time\">1.00 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-22T05:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">22 September 2026</span>\n<span class=\"time\">5.00 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-21T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">21 September 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-09-18T09:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">18 September 2026</span>\n<span class=\"time\">9.30 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-14T12:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">14 September 2026</span>\n<span class=\"time\">12.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-08T19:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">8 September 2026</span>\n<span class=\"time\">7.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-08T13:20+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">8 September 2026</span>\n<span class=\"time\">1.20 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-03T15:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 September 2026</span>\n<span class=\"time\">3.00 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-03T14:30:00+10:00\">\n<span class=\"date\">3 September 2026</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-09-03T13:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 September 2026</span>\n<span class=\"time\">1.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-03T11:15+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 September 2026</span>\n<span class=\"time\">11.15 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-03T10:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 September 2026</span>\n<span class=\"time\">10.30 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-09-01T16:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 September 2026</span>\n<span class=\"time\">4.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-08-31T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">31 August 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-08-31T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">31 August 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-08-27T14:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">27 August 2026</span>\n<span class=\"time\">2.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-08-27T11:30+10:00\">\n<span class=\"date\">27 August 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-08-25T14:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">25 August 2026</span>\n<span class=\"time\">2.00 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-08-25T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">25 August 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-08-20T17:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">20 August 2026</span>\n<span class=\"time\">5.00 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-08-20T10:10+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">20 August 2026</span>\n<span class=\"time\">10.10 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-08-19T19:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 August 2026</span>\n<span class=\"time\">7.00 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-08-19T12:45+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 August 2026</span>\n<span class=\"time\">12.45 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-08-14T12:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">14 August 2026</span>\n<span class=\"time\">12.00 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-08-13T10:15+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">13 August 2026</span>\n<span class=\"time\">10.15 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-08-11T15:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">11 August 2026</span>\n<span class=\"time\">3.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-08-11T14:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">11 August 2026</span>\n<span class=\"time\">2.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-08-11T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">11 August 2026</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-08-04T16:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">4 August 2026</span>\n<span class=\"time\">4.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-07-31T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">31 July 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-07-30T08:40+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">30 July 2026</span>\n<span class=\"time\">8.40 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-07-28T13:05+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">28 July 2026</span>\n<span class=\"time\">1.05 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-07-22T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">22 July 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-07-21T11:40+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">21 July 2026</span>\n<span class=\"time\">11.40 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-07-09T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">9 July 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-07-08T11:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">8 July 2026</span>\n<span class=\"time\">11.00 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-07-08T09:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">8 July 2026</span>\n<span class=\"time\">9.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-07-01T16:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 July 2026</span>\n<span class=\"time\">4.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-07-01T11:00:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 July 2026</span>\n<span class=\"time\">11.00 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-30T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">30 June 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-30T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">30 June 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-29T09:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">29 June 2026</span>\n<span class=\"time\">9.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-29T09:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">29 June 2026</span>\n<span class=\"time\">9.30 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-06-28T22:15+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">28 June 2026</span>\n<span class=\"time\">10.15 pm AEST</span></time>",
+      "<time class=\"datetime datetime-remote\" datetime=\"2026-06-28T14:15+02:00\">\n<span class=\"time\">2.15 pm CEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-25T09:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">25 June 2026</span>\n<span class=\"time\">9.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-24T16:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">24 June 2026</span>\n<span class=\"time\">4.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-06-24T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">24 June 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-23T14:30:00+10:00\">\n<span class=\"date\">23 June 2026</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-19T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 June 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-17T11:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">17 June 2026</span>\n<span class=\"time\">11.30 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-06-16T15:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">16 June 2026</span>\n<span class=\"time\">3.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-06-16T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">16 June 2026</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-09T11:30+10:00\">\n<span class=\"date\">9 June 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-09T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">9 June 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-05T14:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">5 June 2026</span>\n<span class=\"time\">2.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-06-04T15:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">4 June 2026</span>\n<span class=\"time\">3.00 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-06-04T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">4 June 2026</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-03\" itemprop=\"datePublished\">\n<span class=\"date\">3 June 2026</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-06-02T10:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">2 June 2026</span>\n<span class=\"time\">10.30 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-06-01T16:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 June 2026</span>\n<span class=\"time\">4.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-05-28T11:30+10:00\">\n<span class=\"date\">28 May 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-05-27T18:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">27 May 2026</span>\n<span class=\"time\">6.00 pm AEST</span></time>",
+      "<time class=\"datetime datetime-remote\" datetime=\"2026-05-27T17:30+09:30\">\n<span class=\"time\">5.30 pm ACST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-05-19T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 May 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-05-19T10:40+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 May 2026</span>\n<span class=\"time\">10.40 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-05-19T09:25+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 May 2026</span>\n<span class=\"time\">9.25 am AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-05-19T09:25:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 May 2026</span>\n<span class=\"time\">9.25 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-05-18T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">18 May 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-05-05T15:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">5 May 2026</span>\n<span class=\"time\">3.30 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-05-05T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">5 May 2026</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-05-05T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">5 May 2026</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-05-01T16:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 May 2026</span>\n<span class=\"time\">4.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-04-30T12:00:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">30 April 2026</span>\n<span class=\"time\">12.00 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-04-30T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">30 April 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-04-22T15:45+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">22 April 2026</span>\n<span class=\"time\">3.45 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-04-20T11:30+10:00\">\n<span class=\"date\">20 April 2026</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-04-17T04:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">17 April 2026</span>\n<span class=\"time\">4.30 am AEST</span></time>",
+      "<time class=\"datetime datetime-remote\" datetime=\"2026-04-16T14:30-04:00\">\n<span class=\"date\">16 April 2026</span>\n<span class=\"time\">2.30 pm EDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-04-16T06:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">16 April 2026</span>\n<span class=\"time\">6.00 am AEST</span></time>",
+      "<time class=\"datetime datetime-remote\" datetime=\"2026-04-15T16:00-04:00\">\n<span class=\"date\">15 April 2026</span>\n<span class=\"time\">4.00 pm EDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-04-14T08:15+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">14 April 2026</span>\n<span class=\"time\">8.15 am AEST</span></time>",
+      "<time class=\"datetime datetime-remote\" datetime=\"2026-04-13T18:15-04:00\">\n<span class=\"date\">13 April 2026</span>\n<span class=\"time\">6.15 pm EDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-04-01T16:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 April 2026</span>\n<span class=\"time\">4.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-31T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">31 March 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-31T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">31 March 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-31T09:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">31 March 2026</span>\n<span class=\"time\">9.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-30T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">30 March 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-26T09:15+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">26 March 2026</span>\n<span class=\"time\">9.15 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-03-25T13:40+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">25 March 2026</span>\n<span class=\"time\">1.40 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-03-23T17:00+11:00\">\n<span class=\"date\">23 March 2026</span>\n<span class=\"time\">5.00 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-19T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 March 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-19T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 March 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-17T15:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">17 March 2026</span>\n<span class=\"time\">3.30 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-03-17T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">17 March 2026</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-10T17:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">10 March 2026</span>\n<span class=\"time\">5.00 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-03-10T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">10 March 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-07T05:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">7 March 2026</span>\n<span class=\"time\">5.30 am AEDT</span></time>",
+      "<time class=\"datetime datetime-remote\" datetime=\"2026-03-06T13:30-05:00\">\n<span class=\"date\">6 March 2026</span>\n<span class=\"time\">1.30 pm EST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-05T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">5 March 2026</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-03T08:10+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 March 2026</span>\n<span class=\"time\">8.10 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-03-02T23:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">2 March 2026</span>\n<span class=\"time\">11.30 pm AEDT</span></time>",
+      "<time class=\"datetime datetime-remote\" datetime=\"2026-03-02T13:30+01:00\">\n<span class=\"time\">1.30 pm CET</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-03-02T16:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">2 March 2026</span>\n<span class=\"time\">4.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-02-27T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">27 February 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-02-26T14:00+11:00\">\n<span class=\"date\">26 February 2026</span>\n<span class=\"time\">2.00 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-02-26T11:30+11:00\">\n<span class=\"date\">26 February 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-02-25T19:40+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">25 February 2026</span>\n<span class=\"time\">7.40 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-02-24T09:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">24 February 2026</span>\n<span class=\"time\">9.00 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-02-24T07:40+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">24 February 2026</span>\n<span class=\"time\">7.40 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-02-24\" itemprop=\"datePublished\">\n<span class=\"date\">24 February 2026</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-02-18T11:00:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">18 February 2026</span>\n<span class=\"time\">11.00 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-02-17T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">17 February 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-02-14\" itemprop=\"datePublished\">\n<span class=\"date\">14 February 2026</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-02-13T13:00:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">13 February 2026</span>\n<span class=\"time\">1.00 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-02-12T15:45+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">12 February 2026</span>\n<span class=\"time\">3.45 pm AEDT</span></time>",
+      "<time class=\"datetime datetime-remote\" datetime=\"2026-02-12T12:45+08:00\">\n<span class=\"time\">12.45 pm AWST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-02-12T09:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">12 February 2026</span>\n<span class=\"time\">9.00 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-02-11T12:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">11 February 2026</span>\n<span class=\"time\">12.30 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-02-06T09:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">6 February 2026</span>\n<span class=\"time\">9.30 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-02-04T16:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">4 February 2026</span>\n<span class=\"time\">4.00 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-02-03T15:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 February 2026</span>\n<span class=\"time\">3.30 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2026-02-03T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 February 2026</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-02-03T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 February 2026</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-02-02T16:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">2 February 2026</span>\n<span class=\"time\">4.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-01-30T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">30 January 2026</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-01-29T12:45:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">29 January 2026</span>\n<span class=\"time\">12.45 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-01-29T12:00:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">29 January 2026</span>\n<span class=\"time\">12.00 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-01-13T22:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">13 January 2026</span>\n<span class=\"time\">10.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2026-01-08T16:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">8 January 2026</span>\n<span class=\"time\">4.00 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-12-23T15:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">23 December 2025</span>\n<span class=\"time\">3.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-12-23T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">23 December 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-12-22T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">22 December 2025</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-12-19T16:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 December 2025</span>\n<span class=\"time\">4.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-12-19T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 December 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-12-16T11:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">16 December 2025</span>\n<span class=\"time\">11.30 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-12-16T09:15+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">16 December 2025</span>\n<span class=\"time\">9.15 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-12-16\" itemprop=\"datePublished\">\n<span class=\"date\">16 December 2025</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-12-15T13:20+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">15 December 2025</span>\n<span class=\"time\">1.20 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-12-09T15:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">9 December 2025</span>\n<span class=\"time\">3.30 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-12-09T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">9 December 2025</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-12-03T09:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 December 2025</span>\n<span class=\"time\">9.00 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-12-02T14:30:00+11:00\">\n<span class=\"date\">2 December 2025</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-11-28T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">28 November 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-11-26T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">26 November 2025</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-11-26T13:05+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">26 November 2025</span>\n<span class=\"time\">1.05 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-11-20T13:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">20 November 2025</span>\n<span class=\"time\">1.00 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-11-20T10:55+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">20 November 2025</span>\n<span class=\"time\">10.55 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-11-18T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">18 November 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-11-14T09:05+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">14 November 2025</span>\n<span class=\"time\">9.05 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-11-13T11:30+11:00\">\n<span class=\"date\">13 November 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-11-12T11:30:00+11:00\">\n<span class=\"date\">12 November 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-11-12T09:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">12 November 2025</span>\n<span class=\"time\">9.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-11-12T09:15+11:00\">\n<span class=\"date\">12 November 2025</span>\n<span class=\"time\">9.15 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-11-10T10:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">10 November 2025</span>\n<span class=\"time\">10.30 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-11-04T15:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">4 November 2025</span>\n<span class=\"time\">3.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-11-04T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">4 November 2025</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-11-04T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">4 November 2025</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-11-03T16:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 November 2025</span>\n<span class=\"time\">4.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-31T11:30+11:00\">\n<span class=\"date\">31 October 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-27T19:15+11:00\">\n<span class=\"date\">27 October 2025</span>\n<span class=\"time\">7.15 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-24T14:00:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">24 October 2025</span>\n<span class=\"time\">2.00 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-24T11:05:00+11:00\">\n<span class=\"date\">24 October 2025</span>\n<span class=\"time\">11.05 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-23T11:30+11:00\">\n<span class=\"date\">23 October 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-21T10:45+11:00\">\n<span class=\"date\">21 October 2025</span>\n<span class=\"time\">10.45 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-20T11:30:00+11:00\">\n<span class=\"date\">20 October 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-20T11:30:00+11:00\">\n<span class=\"date\">20 October 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-16T08:50:00+11:00\">\n<span class=\"date\">16 October 2025</span>\n<span class=\"time\">8.50 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-16T06:45+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">16 October 2025</span>\n<span class=\"time\">6.45 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-10-15T10:30:00+11:00\">\n<span class=\"date\">15 October 2025</span>\n<span class=\"time\">10.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-14T19:10+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">14 October 2025</span>\n<span class=\"time\">7.10 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-10-14T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">14 October 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-14\" itemprop=\"datePublished\">\n<span class=\"date\">14 October 2025</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-10-10T09:00:00+11:00\">\n<span class=\"date\">10 October 2025</span>\n<span class=\"time\">9.00 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-08T15:40:00+11:00\">\n<span class=\"date\">8 October 2025</span>\n<span class=\"time\">3.40 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-03\">\n<span class=\"date\">3 October 2025</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-02T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">2 October 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-02T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">2 October 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-01T16:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 October 2025</span>\n<span class=\"time\">4.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-10-01T09:00:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 October 2025</span>\n<span class=\"time\">9.00 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-30T15:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">30 September 2025</span>\n<span class=\"time\">3.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-30T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">30 September 2025</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-30T11:30:00+10:00\">\n<span class=\"date\">30 September 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-29T10:15:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">29 September 2025</span>\n<span class=\"time\">10.15 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-24T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">24 September 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-24T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">24 September 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-22T11:00:00+10:00\">\n<span class=\"date\">22 September 2025</span>\n<span class=\"time\">11.00 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-19T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">19 September 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-17T11:30+10:00\">\n<span class=\"date\">17 September 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-16T15:45:00+10:00\">\n<span class=\"date\">16 September 2025</span>\n<span class=\"time\">3.45 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-16T09:50+10:00\">\n<span class=\"date\">16 September 2025</span>\n<span class=\"time\">9.50 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-12T13:40:00+10:00\">\n<span class=\"date\">12 September 2025</span>\n<span class=\"time\">1.40 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-11T11:30+10:00\">\n<span class=\"date\">11 September 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-11T10:00:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">11 September 2025</span>\n<span class=\"time\">10.00 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-03T18:10:00+10:00\">\n<span class=\"date\">3 September 2025</span>\n<span class=\"time\">6.10 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-03T16:15:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 September 2025</span>\n<span class=\"time\">4.15 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-03T09:15:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 September 2025</span>\n<span class=\"time\">9.15 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-02T14:30:00+10:00\">\n<span class=\"date\">2 September 2025</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-01T16:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 September 2025</span>\n<span class=\"time\">4.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-09-01T09:00:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 September 2025</span>\n<span class=\"time\">9.00 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-08-29T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">29 August 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-08-29T11:30:00+10:00\">\n<span class=\"date\">29 August 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-08-28T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">28 August 2025</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-08-28T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">28 August 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-08-26T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">26 August 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-08-20T12:00+10:00\">\n<span class=\"date\">20 August 2025</span>\n<span class=\"time\">12.00 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-08-19T14:50+10:00\">\n<span class=\"date\">19 August 2025</span>\n<span class=\"time\">2.50 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-08-14T11:30:00+10:00\">\n<span class=\"date\">14 August 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-08-12T15:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">12 August 2025</span>\n<span class=\"time\">3.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-08-12T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">12 August 2025</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-08-12T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">12 August 2025</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-08-01T16:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 August 2025</span>\n<span class=\"time\">4.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-31T11:30:00+10:00\">\n<span class=\"date\">31 July 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-31T09:20+10:00\">\n<span class=\"date\">31 July 2025</span>\n<span class=\"time\">9.20 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-29T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">29 July 2025</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-24T13:05+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">24 July 2025</span>\n<span class=\"time\">1.05 pm AEST</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-07-24T11:30+10:00\">\n<span class=\"date\">24 July 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-22T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">22 July 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-18T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">18 July 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-15T09:00:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">15 July 2025</span>\n<span class=\"time\">9.00 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-10T12:20:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">10 July 2025</span>\n<span class=\"time\">12.20 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-10T10:00:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">10 July 2025</span>\n<span class=\"time\">10.00 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-09T09:05:00+10:00\">\n<span class=\"date\">9 July 2025</span>\n<span class=\"time\">9.05 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-08T15:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">8 July 2025</span>\n<span class=\"time\">3.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-08T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">8 July 2025</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-02T09:00:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">2 July 2025</span>\n<span class=\"time\">9.00 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-07-01T16:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 July 2025</span>\n<span class=\"time\">4.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-06-30T16:00:00+10:00\">\n<span class=\"date\">30 June 2025</span>\n<span class=\"time\">4.00 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-06-30T11:30:00+10:00\">\n<span class=\"date\">30 June 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-06-27T11:30:00+10:00\">\n<span class=\"date\">27 June 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-06-13T16:00:00+10:00\">\n<span class=\"date\">13 June 2025</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-06-12T17:20:00+10:00\">\n<span class=\"date\">12 June 2025</span>\n<span class=\"time\">5.20 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-06-12T14:30:00+10:00\">\n<span class=\"date\">12 June 2025</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-06-05T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">5 June 2025</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-06-03T13:05:00+10:00\">\n<span class=\"date\">3 June 2025</span>\n<span class=\"time\">1.05 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-06-03T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 June 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-06-02T16:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">2 June 2025</span>\n<span class=\"time\">4.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-05-30T11:30:00+10:00\">\n<span class=\"date\">30 May 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-05-22T18:30:00+10:00\">\n<span class=\"date\">22 May 2025</span>\n<span class=\"time\">6.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-05-20T15:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">20 May 2025</span>\n<span class=\"time\">3.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-05-20T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">20 May 2025</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-05-20T14:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">20 May 2025</span>\n<span class=\"time\">2.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-05-13T11:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">13 May 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-05-01T16:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 May 2025</span>\n<span class=\"time\">4.30 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-30T11:30:00+10:00\">\n<span class=\"date\">30 April 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-29T12:05:00+10:00\">\n<span class=\"date\">29 April 2025</span>\n<span class=\"time\">12.05 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-24T11:30+10:00\">\n<span class=\"date\">24 April 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-24T05:45+10:00\">\n<span class=\"date\">24 April 2025</span>\n<span class=\"time\">5.45 am AEST</span>\n</time>",
+      "<time class=\"datetime datetime-secondary\" datetime=\"2025-04-23T15:45-04:00\">\n<span class=\"date\">23 April 2025</span> <span class=\"time\">3.45 pm EDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-15T11:30:00+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">15 April 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-10T20:00:00+10:00\">\n<span class=\"date\">10 April 2025</span>\n<span class=\"time\">8.00 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-09T18:00:00+10:00\">\n<span class=\"date\">9 April 2025</span>\n<span class=\"time\">6.00 pm AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-09\" itemprop=\"datePublished\">\n<span class=\"date\">9 April 2025</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-08T11:30+10:00\" itemprop=\"datePublished\">\n<span class=\"date\">8 April 2025</span>\n<span class=\"time\">11.30 am AEST</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-03T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 April 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-02T10:25:00+11:00\">\n<span class=\"date\">2 April 2025</span>\n<span class=\"time\">10.25 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-02T10:25:00+11:00\">\n<span class=\"date\">2 April 2025</span>\n<span class=\"time\">10.25 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-02T10:25:00+11:00\">\n<span class=\"date\">2 April 2025</span>\n<span class=\"time\">10.25 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-01T16:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 April 2025</span>\n<span class=\"time\">4.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-01T15:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 April 2025</span>\n<span class=\"time\">3.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-04-01T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">1 April 2025</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-31T11:30:00+11:00\">\n<span class=\"date\">31 March 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-31T09:00:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">31 March 2025</span>\n<span class=\"time\">9.00 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-25T10:10+11:00\">\n<span class=\"date\">25 March 2025</span>\n<span class=\"time\">10.10 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-18T10:15+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">18 March 2025</span>\n<span class=\"time\">10.15 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-03-17T16:00:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">17 March 2025</span>\n<span class=\"time\">4.00 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-17T11:00:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">17 March 2025</span>\n<span class=\"time\">11.00 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-14T08:30:00+11:00\">\n<span class=\"date\">14 March 2025</span>\n<span class=\"time\">8.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-14T08:30:00+11:00\">\n<span class=\"date\">14 March 2025</span>\n<span class=\"time\">8.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-13T13:30+11:00\">\n<span class=\"date\">13 March 2025</span>\n<span class=\"time\">1.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-11T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">11 March 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-06T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">6 March 2025</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-05T08:45+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">5 March 2025</span>\n<span class=\"time\">8.45 am AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-03-04T17:00:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">4 March 2025</span>\n<span class=\"time\">5.00 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-04T11:30+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">4 March 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-03-03T16:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 March 2025</span>\n<span class=\"time\">4.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-02-28T11:30:00+11:00\">\n<span class=\"date\">28 February 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-02-27T09:00:00+11:00\">\n<span class=\"date\">27 February 2025</span>\n<span class=\"time\">9.00 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-02-27T08:00:00+11:00\">\n<span class=\"date\">27 February 2025</span>\n<span class=\"time\">8.00 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-02-25T13:45+11:00\">\n<span class=\"date\">25 February 2025</span>\n<span class=\"time\">1.45 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-02-21T09:30:00+11:00\">\n<span class=\"date\">21 February 2025</span>\n<span class=\"time\">9.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-02-20T13:15+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">20 February 2025</span>\n<span class=\"time\">1.15 pm AEDT</span></time>",
+      "<time class=\"datetime\" datetime=\"2025-02-18T15:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">18 February 2025</span>\n<span class=\"time\">3.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-02-18T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">18 February 2025</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-02-18T14:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">18 February 2025</span>\n<span class=\"time\">2.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-02-05T11:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">5 February 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-02-03T16:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">3 February 2025</span>\n<span class=\"time\">4.30 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-01-31T11:30:00+11:00\">\n<span class=\"date\">31 January 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-01-30T14:20+11:00\">\n<span class=\"date\">30 January 2025</span>\n<span class=\"time\">2.20 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-01-30T11:30+11:00\">\n<span class=\"date\">30 January 2025</span>\n<span class=\"time\">11.30 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-01-29T15:15:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">29 January 2025</span>\n<span class=\"time\">3.15 pm AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-01-17T11:00:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">17 January 2025</span>\n<span class=\"time\">11.00 am AEDT</span>\n</time>",
+      "<time class=\"datetime\" datetime=\"2025-01-02T16:30:00+11:00\" itemprop=\"datePublished\">\n<span class=\"date\">2 January 2025</span>\n<span class=\"time\">4.30 pm AEDT</span>\n</time>"
+    ],
+    "jsonld": []
+  },
+  {
+    "name": "asic",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+    "fetched_at": "2026-11-30T12:59:25.605659+00:00",
+    "status": 200,
+    "final_url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+    "bytes": 489289,
+    "metadata": [
+      {
+        "property": "article:author",
+        "content": "https://www.theguardian.com/profile/jonathan-barrett"
+      },
+      {
+        "property": "article:publisher",
+        "content": "https://www.facebook.com/theguardian"
+      },
+      {
+        "property": "article:modified_time",
+        "content": "2026-11-30T06:02:19.000Z"
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-11-30T06:00:30.000Z"
+      }
+    ],
+    "times": [
+      "<time data-locale=\"en-us\" datetime=\"2026-10-23T14:00:29.000Z\" title=\"Friday, October 23, 2026 at 10:00 AM Eastern Daylight Time\">23 Oct 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-10-22T05:17:11.000Z\" title=\"Thursday, October 22, 2026 at 01:17 AM Eastern Daylight Time\">22 Oct 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-10-21T02:36:15.000Z\" title=\"Tuesday, October 20, 2026 at 10:36 PM Eastern Daylight Time\">21 Oct 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-10-20T03:54:14.000Z\" title=\"Monday, October 19, 2026 at 11:54 PM Eastern Daylight Time\">20 Oct 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-10-14T14:00:04.000Z\" title=\"Wednesday, October 14, 2026 at 10:00 AM Eastern Daylight Time\">14 Oct 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-10-13T05:13:19.000Z\" title=\"Tuesday, October 13, 2026 at 01:13 AM Eastern Daylight Time\">13 Oct 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-10-13T04:37:56.000Z\" title=\"Tuesday, October 13, 2026 at 12:37 AM Eastern Daylight Time\">13 Oct 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-10-12T14:00:57.000Z\" title=\"Monday, October 12, 2026 at 10:00 AM Eastern Daylight Time\">12 Oct 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-10-07T14:00:55.000Z\" title=\"Wednesday, October 7, 2026 at 10:00 AM Eastern Daylight Time\">7 Oct 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-10-07T00:06:59.000Z\" title=\"Tuesday, October 6, 2026 at 08:06 PM Eastern Daylight Time\">7 Oct 2026</time>"
+    ],
+    "jsonld": [
+      "\n                    \t\t\t[{\"@type\":\"NewsArticle\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super\",\"publisher\":{\"@type\":\"Organization\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com#publisher\",\"name\":\"The Guardian\",\"url\":\"https://www.theguardian.com/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://uploads.guim.co.uk/2018/01/31/TheGuardian_AMP.png\",\"width\":190,\"height\":60},\"sameAs\":[\"https://www.facebook.com/theguardian\",\"https://twitter.com/guardian\",\"https://www.youtube.com/user/TheGuardian\"]},\"isAccessibleForFree\":true,\"isPartOf\":{\"@type\":[\"CreativeWork\",\"Product\"],\"name\":\"The Guardian\",\"productID\":\"theguardian.com:basic\"},\"image\":[\"https://i.guim.co.uk/img/media/8927bc290c53320f2de9687553135bb35435d8cf/560_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a94fc5974877fad0e1f5ff217333bd99\",\"https://i.guim.co.uk/img/media/8927bc290c53320f2de9687553135bb35435d8cf/560_0_5600_4480/master/5600.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=c5c261f60c356e22ea45786d796f78f1\",\"https://i.guim.co.uk/img/media/8927bc290c53320f2de9687553135bb35435d8cf/560_0_5600_4480/master/5600.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=61e180a370307ee5dda1f1009977c886\",\"https://i.guim.co.uk/img/media/8927bc290c53320f2de9687553135bb35435d8cf/560_0_5600_4480/master/5600.jpg?width=1200&quality=85&auto=format&fit=max&s=9dafbea925523e0a421f835ebce340a8\"],\"author\":[{\"@type\":\"Person\",\"name\":\"Jonathan Barrett\",\"sameAs\":\"https://www.theguardian.com/profile/jonathan-barrett\"}],\"datePublished\":\"2026-11-30T06:00:30.000Z\",\"headline\":\"Hear the eerily human AI bots cold calling Australians about their super\",\"dateModified\":\"2026-11-30T06:02:19.000Z\",\"mainEntityOfPage\":\"https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super\"},{\"@type\":\"WebPage\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super\",\"potentialAction\":{\"@type\":\"ViewAction\",\"target\":\"android-app://com.guardian/https/www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super\"}}]\n                \t\t\t"
+    ]
+  },
+  {
+    "name": "foundry",
+    "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/",
+    "fetched_at": "2026-11-30T12:59:25.741179+00:00",
+    "status": 200,
+    "final_url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/",
+    "bytes": 200666,
+    "metadata": [
+      {
+        "http-equiv": "cache-control",
+        "content": "private,no-cache,no-store,must-revalidate"
+      }
+    ],
+    "times": [],
+    "jsonld": [
+      "\n{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/\"\n    },\n  \"headline\": \"Microsoft Foundry Adds an Optimization Loop for Production Agents\",\n  \"image\": [\"https://res.infoq.com/news/2026/11/foundry-agent-optimizer-loop/en/headerimage/generatedHeaderImage-1795618321561.jpg\"\n   ],\n  \"datePublished\": \"2026-11-30T06:31:00+0000\",\n  \"dateModified\": \"2026-11-30T06:31:00+0000\",\n  \"author\": [\n    {\n    \"@type\": \"Person\",\n    \"name\": \"Steef-Jan Wiggers\",\n    \"url\": \"https://www.infoq.com/profile/Steef~Jan-Wiggers/\"\n    }\n  ],\n   \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"InfoQ\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://assets.infoq.com/resources/en/infoQ-logo-big.jpg\"\n    }\n  },\n\n  \"description\": \"Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's inst\"\n}\n"
+    ]
+  },
+  {
+    "name": "crypto",
+    "url": "https://niyikiza.com/posts/eves-revenge/",
+    "fetched_at": "2026-11-30T12:59:25.767858+00:00",
+    "status": 200,
+    "final_url": "https://niyikiza.com/posts/eves-revenge/",
+    "bytes": 34413,
+    "metadata": [],
+    "times": [
+      "<time datetime=\"2026-11-29\">November 29, 2026</time>"
+    ],
+    "jsonld": []
+  },
+  {
+    "name": "gund",
+    "url": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+    "fetched_at": "2026-11-30T13:00:23.993789+00:00",
+    "status": 200,
+    "final_url": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+    "bytes": 435920,
+    "metadata": [
+      {
+        "property": "article:author",
+        "content": "https://www.theguardian.com/profile/gene-marks"
+      },
+      {
+        "property": "article:publisher",
+        "content": "https://www.facebook.com/theguardian"
+      },
+      {
+        "property": "article:modified_time",
+        "content": "2026-11-29T15:42:19.000Z"
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-11-29T15:00:11.000Z"
+      }
+    ],
+    "times": [
+      "<time data-locale=\"en-us\" datetime=\"2026-11-28T18:37:22.000Z\" title=\"Saturday, November 28, 2026 at 01:37 PM Eastern Standard Time\">2d ago</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-11-28T08:00:34.000Z\" title=\"Saturday, November 28, 2026 at 03:00 AM Eastern Standard Time\">2d ago</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-11-29T06:00:03.000Z\" title=\"Sunday, November 29, 2026 at 01:00 AM Eastern Standard Time\">1d ago</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-11-29T11:00:07.000Z\" title=\"Sunday, November 29, 2026 at 06:00 AM Eastern Standard Time\">1d ago</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-11-22T12:12:07.000Z\" title=\"Sunday, November 22, 2026 at 07:12 AM Eastern Standard Time\">22 Nov 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-11-20T21:38:17.000Z\" title=\"Friday, November 20, 2026 at 04:38 PM Eastern Standard Time\">20 Nov 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-11-19T15:15:14.000Z\" title=\"Thursday, November 19, 2026 at 10:15 AM Eastern Standard Time\">19 Nov 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-11-17T09:00:08.000Z\" title=\"Tuesday, November 17, 2026 at 04:00 AM Eastern Standard Time\">17 Nov 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-11-16T16:05:58.000Z\" title=\"Monday, November 16, 2026 at 11:05 AM Eastern Standard Time\">16 Nov 2026</time>",
+      "<time data-locale=\"en-us\" datetime=\"2026-11-08T08:00:36.000Z\" title=\"Sunday, November 8, 2026 at 03:00 AM Eastern Standard Time\">8 Nov 2026</time>"
+    ],
+    "jsonld": [
+      "\n                    \t\t\t[{\"@type\":\"NewsArticle\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai\",\"publisher\":{\"@type\":\"Organization\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com#publisher\",\"name\":\"The Guardian\",\"url\":\"https://www.theguardian.com/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://uploads.guim.co.uk/2018/01/31/TheGuardian_AMP.png\",\"width\":190,\"height\":60},\"sameAs\":[\"https://www.facebook.com/theguardian\",\"https://twitter.com/guardian\",\"https://www.youtube.com/user/TheGuardian\"]},\"isAccessibleForFree\":true,\"isPartOf\":{\"@type\":[\"CreativeWork\",\"Product\"],\"name\":\"The Guardian\",\"productID\":\"theguardian.com:basic\"},\"image\":[\"https://i.guim.co.uk/img/media/80dd11e28337673104bc5481f8e526230637eb44/53_179_1294_1035/master/1294.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=41eba2cba340e429fcba71bf6194dbe3\",\"https://i.guim.co.uk/img/media/80dd11e28337673104bc5481f8e526230637eb44/53_179_1294_1035/master/1294.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=64327df7393e450fb41806aba66065ed\",\"https://i.guim.co.uk/img/media/80dd11e28337673104bc5481f8e526230637eb44/53_179_1294_1035/master/1294.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=5990c0e28c647c4fa77fb05a0e21a417\",\"https://i.guim.co.uk/img/media/80dd11e28337673104bc5481f8e526230637eb44/53_179_1294_1035/master/1294.jpg?width=1200&quality=85&auto=format&fit=max&s=5867c0952b638ce9d1963025fe01224e\"],\"author\":[{\"@type\":\"Person\",\"name\":\"Gene Marks\",\"sameAs\":\"https://www.theguardian.com/profile/gene-marks\"}],\"datePublished\":\"2026-11-29T15:00:11.000Z\",\"headline\":\"This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak?\",\"dateModified\":\"2026-11-29T15:42:19.000Z\",\"mainEntityOfPage\":\"https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai\"},{\"@type\":\"WebPage\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai\",\"potentialAction\":{\"@type\":\"ViewAction\",\"target\":\"android-app://com.guardian/https/www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai\"}}]\n                \t\t\t"
+    ]
+  },
+  {
+    "name": "chip",
+    "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+    "fetched_at": "2026-11-30T13:00:23.994134+00:00",
+    "status": 200,
+    "final_url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+    "bytes": 780894,
+    "metadata": [
+      {
+        "itemprop": "dateCreated",
+        "content": "2026-11-29T23:03:44+0000"
+      },
+      {
+        "itemprop": "dateModified",
+        "content": "2026-11-30T09:51:29+0000"
+      },
+      {
+        "property": "article:publisher",
+        "content": "https://www.facebook.com/cnbc"
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-11-29T23:03:44+0000"
+      },
+      {
+        "property": "article:modified_time",
+        "content": "2026-11-30T09:51:29+0000"
+      },
+      {
+        "name": "tp:PreferredRuntimes",
+        "content": "universal"
+      },
+      {
+        "property": "article:author",
+        "content": "https://www.facebook.com/CNBC"
+      },
+      {
+        "name": "author",
+        "content": "Arjun Kharpal"
+      },
+      {
+        "itemprop": "foundingDate",
+        "content": "'1989-04-17'"
+      }
+    ],
+    "times": [
+      "<time data-testid=\"published-timestamp\" datetime=\"2026-11-29T23:03:44+0000\" itemprop=\"datePublished\">Published Sun, Nov 29 2026<span class=\"ArticleHeader-datetimeDivider\"></span>6:03 PM EST</time>",
+      "<time data-testid=\"lastpublished-timestamp\" datetime=\"2026-11-30T09:51:29+0000\">Updated 3 Hours Ago</time>"
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"description\":\"The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.\",\"speakable\":{\"@type\":\"SpeakableSpecification\",\"xpath\":[\"/html/head/title\",\"/html/head/meta[@name=\\\"description\\\"]/@content\"],\"cssSelector\":[\".group p\"]},\"mainEntityOfPage\":\"https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html\",\"url\":\"https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html\",\"headline\":\"The U.S. shut a chip loophole. Could China’s AI momentum stall?\",\"dateCreated\":\"2026-11-29T23:03:44+0000\",\"datePublished\":\"2026-11-29T23:03:44+0000\",\"dateModified\":\"2026-11-30T09:51:29+0000\",\"author\":[{\"@type\":\"Person\",\"name\":\"Arjun Kharpal\",\"url\":\"https://www.cnbc.com/arjun-kharpal/\"}],\"publisher\":{\"@type\":\"NewsMediaOrganization\",\"name\":\"CNBC\",\"url\":\"https://www.cnbc.com/\",\"foundingDate\":\"1989-04-17\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://sc.cnbcfm.com/applications/cnbc.com/staticcontent/img/cnbc-hdr-logo2.png\",\"width\":378,\"height\":98},\"sameAs\":[\"https://www.facebook.com/cnbc\",\"https://www.instagram.com/cnbc\",\"https://www.linkedin.com/company/cnbc\",\"https://twitter.com/cnbc\",\"https://en.wikipedia.org/wiki/CNBC\",\"https://www.youtube.com/cnbc\"]},\"articleSection\":\"Technology\",\"keywords\":[\"cnbc\",\"Articles\",\"Technology\",\"Artificial intelligence\",\"Knowledge Atlas Technology JSC Ltd\",\"Breaking News: Politics\",\"Politics\",\"Tencent Holdings Limited\",\"United States\",\"China\",\"NVIDIA Corporation\",\"Alibaba Group Holding Limited\",\"Tencent Music Entertainment Group\",\"Direxion Daily Semiconductor Bear 3X Shares\",\"China Markets\",\"China Economy\",\"US: News\",\"AI - Artificial Intelligence\",\"Semiconductors\",\"source:tagname:CNBC Europe Source\"],\"image\":[{\"@type\":\"ImageObject\",\"url\":\"https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&w=1200&h=675\",\"width\":1200,\"height\":675},{\"@type\":\"ImageObject\",\"url\":\"https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&w=1200&h=1200\",\"width\":1200,\"height\":1200}]}"
+    ]
+  },
+  {
+    "name": "msfoundry",
+    "url": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
+    "fetched_at": "2026-11-30T13:00:23.994227+00:00",
+    "status": 200,
+    "final_url": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
+    "bytes": 341535,
+    "metadata": [
+      {
+        "name": "awa-publishedDate",
+        "content": "20261117"
+      },
+      {
+        "property": "article:publisher",
+        "content": "https://www.facebook.com/microsoftazure"
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-11-17T18:15:00+00:00"
+      },
+      {
+        "property": "article:modified_time",
+        "content": "2026-11-23T16:43:43+00:00"
+      },
+      {
+        "name": "author",
+        "content": "Tina Schuchman"
+      },
+      {
+        "name": "twitter:label2",
+        "content": "Est. reading time"
+      }
+    ],
+    "times": [
+      "<time datetime=\"2026-11-17T10:15:00-08:00\">\n\t\t\t\t\tNovember 17\t\t\t\t</time>",
+      "<time datetime=\"2026-11-17T10:35:00-08:00\">\n\t\t\t\t\tNovember 17\t\t\t\t</time>",
+      "<time datetime=\"2026-11-17T10:35:00-08:00\">\n\t\t\t\t\tNovember 17\t\t\t\t</time>",
+      "<time datetime=\"2026-11-17T10:35:00-08:00\">\n\t\t\t\t\tNovember 17\t\t\t\t</time>"
+    ],
+    "jsonld": [
+      "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/\"},\"author\":[{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/#\\/schema\\/person\\/image\\/5c0eb96d0f8f017ae0bdf20a8ca67372\"}],\"headline\":\"Continuous improvement comes to Microsoft Foundry\",\"url\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/\",\"description\":\"Explore continuous improvements in Microsoft Foundry and how teams can optimize agents for quality, cost, performance, and enterprise scale.\",\"datePublished\":\"2026-11-17T18:15:00+00:00\",\"dateModified\":\"2026-11-23T16:43:43+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/\"},\"wordCount\":2164,\"commentCount\":0,\"publisher\":{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/#organization\"},\"image\":{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/wp-content\\/uploads\\/2026\\/11\\/Continuous-improvement-social-thumbnail-with-title-1920x1080-3.webp\",\"keywords\":[\"Microsoft Ignite\",\"Microsoft IQ\"],\"articleSection\":[\"AI + machine learning\",\"DevOps\"],\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"CommentAction\",\"name\":\"Comment\",\"target\":[\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/#respond\"]}]},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/\",\"url\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/\",\"name\":\"Microsoft Foundry continuous improvement helps agents learn | Microsoft Azure Blog\",\"isPartOf\":{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/wp-content\\/uploads\\/2026\\/11\\/Continuous-improvement-social-thumbnail-with-title-1920x1080-3.webp\",\"datePublished\":\"2026-11-17T18:15:00+00:00\",\"dateModified\":\"2026-11-23T16:43:43+00:00\",\"description\":\"Explore continuous improvements in Microsoft Foundry and how teams can optimize agents for quality, cost, performance, and enterprise scale.\",\"breadcrumb\":{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/#primaryimage\",\"url\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/wp-content\\/uploads\\/2026\\/11\\/Continuous-improvement-social-thumbnail-with-title-1920x1080-3.webp\",\"contentUrl\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/wp-content\\/uploads\\/2026\\/11\\/Continuous-improvement-social-thumbnail-with-title-1920x1080-3.webp\",\"width\":1920,\"height\":1080,\"caption\":\"Continuously improve your agents with Microsoft Foundry.\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Blog home\",\"item\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"AI + machine learning\",\"item\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/category\\/ai-machine-learning\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Continuous improvement comes to Microsoft Foundry\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/#website\",\"url\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/\",\"name\":\"Microsoft Azure Blog\",\"description\":\"Get the latest Azure news, updates, and announcements from the Azure blog. From product updates to hot topics, hear from the Azure experts.\",\"publisher\":{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/#organization\",\"name\":\"Microsoft Azure Blog\",\"url\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/wp-content\\/uploads\\/2024\\/06\\/microsoft_logo.webp\",\"contentUrl\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/wp-content\\/uploads\\/2024\\/06\\/microsoft_logo.webp\",\"width\":512,\"height\":512,\"caption\":\"Microsoft Azure Blog\"},\"image\":{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/microsoftazure\",\"https:\\/\\/x.com\\/azure\",\"https:\\/\\/www.instagram.com\\/microsoftdeveloper\\/\",\"https:\\/\\/www.linkedin.com\\/company\\/16188386\",\"https:\\/\\/www.youtube.com\\/user\\/windowsazure\"]},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/#\\/schema\\/person\\/image\\/5c0eb96d0f8f017ae0bdf20a8ca67372\",\"name\":\"Tina Schuchman\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/#\\/schema\\/person\\/image\\/dd53afe95ecaad90070743d0eddea958\",\"url\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/wp-content\\/uploads\\/2026\\/07\\/Tina-Schuchman-headshot-150x150.webp\",\"contentUrl\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/wp-content\\/uploads\\/2026\\/07\\/Tina-Schuchman-headshot-150x150.webp\",\"width\":150,\"height\":150,\"caption\":\"Tina Schuchman\"},\"description\":\"Corporate Vice President, Microsoft Foundry\",\"url\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/author\\/tina-schuchman\\/\"}]}",
+      "\n\t\t\t\t{\"@context\":\"http:\\/\\/schema.org\",\"@type\":\"WebPage\",\"video\":[[{\"@type\":\"VideoObject\",\"contentUrl\":\"https:\\/\\/cdn-dynmedia-1.microsoft.com\\/is\\/content\\/microsoftcorp\\/1307367-microsoftfoundry2\",\"description\":\"Discover how continuous improvement in Microsoft Foundry helps organizations evaluate, optimize, and improve agents over time while keeping teams in control.\",\"name\":\"1307367-microsoftfoundry2\",\"uploadDate\":\"2026-11-17T18:15:00+00:00\"},{\"@type\":\"VideoObject\",\"contentUrl\":\"https:\\/\\/cdn-dynmedia-1.microsoft.com\\/is\\/content\\/microsoftcorp\\/1307367-microsoftxnttdata\",\"description\":\"Discover how continuous improvement in Microsoft Foundry helps organizations evaluate, optimize, and improve agents over time while keeping teams in control.\",\"name\":\"1307367-microsoftxnttdata\",\"uploadDate\":\"2026-11-17T18:15:00+00:00\"}]]}\t\t\t",
+      "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/\",\"name\":\"Blog home\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"https:\\/\\/azure.microsoft.com\\/en-us\\/blog\\/continuous-improvement-comes-to-microsoft-foundry\\/\",\"name\":\"Continuous improvement comes to Microsoft Foundry\"}}]}"
+    ]
+  },
+  {
+    "name": "asicprimary",
+    "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-300mr-asic-warns-consumers-about-ai-generated-superannuation-cold-calls/",
+    "fetched_at": "2026-11-30T13:00:23.994304+00:00",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "bis",
+    "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+    "fetched_at": "2026-11-30T13:01:20.839837+00:00",
+    "status": 200,
+    "final_url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+    "bytes": 51200,
+    "metadata": [],
+    "times": [],
+    "jsonld": []
+  },
+  {
+    "name": "asiclead",
+    "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-270mr-asic-s-final-warning-to-licensees-using-lead-generators-may-put-your-licence-at-risk",
+    "fetched_at": "2026-11-30T13:01:20.840168+00:00",
+    "status": 200,
+    "final_url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-270mr-asic-s-final-warning-to-licensees-using-lead-generators-may-put-your-licence-at-risk",
+    "bytes": 26613,
+    "metadata": [
+      {
+        "name": "dcterms.publisher",
+        "content": ""
+      },
+      {
+        "name": "dcterms.date.created",
+        "content": "2026-11-06"
+      },
+      {
+        "name": "dcterms.date.modified",
+        "content": "2026-11-09"
+      },
+      {
+        "name": "modified",
+        "content": "09/11/2026 09:01 AM"
+      },
+      {
+        "name": "displayDate",
+        "content": "9 November 2026"
+      }
+    ],
+    "times": [],
+    "jsonld": []
+  }
+]

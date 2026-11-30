@@ -1,0 +1,371 @@
+{
+  "recorded_at": "2026-11-30T13:04:25.210141Z",
+  "reader_contract_version": "2.0.3",
+  "article_contract": 2,
+  "cutoff": "2026-11-30T05:00:00-08:00",
+  "window_start": "2026-11-29T01:00:00Z",
+  "preparation": {
+    "prepared_at": "2026-11-30T13:04:25.210141Z",
+    "publication_outcome": "Prepared; deterministic preflight and publication pending.",
+    "required_action": "Complete preflight, guarded ship and exact-commit deployment/public readback."
+  },
+  "discovery": {
+    "checked_at": "2026-11-30T12:58:25.091601Z",
+    "curated": 238,
+    "ranked": 75,
+    "usable_feed_records": 313,
+    "ingestion_exclusions": 5,
+    "ingestion_exclusion_detail": [
+      {
+        "id": "sty_ce26d12e8f804508",
+        "reason": "malformed item fields"
+      },
+      {
+        "id": "sty_3e0756622e36629d",
+        "reason": "malformed item fields"
+      },
+      {
+        "id": "sty_408f295f0cf39e0a",
+        "reason": "malformed item fields"
+      },
+      {
+        "id": "sty_40615fd3576a88ec",
+        "reason": "malformed item fields"
+      },
+      {
+        "id": "sty_445eff8d52e8ebec",
+        "reason": "malformed item fields"
+      }
+    ]
+  },
+  "research": {
+    "reviewed_developments": 12,
+    "counts": {
+      "outside_window": 7,
+      "unverified_original_time": 1,
+      "eligible_reserved": 1,
+      "selected": 3
+    },
+    "stopping_rule": "Three distinct supported articles reached after original-source review from both discovery feeds. Viable candidates were not exhausted; selected three by evidence and reader need.",
+    "outcomes": [
+      {
+        "key": "hbr",
+        "decision": "outside_window",
+        "reason": "HBR publication metadata November 27 13:15:39Z; original HBS Working Knowledge coverage November 18. November 30 curated placeholder does not renew either original."
+      },
+      {
+        "key": "cognition",
+        "decision": "outside_window",
+        "reason": "Original publisher time November 24 08:00 PST / 16:00Z, confirmed by visible time and article:published_time."
+      },
+      {
+        "key": "artifacts",
+        "decision": "outside_window",
+        "reason": "Original publisher article:published_time is November 24, not the November 30 feed placeholder. Entire original day predates window regardless of unresolved timezone."
+      },
+      {
+        "key": "curative",
+        "decision": "outside_window",
+        "reason": "Original publisher article:published_time is November 10. The November 30 discovery placeholder is not a new customer case study."
+      },
+      {
+        "key": "bcg",
+        "decision": "outside_window",
+        "reason": "Publisher published metadata November 19; modified November 24; visible November 25. Every supplied date predates window; no later substantive update verified."
+      },
+      {
+        "key": "bank",
+        "decision": "outside_window",
+        "reason": "AWS original and modified timestamps November 20 12:37:31-08:00, with visible November 20 publication."
+      },
+      {
+        "key": "foundry",
+        "decision": "outside_window",
+        "reason": "InfoQ’s new overview links the original Microsoft announcement dated November 17 18:15Z, modified November 23. No new eligible product development was established by the later overview."
+      },
+      {
+        "key": "crypto",
+        "decision": "unverified_original_time",
+        "reason": "Practitioner post supplies November 29 as a date only, with no evidenced publication timezone. The whole day cannot be verified within the window. Rumor and theoretical claims are not promoted to a demonstrated cryptographic break."
+      },
+      {
+        "key": "gund",
+        "decision": "eligible_reserved",
+        "reason": "Guardian original publication November 29 15:00:11Z, modified 15:42:19Z; full Gene Marks opinion column read. Reserved after three better-supported reader decisions; its forecasts are commentary, and its company history relies on earlier WSJ coverage."
+      },
+      {
+        "key": "rba",
+        "decision": "selected",
+        "reason": "The original speech contains time datetime=2026-11-30T13:20+11:00. The RBA news index links this exact speech under 30 November 2026, 1.20 pm AEDT, with the same datetime. This is 02:20 UTC. Read the complete speech; distinguish AI-specific risks from the wider operational-risk argument and existing resilience programs.",
+        "article_id": "art_9dc3ec5984b24a79",
+        "original_publication": "2026-11-30T02:20:00Z"
+      },
+      {
+        "key": "chip",
+        "decision": "selected",
+        "reason": "Original CNBC article:published_time and dateCreated are 2026-11-29T23:03:44+0000; dateModified and article:modified_time are 2026-11-30T09:51:29+0000, before cutoff. Read the full original analyst reporting. Eligibility uses original publication, not the November 30 URL or modification. The November 16 BIS rule is background, not a newly dated policy announcement.",
+        "article_id": "art_4cd07d5108f2806d",
+        "original_publication": "2026-11-29T23:03:44Z"
+      },
+      {
+        "key": "asic",
+        "decision": "selected",
+        "reason": "The original Guardian article:published_time is 2026-11-30T06:00:30.000Z; dateModified is 06:02:19Z. Visible publication is Monday November 30, 01.00 EST. Read the full report and preserve ASIC attribution. The recording is described by the reporter; this run did not listen to or independently authenticate the audio. The earlier ASIC review supplies background only.",
+        "article_id": "art_57b63e3d5097ec1c",
+        "original_publication": "2026-11-30T06:00:30Z"
+      }
+    ],
+    "ancillary_lookup_failure": "A guessed ASIC current-release route returned 404. It supplied no evidence. The complete Guardian original and a verified older ASIC release were then read successfully. This is not a quiet-day or source-exhaustion claim."
+  },
+  "deduplication": {
+    "edition_dates": [
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "edition_count": 7,
+    "complete_articles_read": 21,
+    "local_unpublished_checkpoints_preserved": true,
+    "duplicate_developments_selected": 0,
+    "details": [
+      {
+        "date": "2026-11-23",
+        "edition": "What an AI check carries forward",
+        "articles": [
+          {
+            "article_id": "art_b3dd5830b7fd0237",
+            "title": "Financial drafts can copy the numbers and invent the explanation",
+            "story_key": "https://arxiv.org/abs/2611.26968"
+          },
+          {
+            "article_id": "art_14dcac9f333a385d",
+            "title": "ToRA shares model computation with a streaming safety checker",
+            "story_key": "https://arxiv.org/abs/2611.26975"
+          },
+          {
+            "article_id": "art_df4811993c7b853f",
+            "title": "A correct approval can mislead an agent’s next decision",
+            "story_key": "https://arxiv.org/abs/2611.27216"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-24",
+        "edition": "What makes an AI verdict trustworthy",
+        "articles": [
+          {
+            "article_id": "art_3c6568122962981f",
+            "title": "PULSE tests whether an agent knows what work remains open",
+            "story_key": "https://arxiv.org/abs/2611.28374"
+          },
+          {
+            "article_id": "art_4f81071420d385cd",
+            "title": "Coding-agent training needs tests that reward the right fix",
+            "story_key": "https://arxiv.org/abs/2611.30207"
+          },
+          {
+            "article_id": "art_9936cfef39212e87",
+            "title": "AI judges can choose winners their rubrics do not support",
+            "story_key": "https://arxiv.org/abs/2611.28940"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-25",
+        "edition": "What an AI system carries into its next decision",
+        "articles": [
+          {
+            "article_id": "art_571d403a33bb8b92",
+            "title": "Chat adaptation can preserve an attacker’s influence between turns",
+            "story_key": "https://arxiv.org/abs/2611.29532"
+          },
+          {
+            "article_id": "art_3c8e329cde91a369",
+            "title": "NoeVera keeps serving experiments tied to their tested conditions",
+            "story_key": "https://arxiv.org/abs/2611.29255"
+          },
+          {
+            "article_id": "art_9186f9efe7b3fd4b",
+            "title": "CivilTime-Bench separates a valid timestamp from a correct answer",
+            "story_key": "https://arxiv.org/abs/2611.29972"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-26",
+        "edition": "The shortcuts behind an AI score",
+        "articles": [
+          {
+            "article_id": "art_77b97ec96375532d",
+            "title": "A confidence gate needs more than a reassuring score",
+            "story_key": "https://arxiv.org/abs/2611.33394"
+          },
+          {
+            "article_id": "art_26ec0c2b091305ef",
+            "title": "LEGOSpec separates better drafts from faster model serving",
+            "story_key": "https://arxiv.org/abs/2611.33004"
+          },
+          {
+            "article_id": "art_07faf2fc1a583cf3",
+            "title": "An image comparison can succeed without comparing images",
+            "story_key": "https://arxiv.org/abs/2611.32316"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-27",
+        "edition": "Agent handoffs, skill tests and missing evidence",
+        "articles": [
+          {
+            "article_id": "art_8b957f41f9e04790",
+            "title": "CA-RAG links evidence retrieval to a document’s required clauses",
+            "story_key": "https://arxiv.org/abs/2611.33497"
+          },
+          {
+            "article_id": "art_f5160be78c9a6a70",
+            "title": "A skill-loading gate can score its own good luck",
+            "story_key": "https://arxiv.org/abs/2611.33943"
+          },
+          {
+            "article_id": "art_67c9e709c0576805",
+            "title": "Partial routing changes the cost of agent handoffs",
+            "story_key": "https://arxiv.org/abs/2611.33402"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-28",
+        "edition": "Energy claims, confirmed taps and control at work",
+        "articles": [
+          {
+            "article_id": "art_f3acd91c9b1ccd5f",
+            "title": "A turbotap update makes phone actions and limits more explicit",
+            "story_key": "https://github.com/Maxteabag/turbotap/releases/tag/v1.6.7"
+          },
+          {
+            "article_id": "art_6e7f3043173d1a0e",
+            "title": "Doctorow asks who gains control when a company adopts AI",
+            "story_key": "https://pluralistic.net/2026/11/27/taylor-made"
+          },
+          {
+            "article_id": "art_8a7bedc20d3b6ed3",
+            "title": "Q.ANT’s photonic energy savings still need a hardware demonstration",
+            "story_key": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "edition": "The people, purchases and reviews behind AI",
+        "articles": [
+          {
+            "article_id": "art_03951bb4964bcf36",
+            "title": "AI capacity plans depend on construction workers",
+            "story_key": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+          },
+          {
+            "article_id": "art_ff49d7bf35b170fb",
+            "title": "Scarlet’s new release keeps review beside the video",
+            "story_key": "https://github.com/Forward-Future/scarlet/releases/tag/v0.1.694"
+          },
+          {
+            "article_id": "art_e3dd661c300d4bce",
+            "title": "Stripe’s agent shopping growth still needs a denominator",
+            "story_key": "https://x.com/ernietedeschi/status/2126761033972727947"
+          }
+        ]
+      }
+    ]
+  },
+  "selection": {
+    "article_count": 3,
+    "article_shortfall": 0,
+    "briefs": 3,
+    "analyses": 0,
+    "quick_hits": 0,
+    "lead_article_id": "art_9dc3ec5984b24a79",
+    "heroes_generated": 0,
+    "hero_failures": 0,
+    "previous_images_preserved": true
+  },
+  "style": {
+    "skill": "ted-writing-style",
+    "version": "1.0.0",
+    "mode": "technology/strategy",
+    "editing_pass_completed": true,
+    "headline_rule": "Explicit current user instruction: AP sentence style; checked-in title-case policy preserved.",
+    "decisions": [
+      "Open on the specific purchasing, recovery or handoff mechanism.",
+      "Keep analyst forecasts, regulatory concerns and measured results separate.",
+      "Explain a distinct practical consequence in each brief without invented Ted experience or review.",
+      "Read each complete draft as continuous prose, remove repeated scaffolding and check every factual clause against the source."
+    ],
+    "articles": [
+      {
+        "slug": "rba-ai-shared-operational-dependencies",
+        "words": 281,
+        "format": "brief",
+        "hero": "omitted: focused brief; no existing attached asset"
+      },
+      {
+        "slug": "china-ai-overseas-compute-constraint",
+        "words": 284,
+        "format": "brief",
+        "hero": "omitted: focused brief; no existing attached asset"
+      },
+      {
+        "slug": "asic-ai-cold-calls-sales-oversight",
+        "words": 270,
+        "format": "brief",
+        "hero": "omitted: focused brief; no existing attached asset"
+      }
+    ],
+    "diagnostics": [
+      {
+        "file": "asic-ai-cold-calls-sales-oversight-body.md",
+        "exit_code": 0,
+        "output": "Ted writing-style diagnostic (guidance, not a score)\nWords: 318\nParagraphs: 6\nSentences: 16\nMean sentence length: 19.9 words\nMedian sentence length: 17 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 49 words\nFirst person: 0.0 per 1,000 words\nSecond person: 3.14 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+        "stderr": ""
+      },
+      {
+        "file": "china-ai-overseas-compute-constraint-body.md",
+        "exit_code": 0,
+        "output": "Ted writing-style diagnostic (guidance, not a score)\nWords: 313\nParagraphs: 6\nSentences: 19\nMean sentence length: 16.5 words\nMedian sentence length: 16 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 54 words\nFirst person: 3.19 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+        "stderr": ""
+      },
+      {
+        "file": "rba-ai-shared-operational-dependencies-body.md",
+        "exit_code": 0,
+        "output": "Ted writing-style diagnostic (guidance, not a score)\nWords: 294\nParagraphs: 6\nSentences: 18\nMean sentence length: 16.3 words\nMedian sentence length: 16 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 50 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+        "stderr": ""
+      }
+    ],
+    "manual_readback": "Read each complete body against the source evidence. Forecasts remain attributed, recovery steps are implications, and the voice-sales report is distinguished from measuring harm or giving fund-switching advice. No filler or mechanical rhetorical pattern required another prose revision."
+  },
+  "publication": null,
+  "constraints": {
+    "editorial_paths_only": true,
+    "application_changes": false,
+    "policy_changes": false,
+    "fixture_changes": false,
+    "schedule_changes": false,
+    "model_changes": false,
+    "force_push": false
+  },
+  "supporting_source_dates": "BIS November 16 and ASIC displayed November 9 are date-only background records, explicitly marked as such. ASIC creation metadata is November 6. Neither ambiguous background instant determines 36-hour eligibility; the three selected original publications have exact verified timestamps.",
+  "preflight": {
+    "six_required_stages": "passed",
+    "python_tests": 44,
+    "editions_validated": 31,
+    "complete_articles": 102,
+    "html_pages": 146,
+    "js_tests": 4,
+    "local_readback_checks": 315,
+    "protected_previous_blobs": 157,
+    "retained_images": 28
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass_completed": true,
+  "headline_rule": "Explicit current user instruction: AP sentence style; checked-in title-case policy preserved.",
+  "decisions": [
+    "Open on the specific purchasing, recovery or handoff mechanism.",
+    "Keep analyst forecasts, regulatory concerns and measured results separate.",
+    "Explain a distinct practical consequence in each brief without invented Ted experience or review.",
+    "Read each complete draft as continuous prose, remove repeated scaffolding and check every factual clause against the source."
+  ],
+  "articles": [
+    {
+      "slug": "rba-ai-shared-operational-dependencies",
+      "words": 281,
+      "format": "brief",
+      "hero": "omitted: focused brief; no existing attached asset"
+    },
+    {
+      "slug": "china-ai-overseas-compute-constraint",
+      "words": 284,
+      "format": "brief",
+      "hero": "omitted: focused brief; no existing attached asset"
+    },
+    {
+      "slug": "asic-ai-cold-calls-sales-oversight",
+      "words": 270,
+      "format": "brief",
+      "hero": "omitted: focused brief; no existing attached asset"
+    }
+  ],
+  "diagnostics": [
+    {
+      "file": "asic-ai-cold-calls-sales-oversight-body.md",
+      "exit_code": 0,
+      "output": "Ted writing-style diagnostic (guidance, not a score)\nWords: 318\nParagraphs: 6\nSentences: 16\nMean sentence length: 19.9 words\nMedian sentence length: 17 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 49 words\nFirst person: 0.0 per 1,000 words\nSecond person: 3.14 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "stderr": ""
+    },
+    {
+      "file": "china-ai-overseas-compute-constraint-body.md",
+      "exit_code": 0,
+      "output": "Ted writing-style diagnostic (guidance, not a score)\nWords: 313\nParagraphs: 6\nSentences: 19\nMean sentence length: 16.5 words\nMedian sentence length: 16 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 54 words\nFirst person: 3.19 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "stderr": ""
+    },
+    {
+      "file": "rba-ai-shared-operational-dependencies-body.md",
+      "exit_code": 0,
+      "output": "Ted writing-style diagnostic (guidance, not a score)\nWords: 294\nParagraphs: 6\nSentences: 18\nMean sentence length: 16.3 words\nMedian sentence length: 16 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 50 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "stderr": ""
+    }
+  ],
+  "manual_readback": "Read each complete body against the source evidence. Forecasts remain attributed, recovery steps are implications, and the voice-sales report is distinguished from measuring harm or giving fund-switching advice. No filler or mechanical rhetorical pattern required another prose revision."
+}
