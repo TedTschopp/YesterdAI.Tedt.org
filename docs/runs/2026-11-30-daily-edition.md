@@ -1,6 +1,6 @@
 # November 30 daily edition
 
-Reader contract **2.0.3**; article contract **2**. Actual preparation: **2026-11-30T13:04:25.210141Z**. Coverage is anchored at **November 30, 05:00 PST / 13:00 UTC**, with an exact 36-hour start of **November 29, 01:00 UTC**. Actual publication has not yet been claimed.
+Reader contract **2.0.3**; article contract **2**. Actual preparation: **2026-11-30T13:04:25.210141Z**. Coverage is anchored at **November 30, 05:00 PST / 13:00 UTC**, with an exact 36-hour start of **November 29, 01:00 UTC**. Observed Pages publication: **2026-11-30T13:09:30Z**; direct public verification: **2026-11-30T13:09:55.744522Z**.
 
 ## Research and selection
 
@@ -24,7 +24,11 @@ All six deterministic stages passed: **44 Python tests**, editorial validation o
 
 ## Publication outcome
 
-Guarded ship, exact-commit Pages deployment and direct public verification remain pending; no public success is claimed by this checkpoint.
+The unchanged `scripts/publish.py ship` reran all checks and pushed content commit **0aee1b091e03caee3004246098afffe6c4305b72** normally, without force or a concurrent rebase. [Pages run 46425021694](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/46425021694) deployed that exact commit successfully at **2026-11-30T13:09:30Z**. Hosted editorial/build, reader-job/accessibility/responsive checks, fixed visual baselines, shared analytics and deployment passed. GitHub’s `github-pages` deployment receipt reports success for the same SHA.
+
+Direct public readback at **2026-11-30T13:09:55.744522Z** passed **318 checks across 39 URLs**: edition, three complete articles, publication and article metadata, JSON/RSS identity, full bodies and original publication times, linked takeaways, archive, footer/About disclosure and all **28 retained hero/share image bytes**. All prior article/edition/image files remain unchanged.
+
+The edition is published with **three briefs and zero shortfall**. Preparation, original source publication and observed hosted-publication times are recorded separately. The following documentation-only evidence commit does not change articles, editions, feeds or images; its exact deployment and direct readback will also be checked, with the final receipts retained in automation memory and scratch records.
 
 Edition: https://yesterdai.tedt.org/editions/2026-11-30/
 
@@ -32,4 +36,4 @@ Edition: https://yesterdai.tedt.org/editions/2026-11-30/
 - https://yesterdai.tedt.org/articles/china-ai-overseas-compute-constraint/
 - https://yesterdai.tedt.org/articles/asic-ai-cold-calls-sales-oversight/
 
-Required action: finish guarded publication and exact-commit/public verification. Scheduled must report the actual resulting state, links, three-article count and zero shortfall.
+Required action: **none** for the verified edition. Scheduled reports three briefs live, zero shortfall, source/date exclusions and the final exact-commit/public verification outcome. No application or policy changes are needed.
