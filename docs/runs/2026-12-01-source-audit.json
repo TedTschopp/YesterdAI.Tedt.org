@@ -1,0 +1,508 @@
+{
+  "run_date": "2026-12-01",
+  "reader_contract_version": "2.0.3",
+  "article_contract": 2,
+  "cutoff": "2026-12-01T05:00:00-08:00",
+  "window_start": "2026-11-30T01:00:00Z",
+  "feeds": {
+    "curated": {
+      "url": "https://rss.tedt.org/ai_rss_feed.json",
+      "usable": 238,
+      "excluded": []
+    },
+    "ranked": {
+      "url": "https://rss.tedt.org/feeds/top.json",
+      "usable": 76,
+      "excluded": [
+        {
+          "id": "sty_0eec2e6ec604f943",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_1e0fa4761b951857",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_60ca3a681282785c",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_a143eb9658857901",
+          "reason": "malformed item fields"
+        }
+      ]
+    }
+  },
+  "reviewed_developments": 13,
+  "counts": {
+    "evidence_scope_incomplete": 1,
+    "original_time_unverified": 1,
+    "outside_window": 8,
+    "selected": 3
+  },
+  "article_target": "3–5",
+  "selected_count": 3,
+  "shortfall": 0,
+  "stopping_point": "Both feeds reviewed; 13 distinct developments investigated. Stopped after three supported distinct articles; viable candidates were not exhausted. Remaining ranked-feed records were not represented as fully researched.",
+  "deduplication": {
+    "days": [
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30"
+    ],
+    "edition_count": 7,
+    "article_count": 21,
+    "scope": "Read all seven editions and 21 complete article records, including November 24–25 saved unpublished checkpoints in their existing worktrees. No backfill or alteration of checkpoints."
+  },
+  "records": [
+    {
+      "key": "curated-0",
+      "title": "Gen AI Is Giving Superstar Companies an Even Bigger Edge [ ~ ]",
+      "status": "outside_window",
+      "reason": "HBR original article:published_time; original predates window. The truncated/paywalled body supplies no selected claims.",
+      "url": "https://hbr.org/2026/11/gen-ai-is-giving-superstar-companies-an-even-bigger-edge",
+      "source_date": "2026-11-27T13:15:39Z"
+    },
+    {
+      "key": "curated-1",
+      "title": "Introducing SWE-2.1 [ ~ ]",
+      "status": "outside_window",
+      "reason": "Cognition original time datetime and article:published_time.",
+      "url": "https://cognition.com/blog/swe-2-1",
+      "source_date": "2026-11-24T16:00:00Z"
+    },
+    {
+      "key": "curated-2",
+      "title": "Turn artifacts into Mac and Windows apps [ * ]",
+      "status": "outside_window",
+      "reason": "Anthropic original article:published_time is date-only, safely older than the window regardless of timezone.",
+      "url": "https://claude.com/resources/articles/install-as-app",
+      "source_date": "2026-11-24"
+    },
+    {
+      "key": "curated-3",
+      "title": "How Curative is building a national provider network with agents on Claude [ * ]",
+      "status": "outside_window",
+      "reason": "Anthropic original article:published_time is date-only, safely older than the window.",
+      "url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
+      "source_date": "2026-11-10"
+    },
+    {
+      "key": "curated-4",
+      "title": "How Will AI Shake Up Your Growth Strategy? [ ~ ]",
+      "status": "outside_window",
+      "reason": "Direct fetch returned 403; web reader original BCG article visibly says November 25. No substantive update in the window established.",
+      "url": "https://www.bcg.com/publications/2026/ai-reshaping-corporate-growth-strategy",
+      "source_date": "2026-11-25"
+    },
+    {
+      "key": "curated-5",
+      "title": "How Standard Bank Group automates AI risk assessment for generative AI [ ! ]",
+      "status": "outside_window",
+      "reason": "AWS original article:published_time and datePublished agree; modified time is the same.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
+      "source_date": "2026-11-20T20:37:31Z"
+    },
+    {
+      "key": "doordash",
+      "title": "DoorDash search-cost engineering case study",
+      "status": "outside_window",
+      "reason": "Direct original returned 403. The web reader retrieved the original publisher page, visibly dated October 29, 2026. Later feed discovery does not renew it.",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "source_date": "2026-10-29"
+    },
+    {
+      "key": "govcloud",
+      "title": "Claude Mythos 5.2 in AWS GovCloud",
+      "status": "outside_window",
+      "reason": "Anthropic article bears November 30 day-only date, but its linked AWS original explicitly says Posted on November 9; its raw source contains 2026-11-09T18:30:00Z. The November 30 post does not establish a new availability event relative to the older announcement. Excluded the availability story; no invented substantive update.",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "original_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-claude-mythos-5-2-govcloud/",
+      "source_date": "2026-11-09T18:30:00Z"
+    },
+    {
+      "key": "anthropic-training-delay-and-roadmap",
+      "title": "Anthropic delays its next pretraining run until at least January",
+      "status": "selected",
+      "reason": "Distinct development, complete source reading and original date verified; no same development in the preceding seven editions or saved article checkpoints.",
+      "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+      "source_date": "2026-11-30T13:34:21Z",
+      "article_id": "art_e0b4dc8399b8debf",
+      "format": "brief",
+      "words": 271,
+      "date_evidence": "The original DarioAmodei announcement is verified by X’s public syndication API: id_str 2127395811915145423, user screen_name DarioAmodei, created_at 2026-11-30T13:34:21.000Z. Its visible text announces the second essay and five legislative principles. Read the complete linked essay and CNBC’s original reporting. The essay’s HTML time is day-only 2026-11-30; it is not used as an exact page-publication timestamp. Eligibility is the original public announcement.",
+      "reader_job": "What does Anthropic’s announced training delay establish about the timing of a future model?"
+    },
+    {
+      "key": "aws-quick-source-linked-document-edits",
+      "title": "AWS Quick puts source-linked edits inside office documents",
+      "status": "selected",
+      "reason": "Distinct development, complete source reading and original date verified; no same development in the preceding seven editions or saved article checkpoints.",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "source_date": "2026-11-30T08:01:16.041Z",
+      "article_id": "art_0bb7c26a63fa0d9d",
+      "format": "brief",
+      "words": 277,
+      "date_evidence": "Amazon’s original article:published_time and visible time datetime both read 2026-11-30T08:01:16.041Z. The article:modified_time matches. Read the complete announcement and the independent Ars report, whose original datePublished is 2026-11-30T20:13:36Z. Use the original Amazon timestamp, not the later discovery time.",
+      "reader_job": "What should a team test before trusting AWS Quick to keep shared documents current?"
+    },
+    {
+      "key": "google-search-history-training-control",
+      "title": "Google separates search history from future AI training",
+      "status": "selected",
+      "reason": "Distinct development, complete source reading and original date verified; no same development in the preceding seven editions or saved article checkpoints.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source_date": "2026-11-30T15:00:00Z",
+      "article_id": "art_2e598992e77a1b9f",
+      "format": "brief",
+      "words": 282,
+      "date_evidence": "Google’s original NewsArticle JSON-LD datePublished and named published_time metadata both read 2026-11-30T15:00:00+00:00. JSON-LD dateModified is 2026-11-30T15:00:00.411312+00:00. Read the complete original announcement and TechCrunch’s original report at 2026-11-30T16:44:41Z. The exact primary timestamp controls eligibility.",
+      "reader_job": "What does Google’s new Search Services History control let an employee decide, and what remains unspecified?"
+    },
+    {
+      "key": "cryptography",
+      "title": "Anthropic lattice cryptography reports and announcement",
+      "status": "evidence_scope_incomplete",
+      "reason": "Read Guardian reporting and Schneier’s original commentary. Official X HTML was blocked; tokenless syndication returned an empty object. Public syndication with token returned AnthropicAI identity, original created_at 2026-11-30T23:01:32Z and only a truncated opening plus a note ID, without the full statement or papers. This does not support a complete account of algorithms, conditions and practical consequences. Guardian visible first-publication time and current metadata differ; both fall inside the window, but no precision is invented. No claim that deployed encryption is broken or that RSA is affected. Excluded rather than turning reports into an established technical result.",
+      "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+      "source_date": "2026-11-30T23:01:32Z",
+      "related_urls": [
+        "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+        "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
+      ]
+    },
+    {
+      "key": "netomi",
+      "title": "Netomi agentic web customer story",
+      "status": "original_time_unverified",
+      "reason": "Read the original OpenAI customer story. Main publication text says November 30, while available time elements belong to related stories; no exact primary timestamp or evidenced timezone was established. A November 30 day without a timezone cannot establish eligibility across the 01:00 UTC boundary.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source_date": "2026-11-30"
+    }
+  ],
+  "source_reads": [
+    {
+      "key": "curated-0",
+      "url": "https://hbr.org/2026/11/gen-ai-is-giving-superstar-companies-an-even-bigger-edge",
+      "checked_at": "2026-12-01T13:07:25.389069+00:00",
+      "status": 200,
+      "resolved_url": "https://hbr.org/2026/11/gen-ai-is-giving-superstar-companies-an-even-bigger-edge",
+      "sha256": "c541a357337c4c5119160229b801c4470c6756bdcc931d343f200373f36c72b0",
+      "title": "Gen AI Is Giving Superstar Companies an Even Bigger Edge",
+      "date_meta": [
+        "<meta content=\"2026-11-27T13:15:39.000+00:00\" data-testid=\"meta\" property=\"article:published_time\"/>",
+        "<meta data-testid=\"meta\" property=\"article:modified_time\"/>"
+      ],
+      "times": [],
+      "body_chars": 999
+    },
+    {
+      "key": "curated-1",
+      "url": "https://cognition.com/blog/swe-2-1",
+      "checked_at": "2026-12-01T13:07:25.389381+00:00",
+      "status": 200,
+      "resolved_url": "https://cognition.com/blog/swe-2-1",
+      "sha256": "0d1c97e3ff2d634d38e499fe8ae9d8ab6a3c16440d4a19afecea60c75166a305",
+      "title": "Introducing SWE-2.1 | Cognition",
+      "date_meta": [
+        "<meta content=\"2026-11-24T08:00:00-08:00\" property=\"article:published_time\"/>"
+      ],
+      "times": [
+        "<time datetime=\"2026-11-24T08:00:00-08:00\">2026.11.24</time>"
+      ],
+      "body_chars": 11177
+    },
+    {
+      "key": "curated-2",
+      "url": "https://claude.com/resources/articles/install-as-app",
+      "checked_at": "2026-12-01T13:07:25.389457+00:00",
+      "status": 200,
+      "resolved_url": "https://claude.com/resources/articles/install-as-app",
+      "sha256": "d8253ac1bdff973ef1722a3873de06a41ee4abca899d1f12270c48cf7e5608e1",
+      "title": "Turn artifacts into Mac and Windows apps | Claude by Anthropic",
+      "date_meta": [
+        "<meta content=\"2026-11-24\" property=\"article:published_time\"/>"
+      ],
+      "times": [],
+      "body_chars": 4131
+    },
+    {
+      "key": "curated-3",
+      "url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
+      "checked_at": "2026-12-01T13:07:25.389510+00:00",
+      "status": 200,
+      "resolved_url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
+      "sha256": "03340e47497cc400379f6c50575399a4be951fe147c8a6cdda077eec0893fdf5",
+      "title": "How Curative is building a national provider network with agents on Claude | Claude by Anthropic",
+      "date_meta": [
+        "<meta content=\"2026-11-10\" property=\"article:published_time\"/>"
+      ],
+      "times": [],
+      "body_chars": 11278
+    },
+    {
+      "key": "curated-4",
+      "url": "https://www.bcg.com/publications/2026/ai-reshaping-corporate-growth-strategy",
+      "checked_at": "2026-12-01T13:07:25.389555+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "curated-5",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
+      "checked_at": "2026-12-01T13:07:25.389594+00:00",
+      "status": 200,
+      "resolved_url": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
+      "sha256": "01aff3e52fbb727eba60a8b0eb9c5d5fd946b3f9cbcaa539493a72f2b565fe03",
+      "title": "How Standard Bank Group automates AI risk assessment for generative AI | Artificial Intelligence",
+      "date_meta": [
+        "<meta content=\"2026-11-20T12:37:31-08:00\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-11-20T12:37:31-08:00\" property=\"article:modified_time\"/>"
+      ],
+      "times": [
+        "<time datetime=\"2026-11-20T12:37:31-08:00\" property=\"datePublished\">20 NOV 2026</time>"
+      ],
+      "body_chars": 14395
+    },
+    {
+      "key": "doordash",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "checked_at": "2026-12-01T13:07:25.389633+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "govcloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "checked_at": "2026-12-01T13:07:25.389671+00:00",
+      "status": 200,
+      "resolved_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "sha256": "47e07d66964f87cc0772514284d8f8e206dcd2b140a1b00c63e76f8d5c5787b1",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud | Claude by Anthropic",
+      "date_meta": [
+        "<meta content=\"2026-11-30\" property=\"article:published_time\"/>"
+      ],
+      "times": [],
+      "body_chars": 4189
+    },
+    {
+      "key": "amazon",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "checked_at": "2026-12-01T13:07:25.505353+00:00",
+      "status": 200,
+      "resolved_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "sha256": "0ebb33fa2adab230b23bc520a55db6253b4b96c841d5135fb965f9cd72faecaa",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents - Ars Technica",
+      "date_meta": [
+        "<meta content=\"2026-11-30T20:13:36+00:00\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-11-30T21:09:25+00:00\" property=\"article:modified_time\"/>",
+        "<meta content=\"2026-11-30T20:13:36+00:00\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-11-30T21:09:25+00:00\" property=\"article:modified_time\"/>"
+      ],
+      "times": [
+        "<time class=\"mr-[2px] inline-block cursor-default\" data-mode=\"dateTime\" data-time-separator=\" \" data-updated-timestamp=\"false\" datetime=\"2026-11-30T15:13:36-05:00\" title=\"2026-11-30T15:13:36-05:00\" x-data=\"arsTimestamp()\" x-text=\"format()\">\n  Nov 30, 2026 3:13 pm\n</time>"
+      ],
+      "body_chars": 3873
+    },
+    {
+      "key": "crypto-schneier",
+      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "checked_at": "2026-12-01T13:07:25.582802+00:00",
+      "status": 200,
+      "resolved_url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "sha256": "c2fc8c5bf386476692618615671aabb927fcfb41c1ef8f7968bdb4b0f0ef36af",
+      "title": "Will AI Break Cryptography This Week? - Schneier on Security",
+      "date_meta": [
+        "<meta content=\"2026-11-30T17:45:16+00:00\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-12-01T02:01:25+00:00\" property=\"article:modified_time\"/>"
+      ],
+      "times": [],
+      "body_chars": 8587
+    },
+    {
+      "key": "anthropic-delay",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "checked_at": "2026-12-01T13:07:25.665322+00:00",
+      "status": 200,
+      "resolved_url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "sha256": "75220305bf5e26e89e48af87eb98a975395314e1073e7618566bf2d3d89f6368",
+      "title": "Anthropic delays pretraining of next AI model until January: Amodei",
+      "date_meta": [
+        "<meta content=\"Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.\" property=\"og:description\"/>",
+        "<meta content=\"Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.\" name=\"twitter:description\"/>",
+        "<meta content=\"Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.\" itemprop=\"description\" name=\"description\"/>",
+        "<meta content=\"Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.\" property=\"og:description\"/>",
+        "<meta content=\"2026-11-30T15:32:21+0000\" itemprop=\"dateCreated\"/>",
+        "<meta content=\"2026-11-30T21:16:20+0000\" itemprop=\"dateModified\"/>",
+        "<meta content=\"2026-11-30T15:32:21+0000\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-11-30T21:16:20+0000\" property=\"article:modified_time\"/>"
+      ],
+      "times": [
+        "<time data-testid=\"published-timestamp\" datetime=\"2026-11-30T15:32:21+0000\" itemprop=\"datePublished\">Published Mon, Nov 30 2026<span class=\"ArticleHeader-datetimeDivider\"></span>10:32 AM EST</time>",
+        "<time data-testid=\"lastpublished-timestamp\" datetime=\"2026-11-30T21:16:20+0000\">Updated Mon, Nov 30 2026<span class=\"ArticleHeader-datetimeDivider\"></span>4:16 PM EST</time>"
+      ],
+      "body_chars": 6649
+    },
+    {
+      "key": "google-backtrack",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "checked_at": "2026-12-01T13:07:25.854245+00:00",
+      "status": 200,
+      "resolved_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "sha256": "424486d1f4e8ced17eae0c21265f98ae846e75dd3c48fdab989eec238d593adf",
+      "title": "Google backtracks on controversial AI training policy | TechCrunch",
+      "date_meta": [
+        "<meta content=\"2026-11-30T16:44:41+00:00\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-11-30T21:32:38+00:00\" property=\"article:modified_time\"/>"
+      ],
+      "times": [
+        "<time datetime=\"2026-11-30T08:44:41-08:00\">8:44 AM PST · November 30, 2026</time>"
+      ],
+      "body_chars": 3591
+    },
+    {
+      "key": "crypto-report",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "checked_at": "2026-12-01T13:07:25.854596+00:00",
+      "status": 200,
+      "resolved_url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "sha256": "5e33497a8760d6547781ce62696fc24d39317affb07f5fab3a40fc6ec359276c",
+      "title": "Anthropic says it has cracked form of advanced data protection encryption | Anthropic | The Guardian",
+      "date_meta": [
+        "<meta content=\"2026-12-01T05:09:00.000Z\" property=\"article:modified_time\"/>",
+        "<meta content=\"2026-12-01T00:00:21.000Z\" property=\"article:published_time\"/>"
+      ],
+      "times": [
+        "<time data-locale=\"en-us\" datetime=\"2026-11-30T23:48:14.000Z\" title=\"Monday, November 30, 2026 at 06:48 PM Eastern Standard Time\">13h ago</time>",
+        "<time data-locale=\"en-us\" datetime=\"2026-11-20T21:38:17.000Z\" title=\"Friday, November 20, 2026 at 04:38 PM Eastern Standard Time\">20 Nov 2026</time>",
+        "<time data-locale=\"en-us\" datetime=\"2026-11-10T16:13:13.000Z\" title=\"Tuesday, November 10, 2026 at 11:13 AM Eastern Standard Time\">10 Nov 2026</time>",
+        "<time data-locale=\"en-us\" datetime=\"2026-10-26T11:03:33.000Z\" title=\"Monday, October 26, 2026 at 07:03 AM Eastern Daylight Time\">26 Oct 2026</time>",
+        "<time data-locale=\"en-us\" datetime=\"2026-10-25T18:25:59.000Z\" title=\"Sunday, October 25, 2026 at 02:25 PM Eastern Daylight Time\">25 Oct 2026</time>",
+        "<time data-locale=\"en-us\" datetime=\"2026-10-19T12:51:04.000Z\" title=\"Monday, October 19, 2026 at 08:51 AM Eastern Daylight Time\">19 Oct 2026</time>",
+        "<time data-locale=\"en-us\" datetime=\"2026-09-29T10:17:58.000Z\" title=\"Tuesday, September 29, 2026 at 06:17 AM Eastern Daylight Time\">29 Sept 2026</time>",
+        "<time data-locale=\"en-us\" datetime=\"2026-09-02T14:29:43.000Z\" title=\"Wednesday, September 2, 2026 at 10:29 AM Eastern Daylight Time\">2 Sept 2026</time>",
+        "<time data-locale=\"en-us\" datetime=\"2026-04-22T08:58:06.000Z\" title=\"Wednesday, April 22, 2026 at 04:58 AM Eastern Daylight Time\">22 Apr 2026</time>"
+      ],
+      "body_chars": 5415
+    },
+    {
+      "key": "google-controls",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "checked_at": "2026-12-01T13:07:25.872500+00:00",
+      "status": 200,
+      "resolved_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "sha256": "a3a230d8196352271fee11df08e61344d66432168a2b8a636c4039f41c51d535",
+      "title": "Opt out of AI training for Google Search history",
+      "date_meta": [
+        "<meta content=\"2026-11-30\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-11-30T15:00:00+00:00\" name=\"published_time\"/>"
+      ],
+      "times": [],
+      "body_chars": 528
+    },
+    {
+      "key": "netomi",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "checked_at": "2026-12-01T13:07:25.887443+00:00",
+      "status": 200,
+      "resolved_url": "https://openai.com/business/customer-stories/netomi-2026/",
+      "sha256": "83afe7b9ed072ef64592228357594ee3aefb7329221232e71dc88b2df7fc37ae",
+      "title": "Netomi unlocks the agentic web for the enterprise | OpenAI",
+      "date_meta": [],
+      "times": [
+        "<time class=\"text-nowrap text-primary-60\" datetime=\"2026-11-23T00:00:00-08:00\">Nov 23, 2026</time>",
+        "<time class=\"text-nowrap text-primary-60\" datetime=\"2026-11-12T12:00:00Z\">Nov 12, 2026</time>",
+        "<time class=\"text-nowrap text-primary-60\" datetime=\"2026-11-10\">Nov 10, 2026</time>"
+      ],
+      "body_chars": 9002
+    },
+    {
+      "key": "amazon-primary",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "checked_at": "2026-12-01T13:09:06.875859+00:00",
+      "status": 200,
+      "resolved_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "sha256": "d401d7d309d73b07789c49211e83608ccd58e60bf1cd678b32b9d506f6e52967",
+      "title": "AWS Quick: One AI workspace for work, starting on your PC",
+      "date_meta": [
+        "<meta content=\"2026-11-30T08:01:16.041Z\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-11-30T08:01:16.041Z\" property=\"article:modified_time\"/>"
+      ],
+      "times": [
+        "<time datetime=\"2026-11-30T08:01:16.041Z\">November 30, 2026</time>",
+        "<time datetime=\"2026-11-30\">Nov. 30, 2026</time>",
+        "<time datetime=\"2026-11-25\">Nov. 25, 2026</time>",
+        "<time datetime=\"2026-11-24\">Nov. 24, 2026</time>",
+        "<time datetime=\"2026-11-23\">Nov. 23, 2026</time>",
+        "<time datetime=\"2026-11-23\">Nov. 23, 2026</time>",
+        "<time datetime=\"2026-11-19\">Nov. 19, 2026</time>",
+        "<time datetime=\"2026-11-16\">Nov. 16, 2026</time>",
+        "<time datetime=\"2026-11-13\">Nov. 13, 2026</time>"
+      ],
+      "body_chars": 14190
+    },
+    {
+      "key": "dario-primary",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "checked_at": "2026-12-01T13:09:06.876163+00:00",
+      "status": 200,
+      "resolved_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "sha256": "28d412abe5c15a5604e48dae421c4452a5adc9d7df1a0e0fbdcfb29b49ad9bf6",
+      "title": "Dario Amodei — We Must Pace the Frontier, Part 2",
+      "date_meta": [],
+      "times": [
+        "<time datetime=\"2026-11-30\">November 2026</time>"
+      ],
+      "body_chars": 28581
+    },
+    {
+      "key": "aws-govcloud",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-claude-mythos-5-2-govcloud/",
+      "checked_at": "2026-12-01T13:09:06.876267+00:00",
+      "status": 200,
+      "resolved_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-claude-mythos-5-2-govcloud/",
+      "sha256": "f0fb60c9894835d6b15f3af802c2343fbae7f0f0ae71bb91aed3ffd7c8f4246f",
+      "title": "Amazon Bedrock now offers Claude Mythos 5.2 to Eligible Customers in AWS GovCloud (US) - AWS",
+      "date_meta": [],
+      "times": [],
+      "body_chars": 1200
+    },
+    {
+      "key": "anthropic-statement",
+      "url": "https://cdn.syndication.twimg.com/tweet-result?id=2127538548119339339&lang=en",
+      "checked_at": "2026-12-01T13:09:06.876346+00:00",
+      "status": 200,
+      "resolved_url": "https://cdn.syndication.twimg.com/tweet-result?id=2127538548119339339&lang=en",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "title": "",
+      "date_meta": [],
+      "times": [],
+      "body_chars": 2
+    }
+  ],
+  "social_date_receipts": [
+    {
+      "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+      "api": "https://cdn.syndication.twimg.com/tweet-result?id=2127395811915145423&lang=en&token=x",
+      "created_at": "2026-11-30T13:34:21.000Z",
+      "user": "DarioAmodei",
+      "scope": "Original essay release announcement. API provides a truncated opening; all substantive article claims are checked against the complete essay and CNBC reporting. The linked essay day-only date is retained as 2026-11-30 without an invented exact page-publication instant."
+    }
+  ],
+  "formats": {
+    "briefs": 3,
+    "analyses": 0,
+    "decision": "Chose focused briefs before drafting because each reader job is bounded by one announcement. No analysis quota or image-related reclassification."
+  },
+  "heroes": {
+    "new": 0,
+    "generation_attempts": 0,
+    "preserved_images": 28
+  },
+  "prepared_at": "2026-12-01T13:12:33.406323Z",
+  "publication_status": "locally_validated_not_yet_shipped",
+  "published_urls": [],
+  "required_action": "Guarded ship followed by exact-SHA hosted and public verification."
+}

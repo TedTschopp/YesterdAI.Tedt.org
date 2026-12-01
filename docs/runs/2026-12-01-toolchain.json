@@ -1,0 +1,7 @@
+{
+  "checked_at": "2026-12-01T13:14:09.101565Z",
+  "python": "Python 3.14.10",
+  "node": "v26.12.1",
+  "ruby": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]",
+  "dependencies": "Reused ignored Python and Node dependency directories via macOS copy-on-write clones; locked Ruby 3.2.9 and existing Addressable GEM_PATH cache. No package or lockfile changes."
+}

@@ -1,0 +1,37 @@
+{
+  "reviewed_at": "2026-12-01T13:14:09.101565Z",
+  "skill": "ted-writing-style",
+  "skill_version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass": "Read all three complete drafts as continuous prose against original sources. Concrete openings, visible causal reasoning, bounded claims and different practical consequences. Replaced a vague roadmap headline with the precise pretraining delay; narrowed the Google takeaway to what the announcement actually specifies. No invented biography, experience, personal opinions or review.",
+  "headlines": "Manual AP sentence-style review, first word/proper names/acronyms preserved; current explicit user instruction overrides checked-in title-case guidance without changing policies or past headlines.",
+  "source_checks": [
+    "Anthropic’s January date concerns pretraining; delay may extend; smaller R&D continues; 14-day experiment differs from proposed law. Exact original public announcement verified by publisher API; essay date-only remains date-only.",
+    "Amazon’s previews remain future; connected updates, changelog and tracked changes remain attributed vendor claims. No hands-on test or measured benefit asserted.",
+    "Google’s control concerns future Search Services History; rollout takes months, defaults and past-training treatment remain unspecified. Scope is not generalized to other products."
+  ],
+  "authorship": "Yesterday in AI byline and footer/About disclosure preserved; no claim of Ted review.",
+  "formats": [
+    {
+      "article_id": "art_e0b4dc8399b8debf",
+      "words": 271,
+      "format": "brief",
+      "reading_minutes": 2,
+      "hero": "omitted for new brief"
+    },
+    {
+      "article_id": "art_0bb7c26a63fa0d9d",
+      "words": 277,
+      "format": "brief",
+      "reading_minutes": 2,
+      "hero": "omitted for new brief"
+    },
+    {
+      "article_id": "art_2e598992e77a1b9f",
+      "words": 282,
+      "format": "brief",
+      "reading_minutes": 2,
+      "hero": "omitted for new brief"
+    }
+  ]
+}
