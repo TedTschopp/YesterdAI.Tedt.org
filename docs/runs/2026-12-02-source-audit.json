@@ -1,0 +1,483 @@
+{
+  "run_date": "2026-12-02",
+  "reader_contract_version": "2.0.3",
+  "article_contract": 2,
+  "cutoff": "2026-12-02T05:00:00-08:00",
+  "window_start": "2026-12-01T01:00:00Z",
+  "feeds": {
+    "curated": {
+      "url": "https://rss.tedt.org/ai_rss_feed.json",
+      "usable": 244,
+      "excluded": []
+    },
+    "top": {
+      "url": "https://rss.tedt.org/feeds/top.json",
+      "usable": 200,
+      "excluded": []
+    }
+  },
+  "reviewed_developments": 11,
+  "counts": {
+    "boundary_time_unverified": 1,
+    "outside_window": 6,
+    "reserved_not_selected": 1,
+    "selected": 3
+  },
+  "article_target": "3–5",
+  "selected_count": 3,
+  "shortfall": 0,
+  "stopping_point": "Both feeds researched. Eleven distinct developments investigated; stopped after three supported distinct articles. Viable candidates were not exhausted. The other records are not represented as fully researched.",
+  "deduplication": {
+    "days": [
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01"
+    ],
+    "edition_count": 7,
+    "article_count": 21,
+    "scope": "Read all seven editions and 21 complete articles, including the November 25 saved unpublished checkpoint. No backfill or archive changes."
+  },
+  "records": [
+    {
+      "key": "curated-0",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google [ ~ ] (Estimated)",
+      "status": "outside_window",
+      "reason": "Original TechCrunch published_time 2026-11-30T13:47:50Z; modified 18:32:42Z. Both precede the window. Same Quick document development was covered December 1.",
+      "source_date": "2026-11-30T13:47:50Z",
+      "also_duplicate": true
+    },
+    {
+      "key": "curated-1",
+      "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+      "title": "Agentic Commerce and Cart Construction [ ! ] (Estimated)",
+      "status": "outside_window",
+      "reason": "Original article:published_time 2026-11-30T11:00:00Z and modified 12:50:03Z. Later related-story time elements are not this article’s date. Stripe Black Friday figures also overlap November 29 coverage.",
+      "source_date": "2026-11-30T11:00:00Z",
+      "also_duplicate": true
+    },
+    {
+      "key": "curated-2",
+      "url": "https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf",
+      "title": "Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale [ ! ] (Estimated)",
+      "status": "outside_window",
+      "reason": "Direct read returned 403; web reader original visibly says October 16, 2026. No later substantive update established.",
+      "source_date": "2026-10-16"
+    },
+    {
+      "key": "curated-3",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "title": "Introducing Mistral Multimodal Embed [ * ] (Estimated)",
+      "status": "outside_window",
+      "reason": "Original Mistral launch visibly says November 30, 2026. A date-only original without an evidenced timezone cannot satisfy the complete-day window. December 1 reporting does not establish a later model release or substantive update.",
+      "source_date": "2026-11-30",
+      "related_url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/"
+    },
+    {
+      "key": "curated-4",
+      "url": "https://www.forbes.com/sites/johnsviokla/2026/11/13/what-are-your-ai-agents-actually-worth-time-to-find-out/",
+      "title": "What Are Your AI Agents Actually Worth? Time To Find Out... [ * ] (Estimated)",
+      "status": "outside_window",
+      "reason": "Direct reads returned 403; web reader original visibly says November 13, 2026, 09:00 EST. The new feed date does not renew this commentary.",
+      "source_date": "2026-11-13T14:00:00Z"
+    },
+    {
+      "key": "curated-5",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "title": "We Must Pace the Frontier, Part 2 [ ! ] (Estimated)",
+      "status": "outside_window",
+      "reason": "Original essay retains day-only November 30 and is the same development covered December 1, whose original public announcement was November 30 13:34:21Z. No later substantive development selected.",
+      "source_date": "2026-11-30",
+      "also_duplicate": true
+    },
+    {
+      "key": "top-2",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "title": "Analysis shows Claude's 5-minute prompt cache leads to higher costs during short pauses compared to GPT's 30-minute cache in coding agent usage [ * ] [ ◼ ]",
+      "status": "boundary_time_unverified",
+      "reason": "Publisher metadata places original and modification at 2026-12-01T00:00:00Z, one hour before the window, while visible time supplies only December 1. No exact later original time, evidenced original timezone for a full day, or substantive update was established.",
+      "source_date": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "top-16",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "title": "Anthropic publishes AI-assisted paper describing a theoretical quantum attack on MLWE-based post-quantum cryptography, highlighting potential weaknesses but impractical for real-world use [ ~ ] [ ◻ ]",
+      "status": "reserved_not_selected",
+      "reason": "Read the complete Ars report, original 2026-12-01T19:17:08Z and modified 23:28:38Z. The technical paper was not fully researched for publication; three other distinct reader jobs have sufficient evidence. No claim that cryptography or deployed encryption is broken is selected.",
+      "source_date": "2026-12-01T19:17:08Z"
+    },
+    {
+      "key": "amazon-ergo-open-weights-and-service-license",
+      "title": "Amazon releases Ergo with open weights and a licensing condition",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "status": "selected",
+      "source_date": "2026-12-01T17:45:05.191Z",
+      "article_id": "art_0cc8ad6c16bce674",
+      "format": "brief",
+      "words": 283,
+      "reader_job": "What should an enterprise compare before choosing hosted or self-operated Ergo?",
+      "date_evidence": "Amazon’s original Article JSON-LD datePublished, article:published_time and the main visible time datetime agree at 2026-12-01T17:45:05.191Z. dateModified matches. Read the complete launch, model card and license. The Hugging Face snapshot 368c86648a928e769539f3f720a42aa85450d1eb is last modified 2026-12-02T07:22:36Z, before cutoff; it is supplemental evidence, not a renewed launch date.",
+      "reason": "Original source time is eligible; complete relevant evidence read; distinct from the seven prior editions and saved checkpoint."
+    },
+    {
+      "key": "openai-aws-cyber-access-and-credits",
+      "title": "OpenAI and AWS expand cyber access with expiring credits",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "status": "selected",
+      "source_date": "2026-12-01T16:30:00Z",
+      "article_id": "art_0578a492dd719d53",
+      "format": "brief",
+      "words": 282,
+      "reader_job": "What can a security team evaluate now under the OpenAI and AWS expansion, and what remains forthcoming?",
+      "date_evidence": "The official OpenAI News RSS entry with link and GUID https://openai.com/index/openai-aws-reinvent-2026 has pubDate Tue, 01 Dec 2026 16:30:00 GMT. The complete original article visibly says December 1, 2026. Related-story time elements are not used as the article timestamp. RSS is parsed as XML for date verification.",
+      "reason": "Original source time is eligible; complete relevant evidence read; distinct from the seven prior editions and saved checkpoint."
+    },
+    {
+      "key": "cellgemma-cell-context-and-lab-validation",
+      "title": "CellGemma’s cancer-cell tests show why context still matters",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "status": "selected",
+      "source_date": "2026-12-01T17:00:00Z",
+      "article_id": "art_aefb1c9234289f7f",
+      "format": "brief",
+      "words": 297,
+      "reader_job": "What does CellGemma’s laboratory demonstration establish for a team evaluating virtual research screens?",
+      "date_evidence": "The original Google NewsArticle JSON-LD datePublished and named published_time metadata agree at 2026-12-01T17:00:00+00:00. dateModified is 17:45:45.124606Z. The DeepMind discovery URL redirects to this canonical Google article. Read the original article and the linked 92-page preprint’s abstract, Section 3, Figure 6, discussion/limitations and Figure A.18. The PDF displays 2026-12-01 without an exact independent publication time; no exact PDF release time is invented.",
+      "reason": "Original source time is eligible; complete relevant evidence read; distinct from the seven prior editions and saved checkpoint."
+    }
+  ],
+  "source_reads": [
+    {
+      "key": "curated-0",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "checked_at": "2026-12-02T13:01:14.024121+00:00",
+      "status": 200,
+      "resolved_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "sha256": "c4ada6bd8cbcf52d60ddcf7ba96815af729005d530370f4708cab36f48019a6a",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google | TechCrunch",
+      "date_meta": [
+        "<meta content=\"2026-11-30T13:47:50+00:00\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-11-30T18:32:42+00:00\" property=\"article:modified_time\"/>"
+      ],
+      "times": [
+        "<time datetime=\"2026-11-30T05:47:50-08:00\">5:47 AM PST · November 30, 2026</time>"
+      ],
+      "body_chars": 3239
+    },
+    {
+      "key": "curated-1",
+      "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+      "checked_at": "2026-12-02T13:01:14.024472+00:00",
+      "status": 200,
+      "resolved_url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+      "sha256": "2097368f2146b992e9b80db99efec2ad19e43684ca084867caae18f6545dc680",
+      "title": "Agentic Commerce and Cart Construction – Stratechery by Ben Thompson",
+      "date_meta": [
+        "<meta content=\"2026-11-30T11:00:00+00:00\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-11-30T12:50:03+00:00\" property=\"article:modified_time\"/>"
+      ],
+      "times": [
+        "<time datetime=\"2026-11-30T06:00:00-05:00\">Monday, November 30, 2026</time>",
+        "<time datetime=\"2026-12-02T06:00:00-05:00\">Wednesday, December 2, 2026</time>",
+        "<time datetime=\"2026-12-01T06:00:00-05:00\">Tuesday, December 1, 2026</time>",
+        "<time datetime=\"2026-11-23T06:00:00-05:00\">Monday, November 23, 2026</time>",
+        "<time datetime=\"2026-11-19T06:00:00-05:00\">Thursday, November 19, 2026</time>",
+        "<time datetime=\"2026-11-12T06:00:00-05:00\">Thursday, November 12, 2026</time>",
+        "<time datetime=\"2026-11-05T06:00:00-05:00\">Thursday, November 5, 2026</time>",
+        "<time class=\"wp-block-rss__item-publish-date\" datetime=\"2026-11-20T08:00:00-05:00\">Friday, November 20, 2026</time>",
+        "<time class=\"wp-block-rss__item-publish-date\" datetime=\"2026-11-12T20:15:55-05:00\">Thursday, November 12, 2026</time>",
+        "<time class=\"wp-block-rss__item-publish-date\" datetime=\"2026-11-06T08:00:00-05:00\">Friday, November 6, 2026</time>",
+        "<time datetime=\"2026-12-02T06:00:00-05:00\">Wednesday, December 2, 2026</time>",
+        "<time datetime=\"2026-12-01T06:00:00-05:00\">Tuesday, December 1, 2026</time>",
+        "<time datetime=\"2026-11-23T06:00:00-05:00\">Monday, November 23, 2026</time>",
+        "<time datetime=\"2026-11-19T06:00:00-05:00\">Thursday, November 19, 2026</time>",
+        "<time datetime=\"2026-11-12T06:00:00-05:00\">Thursday, November 12, 2026</time>",
+        "<time datetime=\"2026-11-05T06:00:00-05:00\">Thursday, November 5, 2026</time>"
+      ],
+      "body_chars": 26725
+    },
+    {
+      "key": "curated-2",
+      "url": "https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf",
+      "checked_at": "2026-12-02T13:01:14.024592+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "curated-3",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "checked_at": "2026-12-02T13:01:14.024661+00:00",
+      "status": 200,
+      "resolved_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "sha256": "fbf6dcac95edd4f643f690bbaffb1168ccb91af876b07b08e95e7e9d10adc486",
+      "title": "Mistral Multimodal Embed, aka Clipstral | Mistral",
+      "date_meta": [],
+      "times": [],
+      "body_chars": 20341
+    },
+    {
+      "key": "curated-4",
+      "url": "https://www.forbes.com/sites/johnsviokla/2026/11/13/what-are-your-ai-agents-actually-worth-time-to-find-out/",
+      "checked_at": "2026-12-02T13:01:14.024748+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "curated-5",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "checked_at": "2026-12-02T13:01:14.024843+00:00",
+      "status": 200,
+      "resolved_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "sha256": "28d412abe5c15a5604e48dae421c4452a5adc9d7df1a0e0fbdcfb29b49ad9bf6",
+      "title": "Dario Amodei — We Must Pace the Frontier, Part 2",
+      "date_meta": [],
+      "times": [
+        "<time datetime=\"2026-11-30\">November 2026</time>"
+      ],
+      "body_chars": 28581
+    },
+    {
+      "key": "cellgemma",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "checked_at": "2026-12-02T13:01:14.024925+00:00",
+      "status": 200,
+      "resolved_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "sha256": "f1f3a485b6887db9535efda0d3475e016052fd526f099fbce73d9abb2d5e2919",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "date_meta": [
+        "<meta content=\"2026-12-01\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-12-01T17:00:00+00:00\" name=\"published_time\"/>"
+      ],
+      "times": [],
+      "body_chars": 8029
+    },
+    {
+      "key": "ergo",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "checked_at": "2026-12-02T13:01:14.024999+00:00",
+      "status": 200,
+      "resolved_url": "https://www.aboutamazon.com/amazon-ergo",
+      "sha256": "32d627f44bb45d5f156a2369aab7f2238229ff0406140f9748e71b40d92777d4",
+      "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+      "date_meta": [
+        "<meta content=\"2026-12-01T17:45:05.191Z\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-12-01T17:45:05.191Z\" property=\"article:modified_time\"/>"
+      ],
+      "times": [
+        "<time datetime=\"2026-12-01T17:45:05.191Z\">December 01, 2026</time>",
+        "<time datetime=\"2026-12-01\">Dec. 1, 2026</time>",
+        "<time datetime=\"2026-12-01\">Dec. 1, 2026</time>",
+        "<time datetime=\"2026-12-01\">Dec. 1, 2026</time>",
+        "<time datetime=\"2026-12-01\">Dec. 1, 2026</time>",
+        "<time datetime=\"2026-12-01\">Dec. 1, 2026</time>",
+        "<time datetime=\"2026-11-30\">Nov. 30, 2026</time>",
+        "<time datetime=\"2026-11-30\">Nov. 30, 2026</time>",
+        "<time datetime=\"2026-11-30\">Nov. 30, 2026</time>"
+      ],
+      "body_chars": 25946
+    },
+    {
+      "key": "cache",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "checked_at": "2026-12-02T13:01:14.303224+00:00",
+      "status": 200,
+      "resolved_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "sha256": "dcb723f32a6afa23db7cc0a43d169f533e57c164ce36bf5b173b6e33c9ea654d",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses | Requesty",
+      "date_meta": [
+        "<meta content=\"2026-12-01T00:00:00Z\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-12-01T00:00:00Z\" property=\"article:modified_time\"/>"
+      ],
+      "times": [
+        "<time class=\"text-white/85 tabular-nums\" datetime=\"2026-12-01\">Dec 1, 2026</time>"
+      ],
+      "body_chars": 17669
+    },
+    {
+      "key": "openai-aws",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "checked_at": "2026-12-02T13:01:14.329520+00:00",
+      "status": 200,
+      "resolved_url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "sha256": "273d98fb2b04eaa77f389cbbea31ec822f40ca9071922a524467d3880588abd2",
+      "title": "OpenAI and AWS expand partnership at re:Invent | OpenAI",
+      "date_meta": [],
+      "times": [
+        "<time class=\"text-nowrap text-primary-60\" datetime=\"2026-11-30T00:00\">Nov 30, 2026</time>",
+        "<time class=\"text-nowrap text-primary-60\" datetime=\"2026-11-23T21:20:00.000Z\">Nov 23, 2026</time>",
+        "<time class=\"text-nowrap text-primary-60\" datetime=\"2026-11-18\">Nov 18, 2026</time>"
+      ],
+      "body_chars": 4729
+    },
+    {
+      "key": "mistral-report",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "checked_at": "2026-12-02T13:01:14.412294+00:00",
+      "status": 200,
+      "resolved_url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "sha256": "2fe58da09b672ea13665d7adc12973d41ea15443cc3cf5b8e49f5eb3866b4e06",
+      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+      "date_meta": [
+        "<meta content=\"2026-12-01T21:12:55+00:00\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-12-01T21:22:57+00:00\" property=\"article:modified_time\"/>"
+      ],
+      "times": [
+        "<time data-days=\"{count} days ago\" data-feed-date=\"\" data-hours=\"{count} h\" data-minutes=\"{count} min\" data-today=\"Today\" data-yesterday=\"Yesterday\" datetime=\"2026-12-01T22:12:55+01:00\">Dec 1, 2026</time>",
+        "<time class=\"feed-thread__meta\" datetime=\"2026-10-06T21:47:27+02:00\">Oct 6, 2026</time>",
+        "<time class=\"feed-thread__meta\" datetime=\"2026-03-11T19:41:30+01:00\">Mar 11, 2026</time>"
+      ],
+      "body_chars": 2631
+    },
+    {
+      "key": "crypto-report",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "checked_at": "2026-12-02T13:01:14.416552+00:00",
+      "status": 200,
+      "resolved_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "sha256": "cc66168e4ca0aabdf96ba72c861776679c2dbb960576eb3ef3ca22c4e6401775",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means. - Ars Technica",
+      "date_meta": [
+        "<meta content=\"2026-12-01T19:17:08+00:00\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-12-01T23:28:38+00:00\" property=\"article:modified_time\"/>",
+        "<meta content=\"2026-12-01T19:17:08+00:00\" property=\"article:published_time\"/>",
+        "<meta content=\"2026-12-01T23:28:38+00:00\" property=\"article:modified_time\"/>"
+      ],
+      "times": [
+        "<time class=\"mr-[2px] inline-block cursor-default\" data-mode=\"dateTime\" data-time-separator=\" \" data-updated-timestamp=\"false\" datetime=\"2026-12-01T14:17:08-05:00\" title=\"2026-12-01T14:17:08-05:00\" x-data=\"arsTimestamp()\" x-text=\"format()\">\n  Dec 1, 2026 2:17 pm\n</time>",
+        "<time data-mode=\"dateTime\" data-time-separator=\" at \" data-updated-timestamp=\"false\" datetime=\"2026-12-01T21:05:56+00:00\" x-data=\"arsTimestamp()\" x-text=\"format()\">\n  December 1, 2026 at 9:05 pm\n</time>",
+        "<time data-mode=\"dateTime\" data-time-separator=\" at \" data-updated-timestamp=\"false\" datetime=\"2026-12-01T21:14:35+00:00\" x-data=\"arsTimestamp()\" x-text=\"format()\">\n  December 1, 2026 at 9:14 pm\n</time>",
+        "<time data-mode=\"dateTime\" data-time-separator=\" at \" data-updated-timestamp=\"false\" datetime=\"2026-12-01T21:37:44+00:00\" x-data=\"arsTimestamp()\" x-text=\"format()\">\n  December 1, 2026 at 9:37 pm\n</time>"
+      ],
+      "body_chars": 8274
+    },
+    {
+      "key": "openai-rss",
+      "url": "https://openai.com/news/rss.xml",
+      "checked_at": "2026-12-02T13:02:07.509042+00:00",
+      "status": 200,
+      "resolved_url": "https://openai.com/news/rss.xml",
+      "sha256": "96c24d83fa132f60257b27bb6924ecf1fd484a38b44ffeba172a0f76bce6b29c",
+      "title": "<![CDATA[OpenAI News]]>",
+      "date_meta": [],
+      "times": [],
+      "body_chars": 518966
+    },
+    {
+      "key": "ergo-license",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md",
+      "checked_at": "2026-12-02T13:02:07.509369+00:00",
+      "status": 200,
+      "resolved_url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md",
+      "sha256": "8d5d4e7df1df6709a71c014875ea1b773ca4f896ac485f1c82ea2a26f7354fb9",
+      "title": "",
+      "date_meta": [],
+      "times": [],
+      "body_chars": 6390
+    },
+    {
+      "key": "ergo-card",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md",
+      "checked_at": "2026-12-02T13:02:07.509451+00:00",
+      "status": 200,
+      "resolved_url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md",
+      "sha256": "94c728a666d67417b5330757ef4cb4bc47f495522287604d142cb023598d89dd",
+      "title": "",
+      "date_meta": [],
+      "times": [],
+      "body_chars": 8480
+    },
+    {
+      "key": "cellgemma-card",
+      "url": "https://huggingface.co/google/cellgemma-e4b/raw/main/README.md",
+      "checked_at": "2026-12-02T13:02:07.509511+00:00",
+      "status": 200,
+      "resolved_url": "https://huggingface.co/google/cellgemma-e4b/raw/main/README.md",
+      "sha256": "e78ea820377cfb6546257212ff3fbdad346fdb17fe35ede575d5e2573e489663",
+      "title": "",
+      "date_meta": [],
+      "times": [],
+      "body_chars": 27407
+    },
+    {
+      "key": "forbes",
+      "url": "https://www.forbes.com/sites/johnsviokla/2026/11/13/what-are-your-ai-agents-actually-worth-time-to-find-out/",
+      "checked_at": "2026-12-02T13:02:07.509560+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "supplemental_source_snapshots": [
+    {
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/368c86648a928e769539f3f720a42aa85450d1eb/README.md",
+      "view_url": "https://huggingface.co/Amazon-FMR/Ergo/blob/368c86648a928e769539f3f720a42aa85450d1eb/README.md",
+      "sha256": "94c728a666d67417b5330757ef4cb4bc47f495522287604d142cb023598d89dd",
+      "revision": "368c86648a928e769539f3f720a42aa85450d1eb",
+      "revision_last_modified": "2026-12-02T07:22:36.000Z",
+      "checked_at": "2026-12-02T13:04:12.820047+00:00",
+      "file": "/tmp/yesterdai-20261202/ergo-card-pinned.md"
+    },
+    {
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/368c86648a928e769539f3f720a42aa85450d1eb/LICENSE.md",
+      "view_url": "https://huggingface.co/Amazon-FMR/Ergo/blob/368c86648a928e769539f3f720a42aa85450d1eb/LICENSE.md",
+      "sha256": "8d5d4e7df1df6709a71c014875ea1b773ca4f896ac485f1c82ea2a26f7354fb9",
+      "revision": "368c86648a928e769539f3f720a42aa85450d1eb",
+      "revision_last_modified": "2026-12-02T07:22:36.000Z",
+      "checked_at": "2026-12-02T13:04:12.962244+00:00",
+      "file": "/tmp/yesterdai-20261202/ergo-license-pinned.md"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/raw/6212145e0131d3744171739ea5232afc6aaa7c76/README.md",
+      "view_url": "https://huggingface.co/google/cellgemma-e4b/blob/6212145e0131d3744171739ea5232afc6aaa7c76/README.md",
+      "sha256": "e78ea820377cfb6546257212ff3fbdad346fdb17fe35ede575d5e2573e489663",
+      "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+      "revision_last_modified": "2026-12-01T13:21:17.000Z",
+      "checked_at": "2026-12-02T13:04:13.113946+00:00",
+      "file": "/tmp/yesterdai-20261202/cellgemma-card-pinned.md"
+    }
+  ],
+  "pdf_receipt": {
+    "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "checked_at": "2026-12-02T13:03:12.487269+00:00",
+    "headers": {
+      "Content-Type": "application/pdf",
+      "X-GUploader-UploadID": "AFy3sg11To4SydN0UfjhzNJmMbhxavljCbPDdcc8Jv6Qcsa8n4LD52m8K-SbVYIWvXeyfGxraPoVSws",
+      "Expires": "Wed, 02 Dec 2026 14:03:11 GMT",
+      "Date": "Wed, 02 Dec 2026 13:03:11 GMT",
+      "Cache-Control": "public, max-age=3600",
+      "Last-Modified": "Tue, 01 Dec 2026 16:04:57 GMT",
+      "ETag": "\"642d16931e355974881b6f559c9c433b\"",
+      "x-goog-generation": "1796141097089203",
+      "x-goog-metageneration": "1",
+      "x-goog-stored-content-encoding": "identity",
+      "x-goog-stored-content-length": "18031541",
+      "x-goog-hash": "crc32c=MGvuQA==",
+      "x-goog-storage-class": "STANDARD",
+      "Accept-Ranges": "bytes",
+      "Content-Length": "18031541",
+      "Server": "UploadServer",
+      "Alt-Svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "Connection": "close"
+    },
+    "sha256": "2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8",
+    "bytes": 18031541
+  },
+  "date_rules": "Eligibility uses original announcements. PDF and license day-only dates remain day-only supplemental evidence; no invented exact independent publication instants. Model-repository revision times describe snapshots, not renewed model launches.",
+  "formats": {
+    "briefs": 3,
+    "analyses": 0,
+    "quick_hits": 0,
+    "decision": "Focused briefs selected before drafting for bounded reader jobs. No image-based reclassification."
+  },
+  "heroes": {
+    "new": 0,
+    "generation_attempts": 0,
+    "preserved_images": 28
+  },
+  "prepared_at": "2026-12-02T13:07:12.585504Z",
+  "publication_status": "preflight_passed_not_yet_shipped",
+  "published_urls": [],
+  "required_action": "Complete guarded ship and exact-SHA/public verification. Separately repair upstream/importer handling of literal C1 controls; application/workflow changes are outside this daily run.",
+  "public_published_at": null,
+  "feed_encoding_receipt": "docs/runs/2026-12-02-feed-encoding.json"
+}
