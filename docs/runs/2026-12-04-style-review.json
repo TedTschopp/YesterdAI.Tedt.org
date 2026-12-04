@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-04T13:09:09.236502+00:00",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass": "Complete source comparison and continuous-prose read-through; preserved vendor attribution, hypothetical examples and measurement limits; softened conflict-handling claim to the supplier wording; removed an unnecessary repository-timing aside from reader prose; checked headlines and consequence endings. No invented first-person experience or review.",
+  "diagnostics": [
+    {
+      "article": "_articles/gemini-mid-conversation-rules-and-authorization.md",
+      "body_words": 318,
+      "exit_code": 0,
+      "output": "Ted writing-style diagnostic (guidance, not a score)\nWords: 332\nParagraphs: 7\nSentences: 22\nMean sentence length: 15.1 words\nMedian sentence length: 12 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 51 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 3.01 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n"
+    },
+    {
+      "article": "_articles/openai-alignment-evidence-and-deployment-frequency.md",
+      "body_words": 312,
+      "exit_code": 0,
+      "output": "Ted writing-style diagnostic (guidance, not a score)\nWords: 323\nParagraphs: 7\nSentences: 21\nMean sentence length: 15.4 words\nMedian sentence length: 15 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 49 words\nFirst person: 3.1 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 3.1 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n"
+    },
+    {
+      "article": "_articles/intuit-nightfalcon-findings-and-business-rules.md",
+      "body_words": 308,
+      "exit_code": 0,
+      "output": "Ted writing-style diagnostic (guidance, not a score)\nWords: 336\nParagraphs: 7\nSentences: 21\nMean sentence length: 16.0 words\nMedian sentence length: 16 words\nQuestions: 4.76% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 49 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 2.98 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n"
+    }
+  ],
+  "diagnostic_scope": "Article prose only; front matter and attributed feed inputs excluded."
+}

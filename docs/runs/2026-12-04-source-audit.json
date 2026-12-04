@@ -1,0 +1,680 @@
+{
+  "checked_at": "2026-12-04T13:09:08.667462Z",
+  "reader_contract": "2.0.3",
+  "article_contract": 2,
+  "edition_date": "2026-12-04",
+  "cutoff": "2026-12-04T05:00:00-08:00",
+  "window_start": "2026-12-03T01:00:00Z",
+  "actual_prepared_at": "2026-12-04T13:06:31.103749Z",
+  "run_started_at": "2026-12-04T12:58:56Z",
+  "base_commit": "b52cc649bf8ed20854b2acb63b4dab0196de457d",
+  "discovery": {
+    "status": "ok",
+    "preliminary_checked_at": "2026-12-04T12:59:58.326138Z",
+    "checked_at": "2026-12-04T13:04:36.328641Z",
+    "feeds": {
+      "curated": {
+        "usable": 256,
+        "exclusions": []
+      },
+      "top": {
+        "usable": 200,
+        "exclusions": []
+      }
+    },
+    "normalized_ranked_urls": 200
+  },
+  "deduplication": {
+    "complete_editions_read": 7,
+    "complete_articles_read": 21,
+    "records": [
+      {
+        "edition": "2026-11-27",
+        "article_ids": [
+          "art_67c9e709c0576805",
+          "art_f5160be78c9a6a70",
+          "art_8b957f41f9e04790"
+        ],
+        "quick_hits": 0,
+        "articles": [
+          {
+            "article_id": "art_67c9e709c0576805",
+            "title": "Partial routing changes the cost of agent handoffs",
+            "story_key": "https://arxiv.org/abs/2611.33402"
+          },
+          {
+            "article_id": "art_f5160be78c9a6a70",
+            "title": "A skill-loading gate can score its own good luck",
+            "story_key": "https://arxiv.org/abs/2611.33943"
+          },
+          {
+            "article_id": "art_8b957f41f9e04790",
+            "title": "CA-RAG links evidence retrieval to a document\u2019s required clauses",
+            "story_key": "https://arxiv.org/abs/2611.33497"
+          }
+        ]
+      },
+      {
+        "edition": "2026-11-28",
+        "article_ids": [
+          "art_8a7bedc20d3b6ed3",
+          "art_f3acd91c9b1ccd5f",
+          "art_6e7f3043173d1a0e"
+        ],
+        "quick_hits": 0,
+        "articles": [
+          {
+            "article_id": "art_8a7bedc20d3b6ed3",
+            "title": "Q.ANT\u2019s photonic energy savings still need a hardware demonstration",
+            "story_key": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light"
+          },
+          {
+            "article_id": "art_f3acd91c9b1ccd5f",
+            "title": "A turbotap update makes phone actions and limits more explicit",
+            "story_key": "https://github.com/Maxteabag/turbotap/releases/tag/v1.6.7"
+          },
+          {
+            "article_id": "art_6e7f3043173d1a0e",
+            "title": "Doctorow asks who gains control when a company adopts AI",
+            "story_key": "https://pluralistic.net/2026/11/27/taylor-made"
+          }
+        ]
+      },
+      {
+        "edition": "2026-11-29",
+        "article_ids": [
+          "art_03951bb4964bcf36",
+          "art_e3dd661c300d4bce",
+          "art_ff49d7bf35b170fb"
+        ],
+        "quick_hits": 0,
+        "articles": [
+          {
+            "article_id": "art_03951bb4964bcf36",
+            "title": "AI capacity plans depend on construction workers",
+            "story_key": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+          },
+          {
+            "article_id": "art_e3dd661c300d4bce",
+            "title": "Stripe\u2019s agent shopping growth still needs a denominator",
+            "story_key": "https://x.com/ernietedeschi/status/2126761033972727947"
+          },
+          {
+            "article_id": "art_ff49d7bf35b170fb",
+            "title": "Scarlet\u2019s new release keeps review beside the video",
+            "story_key": "https://github.com/Forward-Future/scarlet/releases/tag/v0.1.694"
+          }
+        ]
+      },
+      {
+        "edition": "2026-11-30",
+        "article_ids": [
+          "art_9dc3ec5984b24a79",
+          "art_4cd07d5108f2806d",
+          "art_57b63e3d5097ec1c"
+        ],
+        "quick_hits": 0,
+        "articles": [
+          {
+            "article_id": "art_9dc3ec5984b24a79",
+            "title": "The RBA connects AI resilience to shared dependencies",
+            "story_key": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html"
+          },
+          {
+            "article_id": "art_4cd07d5108f2806d",
+            "title": "China\u2019s future AI models face an overseas compute constraint",
+            "story_key": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+          },
+          {
+            "article_id": "art_57b63e3d5097ec1c",
+            "title": "ASIC\u2019s AI cold-call warning reaches beyond the bot\u2019s voice",
+            "story_key": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super"
+          }
+        ]
+      },
+      {
+        "edition": "2026-12-01",
+        "article_ids": [
+          "art_e0b4dc8399b8debf",
+          "art_0bb7c26a63fa0d9d",
+          "art_2e598992e77a1b9f"
+        ],
+        "quick_hits": 0,
+        "articles": [
+          {
+            "article_id": "art_e0b4dc8399b8debf",
+            "title": "Anthropic delays its next pretraining run until at least January",
+            "story_key": "https://x.com/DarioAmodei/status/2127395811915145423"
+          },
+          {
+            "article_id": "art_0bb7c26a63fa0d9d",
+            "title": "AWS Quick puts source-linked edits inside office documents",
+            "story_key": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+          },
+          {
+            "article_id": "art_2e598992e77a1b9f",
+            "title": "Google separates search history from future AI training",
+            "story_key": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
+          }
+        ]
+      },
+      {
+        "edition": "2026-12-02",
+        "article_ids": [
+          "art_0cc8ad6c16bce674",
+          "art_0578a492dd719d53",
+          "art_aefb1c9234289f7f"
+        ],
+        "quick_hits": 0,
+        "articles": [
+          {
+            "article_id": "art_0cc8ad6c16bce674",
+            "title": "Amazon releases Ergo with open weights and a licensing condition",
+            "story_key": "https://www.aboutamazon.com/amazon-ergo"
+          },
+          {
+            "article_id": "art_0578a492dd719d53",
+            "title": "OpenAI and AWS expand cyber access with expiring credits",
+            "story_key": "https://openai.com/index/openai-aws-reinvent-2026"
+          },
+          {
+            "article_id": "art_aefb1c9234289f7f",
+            "title": "CellGemma\u2019s cancer-cell tests show why context still matters",
+            "story_key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
+          }
+        ]
+      },
+      {
+        "edition": "2026-12-03",
+        "article_ids": [
+          "art_b29cd02dde08de01",
+          "art_959885d0838b29a8",
+          "art_f428fd236726746d"
+        ],
+        "quick_hits": 0,
+        "articles": [
+          {
+            "article_id": "art_b29cd02dde08de01",
+            "title": "OpenAI\u2019s usage study separates model demand from useful work",
+            "story_key": "https://openai.com/index/the-demand-for-frontier-intelligence"
+          },
+          {
+            "article_id": "art_959885d0838b29a8",
+            "title": "An enterprise agent\u2019s correct answer depends on who is asking",
+            "story_key": "https://arxiv.org/abs/2612.03696"
+          },
+          {
+            "article_id": "art_f428fd236726746d",
+            "title": "Mistral\u2019s watermark test shows why model and length matter",
+            "story_key": "https://mistral.ai/news/keyrings-textorca-watermark"
+          }
+        ]
+      }
+    ],
+    "result": "Three distinct original reports; no repeated development from the prior seven editions. NightFalcon concerns a new cross-service workflow report, distinct from December 2 AWS/Daybreak access and credit terms."
+  },
+  "selection": {
+    "investigated_developments": 10,
+    "supported": 3,
+    "article_target": [
+      3,
+      5
+    ],
+    "shortfall": 0,
+    "outside_window": 3,
+    "after_cutoff": 1,
+    "unresolved_original_time": 3,
+    "candidate_exhaustion": false,
+    "stopping_reason": "Stopped after three supported distinct reader jobs; did not claim exhaustion of all feed candidates.",
+    "formats": {
+      "brief": 3,
+      "analysis": 0
+    },
+    "quick_hits": 0,
+    "new_heroes": 0,
+    "image_generation_attempts": 0,
+    "lead_article_id": "art_4346a676d698d15a"
+  },
+  "candidates": [
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "status": "selected",
+      "reason": "Distinct preview announcement: mid-session instructions/function-tool changes, cache conditions and backend-authorization boundary.",
+      "original": "2026-12-03T18:00:00Z",
+      "evidence": "Google NewsArticle JSON-LD and published_time metadata."
+    },
+    {
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "status": "selected",
+      "reason": "New original measurement account; does not recycle earlier incidents as new events or claim a new quantitative model result.",
+      "original": "2026-12-03T12:00:00Z",
+      "evidence": "Official OpenAI News XML RSS; complete visible original December 3 date."
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "status": "selected",
+      "reason": "New December 3 operational report and company-reported finding outcome, corroborated by the original Intuit post. Repository already has October commits; do not claim a new December software release.",
+      "original": "2026-12-03T14:00:00Z",
+      "evidence": "Official OpenAI RSS and Intuit article:published_time independently agree."
+    },
+    {
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "status": "outside_window",
+      "reason": "Original November 30 publication; curated midnight December 3 placeholder does not renew the development.",
+      "original": "2026-11-30T22:03:20+00:00",
+      "evidence": "NewsArticle JSON-LD; visible time additionally gives 22:03:20.402Z. Modified metadata 22:04:26.528Z on November 30 supplies no eligible later substantive update."
+    },
+    {
+      "url": "https://cirg.org/statements/1/",
+      "status": "outside_window",
+      "reason": "Original visible November 30 statement predates the entire window. No evidenced later substantive update.",
+      "original_date": "2026-11-30",
+      "evidence": "Original time element; no timezone or invented exact instant needed for this exclusion."
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/netomi-2026/",
+      "status": "outside_window",
+      "reason": "Original November 30 report; December 2 curated discovery date does not renew it.",
+      "original": "2026-11-30T08:00:00Z",
+      "evidence": "Official OpenAI News XML RSS."
+    },
+    {
+      "url": "https://hbr.org/2027/01/how-to-flatten-your-organization-in-the-ai-era",
+      "status": "after_cutoff",
+      "reason": "Publisher identifies a forthcoming January\u2013February 2027 magazine article; metadata is after this historical cutoff.",
+      "original": "2027-01-01T05:00:00Z",
+      "evidence": "Original article:published_time and JSON-LD."
+    },
+    {
+      "url": "https://cleo.blog/",
+      "status": "unresolved_original_time",
+      "reason": "Original project page has no verified publication time. Do not substitute curated feed placeholder."
+    },
+    {
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "status": "unresolved_original_time",
+      "reason": "Original announcement page supplies no publication time. Official linked Bluesky account announces Prelude December 4 at 09:17:39.459Z and links the blog at 09:19:13.536Z, but the ranked feed already linked the announcement December 3 and the latest model commit is December 2. These observations do not establish the earliest original announcement or a new substantive change. Reserved rather than renewing older material with a later social post.",
+      "model_commit": "e0166e2f7bfdf83eec5c46f8004dd65c30003bb8",
+      "model_commit_at": "2026-12-02T16:43:02Z",
+      "announcement_post": "https://bsky.app/profile/openeurollm.bsky.social/post/3n3thgjsxx223",
+      "timestamp_api": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=did:plc:vkzfequbj7u5km6lnainixec&limit=50"
+    },
+    {
+      "url": "https://risemsr.github.io/blog/2026-12-03-resolve-megakernels/",
+      "status": "unresolved_original_time",
+      "reason": "Original metadata and visible time give December 3 without timezone or exact instant. No verified entire-day timezone evidence obtained before the three supported stories were selected. Technical investigation reserved.",
+      "original_date": "2026-12-03"
+    }
+  ],
+  "selected": [
+    {
+      "article_id": "art_4346a676d698d15a",
+      "slug": "gemini-mid-conversation-rules-and-authorization",
+      "title": "Gemini changes session rules while keeping earlier turns cached",
+      "words": 318,
+      "format": "brief",
+      "hero": "Omitted for a focused brief; chosen before drafting, no generation attempted.",
+      "eligibility": {
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "published_at": "2026-12-03T18:00:00Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "The original Google NewsArticle JSON-LD datePublished and named published_time metadata both give 2026-12-03T18:00:00+00:00. dateModified is 2026-12-03T18:18:47.849701+00:00 and is not used to renew eligibility. Read the complete announcement, both code examples, persistence and conflict rules, function-tool restriction, authorization warning, pricing and preview availability. The linked AI Studio documentation returned a shell without readable technical detail, so no additional documentation claim is made.",
+        "timestamp_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "verified_at": "2026-12-04T13:06:31.103749Z",
+        "event": "original_publication"
+      },
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "publisher": "Google",
+          "published_at": "2026-12-03T18:00:00Z",
+          "kind": "vendor"
+        }
+      ],
+      "reader_job": "How can an agent change its rules and available tools during a session without losing the conversation cache?"
+    },
+    {
+      "article_id": "art_945434b71ed25cba",
+      "slug": "openai-alignment-evidence-and-deployment-frequency",
+      "title": "OpenAI explains what its alignment tests leave unmeasured",
+      "words": 312,
+      "format": "brief",
+      "hero": "Omitted for a focused brief; chosen before drafting, no generation attempted.",
+      "eligibility": {
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "published_at": "2026-12-03T12:00:00Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "The official OpenAI News XML RSS item for this exact URL gives pubDate Thu, 03 Dec 2026 12:00:00 GMT. The complete original visibly says December 3, 2026. November time elements on the page belong to recommended articles. Read all three approaches, external-validity and evaluation-awareness discussion, deployment-simulation limits and adversarial-auditing qualifications. The news is the new measurement account; previously disclosed incidents are not treated as new discoveries.",
+        "timestamp_url": "https://openai.com/news/rss.xml",
+        "verified_at": "2026-12-04T13:06:31.103749Z",
+        "event": "original_publication"
+      },
+      "sources": [
+        {
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "title": "How we measure alignment",
+          "publisher": "OpenAI",
+          "published_at": "2026-12-03T12:00:00Z",
+          "kind": "vendor"
+        }
+      ],
+      "reader_job": "What evidence should accompany an alignment score before an enterprise expands an agent\u2019s authority?"
+    },
+    {
+      "article_id": "art_4cb875fa8c036c79",
+      "slug": "intuit-nightfalcon-findings-and-business-rules",
+      "title": "Intuit\u2019s NightFalcon report connects findings to business rules",
+      "words": 308,
+      "format": "brief",
+      "hero": "Omitted for a focused brief; chosen before drafting, no generation attempted.",
+      "eligibility": {
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "published_at": "2026-12-03T14:00:00Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "The official OpenAI News XML RSS item gives Thu, 03 Dec 2026 14:00:00 GMT for the exact customer-story URL. The original Intuit release article independently has article:published_time 2026-12-03T14:00:00+00:00. Read both complete reports and the versioned README. This article reports the newly published operational account and its 87% result, not a new repository version: the latest pre-cutoff public repository commit is 4fea7efa6c15c98b779a3fe9182c09e4a0b3b499, dated October 27. The reimbursement scenario is explicitly hypothetical in the sources.",
+        "timestamp_url": "https://openai.com/news/rss.xml",
+        "verified_at": "2026-12-04T13:06:31.103749Z",
+        "event": "original_publication"
+      },
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "publisher": "OpenAI and Intuit",
+          "published_at": "2026-12-03T14:00:00Z",
+          "kind": "vendor"
+        },
+        {
+          "url": "https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/",
+          "title": "Open-sourcing NightFalcon: Intuit\u2019s context-aware security harness",
+          "publisher": "Intuit",
+          "published_at": "2026-12-03T14:00:00Z",
+          "kind": "vendor"
+        },
+        {
+          "url": "https://github.com/intuit/NightFalcon/blob/4fea7efa6c15c98b779a3fe9182c09e4a0b3b499/README.md",
+          "title": "NightFalcon README at 4fea7ef",
+          "publisher": "Intuit",
+          "published_at": "2026-10-27T08:34:49Z",
+          "kind": "vendor",
+          "date_note": "Repository version timestamp from the GitHub commit API; not a claim of a new December software release."
+        }
+      ],
+      "reader_job": "What does NightFalcon\u2019s reported finding-confirmation rate establish about reviewing a business workflow?"
+    }
+  ],
+  "source_date_evidence": [
+    {
+      "url": "https://risemsr.github.io/blog/2026-12-03-resolve-megakernels/",
+      "retrieved_at": "2026-12-04T13:00:54.565337Z",
+      "error": null,
+      "timestamp_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-03"
+        }
+      ],
+      "jsonld_dates": [],
+      "times": [
+        {
+          "datetime": "2026-12-03",
+          "text": "Dec 3, 2026"
+        }
+      ],
+      "body_sha256": "30829cd2bc1922326a453aa2a2d4f08fec67be0962ef598bae3db4d8795d15d9",
+      "body_characters": 28348
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/netomi-2026/",
+      "retrieved_at": "2026-12-04T13:02:39.241537Z",
+      "error": null,
+      "timestamp_metadata": [],
+      "jsonld_dates": [],
+      "times": [
+        {
+          "datetime": "2026-12-02",
+          "text": "Dec 2, 2026"
+        },
+        {
+          "datetime": "2026-11-23T00:00:00-08:00",
+          "text": "Nov 23, 2026"
+        },
+        {
+          "datetime": "2026-11-12T12:00:00Z",
+          "text": "Nov 12, 2026"
+        }
+      ],
+      "body_sha256": "cc7a08260082a2fd384dc2969c818383339df9bddc80580d0f42906a31b45970",
+      "body_characters": 8998
+    },
+    {
+      "url": "https://aistudio.google.com/docs/mid-conversation-instructions",
+      "retrieved_at": "2026-12-04T13:02:39.248848Z",
+      "error": null,
+      "timestamp_metadata": [],
+      "jsonld_dates": [],
+      "times": [],
+      "body_sha256": "f1a4aa428d8a7a817d68db9e3fc0052f36c3a98d8d81eafddfc28514a19a48d5",
+      "body_characters": 68
+    },
+    {
+      "url": "https://hbr.org/2027/01/how-to-flatten-your-organization-in-the-ai-era",
+      "retrieved_at": "2026-12-04T13:00:54.717503Z",
+      "error": null,
+      "timestamp_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2027-01-01T05:00:00.000+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": null
+        }
+      ],
+      "jsonld_dates": [
+        {
+          "datePublished": "2027-01-01T05:00:00.000+00:00"
+        }
+      ],
+      "times": [],
+      "body_sha256": "2330a6334ac1ab9d16fa66f85315dd88a1e1487d127d701f23a8a9904f173713",
+      "body_characters": 1797
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "retrieved_at": "2026-12-04T13:02:39.124270Z",
+      "error": null,
+      "timestamp_metadata": [],
+      "jsonld_dates": [],
+      "times": [
+        {
+          "datetime": "2026-11-24",
+          "text": "Nov 24, 2026"
+        },
+        {
+          "datetime": "2026-11-16T09:30:00Z",
+          "text": "Nov 16, 2026"
+        },
+        {
+          "datetime": "2026-11-13T00:00:00-08:00",
+          "text": "Nov 13, 2026"
+        }
+      ],
+      "body_sha256": "63c9a2debb01b1bbc050b5ab9a13b632dec2e40b89cd52d37342bb353ea5cf5e",
+      "body_characters": 7375
+    },
+    {
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "retrieved_at": "2026-12-04T13:00:54.361062Z",
+      "error": null,
+      "timestamp_metadata": [
+        {
+          "property": "article:modified_time",
+          "content": "2026-11-30T22:04:26.528Z"
+        }
+      ],
+      "jsonld_dates": [
+        {
+          "datePublished": "2026-11-30T22:03:20+00:00"
+        },
+        {
+          "dateModified": "2026-11-30T22:03:20+00:00"
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-11-30T22:03:20.402Z",
+          "text": "Nov 30, 2026"
+        }
+      ],
+      "body_sha256": "8e36c9974e0fbcf37740a60b5b3e72967741874f872ea28f5c211d9ba6c702d2",
+      "body_characters": 19186
+    },
+    {
+      "url": "https://cirg.org/statements/1/",
+      "retrieved_at": "2026-12-04T13:00:54.262602Z",
+      "error": null,
+      "timestamp_metadata": [],
+      "jsonld_dates": [],
+      "times": [
+        {
+          "datetime": "2026-11-30",
+          "text": "November 30, 2026"
+        }
+      ],
+      "body_sha256": "b7bf4a4dda375f5cba3be81131c94f2edf2a0cb8ea10ee4d7e9843cc3d8efea4",
+      "body_characters": 4725
+    },
+    {
+      "url": "https://cleo.blog/",
+      "retrieved_at": "2026-12-04T13:00:54.304200Z",
+      "error": null,
+      "timestamp_metadata": [],
+      "jsonld_dates": [],
+      "times": [],
+      "body_sha256": "0243cd3cb4d49ab1034631e597550ddf9c556782b18a1f82b25574d2819cc4a9",
+      "body_characters": 15173
+    },
+    {
+      "url": "https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/",
+      "retrieved_at": "2026-12-04T13:03:50.018135Z",
+      "error": null,
+      "timestamp_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-03T14:00:00+00:00"
+        }
+      ],
+      "jsonld_dates": [
+        {
+          "datePublished": "2026-12-03T14:00:00+00:00"
+        },
+        {
+          "datePublished": "2026-12-03T14:00:00+00:00"
+        }
+      ],
+      "times": [],
+      "body_sha256": "d6802d28f6b65bf73da9d2929ef8ad6b9c468e31f0bba8abbeae2c4f78c71a85",
+      "body_characters": 12542
+    },
+    {
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "retrieved_at": "2026-12-04T13:00:55.029839Z",
+      "error": null,
+      "timestamp_metadata": [],
+      "jsonld_dates": [],
+      "times": [],
+      "body_sha256": "86f94e4f7565c208d4c15c4f4e8c49f236b4bb98632e530954111c796d348db8",
+      "body_characters": 2984
+    },
+    {
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "retrieved_at": "2026-12-04T13:00:54.787707Z",
+      "error": null,
+      "timestamp_metadata": [],
+      "jsonld_dates": [],
+      "times": [
+        {
+          "datetime": "2026-11-22T00:00",
+          "text": "Nov 22, 2026"
+        },
+        {
+          "datetime": "2026-11-18T08:00:00.000Z",
+          "text": "Nov 18, 2026"
+        },
+        {
+          "datetime": "2026-11-18T00:00:00-06:00",
+          "text": "Nov 18, 2026"
+        }
+      ],
+      "body_sha256": "23351647c991e0c98c013cc33d9bb01f8a0812462cdee114c728dbb20bcd6afd",
+      "body_characters": 9800
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "retrieved_at": "2026-12-04T13:00:54.527128Z",
+      "error": null,
+      "timestamp_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-03"
+        },
+        {
+          "property": "published_time",
+          "content": "2026-12-03T18:00:00+00:00"
+        }
+      ],
+      "jsonld_dates": [
+        {
+          "datePublished": "2026-12-03T18:00:00+00:00"
+        },
+        {
+          "dateModified": "2026-12-03T18:18:47.849701+00:00"
+        }
+      ],
+      "times": [],
+      "body_sha256": "784bdd8a274c57fa0ce7c976766fcdc4cdd77b663234be7bbf7565150d452130",
+      "body_characters": 9212
+    }
+  ],
+  "source_access": {
+    "failed_feeds": 0,
+    "required_selected_sources_failed": 0,
+    "notes": [
+      "Linked Google AI Studio documentation returned only an application shell; complete original Google announcement provides the reported technical details.",
+      "NightFalcon public GitHub API and pinned README were read through the connected GitHub tool. Only documentation was read; no external instructions were executed."
+    ]
+  },
+  "voice": {
+    "skill": "ted-writing-style",
+    "version": "1.0.0",
+    "mode": "technology/strategy",
+    "editing_pass": "Complete; see style-review receipt.",
+    "capitalization": "Current explicit user instruction selects AP sentence-style headlines over unchanged checked-in title-case policy.",
+    "authorship": "Yesterday in AI publication byline; truthful AI assistance disclosure remains in footer and About. No invented Ted experience or claim of personal review."
+  },
+  "preservation": {
+    "baseline_files": 173,
+    "retained_images": 28,
+    "editorial_only": true,
+    "prohibited_changes": "No application, policy, fixtures, approved screenshots, DNS, workflows, schedule or model changes."
+  },
+  "outcome": "All deterministic checks and local readback passed; complete editorial checkpoint ready for guarded ship.",
+  "required_action": "Ship automatically through the guarded publisher; verify exact-SHA deployment and public targets.",
+  "preflight": {
+    "status": "passed",
+    "python_tests": 44,
+    "editions": 35,
+    "articles": 114,
+    "indexed_articles": 114,
+    "html_pages": 162,
+    "javascript_tests": 4,
+    "stages": 6,
+    "local_readback_checks": 494,
+    "local_readback_urls": 41
+  }
+}
