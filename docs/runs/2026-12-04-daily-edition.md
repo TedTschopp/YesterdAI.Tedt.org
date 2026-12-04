@@ -34,6 +34,14 @@ Routine tracked changes remain within `_articles/`, `_editions/`, `_data/` and `
 
 ## Preparation and publication outcome
 
-All six deterministic preflight stages **passed**: **44 Python tests**, validation of **35 editions / 114 articles**, strict Jekyll, Pagefind indexing **114 articles**, checks on **162 HTML pages**, **four JavaScript tests** and publication smoke. Local readback passed **494 checks / 41 URLs**, including all 173 baseline file hashes and 28 image hashes. Guarded ship, exact-SHA deployment and public verification are pending. Edition target: https://yesterdai.tedt.org/editions/2026-12-04/.
+All six deterministic preflight stages **passed**: **44 Python tests**, validation of **35 editions / 114 articles**, strict Jekyll, Pagefind indexing **114 articles**, checks on **162 HTML pages**, **four JavaScript tests** and publication smoke. Local readback passed **494 checks / 41 URLs**, including all 173 baseline file hashes and 28 image hashes. Content **a81297d20edd28018c6d715d23a6772857d87fb1** shipped through unchanged `scripts/publish.py ship`, rerunning all six stages successfully, with no force-push or concurrent rebase. The exact-SHA [Build and publish run](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/47341197798) passed its hosted browser, accessibility, approved visual, analytics and publication gates. Successful github-pages deployment **8286504224** completed at **2026-12-04T13:13:51Z**. Edition target: https://yesterdai.tedt.org/editions/2026-12-04/.
 
-**Required action:** Ship through unchanged `scripts/publish.py ship`, and verify hosted gates plus public targets. Preserve the prior successful site on any required-stage failure.
+Public readback at **2026-12-04T13:14:33.393526Z** passed **494 checks across 41 URLs**. Verified the edition and three full articles, explicit lead and section order, linked TL;DR, article/publication metadata, publication bylines and actual timestamps, current and retained JSON/RSS identities/dates, full new feed bodies, search, archive, sitemap, disclosure, live-feed health and all **28 retained image hashes**. All **173** prior article/edition/image source files remain byte-identical.
+
+These receipts are carried by a documentation-only editorial commit; its guarded ship and exact-SHA/public readback are required before this task returns. Final receipts after that commit remain in automation memory and `/tmp/yesterdai-20261204/`, avoiding a recursive evidence deployment.
+
+**Required action:** None for the verified daily edition. No source, image, validation or deployment failure was hidden as a quiet-news day.
+
+## Scheduled result
+
+Published December 4: **three briefs, zero shortfall**, no new images. Contract **2.0.3**. Both feeds succeeded. Excluded **three old sources, one after-cutoff source and three unresolved original times**; zero malformed feed items. Preparation and publication timestamps are actual. Edition and article URLs appear above. **No user action required.**

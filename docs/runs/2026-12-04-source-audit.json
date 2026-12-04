@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T13:09:08.667462Z",
+  "checked_at": "2026-12-04T13:14:57.254732Z",
   "reader_contract": "2.0.3",
   "article_contract": 2,
   "edition_date": "2026-12-04",
@@ -663,8 +663,8 @@
     "editorial_only": true,
     "prohibited_changes": "No application, policy, fixtures, approved screenshots, DNS, workflows, schedule or model changes."
   },
-  "outcome": "All deterministic checks and local readback passed; complete editorial checkpoint ready for guarded ship.",
-  "required_action": "Ship automatically through the guarded publisher; verify exact-SHA deployment and public targets.",
+  "outcome": "Published and publicly verified against the exact content commit; these receipts are now retained in the editorial documentation checkpoint.",
+  "required_action": "None for the verified daily edition; finish the guarded receipt commit and its exact-SHA/public verification as part of this run.",
   "preflight": {
     "status": "passed",
     "python_tests": 44,
@@ -676,5 +676,23 @@
     "stages": 6,
     "local_readback_checks": 494,
     "local_readback_urls": 41
+  },
+  "publication": {
+    "content_commit": "a81297d20edd28018c6d715d23a6772857d87fb1",
+    "deployed_at": "2026-12-04T13:13:51Z",
+    "pages_run": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/47341197798",
+    "pages_run_attempt": 1,
+    "deployment_id": 8286504224,
+    "public_verified_at": "2026-12-04T13:14:33.393526Z",
+    "public_checks": 494,
+    "public_urls": 41,
+    "required_action": "None for the verified daily edition.",
+    "edition_url": "https://yesterdai.tedt.org/editions/2026-12-04/",
+    "article_urls": [
+      "https://yesterdai.tedt.org/articles/gemini-mid-conversation-rules-and-authorization/",
+      "https://yesterdai.tedt.org/articles/openai-alignment-evidence-and-deployment-frequency/",
+      "https://yesterdai.tedt.org/articles/intuit-nightfalcon-findings-and-business-rules/"
+    ],
+    "final_documentation": "Guarded-ship these receipts and verify the resulting exact SHA again; retain final post-documentation receipts in the automation memory and temporary run directory without another evidence-only deployment loop."
   }
 }
