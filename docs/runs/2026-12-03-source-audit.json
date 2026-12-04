@@ -322,5 +322,13 @@
     "editing_pass": true,
     "headlines": "Current explicit AP sentence-style instruction governs new authored titles; no policies or prior publication changed."
   },
-  "required_action": "Complete deterministic preflight, guarded ship, exact-commit deployment and public verification. No reader action on excluded or reserved candidates."
+  "required_action": "None for the live edition; final documentation-only push still receives exact-commit deployment/public verification. Prior importer encoding follow-up is separate application work.",
+  "publication_outcome": {
+    "status": "published_and_publicly_verified",
+    "commit": "d6b12f0912a3d093adef0f65bbca8866f1b58b36",
+    "run": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/47262977371",
+    "deployed_at": "2026-12-04T04:01:04Z",
+    "public_verified_at": "2026-12-04T04:02:03.447091Z",
+    "public_checks": 486
+  }
 }
