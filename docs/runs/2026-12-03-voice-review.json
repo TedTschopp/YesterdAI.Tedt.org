@@ -1,0 +1,23 @@
+{
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass": "Reviewed all complete bodies against original evidence. Kept concrete openings, explained requests/roles/keyed sampling, distinguished observations and hypotheses, removed an unsupported comparative adjective, clarified the unmarked-text assumption and checked the practical endings. No invented first-person experience or personal review claim. Headlines use user-requested AP sentence style.",
+  "diagnostics": [
+    {
+      "slug": "openai-frontier-demand-and-completed-work",
+      "words": 304,
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 308\nParagraphs: 7\nSentences: 22\nMean sentence length: 14.0 words\nMedian sentence length: 13 words\nQuestions: 4.55% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 46 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n"
+    },
+    {
+      "slug": "enterprise-agents-role-specific-correctness",
+      "words": 308,
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 315\nParagraphs: 7\nSentences: 25\nMean sentence length: 12.6 words\nMedian sentence length: 13 words\nQuestions: 12.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 44 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n"
+    },
+    {
+      "slug": "mistral-keyrings-textorca-model-and-length",
+      "words": 323,
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 315\nParagraphs: 7\nSentences: 20\nMean sentence length: 15.8 words\nMedian sentence length: 16 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 46 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n"
+    }
+  ]
+}

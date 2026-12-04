@@ -1,0 +1,9 @@
+{
+  "python": "Python 3.14.10",
+  "node": "v26.12.1",
+  "ruby": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]",
+  "checked_at": "2026-12-04T03:54:45.332441Z",
+  "dependencies": "Python and Node ignored directories cloned from previous worktree. Locked Ruby 3.2.9; only missing Addressable 2.9.1 installed in run temporary gem directory. No lockfile/application changes.",
+  "feed_encoding": "No literal C1 controls found in refreshed editorial JSON; decoded values unchanged.",
+  "style_diagnostic": "Initial multi-path invocation rejected by single-path CLI, then each complete body checked separately via stdin."
+}

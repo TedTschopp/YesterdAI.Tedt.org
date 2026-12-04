@@ -1,0 +1,326 @@
+{
+  "checked_at": "2026-12-04T03:54:45.332441Z",
+  "reader_contract": "2.0.3",
+  "article_contract": 2,
+  "edition_date": "2026-12-03",
+  "cutoff": "2026-12-03T05:00:00-08:00",
+  "window_start": "2026-12-02T01:00:00Z",
+  "actual_prepared_at": "2026-12-04T03:52:30.576957Z",
+  "run_started_at": "2026-12-04T03:45:04Z",
+  "late_start": "Run executed during December 3 Pacific evening. Historical cutoff and original timestamps retained; actual preparation/publication not backdated.",
+  "base_commit": "982a7096cc3385d0a8ee043f5496896f406058c0",
+  "discovery": {
+    "status": "ok",
+    "current_checked_at": "2026-12-04T03:46:09.805364Z",
+    "current": {
+      "curated": {
+        "usable": 256,
+        "excluded": []
+      },
+      "top": {
+        "usable": 74,
+        "excluded": [
+          {
+            "id": "sty_6e9ba8681aa5f693",
+            "reason": "malformed item fields"
+          },
+          {
+            "id": "sty_4365f0b08729da33",
+            "reason": "malformed item fields"
+          },
+          {
+            "id": "sty_78eb704919b4d61a",
+            "reason": "malformed item fields"
+          },
+          {
+            "id": "sty_a5c31fbcaad0f1c4",
+            "reason": "malformed item fields"
+          },
+          {
+            "id": "sty_fd2544514819cbce",
+            "reason": "malformed item fields"
+          },
+          {
+            "id": "sty_de77bdc3c77b7726",
+            "reason": "malformed item fields"
+          }
+        ]
+      }
+    },
+    "cutoff_snapshot_commit": "7c6b075009b79b4df80a49118b8e6d0c99f9dc84",
+    "cutoff_quality": {
+      "curated": {
+        "raw": 250,
+        "usable": 250,
+        "excluded": []
+      },
+      "top": {
+        "raw": 200,
+        "usable": 200,
+        "excluded": []
+      }
+    },
+    "reason_for_historical_snapshot": "Retrieve candidates displaced by post-cutoff feed turnover during the delayed run; original sources still govern eligibility."
+  },
+  "deduplication": {
+    "editions": [
+      {
+        "edition": "2026-11-26",
+        "article_ids": [
+          "art_07faf2fc1a583cf3",
+          "art_77b97ec96375532d",
+          "art_26ec0c2b091305ef"
+        ],
+        "quick_hits": 0
+      },
+      {
+        "edition": "2026-11-27",
+        "article_ids": [
+          "art_67c9e709c0576805",
+          "art_f5160be78c9a6a70",
+          "art_8b957f41f9e04790"
+        ],
+        "quick_hits": 0
+      },
+      {
+        "edition": "2026-11-28",
+        "article_ids": [
+          "art_8a7bedc20d3b6ed3",
+          "art_f3acd91c9b1ccd5f",
+          "art_6e7f3043173d1a0e"
+        ],
+        "quick_hits": 0
+      },
+      {
+        "edition": "2026-11-29",
+        "article_ids": [
+          "art_03951bb4964bcf36",
+          "art_e3dd661c300d4bce",
+          "art_ff49d7bf35b170fb"
+        ],
+        "quick_hits": 0
+      },
+      {
+        "edition": "2026-11-30",
+        "article_ids": [
+          "art_9dc3ec5984b24a79",
+          "art_4cd07d5108f2806d",
+          "art_57b63e3d5097ec1c"
+        ],
+        "quick_hits": 0
+      },
+      {
+        "edition": "2026-12-01",
+        "article_ids": [
+          "art_e0b4dc8399b8debf",
+          "art_0bb7c26a63fa0d9d",
+          "art_2e598992e77a1b9f"
+        ],
+        "quick_hits": 0
+      },
+      {
+        "edition": "2026-12-02",
+        "article_ids": [
+          "art_0cc8ad6c16bce674",
+          "art_0578a492dd719d53",
+          "art_aefb1c9234289f7f"
+        ],
+        "quick_hits": 0
+      }
+    ],
+    "complete_articles_read": 21,
+    "new_updates_of_prior_coverage": 0
+  },
+  "candidate_counts": {
+    "selected": 3,
+    "outside_window": 11,
+    "after_cutoff": 1,
+    "unverified_original_time": 3,
+    "reserved": 3
+  },
+  "candidates_reviewed": 21,
+  "research_stopping_point": "Three supported distinct reader jobs after investigating both current and cutoff discovery feeds. Viable candidates were not exhausted. Three other technical candidates reserved; no claim of a quiet day.",
+  "target": {
+    "minimum": 3,
+    "maximum": 5,
+    "actual": 3,
+    "shortfall": 0
+  },
+  "format_decision": "Three focused briefs chosen before drafting; no analyses, Quick Hits, new heroes or generation attempts. Existing attached heroes preserved.",
+  "selected": [
+    {
+      "slug": "enterprise-agents-role-specific-correctness",
+      "article_id": "art_959885d0838b29a8",
+      "format": "brief",
+      "words": 308,
+      "hero": "omitted by initial brief decision",
+      "url": "https://yesterdai.tedt.org/articles/enterprise-agents-role-specific-correctness/"
+    },
+    {
+      "slug": "mistral-keyrings-textorca-model-and-length",
+      "article_id": "art_f428fd236726746d",
+      "format": "brief",
+      "words": 323,
+      "hero": "omitted by initial brief decision",
+      "url": "https://yesterdai.tedt.org/articles/mistral-keyrings-textorca-model-and-length/"
+    },
+    {
+      "slug": "openai-frontier-demand-and-completed-work",
+      "article_id": "art_b29cd02dde08de01",
+      "format": "brief",
+      "words": 304,
+      "hero": "omitted by initial brief decision",
+      "url": "https://yesterdai.tedt.org/articles/openai-frontier-demand-and-completed-work/"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "status": "selected",
+      "original_published_at": "2026-12-02T20:00:00Z",
+      "evidence": "Official OpenAI News XML RSS pubDate for this exact item; complete original report and footnotes read. Observational vendor sample of Business and Enterprise users; no causal productivity claim.",
+      "discovery": "cutoff ranked feed"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.03696",
+      "status": "selected",
+      "original_published_at": "2026-12-03T05:00:00Z",
+      "evidence": "Official cs.AI RSS identifies version one as new with pubDate Thu, 03 Dec 2026 00:00:00 -0500. New-submission listing also checked. Deposit December 2 12:04:07 UTC is separate. Read setup, design, results and limitations; synthetic read-only single-trial pilot.",
+      "discovery": "current ranked feed"
+    },
+    {
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "status": "selected",
+      "original_published_at": "2026-12-02T10:46:44.258Z",
+      "evidence": "Original BlogPosting JSON-LD datePublished. dateModified December 2 16:29:49.182Z does not renew the event. Complete method and experimental Sections 7.1\u20137.3 read, including model/length differences, key-bank variation and serving/agentic limitations.",
+      "discovery": "cutoff ranked feed"
+    },
+    {
+      "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+      "status": "outside_window",
+      "original_published_at": "2026-11-13T00:00:00.000Z",
+      "evidence": "Original JSON-LD, published_time and visible November 13. Modification November 17 is also old; December 2 discovery date is not publication."
+    },
+    {
+      "url": "https://claude.com/resources/articles/projects-redesigned",
+      "status": "outside_window",
+      "original_published_at": "2026-09-17",
+      "evidence": "Original BlogPosting, published_time and visible September 17. No verified later substantive update. Related November 30 Team/Enterprise rollout is also before the current window.",
+      "date_precision": "day"
+    },
+    {
+      "url": "https://allenai.org/blog/olmicro",
+      "status": "outside_window",
+      "original_published_at": "2026-11-30",
+      "evidence": "Original visible date November 30. Read original opening; no later substantive change established.",
+      "date_precision": "day"
+    },
+    {
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "status": "outside_window",
+      "original_published_at": "2026-11-30T22:03:20.402Z",
+      "evidence": "Original time element and NewsArticle JSON-LD. Later feed selection does not renew publication; modified metadata also November 30."
+    },
+    {
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "status": "outside_window",
+      "original_published_at": "2026-12-01T00:00:00-06:00",
+      "evidence": "Original time element and citation_publication_date both December 1. No verified later substantive development."
+    },
+    {
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "status": "outside_window",
+      "original_published_at": "2026-11-30T22:15:02.601Z",
+      "evidence": "Original SocialMediaPosting datePublished/dateCreated November 30. Current dateModified December 3 21:24:32.590Z is after cutoff and does not establish an eligible substantive update."
+    },
+    {
+      "url": "https://cirg.org/statements/1/",
+      "status": "outside_window",
+      "original_published_at": "2026-11-30",
+      "evidence": "Publisher visible time November 30. Cryptography technical claims not independently expanded into a story.",
+      "date_precision": "day"
+    },
+    {
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "status": "outside_window",
+      "original_published_at": "2026-10-29",
+      "evidence": "Direct fetch returned 403. Web reader recovered the complete original and its visible October 29 date. Not a new December 3 development.",
+      "date_precision": "day",
+      "fetch_issue": "direct HTTP 403; resolved through web reader"
+    },
+    {
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "status": "outside_window",
+      "original_published_at": "2026-12-01T00:30:00Z",
+      "evidence": "Original BlogPosting datePublished Tue Dec 01 2026 00:30:00 GMT+0000; visible date December 1. December 2 feed appearance is not original publication."
+    },
+    {
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "status": "outside_window",
+      "original_published_at": "2026-12-01T17:45:05.191Z",
+      "evidence": "Preserved December 2 published article records this original date and same development. Current feed repeats it; no later substantive change established.",
+      "duplicate_of": "art_0cc8ad6c16bce674"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "status": "outside_window",
+      "original_published_at": "2026-12-01T17:00:00Z",
+      "evidence": "Preserved December 2 article records this original date and same development. Repeated curated discovery is not a new event.",
+      "duplicate_of": "art_aefb1c9234289f7f"
+    },
+    {
+      "url": "https://hbr.org/2027/01/how-to-flatten-your-organization-in-the-ai-era",
+      "status": "after_cutoff",
+      "original_published_at": "2027-01-01T05:00:00Z",
+      "evidence": "Publisher article:published_time and Article datePublished explicitly January 1, 2027. The December 3 curated placeholder cannot override them; no verified earlier original publication supplied."
+    },
+    {
+      "url": "https://cleo.blog/",
+      "status": "unverified_original_time",
+      "original_published_at": null,
+      "evidence": "Original page read, but no publication time in JSON-LD, metadata or time elements; current landing-page content supplies no verified original release instant."
+    },
+    {
+      "url": "https://ai-killchain.airwars.org",
+      "status": "unverified_original_time",
+      "original_published_at": null,
+      "evidence": "Original interactive text retrieved, but no publication time in JSON-LD, metadata or time elements. Discovery time cannot establish original publication."
+    },
+    {
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "status": "unverified_original_time",
+      "original_published_at": "2026-12-02",
+      "evidence": "Original article and BlogPosting say December 2 with no evidenced timezone or exact release instant. A UTC December 2 day would begin one hour before the window; no timezone is invented. Initial guessed lowercase URL failed; the publisher\u2019s actual linked case-sensitive URL succeeded.",
+      "date_precision": "day",
+      "discovery": "cutoff AI Factories reporting, then linked original vendor announcement"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02821",
+      "status": "reserved",
+      "original_published_at": null,
+      "evidence": "Abstract and original deposit history read. December 1 21:56:20 UTC deposit is not substituted for public announcement. Full technical investigation and public-date reconciliation left for a later eligible run after three other stories were supported."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04322",
+      "status": "reserved",
+      "original_published_at": "2026-12-02T18:47:52Z",
+      "evidence": "Original abstract/deposit read and version-one full text retrieved. Deposit is separately labeled; complete technical review and public-announcement reconciliation not completed, so no story was drafted.",
+      "date_role": "deposit_only"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.03359",
+      "status": "reserved",
+      "original_published_at": "2026-12-02",
+      "evidence": "Original abstract read and version-one text retrieved. The industrial retrieval method warrants checking the two-stage deployment confound; complete technical review not finished after three supported stories. No efficacy claim published.",
+      "date_role": "deposit_day_only"
+    }
+  ],
+  "style": {
+    "skill": "ted-writing-style",
+    "version": "1.0.0",
+    "mode": "technology/strategy",
+    "editing_pass": true,
+    "headlines": "Current explicit AP sentence-style instruction governs new authored titles; no policies or prior publication changed."
+  },
+  "required_action": "Complete deterministic preflight, guarded ship, exact-commit deployment and public verification. No reader action on excluded or reserved candidates."
+}
