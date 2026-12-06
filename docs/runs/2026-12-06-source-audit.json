@@ -59,7 +59,33 @@
     "path": "docs/runs/2026-12-06-precutoff-discovery.json",
     "curated_items": 250,
     "ranked_items": 75,
-    "reason": "Recover eligible entries displaced by feed turnover; publisher original timestamps still control."
+    "reason": "Recover eligible entries displaced by feed turnover; publisher original timestamps still control.",
+    "excluded_items": {
+      "curated": [],
+      "top": [
+        {
+          "id": "sty_93b379f1c625a8fb",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_769aa5088c6082c7",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_373c9712b420e92a",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_8edf15ae5753aa3f",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_c4463bc45cef5cf7",
+          "reason": "malformed item fields"
+        }
+      ]
+    },
+    "malformed_ranked_exclusions": 5
   },
   "seven_day_duplicate_window": [
     "2026-11-29",
@@ -697,5 +723,14 @@
       }
     }
   ],
-  "required_action": "Complete guarded shipping, exact-commit deployment verification and public readback before claiming publication."
+  "required_action": "No user action for the verified content publication. Guarded ship and exact-SHA/public checks for the final evidence commit remain required before this task returns.",
+  "feed_input_provenance": "CNBC feed fields come from the current successful snapshot; the two displaced selections retain their saved pre-cutoff feed fields. Each article points to the matching snapshot.",
+  "publication": {
+    "source_commit": "b55785fe7d3489b5d585853551e20cb36def008a",
+    "run_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/47680640926",
+    "deployed_at": "2026-12-06T17:44:24Z",
+    "public_checked_at": "2026-12-06T17:44:56.333431Z",
+    "public_checks": 510,
+    "public_urls": 41
+  }
 }

@@ -56,7 +56,7 @@ feed_title: AI is changing engineering's grunt work. Could that help solve its s
 feed_summary: The increasing use of technologies like AI, drones and digital twins is changing the engineering
   profession.
 feed_published_at: '2026-12-06T06:00:01Z'
-feed_snapshot: docs/runs/2026-12-06-precutoff-discovery.json
+feed_snapshot: docs/runs/2026-12-06-feed-snapshot.json
 rating: Important
 technical_rating: Important
 ---
