@@ -1,0 +1,701 @@
+{
+  "recorded_at": "2026-12-06T17:40:48.107627Z",
+  "reader_contract": "2.0.3",
+  "article_contract": 2,
+  "cutoff": "2026-12-06T05:00:00-08:00",
+  "window_start": "2026-12-05T01:00:00Z",
+  "prepared_at": "2026-12-06T17:37:56.302466Z",
+  "discovery_status": "ok",
+  "feeds": {
+    "curated": {
+      "url": "https://rss.tedt.org/ai_rss_feed.json",
+      "usable_items": 250,
+      "excluded_items": []
+    },
+    "top": {
+      "url": "https://rss.tedt.org/feeds/top.json",
+      "usable_items": 72,
+      "excluded_items": [
+        {
+          "id": "sty_ff3d1776443c8229",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_19948d958504a94a",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_91f5da4edede895c",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_6d133a4637877cdc",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_1e617369955a4d34",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_5c6ce271215cc691",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_188e4fe86695844d",
+          "reason": "malformed item fields"
+        },
+        {
+          "id": "sty_7de52fb0c60d6514",
+          "reason": "malformed item fields"
+        }
+      ]
+    }
+  },
+  "wire_items": 72,
+  "feed_checked_at": "2026-12-06T17:30:07.053226Z",
+  "precutoff_snapshot": {
+    "commit": "156ad05b1d28aa38289d63ec582edd1d39b2b823",
+    "committed_at": "2026-12-06T08:10:44Z",
+    "path": "docs/runs/2026-12-06-precutoff-discovery.json",
+    "curated_items": 250,
+    "ranked_items": 75,
+    "reason": "Recover eligible entries displaced by feed turnover; publisher original timestamps still control."
+  },
+  "seven_day_duplicate_window": [
+    "2026-11-29",
+    "2026-12-05"
+  ],
+  "preceding_editions_read": [
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "complete_previous_articles_read": 21,
+  "missing_preceding_date": "No December 5 edition exists on fetched main; no historical edition fabricated or backfilled.",
+  "screened_developments": 18,
+  "counts": {
+    "selected": 3,
+    "outside_window": 6,
+    "unresolved_original_time": 3,
+    "source_unavailable": 1,
+    "not_selected": 5
+  },
+  "selection_stop": "Three distinct supported reader jobs reached; no candidate exhaustion claim.",
+  "article_target": {
+    "minimum": 3,
+    "maximum": 5,
+    "selected": 3,
+    "shortfall": 0,
+    "briefs": 3,
+    "analyses": 0,
+    "quick_hits": 0
+  },
+  "hero_decision": {
+    "new": 0,
+    "generation_attempts": 0,
+    "preserved_images": 28,
+    "reason": "Three focused briefs selected before drafting; no failed analysis or asset relabeled."
+  },
+  "c1_controls": 0,
+  "encoding_repairs": 0,
+  "publication_date_discrepancy": {
+    "openai_original": "2026-12-05T09:00:00Z",
+    "anthropic_parallel_copy": "2026-12-05T00:00:00.000Z",
+    "anthropic_modified": "2026-12-05T19:47:04.749Z",
+    "resolution": "Use the independently verified precise official OpenAI publication time for that original coauthored statement. Preserve the earlier mirror metadata, do not use it for eligibility, do not claim discovery dates are known, and do not use modification to renew eligibility."
+  },
+  "ancillary_access": {
+    "nsa": "Direct 403 resolved by web reader; complete December 2 guidance read as context, not a new event or universal enterprise deadline.",
+    "iet": "Direct linked survey 403; no claim to independent survey verification and no unverified statistic used.",
+    "datasette_plugin": "Guessed catalog URL returned 404; demo supplied actual GitHub documentation. Release and exact-tag README verified with GitHub connector."
+  },
+  "source_fetches": [
+    {
+      "name": "cnbc-engineering",
+      "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "status": 200,
+      "final_url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "sha256": "3f8937d32c5cfb957690c56c09a50a9b09506f588c194e8467b1be5b572a9097",
+      "checked_at": "2026-12-06T17:32:46.318184+00:00"
+    },
+    {
+      "name": "cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "sha256": "02c99177597311aff3957c016016879ac2da0e73f49219fe385311d4781e834e",
+      "checked_at": "2026-12-06T17:31:22.331757+00:00"
+    },
+    {
+      "name": "datasette-demo",
+      "url": "https://agent.datasette.io/",
+      "status": 200,
+      "final_url": "https://agent.datasette.io/",
+      "sha256": "932eb73a07b36d02e6c109efef1fc76237d340cf0fddd6496d2da75c5c698dbf",
+      "checked_at": "2026-12-06T17:33:42.017701+00:00"
+    },
+    {
+      "name": "datasette-llm",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "status": 200,
+      "final_url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "sha256": "ecbc1bbb555681b3b34ab48979f6f242de3039ab94bd7d879647c9e24d40ad2e",
+      "checked_at": "2026-12-06T17:33:12.582302+00:00"
+    },
+    {
+      "name": "datasette-plugin",
+      "url": "https://datasette.io/plugins/datasette-agent",
+      "error": "HTTP Error 404: Not Found",
+      "checked_at": "2026-12-06T17:33:42.018049+00:00"
+    },
+    {
+      "url": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0"
+    },
+    {
+      "name": "datasette",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "status": 200,
+      "final_url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "sha256": "af99187337fbc700f15e34a284c9c2631eeaca44a04109cecb36aec3cbe72de8",
+      "checked_at": "2026-12-06T17:33:12.340171+00:00"
+    },
+    {
+      "name": "drone",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "status": 200,
+      "final_url": "https://oleksgorpynich.com/blog/claude-drone",
+      "sha256": "a7937efd209dc1af240384f956e18b81bd69981c915c54e62d5c708ce4750565",
+      "checked_at": "2026-12-06T17:31:22.332274+00:00"
+    },
+    {
+      "name": "etsy",
+      "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "status": 200,
+      "final_url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "sha256": "047e15a775de2d96af3dad2406ccc03ec3ff990d636e644641ca3c7076473f35",
+      "checked_at": "2026-12-06T17:32:46.318634+00:00"
+    },
+    {
+      "name": "freehand",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.02442",
+      "sha256": "4abe3316f3d9adb2dba300c0cc8134c5f228617292933f41d54fd95ee2a5840e",
+      "checked_at": "2026-12-06T17:31:22.743213+00:00"
+    },
+    {
+      "name": "gemini",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "status": 200,
+      "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "sha256": "d7ac52f37392475ed8c0cee817b165d57d701053766ad07495fceec6edb09443",
+      "checked_at": "2026-12-06T17:31:22.614256+00:00"
+    },
+    {
+      "name": "guardian-ai",
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "status": 200,
+      "final_url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "sha256": "eb9bc1e0661147f1d817e790402672f1b2effd493868529a445f6952984f788a",
+      "checked_at": "2026-12-06T17:32:46.866543+00:00"
+    },
+    {
+      "name": "hbr",
+      "url": "https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents",
+      "status": 200,
+      "final_url": "https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents",
+      "sha256": "ce75c3bedb8eeeffd06b0a5961734adb95b40737cc2cebb6e89cb9359145f8ea",
+      "checked_at": "2026-12-06T17:31:22.579923+00:00"
+    },
+    {
+      "name": "iconiq",
+      "url": "https://www.iconiq.com/growth/insights/from-first-meeting-to-first-contract-how-enterprises-buy-ai",
+      "status": 200,
+      "final_url": "https://www.iconiq.com/growth/insights/from-first-meeting-to-first-contract-how-enterprises-buy-ai",
+      "sha256": "0db440fd38b489edf1b20809994320a62384937c234de758267e5aef1337b7fe",
+      "checked_at": "2026-12-06T17:31:22.571687+00:00"
+    },
+    {
+      "name": "iet-skills",
+      "url": "https://www.theiet.org/impact-society/policy-and-public-affairs/education-and-skills-policy/reports-and-papers/uk-skills-surveys/2025-uk-engineering-and-technology-skills-survey",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-06T17:33:42.018197+00:00"
+    },
+    {
+      "name": "infoq",
+      "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/",
+      "status": 200,
+      "final_url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/",
+      "sha256": "6f8fad5e66e1ce1666f5c97ed6396fe75d4419dc0504f05fdd8ec1b2573c1c03",
+      "checked_at": "2026-12-06T17:32:46.866363+00:00"
+    },
+    {
+      "name": "local-rss",
+      "url": "https://www.potluria.com/rss.xml",
+      "status": 200,
+      "final_url": "https://www.potluria.com/rss.xml",
+      "sha256": "b6e04b7b2211617899c01ecb8717a6358ba0d7a64bfee28f8136c80b33a5b220",
+      "checked_at": "2026-12-06T17:32:46.856401+00:00"
+    },
+    {
+      "name": "local",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "status": 200,
+      "final_url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "sha256": "dfb4aeff6a1772032b0e244e0eced1384fe3fb8adf02f0a2c1cb736875cfc034",
+      "checked_at": "2026-12-06T17:31:22.332219+00:00"
+    },
+    {
+      "name": "mai",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "status": 200,
+      "final_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "sha256": "245b746d3cdc77fc39660d3ffac87ba8819ebec053e4703dfba9c3e0842fa00c",
+      "checked_at": "2026-12-06T17:31:22.332070+00:00"
+    },
+    {
+      "name": "mckinsey-retry",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
+      "error": "The read operation timed out",
+      "checked_at": "2026-12-06T17:33:42.018278+00:00"
+    },
+    {
+      "name": "mckinsey",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
+      "error": "The read operation timed out",
+      "checked_at": "2026-12-06T17:31:22.548775+00:00"
+    },
+    {
+      "name": "memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "status": 200,
+      "final_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "sha256": "2af8f86643899de83c785103199920c4be93628bc1950a04268e9fadb038a71c",
+      "checked_at": "2026-12-06T17:31:22.332152+00:00"
+    },
+    {
+      "name": "nsa",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-06T17:36:08.892852+00:00"
+    },
+    {
+      "name": "openai-crypto",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "status": 200,
+      "final_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "sha256": "b6a64df8f7690d64fe77ad8dc850cf2e5f05f8b326e6b4d52a2b1eccc304ca89",
+      "checked_at": "2026-12-06T17:32:46.318856+00:00"
+    },
+    {
+      "name": "simon-atom",
+      "url": "https://simonwillison.net/atom/everything/",
+      "status": 200,
+      "final_url": "https://simonwillison.net/atom/everything/",
+      "sha256": "8541b805be0cfa64aaf4dd819232b9e2b1cad5900743e10d00592b830c96def3",
+      "checked_at": "2026-12-06T17:33:42.018132+00:00"
+    },
+    {
+      "name": "tidal",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "status": 200,
+      "final_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "sha256": "3baad24f0d71794a854013cb1dc2adbaabc02e6da9794ed5d90faf96d57748ff",
+      "checked_at": "2026-12-06T17:32:46.318771+00:00"
+    },
+    {
+      "name": "vibe",
+      "url": "https://mistral.ai/products/vibe/",
+      "status": 200,
+      "final_url": "https://mistral.ai/products/vibe/",
+      "sha256": "145440f3a534f7859812cdb7c2c7335ab74556dd139f5cd88c17d6b1f8972c65",
+      "checked_at": "2026-12-06T17:31:22.548442+00:00"
+    },
+    {
+      "name": "wellbeing",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "sha256": "8707d98ac98a7bbfc6deac077d37f62884bb7cc773351d706e16b3c3dc566b1a",
+      "checked_at": "2026-12-06T17:31:22.924630+00:00"
+    }
+  ],
+  "original_publisher_feed_evidence": {
+    "openai_rss_sha256": "a9d6cda0f8f74492218ac969c27c8f400f110c33d27e118fe3684f7c24583c19",
+    "simon_atom_sha256": "8541b805be0cfa64aaf4dd819232b9e2b1cad5900743e10d00592b830c96def3",
+    "datasette_release": {
+      "url": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
+      "published_at": "2026-12-05T23:12:52Z",
+      "created_at": "2026-12-05T23:11:32Z",
+      "tag_name": "0.2a0",
+      "prerelease": true,
+      "body": "- New `datasette llm` command runs the [LLM command-line tool](https://llm.datasette.io/) inside Datasette's environment. This means `datasette llm keys set openai` works even when Datasette was installed with `uv tool` or `pipx` and the `llm` command is not on your path.\r\n- Each `prompt()` and `chain()` call now emits an OpenTelemetry span, `datasette_llm.prompt`, recording the purpose, model ID, whether an actor was present and, on failure, the exception class. Cancelled and abandoned calls are marked with a `datasette_llm.outcome` attribute. No prompt text, response text or actor details are recorded. Thanks, [Alex Garcia](https://github.com/asg017). [#8](https://github.com/datasette/datasette-llm/pull/8)\r\n- New `datasette_llm.token.usage` OpenTelemetry histogram records input and output tokens for each model response, broken down by purpose and model. Thanks, [Alex Garcia](https://github.com/asg017). [#9](https://github.com/datasette/datasette-llm/pull/9)\r\n- `llm.models()` now lists installed models most recently registered first.\r\n- The `llm_prompt_context` hook's `prompt=` argument now falls back to the text of the final message when a caller passes its whole input as `messages=` with no prompt text, provided that message is from the user.\r\n- The prompt text argument to `prompt()` and `chain()` is now optional, so callers using `messages=` no longer need to pass `None`.",
+      "commit": "4019a333a5815965230763ae70b5856d83e78ca8",
+      "verified_at": "2026-12-06T17:39:00Z"
+    },
+    "datasette_readme_sha256": "71656b3a0d81c5d55d1a49c019b8b853e1a1b68deb3b272ee637a4bc6b57f44a"
+  },
+  "developments": [
+    {
+      "development": "OpenAI and Anthropic advance their cryptography migration plans",
+      "status": "selected",
+      "article_id": "art_4f74d0be62886077",
+      "eligibility": {
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "published_at": "2026-12-05T09:00:00Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "The official OpenAI News XML RSS item for this exact URL gives Sat, 05 Dec 2026 09:00:00 GMT, independently matching the saved pre-cutoff ranked discovery record. The complete original visibly says December 5. Anthropic’s parallel copy has datePublished 2026-12-05T00:00:00.000Z, one hour before this window; that timestamp and its later modification are preserved in the source audit and are not substituted for the precise OpenAI publication time. This article covers the new OpenAI-hosted joint statement and company migration commitment, not the undisclosed discoveries or the December 2 government announcement as new events.",
+        "timestamp_url": "https://openai.com/news/rss.xml",
+        "verified_at": "2026-12-06T17:37:56.302466Z",
+        "event": "original_publication"
+      },
+      "sources": [
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "publisher": "OpenAI and Anthropic",
+          "published_at": "2026-12-05T09:00:00Z",
+          "kind": "vendor"
+        }
+      ]
+    },
+    {
+      "development": "Datasette’s new LLM release separates tracing from prompt contents",
+      "status": "selected",
+      "article_id": "art_a2efeeb2a86a06e1",
+      "eligibility": {
+        "url": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
+        "published_at": "2026-12-05T23:12:52Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "The GitHub publisher release API reports published_at 2026-12-05T23:12:52Z and prerelease true for 0.2a0, distinct from created_at 23:11:32Z. The original Simon Willison post and official Atom feed independently give 23:12:52 UTC. Read the full release notes and README at tag 0.2a0, resolved to commit 4019a333a5815965230763ae70b5856d83e78ca8 dated 23:11:32 UTC, including cancellation/abandonment, SDK setup, fixed purpose identifiers and cached-token caveats. The same-day Agent demonstration is context, not a new launch of the older Agent product.",
+        "timestamp_url": "https://api.github.com/repos/datasette/datasette-llm/releases/tags/0.2a0",
+        "verified_at": "2026-12-06T17:37:56.302466Z",
+        "event": "original_release"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
+          "title": "datasette-llm 0.2a0 release notes",
+          "publisher": "Datasette",
+          "published_at": "2026-12-05T23:12:52Z",
+          "kind": "practitioner"
+        },
+        {
+          "url": "https://github.com/datasette/datasette-llm/blob/4019a333a5815965230763ae70b5856d83e78ca8/README.md",
+          "title": "datasette-llm README at release 0.2a0",
+          "publisher": "Datasette",
+          "published_at": "2026-12-05T23:11:32Z",
+          "kind": "practitioner",
+          "date_note": "Timestamp of the pinned release commit; not a claim that the entire README was first published at that instant."
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "title": "Release: datasette-llm 0.2a0",
+          "publisher": "Simon Willison",
+          "published_at": "2026-12-05T23:12:52Z",
+          "kind": "practitioner"
+        }
+      ]
+    },
+    {
+      "development": "Engineering’s AI gains still need time for mentoring",
+      "status": "selected",
+      "article_id": "art_0adba4022caf53f2",
+      "eligibility": {
+        "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+        "published_at": "2026-12-06T06:00:01Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "The original CNBC NewsArticle JSON-LD datePublished, article:published_time and visible publication time all give 2026-12-06T06:00:01+0000. dateModified is identical. Read the complete Lindsay Dodgson report and all three executive interviews. The 2025 IET survey and apprenticeship history are background, not new December research. The linked IET page returned 403, so no claim of independently verifying that report is made. This workforce-development question is distinct from November 29 construction-capacity coverage.",
+        "timestamp_url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+        "verified_at": "2026-12-06T17:37:56.302466Z",
+        "event": "original_publication"
+      },
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+          "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+          "publisher": "CNBC",
+          "published_at": "2026-12-06T06:00:01Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "development": "MAI Transcribe 2.5",
+      "status": "outside_window",
+      "reason": "Original time element and WebPage JSON-LD agree on December 3 17:02:08 UTC. December 6 ranked-feed discovery does not renew the release.",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "publisher_metadata": {
+        "dates": [
+          "<meta content=\"2026-12-03T17:05:58+00:00\" property=\"article:modified_time\"/>"
+        ],
+        "time": [
+          "<time datetime=\"2026-12-03T12:02:08-05:00\">Dec 3, 2026</time>",
+          "<time datetime=\"2026-09-03T10:00:00-04:00\">Sep 3, 2026</time>",
+          "<time datetime=\"2026-06-02T05:54:00-04:00\">Jun 2, 2026</time>"
+        ],
+        "jsonld": [
+          "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/microsoft.ai\\/news\\/mai-transcribe-2-5\\/\",\"url\":\"https:\\/\\/microsoft.ai\\/news\\/mai-transcribe-2-5\\/\",\"name\":\"MAI Transcribe 2.5: The new frontier of speech recognition | Microsoft AI\",\"isPartOf\":{\"@id\":\"https:\\/\\/microsoft.ai\\/#website\"},\"datePublished\":\"2026-12-03T17:02:08+00:00\",\"dateModified\":\"2026-12-03T17:05:58+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/microsoft.ai\\/news\\/mai-transcribe-2-5\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/microsoft.ai\\/news\\/mai-transcribe-2-5\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/microsoft.ai\\/news\\/mai-transcribe-2-5\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/microsoft.ai\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"MAI Transcribe 2.5: The new frontier of speech recognition\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/microsoft.ai\\/#website\",\"url\":\"https:\\/\\/microsoft.ai\\/\",\"name\":\"Microsoft AI\",\"description\":\"We make responsible AI to empower people&#039;s lives.\",\"publisher\":{\"@id\":\"https:\\/\\/microsoft.ai\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/microsoft.ai\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/microsoft.ai\\/#organization\",\"name\":\"Microsoft AI\",\"url\":\"https:\\/\\/microsoft.ai\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/microsoft.ai\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/microsoft.ai\\/wp-content\\/uploads\\/2025\\/10\\/image-1.jpeg\",\"contentUrl\":\"https:\\/\\/microsoft.ai\\/wp-content\\/uploads\\/2025\\/10\\/image-1.jpeg\",\"width\":1201,\"height\":628,\"caption\":\"Microsoft AI\"},\"image\":{\"@id\":\"https:\\/\\/microsoft.ai\\/#\\/schema\\/logo\\/image\\/\"}}]}"
+        ],
+        "sha256": "245b746d3cdc77fc39660d3ffac87ba8819ebec053e4703dfba9c3e0842fa00c",
+        "checked_at": "2026-12-06T17:31:22.332070+00:00"
+      }
+    },
+    {
+      "development": "The bitter lesson for agent memory",
+      "status": "outside_window",
+      "reason": "Original visible, citation and article dates are December 2; no verified substantive update.",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "publisher_metadata": {
+        "dates": [
+          "<meta content=\"2026/12/02\" name=\"citation_publication_date\"/>",
+          "<meta content=\"2026-12-02\" property=\"article:published_time\"/>"
+        ],
+        "time": [
+          "<time datetime=\"2026-12-02\">2 Dec 2026</time>"
+        ],
+        "jsonld": [
+          "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"The bitter lesson for agent memory\",\"description\":\"Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.\",\"datePublished\":\"2026-12-02\",\"dateModified\":\"2026-12-02\",\"author\":[{\"@type\":\"Person\",\"name\":\"Arjun Kumar\",\"url\":\"https://x.com/arjunkmrm\"}],\"publisher\":{\"@type\":\"Organization\",\"name\":\"Hatchery\",\"url\":\"https://hatchery.build/\"},\"url\":\"https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\",\"mainEntityOfPage\":\"https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\",\"image\":\"https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image\"}"
+        ],
+        "sha256": "2af8f86643899de83c785103199920c4be93628bc1950a04268e9fadb038a71c",
+        "checked_at": "2026-12-06T17:31:22.332152+00:00"
+      }
+    },
+    {
+      "development": "How companies are organizing work around agents",
+      "status": "outside_window",
+      "reason": "Original HBR published_time is December 3 13:15:02 UTC.",
+      "url": "https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents",
+      "publisher_metadata": {
+        "dates": [
+          "<meta content=\"AI agents are beginning to take on complex tasks, and companies are learning how to organize work around them. Research on OpenAI’s Codex usage, alongside examples from Cisco, Virgin Atlantic, and Chatham Financial, shows how adoption depends on access to workplace systems, employee experimentation, and changes to team coordination. Cisco reported saving more than 1,500 engineering hours monthly. Chatham reduced time spent checking and validating trade data by 85–90%. Managers should focus on five priorities: connect agents to essential information and applications, extend access beyond engineers, teach employees to delegate and review work, capture successful practices for colleagues to reuse, and give teams ambitious goals and time to experiment. Human oversight and shared context remain essential as agents assume greater responsibility.\" data-testid=\"meta\" name=\"description\"/>",
+          "<meta content=\"AI agents are beginning to take on complex tasks, and companies are learning how to organize work around them. Research on OpenAI’s Codex usage, alongside examples from Cisco, Virgin Atlantic, and Chatham Financial, shows how adoption depends on access to workplace systems, employee experimentation, and changes to team coordination. Cisco reported saving more than 1,500 engineering hours monthly. Chatham reduced time spent checking and validating trade data by 85–90%. Managers should focus on five priorities: connect agents to essential information and applications, extend access beyond engineers, teach employees to delegate and review work, capture successful practices for colleagues to reuse, and give teams ambitious goals and time to experiment. Human oversight and shared context remain essential as agents assume greater responsibility.\" data-testid=\"meta\" property=\"og:description\"/>",
+          "<meta content=\"2026-12-03T13:15:02.000+00:00\" data-testid=\"meta\" property=\"article:published_time\"/>",
+          "<meta data-testid=\"meta\" property=\"article:modified_time\"/>"
+        ],
+        "time": [],
+        "jsonld": [
+          "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Research: How Companies Are Organizing Work Around Agents\",\"description\":\"Lessons from Cisco, Virgin Atlantic, and Chatham Financial.\",\"abstract\":\"AI agents are beginning to take on complex tasks, and companies are learning how to organize work around them. Research on OpenAI’s Codex usage, alongside examples from Cisco, Virgin Atlantic, and Chatham Financial, shows how adoption depends on access to workplace systems, employee experimentation, and changes to team coordination. Cisco reported saving more than 1,500 engineering hours monthly. Chatham reduced time spent checking and validating trade data by 85–90%. Managers should focus on five priorities: connect agents to essential information and applications, extend access beyond engineers, teach employees to delegate and review work, capture successful practices for colleagues to reuse, and give teams ambitious goals and time to experiment. Human oversight and shared context remain essential as agents assume greater responsibility.\",\"image\":\"https://hbr.org/resources/images/article_assets/2026/11/Nov26_26_1292966046.jpg\",\"datePublished\":\"2026-12-03T13:15:02.000+00:00\",\"url\":\"https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents\",\"articleBody\":\"Organizations are starting to successfully reorganize work around AI agents, but the benefits remain concentrated among early adopters. We have studied the shift to agentic AI firsthand through a collaboration between OpenAI employees and academic researchers. Our recent working paper draws on usage data from workers within OpenAI, as well as data from external enterprise clients and personal account users. In this article, we pair this data with anecdotal evidence from three customer case studies: Scaling agents across Cisco’s complex technical organization Reorganizing software delivery around agents at Virgin Atlantic Reengineering financial-services workflows from the ground up at Chatham Financial Our research documents substantial differences in how employees delegate work, and the case studies illustrate organizational changes that can help support agentic adoption. Between the two, we identify five lessons for managers seeking to navigate the agentic era. Work Is Being Delegated to Agents Agentic products such as Codex, ChatGPT Work, and Claude Code are different from previous generations of AI tools. Conversational AI (i.e., early versions of ChatGPT) relied on a sequence of exchanges: users request an output, interpret it, and then apply the output to the documents, emails, or CRMs where work actually “got done.” This model, until recently, was the dominant interface for AI. Agentic AI allows users to delegate more of that process, with systems acting directly on the user’s behalf: drafting documents, manipulating spreadsheets, redesigning presentations, deploying code, and monitoring long-running processes. Over time, agentic AI tools can more easily undertake complex, multi-step workflows with less step-by-step direction from users. We have observed that the tasks delegated to agents have grown more complex as the underlying models have improved. Surveying sampled data from December 2025, 1.6% of individual users of agentic tasks delegated at least one task to agents estimated to require eight or more hours of human work. By May 2026, that share had risen to 13.2%. To understand the implications of these increasingly complex agentic workflows, our team studied agentic AI usage both within OpenAI and across other organizations using a privacy-protecting data pipeline. Examining OpenAI’s usage is informative because many common barriers to AI adoption are largely absent. Employees have broad access to AI tools, strong organizational support for using them, and high levels of familiarity with AI. Though OpenAI now offers several agentic AI products, our paper focused on Codex, which was released in April 2025 and has features specific to software engineering. Codex was followed by several other releases, such as ChatGPT Work, which offered tools for a broader set of knowledge workers, and Dots, proactive AI assistants. Our paper, released in June 2026, predated the release of these later tools, but offers a view into how both technical and nontechnical workers were using agents. Paired with contemporary case studies, the findings discussed below give an early view of how organizations are reorganizing work around agents, with implications for organizations whether they are adopting Codex for software engineering, equipping their nontechnical teams with ChatGPT Work, or using other agentic tools. Users run agents concurrently. Rather than working with one agent at a time, users are running multiple agents simultaneously. Among users who access OpenAI products through an account provided to them by their organization (“organizational users”), about one third ran multiple agents simultaneously during a given week. At OpenAI, 89% of agentic AI users ran multiple agents in parallel during the same week, and 29% ran five or more agents simultaneously at some point during the week. For these users, their work increasingly involves overseeing teams of agents by delegating tasks and stepping in to clarify, review, and correct the completed work. Users integrate agents with workplace applications through plugins. Plugins are how agents work directly with applications such as email and Slack, enabling them to take actions on behalf of users and span several applications such as document systems, communication channels, customer databases, and more. In our study, 92% of OpenAI employees used plugins, compared with 15% of external organizational agentic AI users. Users codify recurring workflows through “skills.” Skills package instructions and supporting resources that agents can reuse, allowing users to apply established workflows and share them with coworkers. At OpenAI, 96% of agentic AI users engaged with skills, whereas only 30% of organizational users outside of OpenAI were similarly engaged. Companies are also adopting custom, organization-specific skills that encode internal procedures and standards. These skills can specify how to format presentation charts or prepare recurring client reports, including which data to use, checks to run, and discrepancies to flag. Overall, agents are enabling new kinds of work. Yet intensive adopters use agents differently from most users, and understanding why requires examining the organizations deploying the technology. The transition from conversational AI to agentic AI is not automatic. The transition to agentic AI has been rapid but uneven. One way we measure the speed of this transition is through output tokens, a measure of how much content an AI system generates in response to a request. In the last month of our study, agents produced the majority of all output tokens generated for organizational users across OpenAI products, even though only 17.3% of those users used agentic tools that month. At OpenAI, agents accounted for an overwhelming majority of output tokens. At OpenAI (and within other organizations), software engineering teams were among the earliest adopters, and software development remains one of the most common uses of agents. Adoption has since spread to other areas of the organization. Within OpenAI, agentic use among the legal and recruiting teams was near zero in January 2026, but by June, only six months later, it accounted for more than half of output tokens for the average employee in those departments. This expansion raises a practical question: what does it take for agentic AI to spread beyond early adopters? Access to internal systems, management support, workforce skills, and review processes are all plausible contributors. The experiences of Cisco, Virgin Atlantic, and Chatham Financial illustrate how firms are addressing these conditions in practice. Deployment in Action Organizations must reconsider how work is organized to realize the full potential of agentic AI. The history of electrification offers a useful parallel. As documented by Paul David and others, early factory installations often replaced a central steam engine with an electric motor while retaining the shafts, belts, and machinery arranged around the old power source. The large gains came decades later, when firms redesigned factory floors entirely around small, distributed motors. By rearranging workstations, resequencing tasks, and rethinking how work flowed, factories were able to fully leverage the power of electrification. The technology put to use mattered, but the payoff had to wait on the reorganization. Agentic AI is at the same turning point today, with one important difference. Redesigning a factory meant pouring concrete and buying durable equipment, which is why the transition took decades. Redesigning a digital workflow is much easier and less expensive—a team can experiment with a new way of working without constructing a new building. Lower experimentation costs may allow reorganization to diffuse faster and enable companies to adapt in different ways that fit their circumstances. At Cisco, Virgin Atlantic, and Chatham Financial, this reorganization is already taking different forms. At Cisco, ambitious long-term implementation goals, paired with executive sponsorship and hands-on work, enabled the company to deploy Codex widely across its large, complex organization. Leadership gave small “pods,” typically three to five employees, both time and resources to tackle difficult engineering problems using Codex, including investigating software defects, making repairs, and testing changes across large, interconnected software systems. Participants included respected engineers and technical leaders who could carry what they learned back to their business units. They also produced artifacts (internal demos, skills, video recordings, etc.) to codify learnings and helpful workflows that other employees across Cisco could use. By creating the space for these employees to use Codex on meaningful, technically challenging work and sharing the results across the organization, Cisco both demonstrated the value of the tool internally and helped other teams learn from what worked. The potential payoff is visible in Cisco’s engineering results. In one project, Codex identified inefficiencies in the process of turning code into runnable software. From their efforts, Cisco reported approximately 20% shorter build times and more than 1,500 engineering hours saved monthly. At Virgin Atlantic, OpenAI’s agentic tools have helped improve testing for the airline’s revamped mobile app, enabled business analysts to build internal applications that previously would have required assistance from the in-house Data team, and encouraged the airline to rethink the engineering process itself. The company reorganized teams of 10 to 12 people into pods of three or four, giving each pod room to experiment, while working toward a shared goal: better business outcomes with maintained or improved engineering standards. At Virgin, each pod’s progress was analyzed through standard measures of software delivery performance and internal measures of cost, time, and quality. Pods initially experimented with different approaches on internal projects rather than immediately delivering new functionality for the airline’s software. During this period, management monitored token and model usage without imposing limits during the initial experiments. As pods began applying these approaches to product development, output accelerated with designers and engineers rapidly moving from initial designs into working prototypes they could test and refine together. Instead of sequencing tasks through traditional sprint planning, pods pulled work directly from a prioritized backlog. As Neil Letchford, VP of Digital Engineering, puts it, “The emphasis is shifting from managing a sequence of handovers to keeping work flowing with clear requirements and shared design decisions.” Smaller pods also exposed a coordination problem. During the first two weeks of working in this manner, the percentage of positive survey responses about understanding of code and design changes across pods fell from 67% to 25%. After Virgin adjusted the process through which pods shared updates and context, survey responses exceeded the baseline, rising to 86%. Faster-moving teams with fewer traditional planning touchpoints required new ways to maintain a shared understanding of the work. At Chatham Financial, one of the world’s largest independent financial risk management advisory firms, both technical and nontechnical employees are using agents to redesign their own workflows and support firm-wide initiatives. At Chatham, executive sponsorship was paired with access to agentic tools and an internal platform where employees could build and host applications for their work and client support. Through its “Process Zero” approach, teams start with a desired outcome and work backward to determine how AI, software, and human judgment should contribute, rather than simply automate the existing processes. Trade validation is one way Chatham is putting this approach to work. An application built with Codex gathered the transaction evidence, compared key terms, and flagged discrepancies. A subject-matter expert retained responsibility for each validation and made the judgment calls that required human expertise. The team ran these new workflows alongside the legacy process to validate results and measure benefits before expanding automation. Early results showed the power of rethinking the entire process for a world in which agentic AI exists: Chatham has seen an 85–90% reduction in time spent on checking, matching, and validating trade data. What Managers Can Do Today Our research and these case studies suggest five actions managers can take for more successful deployments: Invest in the environment, not just the tool. Agents need access to the information and software required to complete a task. Identify where work gets stuck because an agent lacks context, permissions, or a connection to another application. Addressing those gaps can allow employees to delegate a workflow rather than manually move information between tools. Enable agentic AI beyond engineers. Within OpenAI, usage of agentic tools is pervasive even outside technical groups. Access to plugins is essential for nontechnical users to find value because they enable agents to work within the office software and communication tools where work happens. Develop the know-how to manage delegated work. As employees assign longer tasks or run several agents concurrently, their work increasingly involves specifying objectives, coordinating assignments, and reviewing results. Teams should establish what an agent can complete independently, when it should seek clarification, and which outputs require human approval. More delegation requires deliberate oversight from team members. Managers also need to consider how delegated work changes coordination between teams. Virgin’s pilot exposed the need for cross-pod reviews and shared context as smaller teams worked more independently. Make successful practices transferable. In our paper’s data, the fastest-growing use was in custom, organization-specific skills that encode a company’s procedures and standards. Use experienced employees to demonstrate useful workflows, then capture the instructions, context, and checks that others need to reproduce them. Cisco’s pods combined work on real engineering problems with artifacts that colleagues could reuse. Champions of processes like these help best practices spread; shared skills and procedures help make them repeatable. Set ambitious goals and give employees adequate runway. Focus deployment on substantive work where there is a clear outcome to achieve, and give employees time to experiment with how agents can help them get there. Cisco asked teams to use Codex on difficult projects and then shared what they learned across the organization, demonstrating what agents could accomplish and inspiring more ambitious work. Chatham started with the desired outcome and redesigned the workflow from scratch with AI integrated throughout. Virgin gave teams room to experiment while retaining consistent measures of delivery performance. All three of these organizations centered deployment on intensive work with a meaningful payoff. With this approach, they were able to see significant improvements on the other side. As agents take on more complex work, the opportunity for organizations expands. Taking full advantage of that opportunity requires more than access to tools, it requires investment in the people and processes around those tools. Managers who build those foundations for their teams today will be better positioned to put today’s capabilities, and future ones, to work.\",\"isAccessibleForFree\":false,\"publisher\":{\"name\":\"Harvard Business Review\",\"url\":\"https://hbr.org/\"},\"author\":[{\"@type\":\"Person\",\"name\":\"Drew Johnston\"},{\"@type\":\"Person\",\"name\":\"David Holtz\"},{\"@type\":\"Person\",\"name\":\"Alex Martin Richmond\"},{\"@type\":\"Person\",\"name\":\"Christopher Ong\"},{\"@type\":\"Person\",\"name\":\"Prasanna Tambe\"},{\"@type\":\"Person\",\"name\":\"Harrison Satcher\"},{\"@type\":\"Person\",\"name\":\"Aaron \\\"Ronnie\\\" Chatterji\"}]}"
+        ],
+        "sha256": "ce75c3bedb8eeeffd06b0a5961734adb95b40737cc2cebb6e89cb9359145f8ea",
+        "checked_at": "2026-12-06T17:31:22.579923+00:00"
+      }
+    },
+    {
+      "development": "Gemini 4 Live and Live Translate",
+      "status": "outside_window",
+      "reason": "Original Google JSON-LD and named published_time give December 2 17:00 UTC, despite a December 4 curated placeholder.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "publisher_metadata": {
+        "dates": [
+          "<meta content=\"2026-12-02\" property=\"article:published_time\"/>",
+          "<meta content=\"2026-12-02T17:00:00+00:00\" name=\"published_time\"/>"
+        ],
+        "time": [],
+        "jsonld": [
+          "\n    {\n        \"@context\": \"https://schema.org\",\n        \"@type\": \"NewsArticle\",\n        \"mainEntityOfPage\": \"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\",\n        \"headline\": \"Introducing Gemini 4 Live and Gemini 4 Live Translate\",\n        \"datePublished\": \"2026-12-02T17:00:00+00:00\",\n        \"dateModified\": \"2026-12-02T18:29:42.507842+00:00\",\n        \"description\": \"Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.\",\n        \"author\": {\n            \"@type\": \"Person\",\n            \"name\": \"Bo Li\"\n        },\n        \"publisher\": {\n            \"@type\": \"Organization\",\n            \"name\": \"Google\",\n            \"logo\": {\n                \"@type\": \"ImageObject\",\n                \"url\": \"https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024\",\n                \"width\": \"200\",\n                \"height\": \"200\"\n            }\n        },\n        \"image\": {\n            \"@type\": \"ImageObject\",\n            \"url\": \"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png\",\n            \"width\": \"1440\",\n            \"height\": \"810\"\n        },\n        \"speakable\": {\n            \"@type\": \"SpeakableSpecification\"\n        }\n    }\n",
+          "\n  {\n    \"@context\": \"https://schema.org/\",\n    \"@type\": \"VideoObject\",\n    \"name\": \"Voice mode in Google Antigravity\",\n    \"description\": \"Walkthrough video of Google Antigravity&#x27;s voice mode showing choosing an agent voice (&quot;Arlo&quot;), speaking to localize a website pricing component into Japanese and German, verbally approving a localization check, and reviewing the updated pricing cards side by side.\",\n    \"thumbnailUrl\": \"https://i.ytimg.com/vi_webp/9Y-bOQkXh-I/maxresdefault.webp\",\n    \"uploadDate\": \"2026-12-02T17:00:00+00:00\",\n    \"contentUrl\": \"https://www.youtube.com/watch?v=9Y-bOQkXh-I\",\n    \"embedUrl\": \"https://www.youtube.com/embed/9Y-bOQkXh-I\"\n  }\n"
+        ],
+        "sha256": "d7ac52f37392475ed8c0cee817b165d57d701053766ad07495fceec6edb09443",
+        "checked_at": "2026-12-06T17:31:22.614256+00:00"
+      }
+    },
+    {
+      "development": "Freehand agent harness",
+      "status": "outside_window",
+      "reason": "Original arXiv v1 deposited December 1 18:59:11 UTC; no later version or substantive update shown.",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "publisher_metadata": {
+        "dates": [
+          "<meta content=\"The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand\" property=\"og:description\"/>",
+          "<meta content=\"2026/12/01\" name=\"citation_date\"/>",
+          "<meta content=\"2026/12/01\" name=\"citation_online_date\"/>",
+          "<meta content=\"The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand\" name=\"citation_abstract\"/>"
+        ],
+        "time": [],
+        "jsonld": [],
+        "sha256": "4abe3316f3d9adb2dba300c0cc8134c5f228617292933f41d54fd95ee2a5840e",
+        "checked_at": "2026-12-06T17:31:22.743213+00:00"
+      }
+    },
+    {
+      "development": "Wellbeing and AI use",
+      "status": "outside_window",
+      "reason": "Original Anthropic visible date and metadata are December 2; modification remains December 2.",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "publisher_metadata": {
+        "dates": [
+          "<meta content=\"2026-12-02T00:00:00.000Z\" property=\"article:published_time\"/>",
+          "<meta content=\"2026-12-02T19:23:51.443Z\" property=\"article:modified_time\"/>"
+        ],
+        "time": [
+          "<time datetime=\"2026-12-02\">Dec 2, 2026</time>"
+        ],
+        "jsonld": [
+          "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Wellbeing and AI use: A study of 2,000 Claude users\",\"description\":\"We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.\",\"image\":[\"https://assets.claude.com/88a06e9ee9e95995aae05ded4557170f752e69de.jpg\"],\"datePublished\":\"2026-12-02T00:00:00.000Z\",\"dateModified\":\"2026-12-02T19:23:51.443Z\",\"author\":[{\"@type\":\"Person\",\"name\":\"Saffron Huang\"},{\"@type\":\"Person\",\"name\":\"Jerry Hong\"},{\"@type\":\"Person\",\"name\":\"Jane Leibrock\"},{\"@type\":\"Person\",\"name\":\"Mo Julapalli\"},{\"@type\":\"Person\",\"name\":\"Thomas Millar\"},{\"@type\":\"Person\",\"name\":\"Jake Eaton\"},{\"@type\":\"Person\",\"name\":\"Chelsea Larsson\"},{\"@type\":\"Person\",\"name\":\"Kunal Handa\"},{\"@type\":\"Person\",\"name\":\"Chloe Lubinski\"},{\"@type\":\"Person\",\"name\":\"Ryn Linthicum\"},{\"@type\":\"Person\",\"name\":\"Adam Farina\"},{\"@type\":\"Person\",\"name\":\"Miranda Zhang\"},{\"@type\":\"Person\",\"name\":\"Monika Tuchowska\"},{\"@type\":\"Person\",\"name\":\"Deep Ganguli\"},{\"@type\":\"Person\",\"name\":\"Michael Stern\"}],\"publisher\":{\"@type\":\"Organization\",\"name\":\"Anthropic\",\"url\":\"https://www.anthropic.com\"},\"mainEntityOfPage\":\"https://www.anthropic.com/research/wellbeing-ai-use\",\"url\":\"https://www.anthropic.com/research/wellbeing-ai-use\"}"
+        ],
+        "sha256": "8707d98ac98a7bbfc6deac077d37f62884bb7cc773351d706e16b3c3dc566b1a",
+        "checked_at": "2026-12-06T17:31:22.924630+00:00"
+      }
+    },
+    {
+      "development": "ICONIQ enterprise AI purchasing",
+      "status": "unresolved_original_time",
+      "reason": "Original redirects to iconiqcapital.com; returned shell supplies no verifiable original time. Curated midnight December 4 does not establish eligibility.",
+      "url": "https://www.iconiq.com/growth/insights/from-first-meeting-to-first-contract-how-enterprises-buy-ai",
+      "publisher_metadata": {
+        "dates": [],
+        "time": [],
+        "jsonld": [],
+        "sha256": "0db440fd38b489edf1b20809994320a62384937c234de758267e5aef1337b7fe",
+        "checked_at": "2026-12-06T17:31:22.571687+00:00"
+      }
+    },
+    {
+      "development": "Mistral Vibe",
+      "status": "unresolved_original_time",
+      "reason": "Undated product page supplies product features and softwareVersion 2.0, but no original release timestamp or verified substantive update.",
+      "url": "https://mistral.ai/products/vibe/",
+      "publisher_metadata": {
+        "dates": [],
+        "time": [],
+        "jsonld": [
+          "{\"@id\":\"https://mistral.ai/products/vibe/#software\",\"url\":\"https://mistral.ai/products/vibe/\",\"name\":\"Mistral Vibe\",\"@type\":\"SoftwareApplication\",\"brand\":{\"@id\":\"https://mistral.ai/#organization\"},\"image\":\"https://mistral.ai/images/logos/logo-vibe.svg\",\"author\":{\"@id\":\"https://mistral.ai/#organization\"},\"offers\":[{\"url\":\"https://mistral.ai/products/vibe/\",\"name\":\"Free\",\"@type\":\"Offer\",\"price\":\"0\",\"description\":\"Free tier with conservative usage limits.\",\"priceCurrency\":\"USD\"},{\"url\":\"https://mistral.ai/products/vibe/\",\"name\":\"Pro\",\"@type\":\"Offer\",\"price\":\"14.99\",\"description\":\"Pro plan with full Vibe CLI access and higher usage, with pay-as-you-go credits or bring-your-own-key.\",\"priceCurrency\":\"USD\",\"billingIncrement\":\"P1M\"}],\"@context\":\"https://schema.org\",\"audience\":{\"@type\":\"Audience\",\"audienceType\":\"Individuals, teams, and enterprises\"},\"publisher\":{\"@id\":\"https://mistral.ai/#organization\"},\"breadcrumb\":{\"@id\":\"https://mistral.ai/products/vibe/#breadcrumb\"},\"description\":\"Mistral Vibe is Mistral's AI chat assistant and agent for work and code. It combines an AI chat assistant (Vibe for work, formerly Le Chat) and an AI coding agent (Vibe for code) in a single product for individuals, teams, and enterprises.\",\"downloadUrl\":[\"https://chat.mistral.ai/download/vibe-desktop/mac?from=website\",\"https://chat.mistral.ai/download/vibe-desktop/windows?from=website\",\"https://apps.apple.com/us/app/vibe-by-mistral-ex-le-chat/id6740410176\",\"https://play.google.com/store/apps/details?id=ai.mistral.chat\"],\"featureList\":[\"AI chat assistant for long-horizon work tasks\",\"Autonomous coding agent (CLI, VS Code, JetBrains, Zed, web)\",\"Multi-step task delegation with live progress and approvals\",\"Canvas for documents, code, slides, and reports\",\"Connectors to Gmail, Google Drive, SharePoint, Slack, and more\",\"Web search with citations, image generation, voice mode\",\"Libraries and Skills for reusable knowledge and workflows\",\"Native apps for macOS, Windows, iOS, and Android\"],\"alternateName\":[\"Le Chat\",\"Mistral Le Chat\"],\"operatingSystem\":\"Web, macOS, Windows, iOS, Android\",\"softwareVersion\":\"2.0\",\"applicationCategory\":\"BusinessApplication\",\"isAccessibleForFree\":true}"
+        ],
+        "sha256": "145440f3a534f7859812cdb7c2c7335ab74556dd139f5cd88c17d6b1f8972c65",
+        "checked_at": "2026-12-06T17:31:22.548442+00:00"
+      }
+    },
+    {
+      "development": "Claude drone experiment",
+      "status": "unresolved_original_time",
+      "reason": "Original visibly says December 5 without an evidenced timezone or exact instant; boundary day is not fully inside the window.",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "publisher_metadata": {
+        "dates": [],
+        "time": [],
+        "jsonld": [],
+        "sha256": "a7937efd209dc1af240384f956e18b81bd69981c915c54e62d5c708ce4750565",
+        "checked_at": "2026-12-06T17:31:22.332274+00:00"
+      }
+    },
+    {
+      "development": "McKinsey compute bottleneck",
+      "status": "source_unavailable",
+      "reason": "Two original fetches timed out. Curated December 4 midnight is not publisher evidence. Candidate excluded, not quiet news.",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
+      "publisher_metadata": {
+        "checked_at": "2026-12-06T17:33:42.018278+00:00",
+        "error": "The read operation timed out"
+      }
+    },
+    {
+      "development": "Local models are good enough now",
+      "status": "not_selected",
+      "reason": "Original visible date December 6; the author’s linked RSS gives December 6 12:00 UTC and matching post text. Practitioner anecdote/private benchmarks require additional scope review; three stronger reader jobs selected.",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "publisher_metadata": {
+        "dates": [],
+        "time": [
+          "<time class=\"post-date\" datetime=\"2026-12-06\">2026-12-06</time>"
+        ],
+        "jsonld": [],
+        "sha256": "dfb4aeff6a1772032b0e244e0eced1384fe3fb8adf02f0a2c1cb736875cfc034",
+        "checked_at": "2026-12-06T17:31:22.332219+00:00"
+      }
+    },
+    {
+      "development": "Etsy seller response to AI policy",
+      "status": "not_selected",
+      "reason": "Original Guardian JSON-LD gives December 6 08:00:50 UTC. Potentially eligible reporting, but policy terms/novelty investigation not completed after three supported reader jobs.",
+      "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "publisher_metadata": {
+        "dates": [
+          "<meta content=\"2026-12-06T08:00:50.000Z\" property=\"article:modified_time\"/>",
+          "<meta content=\"2026-12-06T08:00:50.000Z\" property=\"article:published_time\"/>"
+        ],
+        "time": [],
+        "jsonld": [
+          "\n                    \t\t\t[{\"@type\":\"NewsArticle\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy\",\"publisher\":{\"@type\":\"Organization\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com#publisher\",\"name\":\"The Guardian\",\"url\":\"https://www.theguardian.com/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://uploads.guim.co.uk/2018/01/31/TheGuardian_AMP.png\",\"width\":190,\"height\":60},\"sameAs\":[\"https://www.facebook.com/theguardian\",\"https://twitter.com/guardian\",\"https://www.youtube.com/user/TheGuardian\"]},\"isAccessibleForFree\":true,\"isPartOf\":{\"@type\":[\"CreativeWork\",\"Product\"],\"name\":\"The Guardian\",\"productID\":\"theguardian.com:basic\"},\"image\":[\"https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=19ca0ec56e708a841607aae6e4f66824\",\"https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=0f0d6bcd2837e799332641789084e1dd\",\"https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=2fc20de36d2992855e3dbb43789f3224\",\"https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=1200&quality=85&auto=format&fit=max&s=63974b0ce099e2c691b0a56b67a847c8\"],\"author\":[{\"@type\":\"Person\",\"name\":\"Nicola Davis\",\"sameAs\":\"https://www.theguardian.com/profile/nicola-davis\"},{\"@type\":\"Person\",\"name\":\"Zoe Wood\",\"sameAs\":\"https://www.theguardian.com/profile/zoewood\"}],\"datePublished\":\"2026-12-06T08:00:50.000Z\",\"headline\":\"‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy\",\"dateModified\":\"2026-12-06T08:00:50.000Z\",\"mainEntityOfPage\":\"https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy\"},{\"@type\":\"WebPage\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy\",\"potentialAction\":{\"@type\":\"ViewAction\",\"target\":\"android-app://com.guardian/https/www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy\"}}]\n                \t\t\t"
+        ],
+        "sha256": "047e15a775de2d96af3dad2406ccc03ec3ff990d636e644641ca3c7076473f35",
+        "checked_at": "2026-12-06T17:32:46.318634+00:00"
+      }
+    },
+    {
+      "development": "Tidal and AI music",
+      "status": "not_selected",
+      "reason": "Original WIRED JSON-LD gives December 6 12:00 UTC. Potentially eligible reporting; no full policy/detection review completed after target met.",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "publisher_metadata": {
+        "dates": [
+          "<meta content=\"2026-12-06T12:00:00.000Z\" property=\"article:published_time\"/>",
+          "<meta content=\"2026-12-06T12:00:00.000Z\" property=\"article:modified_time\"/>"
+        ],
+        "time": [
+          "<time class=\"SplitScreenContentHeaderPublishDate-fCOwWm fJlxYj\" data-testid=\"ContentHeaderPublishDate\">Dec 6, 2026 7:00 AM</time>"
+        ],
+        "jsonld": [
+          "{\"@context\":\"http://schema.org\",\"@type\":\"NewsArticle\",\"articleBody\":\"It happened to me—I accidentally listened to AI music. On a recent run, I let the YouTube Music algorithm pick songs until a dance track hit my ears with uncanny repetition; it sounded just a bit off. When I looked at the ChatGPT-style cover art, it confirmed my suspicions: I was unwittingly jamming out to AI slop.\\nI’m not alone in this experience, as AI music has increasingly infiltrated every streaming service. Whether it’s a synthetic dancehall beat or an over-the-top satire, like BannedVinylCollection’s “Make Love to My Shitter,” you can encounter AI music through streaming apps without ever seeking it out.\\nTidal is over it. Starting December 9, Tidal will remove every song the platform deems likely 100-percent AI-generated. An estimated 29 million tracks will be scrubbed from the streaming service. The process is technically challenging and will take a couple of weeks to complete. Tidal hopes banishing them might attract listeners who also want to avoid wholly generated songs.\\n“We saw a natural ability to have a differentiated catalog by simply having the standards to not carry certain things,” Robert Andersen, head of Tidal, tells WIRED. “It’s one of the only safe havens now where you won’t be inundated with AI.”\\nAn uptick in AI-powered artist impersonations was initially why Tidal reconsidered its policies. Spammers used generative AI to make fake albums under the names of popular artists, like Pink Floyd, to confuse fans into streaming the synthetic songs and profit off their fame. Beyond the impersonators, third parties aggressively uploaded AI slop to Tidal, overwhelming the platform—all while barely getting any streams from human listeners.\\nIn the three months leading up to the policy change, around 43 percent of submitted tracks were flagged as wholly AI-generated. That meant around 85,000 AI songs were being sent to Tidal every day. Despite the ubiquity, 96 percent of those AI-generated tracks are just gathering dust on the digital shelf, completely unlistened to.\\nAndersen says “AI slop showing up in my feed” was one of the top complaints from Tidal users this year. The decision to enact a more definitive ban on AI music, rather than just labeling it as generated content, is broadly popular with both artists and listeners.\\n“It’s the laziness and the soullessness of a completely generated track,” Andersen says. “It just doesn’t belong on Tidal.” He found that demonetizing AI music, which Tidal did this summer, didn’t effectively stop the fire hose spray of content.\\nNow, Tidal will “just reject it as it comes in,” he says. The company is partnering with Ircam Amplify, a French audio technology company, to run the detection service on every track already on the music platform, as well as incoming tracks. Ircam Amplify claims its false-positive rate is below 0.02 percent, and Tidal lets artists appeal the decision if they believe their songs were incorrectly labeled as fully AI-generated.\\nAndersen sees the platform’s curation, aka its humanness, as a core-selling point, as it attempts to peel off users from competitors who have largely been more open to AI. “Our editorial team is effectively running a record store in a way,” he says. “Here’s what we recommend. Here’s what we think you should listen to.” While Spotify removes millions of spam tracks and YouTube Music labels AI-generated music, neither platform fully bans AI music, like Tidal.\\nIt’s part of a larger trend in the software industry right now as developers respond to users widely rejecting fully generated content. TikTok now includes a feature that lets you change how much AI-generated content appears in your feed. Pinterest introduced a similar AI-limiting feature. At the beginning of this year, Bandcamp, the online music marketplace, was an early mover, banning music substantially generated by AI.\\nI’m exhausted from wading through the bogs of AI slop and would pay a premium to avoid it altogether. Andersen, though, says that’s not necessary: “We’re $1 cheaper than Spotify.”\",\"isBasedOn\":\"\",\"articleSection\":\"gear\",\"author\":[{\"@type\":\"Person\",\"name\":\"Reece Rogers\",\"sameAs\":\"https://www.wired.com/author/reece-rogers/\"}],\"dateModified\":\"2026-12-06T07:00:00.000-05:00\",\"datePublished\":\"2026-12-06T07:00:00.000-05:00\",\"headline\":\"Tidal Is Building a Safe Haven From AI Music Slop\",\"image\":[\"https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_3296,h_1854,c_limit/GettyImages-1245691514.jpg\",\"https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/4:3/w_2928,h_2196,c_limit/GettyImages-1245691514.jpg\",\"https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/1:1/w_2196,h_2196,c_limit/GettyImages-1245691514.jpg\"],\"inLanguage\":\"en-US\",\"keywords\":[\"gear\",\"gear news and events\",\"apps\",\"music\",\"artificial intelligence\",\"streaming\",\"generative ai\",\"songs\",\"audio\",\"affiliate-disclaimer-disable\",\"splitscreenimagerightinset\",\"web\"],\"thumbnailUrl\":\"https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/2:3/w_1464,h_2196,c_limit/GettyImages-1245691514.jpg\",\"url\":\"https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/\",\"isPartOf\":{\"@type\":\"CreativeWork\",\"name\":\"WIRED\"},\"isAccessibleForFree\":true,\"alternativeHeadline\":\"Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.\",\"description\":\"Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/\"},\"publisher\":{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"WIRED\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.wired.com/verso/static/wired-us/assets/newsletter-signup-hub.jpg\",\"width\":\"500px\",\"height\":\"100px\"},\"url\":\"https://www.wired.com\"}}",
+          "{\"@context\":\"https://schema.org/\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Gear\",\"item\":\"https://www.wired.com/gear/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Apps\",\"item\":\"https://www.wired.com/tag/apps/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Tidal Is Building a Safe Haven From AI Music Slop\"}]}"
+        ],
+        "sha256": "3baad24f0d71794a854013cb1dc2adbaabc02e6da9794ed5d90faf96d57748ff",
+        "checked_at": "2026-12-06T17:32:46.318771+00:00"
+      }
+    },
+    {
+      "development": "Azure Local sovereignty report",
+      "status": "not_selected",
+      "reason": "InfoQ JSON-LD gives December 6 05:30 UTC. Report concerns earlier Ignite availability decisions; new development and primary-release review not completed.",
+      "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/",
+      "publisher_metadata": {
+        "dates": [
+          "<meta content=\"private,no-cache,no-store,must-revalidate\" http-equiv=\"cache-control\"/>",
+          "<meta content=\"At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview. Multitenancy is coming for qualified customers; NVIDIA HGX B300 systems are announced with no date.\" property=\"og:description\"/>",
+          "<meta content=\"At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview. Multitenancy is coming for qualified customers; NVIDIA HGX B300 systems are announced with no date.\" name=\"twitter:description\"/>"
+        ],
+        "time": [],
+        "jsonld": [
+          "\n{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/\"\n    },\n  \"headline\": \"Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local\",\n  \"image\": [\"https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg\"\n   ],\n  \"datePublished\": \"2026-12-06T05:30:00+0000\",\n  \"dateModified\": \"2026-12-06T05:30:00+0000\",\n  \"author\": [\n    {\n    \"@type\": \"Person\",\n    \"name\": \"Steef-Jan Wiggers\",\n    \"url\": \"https://www.infoq.com/profile/Steef~Jan-Wiggers/\"\n    }\n  ],\n   \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"InfoQ\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://assets.infoq.com/resources/en/infoQ-logo-big.jpg\"\n    }\n  },\n\n  \"description\": \"At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put a\"\n}\n"
+        ],
+        "sha256": "6f8fad5e66e1ce1666f5c97ed6396fe75d4419dc0504f05fdd8ec1b2573c1c03",
+        "checked_at": "2026-12-06T17:32:46.866363+00:00"
+      }
+    },
+    {
+      "development": "UK business secretary AI legislation remarks",
+      "status": "not_selected",
+      "reason": "Guardian JSON-LD gives December 6 10:28:41 UTC, modified 12:21:23 UTC. Both precede cutoff. BBC original interview and policy scope review not completed after target met.",
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "publisher_metadata": {
+        "dates": [
+          "<meta content=\"2026-12-06T12:21:23.000Z\" property=\"article:modified_time\"/>",
+          "<meta content=\"2026-12-06T10:28:41.000Z\" property=\"article:published_time\"/>"
+        ],
+        "time": [
+          "<time data-locale=\"en-us\" datetime=\"2026-12-05T15:20:27.000Z\" title=\"Saturday, December 5, 2026 at 10:20 AM Eastern Standard Time\">1d ago</time>",
+          "<time data-locale=\"en-us\" datetime=\"2026-12-04T18:12:21.000Z\" title=\"Friday, December 4, 2026 at 01:12 PM Eastern Standard Time\">2d ago</time>",
+          "<time data-locale=\"en-us\" datetime=\"2026-12-01T18:07:21.000Z\" title=\"Tuesday, December 1, 2026 at 01:07 PM Eastern Standard Time\">5d ago</time>",
+          "<time data-locale=\"en-us\" datetime=\"2026-11-30T19:44:56.000Z\" title=\"Monday, November 30, 2026 at 02:44 PM Eastern Standard Time\">6d ago</time>",
+          "<time data-locale=\"en-us\" datetime=\"2026-11-30T15:45:27.000Z\" title=\"Monday, November 30, 2026 at 10:45 AM Eastern Standard Time\">6d ago</time>",
+          "<time data-locale=\"en-us\" datetime=\"2026-11-17T09:00:08.000Z\" title=\"Tuesday, November 17, 2026 at 04:00 AM Eastern Standard Time\">17 Nov 2026</time>",
+          "<time data-locale=\"en-us\" datetime=\"2026-11-08T08:00:36.000Z\" title=\"Sunday, November 8, 2026 at 03:00 AM Eastern Standard Time\">8 Nov 2026</time>",
+          "<time data-locale=\"en-us\" datetime=\"2026-11-03T06:00:40.000Z\" title=\"Tuesday, November 3, 2026 at 01:00 AM Eastern Standard Time\">3 Nov 2026</time>"
+        ],
+        "jsonld": [
+          "\n                    \t\t\t[{\"@type\":\"NewsArticle\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai\",\"publisher\":{\"@type\":\"Organization\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com#publisher\",\"name\":\"The Guardian\",\"url\":\"https://www.theguardian.com/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://uploads.guim.co.uk/2018/01/31/TheGuardian_AMP.png\",\"width\":190,\"height\":60},\"sameAs\":[\"https://www.facebook.com/theguardian\",\"https://twitter.com/guardian\",\"https://www.youtube.com/user/TheGuardian\"]},\"isAccessibleForFree\":true,\"isPartOf\":{\"@type\":[\"CreativeWork\",\"Product\"],\"name\":\"The Guardian\",\"productID\":\"theguardian.com:basic\"},\"image\":[\"https://i.guim.co.uk/img/media/23d440c41f62b110eefae39e00526b8ced544ac4/224_0_2551_2040/master/2551.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b7001f26ac072fd3c4958c426ef55210\",\"https://i.guim.co.uk/img/media/23d440c41f62b110eefae39e00526b8ced544ac4/224_0_2551_2040/master/2551.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=e937dbe1507652e27ab12c6b8f6a9c26\",\"https://i.guim.co.uk/img/media/23d440c41f62b110eefae39e00526b8ced544ac4/224_0_2551_2040/master/2551.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=d246353141caef20423d106b30a2d1d7\",\"https://i.guim.co.uk/img/media/23d440c41f62b110eefae39e00526b8ced544ac4/224_0_2551_2040/master/2551.jpg?width=1200&quality=85&auto=format&fit=max&s=caac751f81e3c1c9b6c336d5752ef9ee\"],\"author\":[{\"@type\":\"Person\",\"name\":\"Kiran Stacey\",\"sameAs\":\"https://www.theguardian.com/profile/kiran-stacey\"}],\"datePublished\":\"2026-12-06T10:28:41.000Z\",\"headline\":\"UK business secretary rejects calls for new law to regulate AI\",\"dateModified\":\"2026-12-06T12:21:23.000Z\",\"mainEntityOfPage\":\"https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai\"},{\"@type\":\"WebPage\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai\",\"potentialAction\":{\"@type\":\"ViewAction\",\"target\":\"android-app://com.guardian/https/www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai\"}}]\n                \t\t\t"
+        ],
+        "sha256": "eb9bc1e0661147f1d817e790402672f1b2effd493868529a445f6952984f788a",
+        "checked_at": "2026-12-06T17:32:46.866543+00:00"
+      }
+    }
+  ],
+  "required_action": "Complete guarded shipping, exact-commit deployment verification and public readback before claiming publication."
+}

@@ -1,0 +1,32 @@
+{
+  "recorded_at": "2026-12-06T17:40:48.107627Z",
+  "skill": "ted-writing-style",
+  "skill_version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass": "Complete continuous-prose review against original sources: concrete openings, visible causal reasoning, useful questions, varied rhythm, accurate attribution, specific limits and practical consequence endings. No invented Ted experience, opinion or review.",
+  "headlines": "AP sentence-style per current explicit user instruction, overriding unchanged title-case house policy only for new content.",
+  "byline": "Yesterday in AI; existing footer and About disclosure preserved.",
+  "diagnostics": [
+    {
+      "article_id": "art_4f74d0be62886077",
+      "publication_word_count": 305,
+      "reading_minutes": 2,
+      "exit_code": 0,
+      "stdout": "Ted writing-style diagnostic (guidance, not a score)\nWords: 314\nParagraphs: 7\nSentences: 21\nMean sentence length: 15.0 words\nMedian sentence length: 12 words\nQuestions: 14.29% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 45 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 3.18 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n"
+    },
+    {
+      "article_id": "art_a2efeeb2a86a06e1",
+      "publication_word_count": 304,
+      "reading_minutes": 2,
+      "exit_code": 0,
+      "stdout": "Ted writing-style diagnostic (guidance, not a score)\nWords: 321\nParagraphs: 7\nSentences: 22\nMean sentence length: 14.6 words\nMedian sentence length: 17 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 43 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n"
+    },
+    {
+      "article_id": "art_0adba4022caf53f2",
+      "publication_word_count": 320,
+      "reading_minutes": 2,
+      "exit_code": 0,
+      "stdout": "Ted writing-style diagnostic (guidance, not a score)\nWords: 331\nParagraphs: 7\nSentences: 20\nMean sentence length: 16.6 words\nMedian sentence length: 16 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 49 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n"
+    }
+  ]
+}
