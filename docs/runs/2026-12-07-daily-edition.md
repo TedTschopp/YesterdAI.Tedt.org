@@ -42,7 +42,7 @@ Python **3.14.10**, Node **26.12.1**, locked Ruby **3.2.9**. Reused ignored depe
 
 ## Publication outcome
 
-**Prepared and locally validated; publication pending.** Completed editorial files will be committed and sent through unchanged `scripts/publish.py ship`, which fetches/rebases safely and repeats all deterministic checks before a non-force push. The exact pushed commit, hosted gates, Pages receipt and public URLs still require verification.
+**Published and publicly verified.** Content commit **dec12f402efa874bfba8bb7998dde2abc8dea526** shipped through unchanged `scripts/publish.py ship`, with a normal fast-forward, all six deterministic stages repeated, and no force push or concurrent rebase needed. [Build and publish run 47827683059](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/47827683059), attempt **1**, passed the hosted build, reader/accessibility, approved visual and analytics gates. The exact commit received successful github-pages deployment **8348787771** at **2026-12-07T13:13:58Z**. Public readback at **2026-12-07T13:14:16.217289Z** passed **513 checks across 41 URLs**, including every new article and every retained image. No deployment retry or bypass.
 
 Targets:
 
@@ -51,4 +51,4 @@ Targets:
 - https://yesterdai.tedt.org/articles/tidal-ai-music-removals-and-appeals/
 - https://yesterdai.tedt.org/articles/reynolds-uk-ai-law-and-model-access/
 
-**Required action at this checkpoint:** Complete guarded publication, verify the exact commit’s Pages deployment and public readback, then record the observed outcome here and in Scheduled. Preserve the last successful site if a required gate fails. Completed articles and retained images are retry checkpoints.
+**Required user action: None.** Three complete briefs are live, with zero target shortfall and no new heroes. Eight older developments, two unavailable/incomplete originals, one uncertain original time and one uncorroborated allegation were excluded. Both feeds succeeded with no malformed records. This final documentation record will also ship through the same guarded command; its exact-SHA Pages receipt and public verification are required before the task returns. Final post-documentation receipts remain in `/tmp/yesterdai-20261207/deployment-evidence.json`, `ship-evidence.json` and `public-evidence-verification.json`, and the automation memory records the final commit. This avoids another evidence-only deployment loop.

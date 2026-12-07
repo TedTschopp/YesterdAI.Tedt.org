@@ -1,0 +1,92 @@
+{
+  "recorded_at": "2026-12-07T13:14:52.093701Z",
+  "reader_contract": "2.0.3",
+  "article_contract": 2,
+  "state": "published_and_publicly_verified",
+  "content_commit": "dec12f402efa874bfba8bb7998dde2abc8dea526",
+  "run_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/47827683059",
+  "run_id": 47827683059,
+  "run_attempt": 1,
+  "pages_deployment_id": 8348787771,
+  "deployed_at": "2026-12-07T13:13:58Z",
+  "public_checked_at": "2026-12-07T13:14:16.217289Z",
+  "public_check_count": 513,
+  "public_url_count": 41,
+  "published_edition": "https://yesterdai.tedt.org/editions/2026-12-07/",
+  "articles": [
+    {
+      "article_id": "art_1e78d032024c7e61",
+      "slug": "nadella-ai-cost-outcome-and-model-routing",
+      "word_count": 299,
+      "format": "brief",
+      "hero": "omitted for focused brief",
+      "url": "https://yesterdai.tedt.org/articles/nadella-ai-cost-outcome-and-model-routing/",
+      "eligibility": {
+        "url": "https://x.com/satyanadella/status/2129601701812592963",
+        "published_at": "2026-12-06T15:39:46.000Z",
+        "precision": "second",
+        "verification": "meta",
+        "evidence": "The original X article exposes article:published_time 2026-12-06T15:39:46.000Z and visibly displays 3:39 PM on December 6. The curated December 7 midnight value is a date-only discovery placeholder, not original publication evidence.",
+        "verified_at": "2026-12-07T13:07:10.089664Z",
+        "event": "original_publication"
+      },
+      "feed_snapshot": "docs/runs/2026-12-07-feed-snapshot.json",
+      "tldr": "Nadella puts model choice inside an outcome-and-cost loop. A cheaper route needs evidence about escalations and the work left to reviewers."
+    },
+    {
+      "article_id": "art_25187c8352bb32f8",
+      "slug": "tidal-ai-music-removals-and-appeals",
+      "word_count": 284,
+      "format": "brief",
+      "hero": "omitted for focused brief",
+      "url": "https://yesterdai.tedt.org/articles/tidal-ai-music-removals-and-appeals/",
+      "eligibility": {
+        "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+        "published_at": "2026-12-06T12:00:00.000Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "The original WIRED NewsArticle datePublished and dateModified are 2026-12-06T07:00:00.000-05:00, matching article:published_time 2026-12-06T12:00:00.000Z and the visible December 6 7 a.m. time. This is new interview/reporting, not a newly announced ban; the original Tidal announcement visibly dates November 25.",
+        "verified_at": "2026-12-07T13:07:10.089664Z",
+        "event": "original_publication"
+      },
+      "feed_snapshot": "docs/runs/2026-12-06-feed-snapshot.json",
+      "tldr": "New reporting examines Tidal’s previously announced December 9 cleanup. The recording definition, appeal and restoration process belong beside the detector."
+    },
+    {
+      "article_id": "art_ed2cb3fed68f07d6",
+      "slug": "reynolds-uk-ai-law-and-model-access",
+      "word_count": 311,
+      "format": "brief",
+      "hero": "omitted for focused brief",
+      "url": "https://yesterdai.tedt.org/articles/reynolds-uk-ai-law-and-model-access/",
+      "eligibility": {
+        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+        "published_at": "2026-12-06T11:14:41.339Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "The original BBC NewsArticle JSON-LD datePublished and visible time datetime both give 2026-12-06T11:14:41.339Z; dateModified is 2026-12-06T14:43:37.990Z, also before cutoff. The ranked feed’s Guardian report led to the same Sunday interview development. BBC is the original broadcaster and the full directly read reporting source; its actual original publication controls eligibility.",
+        "verified_at": "2026-12-07T13:07:10.089664Z",
+        "event": "original_publication"
+      },
+      "feed_snapshot": "docs/runs/2026-12-06-feed-snapshot.json",
+      "tldr": "Reynolds argues that a UK AI slowdown could cost model access. The BBC also reports the case for sales conditions; neither argument is an enacted rule."
+    }
+  ],
+  "article_count": 3,
+  "brief_count": 3,
+  "analysis_count": 0,
+  "shortfall": 0,
+  "new_heroes": 0,
+  "retained_images": 28,
+  "preserved_files": 181,
+  "source_exclusions": {
+    "outside_window": 8,
+    "unavailable_original": 1,
+    "incomplete_original": 1,
+    "unresolved_original_time": 1,
+    "insufficient_corroboration": 1
+  },
+  "malformed_feed_exclusions": 0,
+  "required_user_action": "None.",
+  "documentation": "Observed content deployment and public receipts are committed with this record. The final documentation commit must also pass guarded ship and exact-SHA/public verification; its final receipts live in /tmp/yesterdai-20261207 and automation memory, avoiding a recursive evidence-only deployment loop."
+}
