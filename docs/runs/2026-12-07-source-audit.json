@@ -1,0 +1,566 @@
+{
+  "recorded_at": "2026-12-07T13:08:36.953664Z",
+  "reader_contract": "2.0.3",
+  "article_contract": 2,
+  "writing_style": "ted-writing-style",
+  "writing_style_version": "1.0.0",
+  "writing_mode": "technology/strategy",
+  "edition_date": "2026-12-07",
+  "cutoff": "2026-12-07T05:00:00-08:00",
+  "window_start": "2026-12-06T01:00:00Z",
+  "prepared_at": "2026-12-07T13:07:10.089664Z",
+  "baseline_commit": "998274fa8560bfface609084cec5da39fe73b2cc",
+  "discovery_status": "ok",
+  "feed_checks": [
+    "2026-12-07T12:58:15.098111Z",
+    "2026-12-07T13:00:35.672987Z"
+  ],
+  "identical_feed_inputs_across_checks": true,
+  "feed_counts": {
+    "curated": {
+      "usable": 250,
+      "malformed": 0
+    },
+    "top": {
+      "usable": 80,
+      "malformed": 0
+    }
+  },
+  "archived_discovery": "docs/runs/2026-12-06-feed-snapshot.json",
+  "archived_discovery_use": "Two in-window candidates displaced from live top feed; their original feed fields remain attached to the saved December 6 input. Nadella uses current curated input.",
+  "candidate_count": 15,
+  "candidate_status_counts": {
+    "selected": 2,
+    "outside_window": 8,
+    "source_unavailable": 1,
+    "source_incomplete": 1,
+    "original_time_unresolved": 1,
+    "insufficient_corroboration": 1,
+    "selected_via_original_broadcaster": 1
+  },
+  "target": "3–5 complete articles",
+  "selected_count": 3,
+  "shortfall": 0,
+  "exhaustion_claim": false,
+  "quiet_day": false,
+  "format_decision": "Three focused briefs; zero analyses. Each narrow reader job is answered within 200–400 words. No image generation attempted, no relabeling after image failure.",
+  "hero_decision": "No new heroes for briefs; preserve all 28 existing image files and all prior article and edition bytes.",
+  "selected": [
+    {
+      "article_id": "art_1e78d032024c7e61",
+      "slug": "nadella-ai-cost-outcome-and-model-routing",
+      "word_count": 299,
+      "format": "brief",
+      "hero": "omitted for focused brief",
+      "url": "https://yesterdai.tedt.org/articles/nadella-ai-cost-outcome-and-model-routing/",
+      "eligibility": {
+        "url": "https://x.com/satyanadella/status/2129601701812592963",
+        "published_at": "2026-12-06T15:39:46.000Z",
+        "precision": "second",
+        "verification": "meta",
+        "evidence": "The original X article exposes article:published_time 2026-12-06T15:39:46.000Z and visibly displays 3:39 PM on December 6. The curated December 7 midnight value is a date-only discovery placeholder, not original publication evidence.",
+        "verified_at": "2026-12-07T13:07:10.089664Z",
+        "event": "original_publication"
+      },
+      "feed_snapshot": "docs/runs/2026-12-07-feed-snapshot.json",
+      "tldr": "Nadella puts model choice inside an outcome-and-cost loop. A cheaper route needs evidence about escalations and the work left to reviewers."
+    },
+    {
+      "article_id": "art_25187c8352bb32f8",
+      "slug": "tidal-ai-music-removals-and-appeals",
+      "word_count": 284,
+      "format": "brief",
+      "hero": "omitted for focused brief",
+      "url": "https://yesterdai.tedt.org/articles/tidal-ai-music-removals-and-appeals/",
+      "eligibility": {
+        "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+        "published_at": "2026-12-06T12:00:00.000Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "The original WIRED NewsArticle datePublished and dateModified are 2026-12-06T07:00:00.000-05:00, matching article:published_time 2026-12-06T12:00:00.000Z and the visible December 6 7 a.m. time. This is new interview/reporting, not a newly announced ban; the original Tidal announcement visibly dates November 25.",
+        "verified_at": "2026-12-07T13:07:10.089664Z",
+        "event": "original_publication"
+      },
+      "feed_snapshot": "docs/runs/2026-12-06-feed-snapshot.json",
+      "tldr": "New reporting examines Tidal’s previously announced December 9 cleanup. The recording definition, appeal and restoration process belong beside the detector."
+    },
+    {
+      "article_id": "art_ed2cb3fed68f07d6",
+      "slug": "reynolds-uk-ai-law-and-model-access",
+      "word_count": 311,
+      "format": "brief",
+      "hero": "omitted for focused brief",
+      "url": "https://yesterdai.tedt.org/articles/reynolds-uk-ai-law-and-model-access/",
+      "eligibility": {
+        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+        "published_at": "2026-12-06T11:14:41.339Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "The original BBC NewsArticle JSON-LD datePublished and visible time datetime both give 2026-12-06T11:14:41.339Z; dateModified is 2026-12-06T14:43:37.990Z, also before cutoff. The ranked feed’s Guardian report led to the same Sunday interview development. BBC is the original broadcaster and the full directly read reporting source; its actual original publication controls eligibility.",
+        "verified_at": "2026-12-07T13:07:10.089664Z",
+        "event": "original_publication"
+      },
+      "feed_snapshot": "docs/runs/2026-12-06-feed-snapshot.json",
+      "tldr": "Reynolds argues that a UK AI slowdown could cost model access. The BBC also reports the case for sales conditions; neither argument is an enacted rule."
+    }
+  ],
+  "recent_editions": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-06"
+  ],
+  "recent_articles": [
+    {
+      "article_id": "art_2e598992e77a1b9f",
+      "title": "Google separates search history from future AI training",
+      "edition_date": "2026-12-01",
+      "story_key": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
+    },
+    {
+      "article_id": "art_0adba4022caf53f2",
+      "title": "Engineering’s AI gains still need time for mentoring",
+      "edition_date": "2026-12-06",
+      "story_key": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html"
+    },
+    {
+      "article_id": "art_03951bb4964bcf36",
+      "title": "AI capacity plans depend on construction workers",
+      "edition_date": "2026-11-29",
+      "story_key": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+    },
+    {
+      "article_id": "art_959885d0838b29a8",
+      "title": "An enterprise agent’s correct answer depends on who is asking",
+      "edition_date": "2026-12-03",
+      "story_key": "https://arxiv.org/abs/2612.03696"
+    },
+    {
+      "article_id": "art_aefb1c9234289f7f",
+      "title": "CellGemma’s cancer-cell tests show why context still matters",
+      "edition_date": "2026-12-02",
+      "story_key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
+    },
+    {
+      "article_id": "art_0578a492dd719d53",
+      "title": "OpenAI and AWS expand cyber access with expiring credits",
+      "edition_date": "2026-12-02",
+      "story_key": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "article_id": "art_a2efeeb2a86a06e1",
+      "title": "Datasette’s new LLM release separates tracing from prompt contents",
+      "edition_date": "2026-12-06",
+      "story_key": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0"
+    },
+    {
+      "article_id": "art_0cc8ad6c16bce674",
+      "title": "Amazon releases Ergo with open weights and a licensing condition",
+      "edition_date": "2026-12-02",
+      "story_key": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "article_id": "art_4346a676d698d15a",
+      "title": "Gemini changes session rules while keeping earlier turns cached",
+      "edition_date": "2026-12-04",
+      "story_key": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+    },
+    {
+      "article_id": "art_e0b4dc8399b8debf",
+      "title": "Anthropic delays its next pretraining run until at least January",
+      "edition_date": "2026-12-01",
+      "story_key": "https://x.com/DarioAmodei/status/2127395811915145423"
+    },
+    {
+      "article_id": "art_f428fd236726746d",
+      "title": "Mistral’s watermark test shows why model and length matter",
+      "edition_date": "2026-12-03",
+      "story_key": "https://mistral.ai/news/keyrings-textorca-watermark"
+    },
+    {
+      "article_id": "art_ff49d7bf35b170fb",
+      "title": "Scarlet’s new release keeps review beside the video",
+      "edition_date": "2026-11-29",
+      "story_key": "https://github.com/Forward-Future/scarlet/releases/tag/v0.1.694"
+    },
+    {
+      "article_id": "art_945434b71ed25cba",
+      "title": "OpenAI explains what its alignment tests leave unmeasured",
+      "edition_date": "2026-12-04",
+      "story_key": "https://openai.com/index/how-we-measure-alignment"
+    },
+    {
+      "article_id": "art_e3dd661c300d4bce",
+      "title": "Stripe’s agent shopping growth still needs a denominator",
+      "edition_date": "2026-11-29",
+      "story_key": "https://x.com/ernietedeschi/status/2126761033972727947"
+    },
+    {
+      "article_id": "art_9dc3ec5984b24a79",
+      "title": "The RBA connects AI resilience to shared dependencies",
+      "edition_date": "2026-11-30",
+      "story_key": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html"
+    },
+    {
+      "article_id": "art_0bb7c26a63fa0d9d",
+      "title": "AWS Quick puts source-linked edits inside office documents",
+      "edition_date": "2026-12-01",
+      "story_key": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+    },
+    {
+      "article_id": "art_4cd07d5108f2806d",
+      "title": "China’s future AI models face an overseas compute constraint",
+      "edition_date": "2026-11-30",
+      "story_key": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+    },
+    {
+      "article_id": "art_b29cd02dde08de01",
+      "title": "OpenAI’s usage study separates model demand from useful work",
+      "edition_date": "2026-12-03",
+      "story_key": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+      "article_id": "art_57b63e3d5097ec1c",
+      "title": "ASIC’s AI cold-call warning reaches beyond the bot’s voice",
+      "edition_date": "2026-11-30",
+      "story_key": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super"
+    },
+    {
+      "article_id": "art_4cb875fa8c036c79",
+      "title": "Intuit’s NightFalcon report connects findings to business rules",
+      "edition_date": "2026-12-04",
+      "story_key": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+      "article_id": "art_4f74d0be62886077",
+      "title": "OpenAI and Anthropic advance their cryptography migration plans",
+      "edition_date": "2026-12-06",
+      "story_key": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    }
+  ],
+  "deduplication": "Read seven preceding editions and 21 full articles, including all preceding seven calendar days. No selected URL or development repeats them. Nadella is a new vendor strategy essay, distinct from December 3 OpenAI usage measurements. Tidal and the Sunday minister interview have not been covered. No update_of required.",
+  "candidates": [
+    {
+      "key": "nadella",
+      "status": "selected",
+      "original_published_at": "2026-12-06T15:39:46Z",
+      "reason": "Original X article timestamp is inside the window; curated midnight December 7 is a discovery placeholder.",
+      "evidence": {
+        "url": "https://x.com/satyanadella/status/2129601701812592963",
+        "checked_at": "2026-12-07T12:59:26.777650+00:00",
+        "status": 200,
+        "final_url": "https://x.com/satyanadella/status/2129601701812592963",
+        "sha256": "cea16a566562cd8aa65fbe0deeb529515c9827b496e0fde4e959fc0189f75fae",
+        "text_length": 9927,
+        "meta_dates": [
+          {
+            "property": "article:published_time",
+            "content": "2026-12-06T15:39:46.000Z"
+          }
+        ]
+      }
+    },
+    {
+      "key": "capital",
+      "status": "outside_window",
+      "original_published_at": "2026-12-04T19:46:44Z",
+      "reason": "Original X article is older than the reporting window.",
+      "evidence": {
+        "url": "https://x.com/eladgil/status/2128939075524821248",
+        "checked_at": "2026-12-07T12:59:26.777998+00:00",
+        "status": 200,
+        "final_url": "https://x.com/eladgil/status/2128939075524821248",
+        "sha256": "6d408d4868b7357f851798db4b5548b9b4ebb35a7dae20c333189cde8c347e16",
+        "text_length": 4368,
+        "meta_dates": [
+          {
+            "property": "article:published_time",
+            "content": "2026-12-04T19:46:44.000Z"
+          }
+        ]
+      }
+    },
+    {
+      "key": "minimax",
+      "status": "outside_window",
+      "original_published_at": "2026-12-04T12:00:00Z",
+      "reason": "Original announcement JSON-LD publication and modification are both December 4. No substantive in-window update verified.",
+      "evidence": {
+        "url": "https://www.minimax.io/blog/m4",
+        "checked_at": "2026-12-07T12:59:26.778075+00:00",
+        "status": 200,
+        "final_url": "https://www.minimax.io/blog/m4",
+        "sha256": "f40a49971d8fa5f574bb9ae3b25993852c1e71cd9ff987d364043202727752a7",
+        "text_length": 16013,
+        "meta_dates": []
+      }
+    },
+    {
+      "key": "qwen",
+      "status": "outside_window",
+      "original_published_at": "2026-12-04T00:00:00.782Z",
+      "reason": "Original Hugging Face Article datePublished and visible date are December 4. Recent comment times do not renew the announcement.",
+      "evidence": {
+        "url": "https://huggingface.co/blog/qwen4",
+        "checked_at": "2026-12-07T12:59:26.778127+00:00",
+        "status": 200,
+        "final_url": "https://huggingface.co/blog/qwen4",
+        "sha256": "37eb3d393d45526744e8c620e4b6c393fb3dc2ab76bff9a25c6f43ee2ec63863",
+        "text_length": 25763,
+        "meta_dates": [],
+        "time_elements": [
+          "<time datetime=\"2026-12-07T12:22:50\" title=\"Mon, 07 Dec 2026 12:22:50 GMT\">37 minutes ago</time>"
+        ]
+      }
+    },
+    {
+      "key": "design",
+      "status": "outside_window",
+      "original_published_at": "2026-12-02T13:15:40Z",
+      "reason": "HBR original article metadata is December 2, despite December 7 discovery.",
+      "evidence": {
+        "url": "https://hbr.org/2026/12/companies-are-cutting-design-budgets-to-pay-for-ai-and-its-costing-them",
+        "checked_at": "2026-12-07T12:59:26.778173+00:00",
+        "status": 200,
+        "final_url": "https://hbr.org/2026/12/companies-are-cutting-design-budgets-to-pay-for-ai-and-its-costing-them",
+        "sha256": "87c532eca4034c0e46acfc5bd8de383e5319d077a64bebcf8ab89aa3df022045",
+        "text_length": 1638,
+        "meta_dates": [
+          {
+            "property": "article:published_time",
+            "content": "2026-12-02T13:15:40.000+00:00",
+            "data-testid": "meta"
+          },
+          {
+            "property": "article:modified_time",
+            "data-testid": "meta"
+          }
+        ]
+      }
+    },
+    {
+      "key": "honeytokens",
+      "status": "outside_window",
+      "original_published_at": "2026-12-03T00:00:00Z",
+      "reason": "Anthropic original and visible date are December 3; modification December 3 16:05:18.153Z is also outside.",
+      "evidence": {
+        "url": "https://www.anthropic.com/research/honeytokens",
+        "checked_at": "2026-12-07T12:59:26.778216+00:00",
+        "status": 200,
+        "final_url": "https://www.anthropic.com/research/honeytokens",
+        "sha256": "e2949af57e47ab7e074dfa702e054d3bd97be12eabd8ac8ef9e0591af64895dd",
+        "text_length": 8383,
+        "meta_dates": [
+          {
+            "property": "article:published_time",
+            "content": "2026-12-03T00:00:00.000Z"
+          },
+          {
+            "property": "article:modified_time",
+            "content": "2026-12-03T16:05:18.153Z"
+          }
+        ],
+        "time_elements": [
+          "<time datetime=\"2026-12-03\">Dec 3, 2026</time>"
+        ]
+      }
+    },
+    {
+      "key": "reuters",
+      "status": "source_unavailable",
+      "original_published_at": null,
+      "reason": "Original direct request returned HTTP 401; web reader also could not open the original. No complete original or timestamp verified; not selected from summaries.",
+      "evidence": {
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "checked_at": "2026-12-07T12:59:27.109869+00:00",
+        "error": "HTTP Error 401: HTTP Forbidden",
+        "meta_dates": []
+      }
+    },
+    {
+      "key": "tencent",
+      "status": "source_incomplete",
+      "original_published_at": null,
+      "reason": "The linked original returned an application shell with only ten extracted text characters and no original publication evidence. Not selected.",
+      "evidence": {
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "checked_at": "2026-12-07T12:59:27.212635+00:00",
+        "status": 200,
+        "final_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "sha256": "18f6925445ff8d4c01633ba2e214ea86a04f15e2b26737f3416beaf95f566174",
+        "text_length": 10,
+        "meta_dates": []
+      }
+    },
+    {
+      "key": "local",
+      "status": "original_time_unresolved",
+      "original_published_at": null,
+      "reason": "Original supplies December 6 as a date only. No evidenced publisher timezone or exact original instant; exclude uncertain boundary rather than infer timezone.",
+      "evidence": {
+        "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+        "checked_at": "2026-12-07T12:59:27.247053+00:00",
+        "status": 200,
+        "final_url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+        "sha256": "92c124f3737ca2a2174ad9e75d38fafa54ca2c495ac626c896f872cfd4d530b5",
+        "text_length": 6859,
+        "meta_dates": [],
+        "time_elements": [
+          "<time class=\"post-date\" datetime=\"2026-12-06\">2026-12-06</time>"
+        ]
+      }
+    },
+    {
+      "key": "jasco",
+      "status": "outside_window",
+      "original_published_at": "2026-12-03T15:45:20Z",
+      "reason": "arXiv v1 submission history is December 3, not the December 7 discovery timestamp; no revised version.",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2612.06384",
+        "checked_at": "2026-12-07T12:59:27.290388+00:00",
+        "status": 200,
+        "final_url": "https://arxiv.org/abs/2612.06384",
+        "sha256": "f477ce4c60c910c026fb725e2ebc4e1794165aad8f887a7cf56c836c2ad24ed6",
+        "text_length": 4236,
+        "meta_dates": [
+          {
+            "name": "citation_date",
+            "content": "2026/12/03"
+          },
+          {
+            "name": "citation_online_date",
+            "content": "2026/12/03"
+          }
+        ]
+      }
+    },
+    {
+      "key": "confinement",
+      "status": "outside_window",
+      "original_published_at": "2026-12-04T17:36:43Z",
+      "reason": "arXiv v1 submission history is December 4, not December 7 discovery; no revised version.",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2612.07857",
+        "checked_at": "2026-12-07T12:59:27.340851+00:00",
+        "status": 200,
+        "final_url": "https://arxiv.org/abs/2612.07857",
+        "sha256": "d4a00e32f2f1a99456bea13c12d6f0bf7c22f1a715414947ae46b62e9bd2098e",
+        "text_length": 5240,
+        "meta_dates": [
+          {
+            "name": "citation_date",
+            "content": "2026/12/04"
+          },
+          {
+            "name": "citation_online_date",
+            "content": "2026/12/04"
+          }
+        ]
+      }
+    },
+    {
+      "key": "bug-report",
+      "status": "insufficient_corroboration",
+      "original_published_at": "2026-12-06T22:49:51Z",
+      "reason": "Original user post is in-window but insufficient alone to establish product behavior, scope or billing. No vendor confirmation verified.",
+      "evidence": {
+        "url": "https://twitter.com/game00dev/status/2129709935953076495",
+        "checked_at": "2026-12-07T13:00:34.594313+00:00",
+        "status": 200,
+        "final_url": "https://x.com/game00dev/status/2129709935953076495",
+        "sha256": "3de3cdf2a224b0813ac1b4f9dd26c23a25030a08889c389d9d5fec50e93977c4",
+        "text_length": 274,
+        "meta_dates": [
+          {
+            "property": "article:published_time",
+            "content": "2026-12-06T22:49:51.000Z"
+          }
+        ]
+      }
+    },
+    {
+      "key": "gist",
+      "status": "outside_window",
+      "original_published_at": "2026-10-18T00:51:35Z",
+      "reason": "GitHub API gives original creation October 18 and latest content revision November 13 04:37:13Z. updated_at December 7 13:00:51Z is after cutoff and is not a content-publication date.",
+      "evidence": {
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "checked_at": "2026-12-07T13:00:34.594395+00:00",
+        "status": 200,
+        "final_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "sha256": "537d860efaa470088a7b9c427fe3d1804f4931ed3e302b8e870d4f766b42f9b0",
+        "text_length": 9588,
+        "meta_dates": []
+      }
+    },
+    {
+      "key": "tidal",
+      "status": "selected",
+      "original_published_at": "2026-12-06T12:00:00Z",
+      "reason": "WIRED original metadata agrees across JSON-LD and article:published_time. New interview about impending operation of a November 25 announcement, not a newly enacted ban.",
+      "evidence": {
+        "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+        "checked_at": "2026-12-07T13:00:34.593833+00:00",
+        "status": 200,
+        "final_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+        "sha256": "ec7bcdae800172cacec13515845bd02d3137a8eabbf1e9a7711697b20210e419",
+        "text_length": 4129,
+        "meta_dates": [
+          {
+            "property": "article:published_time",
+            "content": "2026-12-06T12:00:00.000Z"
+          },
+          {
+            "property": "article:modified_time",
+            "content": "2026-12-06T12:00:00.000Z"
+          }
+        ],
+        "time_elements": [
+          "<time class=\"SplitScreenContentHeaderPublishDate-fCOwWm fJlxYj\" data-testid=\"ContentHeaderPublishDate\">Dec 6, 2026 7:00 AM</time>"
+        ]
+      }
+    },
+    {
+      "key": "guardian",
+      "status": "selected_via_original_broadcaster",
+      "original_published_at": "2026-12-06T10:28:41Z",
+      "reason": "Saved ranked-feed story led to the Sunday interview. Full BBC original is the published source and controls eligibility at December 6 11:14:41.339Z; Guardian original/modification also precede cutoff.",
+      "evidence": {
+        "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+        "checked_at": "2026-12-07T13:00:34.594197+00:00",
+        "status": 200,
+        "final_url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+        "sha256": "f94b83a8b5e278e73c29b5487bc47b83ab075a7232dd55784bf8393b0fe809b4",
+        "text_length": 4619,
+        "meta_dates": [
+          {
+            "property": "article:modified_time",
+            "content": "2026-12-06T20:31:17.000Z"
+          },
+          {
+            "property": "article:published_time",
+            "content": "2026-12-06T10:28:41.000Z"
+          }
+        ],
+        "time_elements": [
+          "<time data-locale=\"en-us\" datetime=\"2026-12-05T15:20:27.000Z\" title=\"Saturday, December 5, 2026 at 10:20 AM Eastern Standard Time\">2d ago</time>",
+          "<time data-locale=\"en-us\" datetime=\"2026-12-04T18:12:21.000Z\" title=\"Friday, December 4, 2026 at 01:12 PM Eastern Standard Time\">3d ago</time>"
+        ]
+      }
+    }
+  ],
+  "source_limits": [
+    "All three selected originals were fully read, with direct BBC access succeeding when web reader failed. No research or production failure is described as a quiet day.",
+    "Tidal policy API created_at 2026-06-23T12:16:33Z, updated_at 2026-11-24T13:56:17Z, supporting version precedes cutoff. Original ban announcement visibly dates November 25. Earlier vendor estimate 27 million and new WIRED estimate 29 million are not treated as comparable measurements of growth.",
+    "Nadella’s Unilever claims remain attributed and unquantified; no independent cost or accuracy measurement is asserted.",
+    "BBC original datePublished 2026-12-06T11:14:41.339Z, dateModified 2026-12-06T14:43:37.990Z. Guardian last modification 2026-12-06T20:31:17Z is preserved but not used to renew the event. Yahoo syndication is corroboration only; BBC original controls.",
+    "Reuters unavailable, Tencent incomplete shell, local essay uncertain timezone and a single-user product allegation were exclusions, not claims of candidate exhaustion."
+  ],
+  "capitalization": "Current explicit user AP sentence-style instruction governs newly authored publication headlines, overriding checked-in older title-case policy without editing policies or history.",
+  "scope": "Tracked editorial paths only; no application, design fixture, approved screenshot, policy, workflow, DNS, schedule or model changes.",
+  "publication_state": "Prepared; all six deterministic stages and 513 local readback checks passed. Guarded ship and public verification pending.",
+  "required_action": "Commit and ship, then verify exact-SHA deployment and all public targets."
+}
