@@ -1,0 +1,93 @@
+{
+  "recorded_at": "2026-12-08T13:12:46.596750Z",
+  "reader_contract": "2.0.3",
+  "article_contract": 2,
+  "state": "published_and_publicly_verified",
+  "content_commit": "bece220a8d8ad8cab0e0871c8efd36bd07c9f8df",
+  "run_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/48066915243",
+  "run_id": 48066915243,
+  "run_attempt": 1,
+  "pages_deployment_id": 8379211398,
+  "deployed_at": "2026-12-08T13:12:15Z",
+  "public_checked_at": "2026-12-08T13:12:40.963684Z",
+  "public_check_count": 517,
+  "public_url_count": 41,
+  "published_edition": "https://yesterdai.tedt.org/editions/2026-12-08/",
+  "articles": [
+    {
+      "article_id": "art_970eb7cfb3aeecff",
+      "slug": "carbon-arc-pipeline-generation-and-delivery",
+      "word_count": 306,
+      "format": "brief",
+      "hero": "omitted for focused brief",
+      "url": "https://yesterdai.tedt.org/articles/carbon-arc-pipeline-generation-and-delivery/",
+      "eligibility": {
+        "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+        "published_at": "2026-12-07T16:03:32Z",
+        "precision": "second",
+        "verification": "meta",
+        "evidence": "The original AWS article:published_time and article:modified_time both give 2026-12-07T08:03:32-08:00; visible time datetime agrees. This is newly published customer reporting about an August deployment, not a new platform launch.",
+        "verified_at": "2026-12-08T13:05:05.345951Z",
+        "event": "original_publication"
+      },
+      "feed_snapshot": "docs/runs/2026-12-08-feed-snapshot.json",
+      "tldr": "Carbon Arc reports 152-minute code builds, yet a 36-day delivery median. Review capacity remains part of the business case for faster generation."
+    },
+    {
+      "article_id": "art_99190fc08c515a78",
+      "slug": "danco-ai-software-cost-and-disruption",
+      "word_count": 294,
+      "format": "brief",
+      "hero": "omitted for focused brief",
+      "url": "https://yesterdai.tedt.org/articles/danco-ai-software-cost-and-disruption/",
+      "eligibility": {
+        "url": "https://x.com/Alex_Danco/status/2129957451847864729",
+        "published_at": "2026-12-07T15:13:23.000Z",
+        "precision": "second",
+        "verification": "meta",
+        "evidence": "Original X article:published_time is 2026-12-07T15:13:23.000Z and its visible footer gives 3:13 PM on December 7. December 8 midnight in the curated feed is a discovery placeholder.",
+        "verified_at": "2026-12-08T13:05:05.345951Z",
+        "event": "original_publication"
+      },
+      "feed_snapshot": "docs/runs/2026-12-08-feed-snapshot.json",
+      "tldr": "Danco asks whether custom AI software’s lower build cost survives its operating costs. Compare the same job and the responsibility for maintaining it."
+    },
+    {
+      "article_id": "art_e8fe3514b24d4b29",
+      "slug": "distillation-formatting-and-model-judges",
+      "word_count": 312,
+      "format": "brief",
+      "hero": "omitted for focused brief",
+      "url": "https://yesterdai.tedt.org/articles/distillation-formatting-and-model-judges/",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.10488",
+        "published_at": "2026-12-08T01:00:00Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "The original v1 submission is 2026-12-07T07:21:24Z, preserved separately. The paper appears as new submission [89] in the arXiv cs.CL listing headed Tuesday, 8 December 2026. The official availability schedule releases the Friday 14:00–Monday 14:00 Eastern batch on Monday at 20:00 Eastern, or December 8 01:00 UTC. Both submission and verified public announcement fall within the 36-hour window. The ranked feed timestamp is discovery evidence only.",
+        "verified_at": "2026-12-08T13:05:05.345951Z",
+        "event": "first_public_announcement"
+      },
+      "feed_snapshot": "docs/runs/2026-12-08-feed-snapshot.json",
+      "tldr": "A distillation preprint finds inherited formatting changes some judge scores. It also finds a smaller factual gain, with a narrow model and document scope."
+    }
+  ],
+  "article_count": 3,
+  "brief_count": 3,
+  "analysis_count": 0,
+  "quick_hits": 0,
+  "shortfall": 0,
+  "new_heroes": 0,
+  "retained_images": 28,
+  "preserved_files": 185,
+  "source_exclusions": {
+    "outside_window": 1,
+    "unresolved_original_time": 2,
+    "duplicate_prior_coverage": 1
+  },
+  "screened_not_selected": 4,
+  "malformed_feed_exclusions": 0,
+  "dependency_recovery": "Initial missing locked Ruby gem resolved by frozen bundle installation in temporary BUNDLE_PATH; no application or lockfile edits. Successful full rerun and guarded ship.",
+  "required_user_action": "None.",
+  "documentation": "This record commits the observed content deployment and public verification. Final documentation commit must also pass unchanged guarded ship, exact-SHA deployment and public readback. Final receipts remain in /private/tmp/yesterdai-20261208 and automation memory to avoid a recursive documentation deployment loop."
+}

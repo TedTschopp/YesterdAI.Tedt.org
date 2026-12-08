@@ -14,4 +14,15 @@ Carbon Arc's new case study concerns a platform live since August. Keep 152-minu
 
 **Preflight:** all six deterministic stages passed after dependency restoration: 44 Python unit tests; 38 editions and 123 articles validated; strict Jekyll build; 123 Pagefind articles; 174 HTML pages; four JavaScript tests and publication smoke. Python 3.14.10, Node 26.12.1, Ruby 3.2.9. Full local verification receipt records the additional public-surface and preservation checks.
 
-**Publication:** prepared and fully locally validated; pending commit and unchanged guarded `scripts/publish.py ship`. Exact pushed SHA, hosted gates, GitHub Pages receipt and public edition/article/retained-hero verification remain required. Published URLs and observed outcome will be recorded after deployment. No user action currently needed.
+**Publication:** content commit `bece220a8d8ad8cab0e0871c8efd36bd07c9f8df` shipped through unchanged `scripts/publish.py ship`, with every deterministic check repeated and passing. No force push or concurrent rebase. [Build and publish run 48066915243](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/48066915243), attempt 1, passed hosted build, reader/accessibility, fixed visual and analytics gates. GitHub Pages receipt **8379211398** deployed that exact SHA at **2026-12-08T13:12:15Z**. Full public readback at **2026-12-08T13:12:40.963684Z** passed **517 checks across 41 URLs**, including complete bodies, matching metadata, publication bylines/dates, source/feed identities, lead and section order, archive/search/sitemap, disclosure, freshness, and all 28 retained image bytes. All 185 prior editorial/image files remain unchanged.
+
+Published URLs:
+
+- https://yesterdai.tedt.org/editions/2026-12-08/
+- https://yesterdai.tedt.org/articles/carbon-arc-pipeline-generation-and-delivery/
+- https://yesterdai.tedt.org/articles/danco-ai-software-cost-and-disruption/
+- https://yesterdai.tedt.org/articles/distillation-formatting-and-model-judges/
+
+**Required action:** None for the user. Three briefs live, zero shortfall, no new heroes. Exclusions: one old original, two unresolved dates and one previously covered development; four other candidates screened but not selected after target met, with no exhaustion claim. Both feeds succeeded with zero malformed records. Current contract 2.0.3, AP sentence-style headlines and truthful byline/disclosure preserved.
+
+The final documentation commit must also pass guarded ship and exact-SHA/public verification. Its observed final receipts will remain in `/private/tmp/yesterdai-20261208/` and automation memory, without another recursive evidence-only deployment. Tracked work stays within the editorial paths; application, policies, approved fixtures/screenshots, workflows, DNS, schedule and model remain unchanged.

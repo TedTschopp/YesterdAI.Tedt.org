@@ -1,0 +1,14 @@
+{
+  "started_at": "2026-12-08T13:08:19.810713Z",
+  "finished_at": "2026-12-08T13:08:25.759457Z",
+  "command": [
+    ".venv/bin/python",
+    "scripts/publish.py",
+    "ship"
+  ],
+  "exit_code": 0,
+  "before": "bece220a8d8ad8cab0e0871c8efd36bd07c9f8df",
+  "pushed_commit": "bece220a8d8ad8cab0e0871c8efd36bd07c9f8df",
+  "after": "bece220a8d8ad8cab0e0871c8efd36bd07c9f8df",
+  "log": "/tmp/yesterdai-20261208/ship-content.log"
+}
