@@ -1,0 +1,219 @@
+{
+  "recorded_at": "2026-12-08T13:07:08.555356Z",
+  "originals": {
+    "anthropic": {
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "checked_at": "2026-12-08T13:01:41.565391+00:00",
+      "status": 200,
+      "final_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "sha256": "cd867dd824f61fdce5d17b8e87112f75e4797f10f69a9be7f9d4de88b68e4e0d",
+      "time": [],
+      "text_length": 31238,
+      "date_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-07"
+        }
+      ]
+    },
+    "reward": {
+      "url": "https://arxiv.org/abs/2612.10167",
+      "checked_at": "2026-12-08T13:01:41.784279+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.10167",
+      "sha256": "2a60ea301771a256df2c9543f0dd064961a044067254854e55b703da200ded3f",
+      "time": [],
+      "text_length": 4831,
+      "date_metadata": [
+        {
+          "name": "citation_date",
+          "content": "2026/12/07"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/07"
+        }
+      ]
+    },
+    "govern": {
+      "url": "https://arxiv.org/abs/2612.07908",
+      "checked_at": "2026-12-08T13:01:41.565629+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.07908",
+      "sha256": "9bddfbf7ae9b785591f1852e5971227325e24a3b3c0ae20057ead6ed3c1328dd",
+      "time": [],
+      "text_length": 4170,
+      "date_metadata": [
+        {
+          "name": "citation_date",
+          "content": "2026/12/04"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/04"
+        }
+      ]
+    },
+    "distillation": {
+      "url": "https://arxiv.org/abs/2612.10488",
+      "checked_at": "2026-12-08T13:01:41.804432+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.10488",
+      "sha256": "d64cb804fd5211bc3d2a566e01306ef62b182265fc7f40b7c36ede7764ea53c3",
+      "time": [],
+      "text_length": 4976,
+      "date_metadata": [
+        {
+          "name": "citation_date",
+          "content": "2026/12/07"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/07"
+        }
+      ]
+    },
+    "arxiv-cl-new": {
+      "url": "https://arxiv.org/list/cs.CL/new",
+      "checked_at": "2026-12-08T13:02:41.549267+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/list/cs.CL/new",
+      "sha256": "ee516953cd736d3ef44acf27a4e5b6a880d8595e0a6fb9a16596e51a2976a8ac",
+      "time": [],
+      "text_length": 678167,
+      "date_metadata": []
+    },
+    "carbon": {
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+      "checked_at": "2026-12-08T13:01:41.565542+00:00",
+      "status": 200,
+      "final_url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+      "sha256": "b83237c3d4d7860ba08dddb2be97d10177c826395afef03211468501fdde5aca",
+      "time": [
+        "<time datetime=\"2026-12-07T08:03:32-08:00\" property=\"datePublished\">07 DEC 2026</time>"
+      ],
+      "text_length": 9584,
+      "date_metadata": [
+        {
+          "property": "og:updated_time",
+          "content": "2026-12-07T08:03:32-08:00"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-07T08:03:32-08:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-07T08:03:32-08:00"
+        }
+      ]
+    },
+    "netflix-original": {
+      "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+      "checked_at": "2026-12-08T13:02:41.549471+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "date_metadata": []
+    },
+    "handwriting": {
+      "url": "https://arxiv.org/abs/2612.09404",
+      "checked_at": "2026-12-08T13:01:41.719451+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.09404",
+      "sha256": "c3ab147c323031535d235d3a0d4d6a4d6b39e761eb29893c91a9fedc708e8f7f",
+      "time": [],
+      "text_length": 4511,
+      "date_metadata": [
+        {
+          "name": "citation_date",
+          "content": "2026/12/06"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/06"
+        }
+      ]
+    },
+    "netflix": {
+      "url": "https://netflixtechblog.medium.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+      "checked_at": "2026-12-08T13:01:41.565295+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "date_metadata": []
+    },
+    "danco": {
+      "url": "https://x.com/Alex_Danco/status/2129957451847864729",
+      "checked_at": "2026-12-08T13:01:41.564833+00:00",
+      "status": 200,
+      "final_url": "https://x.com/Alex_Danco/status/2129957451847864729",
+      "sha256": "c337e67c1956fe68e71c016d8a92b026fd3a1df4b1318b30b1a5877953e9bf4f",
+      "time": [],
+      "text_length": 18421,
+      "date_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-07T15:13:23.000Z"
+        }
+      ]
+    },
+    "arxiv-availability": {
+      "url": "https://info.arxiv.org/help/availability.html",
+      "checked_at": "2026-12-08T13:02:41.549370+00:00",
+      "status": 200,
+      "final_url": "https://info.arxiv.org/help/availability.html",
+      "sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990",
+      "time": [],
+      "text_length": 2683,
+      "date_metadata": []
+    },
+    "deepwork": {
+      "url": "https://arxiv.org/abs/2612.08483",
+      "checked_at": "2026-12-08T13:01:41.691382+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.08483",
+      "sha256": "da5b85e18a4bc79d60b58dda60bdbb03605703839c47c931c922924d7d672429",
+      "time": [],
+      "text_length": 4818,
+      "date_metadata": [
+        {
+          "name": "citation_date",
+          "content": "2026/12/05"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/05"
+        }
+      ]
+    },
+    "distillation-full": {
+      "url": "https://arxiv.org/html/2612.10488v1",
+      "checked_at": "2026-12-08T13:02:41.548893+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.10488v1",
+      "sha256": "18f512128099ef4e9c9be112153b832bdb9503562b26c401a53b904911c96baf",
+      "time": [],
+      "text_length": 43672,
+      "date_metadata": []
+    },
+    "bain": {
+      "url": "https://www.bain.com/insights/ai-agents-are-spending-are-cfos-in-control/",
+      "checked_at": "2026-12-08T13:01:41.565470+00:00",
+      "status": 200,
+      "final_url": "https://www.bain.com/insights/ai-agents-are-spending-are-cfos-in-control/",
+      "sha256": "e3efadaf43a3e085910b3cea2be62a2340493734cb02e314b1a5c4ea5f25bf04",
+      "time": [],
+      "text_length": 12715,
+      "date_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-11-23T14:00:00.0000000+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-11-23T14:03:25.0000000+00:00"
+        }
+      ]
+    }
+  },
+  "web_fallback": {
+    "netflix": "Complete original read through web reader; relative date alone is insufficient. Direct-domain 403 errors retained."
+  }
+}

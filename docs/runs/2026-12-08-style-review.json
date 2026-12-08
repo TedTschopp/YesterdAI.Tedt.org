@@ -1,0 +1,40 @@
+{
+  "recorded_at": "2026-12-08T13:07:08.555356Z",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "complete_editing_pass": true,
+  "review": [
+    "Concrete openings name the particular cost or measurement problem.",
+    "Causal reasoning connects a reported mechanism to the person reviewing or buying the work.",
+    "No invented personal experience, opinion, review, deployment or hands-on experiment. Publication byline and footer/About disclosure preserved.",
+    "Danco’s service-queue example is explicitly hypothetical; no decorative analogy added.",
+    "Read all three bodies as continuous prose; remove redundant summary and corporate filler. End on the consequence for delivery, maintenance or acceptance.",
+    "Manually check headline proper names, acronyms, sentence-style capitalization and 12-word maximum.",
+    "Optional body-only style diagnostics found no generic phrases or first-person claims. Diagnostic counts differ from the canonical publication tokenizer; publication reading time uses publish.py."
+  ],
+  "articles": [
+    {
+      "article_id": "art_970eb7cfb3aeecff",
+      "slug": "carbon-arc-pipeline-generation-and-delivery",
+      "word_count": 306,
+      "format": "brief",
+      "hero": "omitted for focused brief"
+    },
+    {
+      "article_id": "art_99190fc08c515a78",
+      "slug": "danco-ai-software-cost-and-disruption",
+      "word_count": 294,
+      "format": "brief",
+      "hero": "omitted for focused brief"
+    },
+    {
+      "article_id": "art_e8fe3514b24d4b29",
+      "slug": "distillation-formatting-and-model-judges",
+      "word_count": 312,
+      "format": "brief",
+      "hero": "omitted for focused brief"
+    }
+  ],
+  "hero_policy": "Three focused briefs omit new heroes. All 28 retained images preserved."
+}

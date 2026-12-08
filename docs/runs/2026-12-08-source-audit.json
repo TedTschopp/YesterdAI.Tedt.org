@@ -1,0 +1,532 @@
+{
+  "recorded_at": "2026-12-08T13:07:08.555356Z",
+  "reader_contract": "2.0.3",
+  "article_contract": 2,
+  "edition_date": "2026-12-08",
+  "cutoff": "2026-12-08T05:00:00-08:00",
+  "window_start": "2026-12-07T01:00:00Z",
+  "base_commit": "60e4e7a4e5300e566985b37c8b6053cdb3864aa4",
+  "discovery": {
+    "checked_at": "2026-12-08T13:00:31.670497Z",
+    "feeds": {
+      "curated": {
+        "url": "https://rss.tedt.org/ai_rss_feed.json",
+        "valid_items": 250,
+        "malformed_exclusions": 0,
+        "sha256": "963468011a55f2fda0c5b6cc43b1d31dd8ab6a4fca0db221569662a09e89a2f8"
+      },
+      "top": {
+        "url": "https://rss.tedt.org/feeds/top.json",
+        "valid_items": 80,
+        "malformed_exclusions": 0,
+        "sha256": "5d9a8f6f52861c45d1d2e0b74808d60c6564fedfb145bc64679fc9bbbd0ad9f6"
+      }
+    },
+    "wire_items": 80,
+    "midnight_utc": "Curated discovery date-only placeholders; never original publication evidence.",
+    "feed_failure": false
+  },
+  "deduplication": {
+    "prior_editions": [
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-06",
+      "2026-12-07"
+    ],
+    "article_count": 21,
+    "calendar_window": "December 1–7; read seven preceding available editions November 30–December 7, including all available preceding-seven-calendar-day coverage. December 5 edition is absent; no backfill created.",
+    "articles": [
+      {
+        "article_id": "art_0cc8ad6c16bce674",
+        "edition_date": "2026-12-02",
+        "title": "Amazon releases Ergo with open weights and a licensing condition",
+        "story_key": "https://www.aboutamazon.com/amazon-ergo"
+      },
+      {
+        "article_id": "art_e0b4dc8399b8debf",
+        "edition_date": "2026-12-01",
+        "title": "Anthropic delays its next pretraining run until at least January",
+        "story_key": "https://x.com/DarioAmodei/status/2127395811915145423"
+      },
+      {
+        "article_id": "art_57b63e3d5097ec1c",
+        "edition_date": "2026-11-30",
+        "title": "ASIC’s AI cold-call warning reaches beyond the bot’s voice",
+        "story_key": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super"
+      },
+      {
+        "article_id": "art_0bb7c26a63fa0d9d",
+        "edition_date": "2026-12-01",
+        "title": "AWS Quick puts source-linked edits inside office documents",
+        "story_key": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+      },
+      {
+        "article_id": "art_aefb1c9234289f7f",
+        "edition_date": "2026-12-02",
+        "title": "CellGemma’s cancer-cell tests show why context still matters",
+        "story_key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
+      },
+      {
+        "article_id": "art_4cd07d5108f2806d",
+        "edition_date": "2026-11-30",
+        "title": "China’s future AI models face an overseas compute constraint",
+        "story_key": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+      },
+      {
+        "article_id": "art_a2efeeb2a86a06e1",
+        "edition_date": "2026-12-06",
+        "title": "Datasette’s new LLM release separates tracing from prompt contents",
+        "story_key": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0"
+      },
+      {
+        "article_id": "art_0adba4022caf53f2",
+        "edition_date": "2026-12-06",
+        "title": "Engineering’s AI gains still need time for mentoring",
+        "story_key": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html"
+      },
+      {
+        "article_id": "art_959885d0838b29a8",
+        "edition_date": "2026-12-03",
+        "title": "An enterprise agent’s correct answer depends on who is asking",
+        "story_key": "https://arxiv.org/abs/2612.03696"
+      },
+      {
+        "article_id": "art_4346a676d698d15a",
+        "edition_date": "2026-12-04",
+        "title": "Gemini changes session rules while keeping earlier turns cached",
+        "story_key": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+      },
+      {
+        "article_id": "art_2e598992e77a1b9f",
+        "edition_date": "2026-12-01",
+        "title": "Google separates search history from future AI training",
+        "story_key": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
+      },
+      {
+        "article_id": "art_4cb875fa8c036c79",
+        "edition_date": "2026-12-04",
+        "title": "Intuit’s NightFalcon report connects findings to business rules",
+        "story_key": "https://openai.com/business/customer-stories/intuit"
+      },
+      {
+        "article_id": "art_f428fd236726746d",
+        "edition_date": "2026-12-03",
+        "title": "Mistral’s watermark test shows why model and length matter",
+        "story_key": "https://mistral.ai/news/keyrings-textorca-watermark"
+      },
+      {
+        "article_id": "art_1e78d032024c7e61",
+        "edition_date": "2026-12-07",
+        "title": "Nadella puts AI’s value in the system around the model",
+        "story_key": "https://x.com/satyanadella/status/2129601701812592963"
+      },
+      {
+        "article_id": "art_945434b71ed25cba",
+        "edition_date": "2026-12-04",
+        "title": "OpenAI explains what its alignment tests leave unmeasured",
+        "story_key": "https://openai.com/index/how-we-measure-alignment"
+      },
+      {
+        "article_id": "art_4f74d0be62886077",
+        "edition_date": "2026-12-06",
+        "title": "OpenAI and Anthropic advance their cryptography migration plans",
+        "story_key": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      {
+        "article_id": "art_0578a492dd719d53",
+        "edition_date": "2026-12-02",
+        "title": "OpenAI and AWS expand cyber access with expiring credits",
+        "story_key": "https://openai.com/index/openai-aws-reinvent-2026"
+      },
+      {
+        "article_id": "art_b29cd02dde08de01",
+        "edition_date": "2026-12-03",
+        "title": "OpenAI’s usage study separates model demand from useful work",
+        "story_key": "https://openai.com/index/the-demand-for-frontier-intelligence"
+      },
+      {
+        "article_id": "art_9dc3ec5984b24a79",
+        "edition_date": "2026-11-30",
+        "title": "The RBA connects AI resilience to shared dependencies",
+        "story_key": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html"
+      },
+      {
+        "article_id": "art_ed2cb3fed68f07d6",
+        "edition_date": "2026-12-07",
+        "title": "Reynolds links a UK AI slowdown law to model access",
+        "story_key": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o"
+      },
+      {
+        "article_id": "art_25187c8352bb32f8",
+        "edition_date": "2026-12-07",
+        "title": "Tidal’s coming AI music removals put appeals beside detection",
+        "story_key": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop"
+      }
+    ],
+    "selected_repeat_developments": 0,
+    "interpretation": "Danco is a new strategic essay about product cost structures, distinct from Nadella’s earlier routing proposal. New controlled distillation experiment is distinct from the December 4 supplier alignment-method account."
+  },
+  "screening": {
+    "distinct_developments": 11,
+    "selected": 3,
+    "outside_window": 1,
+    "original_time_unresolved": 2,
+    "duplicate_prior_coverage": 1,
+    "screened_not_selected": 4,
+    "stopping_rule": "Three distinct supported reader jobs found across both feeds. Stop without claiming viable-candidate exhaustion or a quiet-news day.",
+    "candidates": [
+      {
+        "key": "carbon",
+        "status": "selected",
+        "reason": "Original AWS metadata and visible time agree on December 7 16:03:32 UTC. New case study of an August deployment. Median build, model spend, review, first-commit-to-delivery and customer output are kept distinct.",
+        "evidence": {
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+          "checked_at": "2026-12-08T13:01:41.565542+00:00",
+          "status": 200,
+          "final_url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+          "sha256": "b83237c3d4d7860ba08dddb2be97d10177c826395afef03211468501fdde5aca",
+          "time": [
+            "<time datetime=\"2026-12-07T08:03:32-08:00\" property=\"datePublished\">07 DEC 2026</time>"
+          ],
+          "text_length": 9584,
+          "date_metadata": [
+            {
+              "property": "og:updated_time",
+              "content": "2026-12-07T08:03:32-08:00"
+            },
+            {
+              "property": "article:published_time",
+              "content": "2026-12-07T08:03:32-08:00"
+            },
+            {
+              "property": "article:modified_time",
+              "content": "2026-12-07T08:03:32-08:00"
+            }
+          ]
+        }
+      },
+      {
+        "key": "danco",
+        "status": "selected",
+        "reason": "Original X publication metadata December 7 15:13:23 UTC agrees with visible day/time. Strategic essay attributed to its author; no independently verified product, valuation or market-share claim.",
+        "evidence": {
+          "url": "https://x.com/Alex_Danco/status/2129957451847864729",
+          "checked_at": "2026-12-08T13:01:41.564833+00:00",
+          "status": 200,
+          "final_url": "https://x.com/Alex_Danco/status/2129957451847864729",
+          "sha256": "c337e67c1956fe68e71c016d8a92b026fd3a1df4b1318b30b1a5877953e9bf4f",
+          "time": [],
+          "text_length": 18421,
+          "date_metadata": [
+            {
+              "property": "article:published_time",
+              "content": "2026-12-07T15:13:23.000Z"
+            }
+          ]
+        }
+      },
+      {
+        "key": "distillation",
+        "status": "selected",
+        "reason": "Original v1 submitted December 7 07:21:24 UTC; new cs.CL listing [89] is explicitly dated Tuesday December 8. Official Friday–Monday batch schedule establishes public release Monday December 7 20:00 America/New_York = December 8 01:00 UTC. No holiday deferral on these dates. Both actual instants are inside the window; discovery date does not control.",
+        "evidence": {
+          "url": "https://arxiv.org/abs/2612.10488",
+          "checked_at": "2026-12-08T13:01:41.804432+00:00",
+          "status": 200,
+          "final_url": "https://arxiv.org/abs/2612.10488",
+          "sha256": "d64cb804fd5211bc3d2a566e01306ef62b182265fc7f40b7c36ede7764ea53c3",
+          "time": [],
+          "text_length": 4976,
+          "date_metadata": [
+            {
+              "name": "citation_date",
+              "content": "2026/12/07"
+            },
+            {
+              "name": "citation_online_date",
+              "content": "2026/12/07"
+            }
+          ]
+        }
+      },
+      {
+        "key": "bain",
+        "status": "outside_window",
+        "reason": "Original published November 23 14:00 UTC and modified November 23 14:03:25 UTC, also visibly November 23. December 8 curated discovery does not renew old reporting.",
+        "evidence": {
+          "url": "https://www.bain.com/insights/ai-agents-are-spending-are-cfos-in-control/",
+          "checked_at": "2026-12-08T13:01:41.565470+00:00",
+          "status": 200,
+          "final_url": "https://www.bain.com/insights/ai-agents-are-spending-are-cfos-in-control/",
+          "sha256": "e3efadaf43a3e085910b3cea2be62a2340493734cb02e314b1a5c4ea5f25bf04",
+          "time": [],
+          "text_length": 12715,
+          "date_metadata": [
+            {
+              "property": "article:published_time",
+              "content": "2026-11-23T14:00:00.0000000+00:00"
+            },
+            {
+              "property": "article:modified_time",
+              "content": "2026-11-23T14:03:25.0000000+00:00"
+            }
+          ]
+        }
+      },
+      {
+        "key": "anthropic",
+        "status": "original_time_unresolved",
+        "reason": "Original article:published_time and JSON-LD give December 7 as a date only. No verified publisher timezone or exact original instant. Do not infer a timezone from company location; exclude uncertain timing.",
+        "evidence": {
+          "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+          "checked_at": "2026-12-08T13:01:41.565391+00:00",
+          "status": 200,
+          "final_url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+          "sha256": "cd867dd824f61fdce5d17b8e87112f75e4797f10f69a9be7f9d4de88b68e4e0d",
+          "time": [],
+          "text_length": 31238,
+          "date_metadata": [
+            {
+              "property": "article:published_time",
+              "content": "2026-12-07"
+            }
+          ]
+        }
+      },
+      {
+        "key": "netflix",
+        "status": "original_time_unresolved",
+        "reason": "Both direct original-domain variants returned HTTP 403. The web reader supplies the complete article but only a relative three-days-ago publication label in the visible result. No exact original publication or substantive-update time verified; do not use December 8 curated placeholder.",
+        "evidence": {
+          "url": "https://netflixtechblog.medium.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+          "checked_at": "2026-12-08T13:01:41.565295+00:00",
+          "error": "HTTP Error 403: Forbidden",
+          "date_metadata": []
+        }
+      },
+      {
+        "key": "govern",
+        "status": "screened_not_selected",
+        "reason": "Original abstract screened; v1 submitted December 4 18:11:45 UTC. No published article selected and no completed public-release/full-text review claimed. Submission time alone is not treated as an old-publication exclusion.",
+        "evidence": {
+          "url": "https://arxiv.org/abs/2612.07908",
+          "checked_at": "2026-12-08T13:01:41.565629+00:00",
+          "status": 200,
+          "final_url": "https://arxiv.org/abs/2612.07908",
+          "sha256": "9bddfbf7ae9b785591f1852e5971227325e24a3b3c0ae20057ead6ed3c1328dd",
+          "time": [],
+          "text_length": 4170,
+          "date_metadata": [
+            {
+              "name": "citation_date",
+              "content": "2026/12/04"
+            },
+            {
+              "name": "citation_online_date",
+              "content": "2026/12/04"
+            }
+          ]
+        }
+      },
+      {
+        "key": "deepwork",
+        "status": "screened_not_selected",
+        "reason": "Original abstract screened; v1 submitted December 5 02:03:18 UTC. Full paper, public-release and comparison review not completed after three stronger supported reader jobs were found; no old-date or exhaustion claim.",
+        "evidence": {
+          "url": "https://arxiv.org/abs/2612.08483",
+          "checked_at": "2026-12-08T13:01:41.691382+00:00",
+          "status": 200,
+          "final_url": "https://arxiv.org/abs/2612.08483",
+          "sha256": "da5b85e18a4bc79d60b58dda60bdbb03605703839c47c931c922924d7d672429",
+          "time": [],
+          "text_length": 4818,
+          "date_metadata": [
+            {
+              "name": "citation_date",
+              "content": "2026/12/05"
+            },
+            {
+              "name": "citation_online_date",
+              "content": "2026/12/05"
+            }
+          ]
+        }
+      },
+      {
+        "key": "handwriting",
+        "status": "screened_not_selected",
+        "reason": "Original abstract screened; v1 submitted December 6 05:09:47 UTC. Full experiment and public-release review not completed after target met. Submission time is not equated to public announcement.",
+        "evidence": {
+          "url": "https://arxiv.org/abs/2612.09404",
+          "checked_at": "2026-12-08T13:01:41.719451+00:00",
+          "status": 200,
+          "final_url": "https://arxiv.org/abs/2612.09404",
+          "sha256": "c3ab147c323031535d235d3a0d4d6a4d6b39e761eb29893c91a9fedc708e8f7f",
+          "time": [],
+          "text_length": 4511,
+          "date_metadata": [
+            {
+              "name": "citation_date",
+              "content": "2026/12/06"
+            },
+            {
+              "name": "citation_online_date",
+              "content": "2026/12/06"
+            }
+          ]
+        }
+      },
+      {
+        "key": "reward",
+        "status": "screened_not_selected",
+        "reason": "Original abstract screened; v1 submitted December 7 01:29:06 UTC. Full experiment and public-release review not completed after target met. Distillation selected for a more immediately inspectable fine-tuning decision.",
+        "evidence": {
+          "url": "https://arxiv.org/abs/2612.10167",
+          "checked_at": "2026-12-08T13:01:41.784279+00:00",
+          "status": 200,
+          "final_url": "https://arxiv.org/abs/2612.10167",
+          "sha256": "2a60ea301771a256df2c9543f0dd064961a044067254854e55b703da200ded3f",
+          "time": [],
+          "text_length": 4831,
+          "date_metadata": [
+            {
+              "name": "citation_date",
+              "content": "2026/12/07"
+            },
+            {
+              "name": "citation_online_date",
+              "content": "2026/12/07"
+            }
+          ]
+        }
+      },
+      {
+        "key": "nadella",
+        "status": "duplicate_prior_coverage",
+        "reason": "Same original essay published as art_1e78d032024c7e61 in December 7 edition. No later substantive development verified. Existing article and edition preserved byte-for-byte.",
+        "evidence": null
+      }
+    ]
+  },
+  "supporting_date_evidence": {
+    "arxiv-cl-new": {
+      "url": "https://arxiv.org/list/cs.CL/new",
+      "checked_at": "2026-12-08T13:02:41.549267+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/list/cs.CL/new",
+      "sha256": "ee516953cd736d3ef44acf27a4e5b6a880d8595e0a6fb9a16596e51a2976a8ac",
+      "time": [],
+      "text_length": 678167,
+      "date_metadata": []
+    },
+    "arxiv-availability": {
+      "url": "https://info.arxiv.org/help/availability.html",
+      "checked_at": "2026-12-08T13:02:41.549370+00:00",
+      "status": 200,
+      "final_url": "https://info.arxiv.org/help/availability.html",
+      "sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990",
+      "time": [],
+      "text_length": 2683,
+      "date_metadata": []
+    },
+    "distillation-full": {
+      "url": "https://arxiv.org/html/2612.10488v1",
+      "checked_at": "2026-12-08T13:02:41.548893+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.10488v1",
+      "sha256": "18f512128099ef4e9c9be112153b832bdb9503562b26c401a53b904911c96baf",
+      "time": [],
+      "text_length": 43672,
+      "date_metadata": []
+    },
+    "netflix-original": {
+      "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+      "checked_at": "2026-12-08T13:02:41.549471+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "date_metadata": []
+    }
+  },
+  "articles": [
+    {
+      "article_id": "art_970eb7cfb3aeecff",
+      "slug": "carbon-arc-pipeline-generation-and-delivery",
+      "word_count": 306,
+      "format": "brief",
+      "hero": "omitted for focused brief",
+      "url": "https://yesterdai.tedt.org/articles/carbon-arc-pipeline-generation-and-delivery/",
+      "eligibility": {
+        "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+        "published_at": "2026-12-07T16:03:32Z",
+        "precision": "second",
+        "verification": "meta",
+        "evidence": "The original AWS article:published_time and article:modified_time both give 2026-12-07T08:03:32-08:00; visible time datetime agrees. This is newly published customer reporting about an August deployment, not a new platform launch.",
+        "verified_at": "2026-12-08T13:05:05.345951Z",
+        "event": "original_publication"
+      },
+      "feed_snapshot": "docs/runs/2026-12-08-feed-snapshot.json",
+      "tldr": "Carbon Arc reports 152-minute code builds, yet a 36-day delivery median. Review capacity remains part of the business case for faster generation."
+    },
+    {
+      "article_id": "art_99190fc08c515a78",
+      "slug": "danco-ai-software-cost-and-disruption",
+      "word_count": 294,
+      "format": "brief",
+      "hero": "omitted for focused brief",
+      "url": "https://yesterdai.tedt.org/articles/danco-ai-software-cost-and-disruption/",
+      "eligibility": {
+        "url": "https://x.com/Alex_Danco/status/2129957451847864729",
+        "published_at": "2026-12-07T15:13:23.000Z",
+        "precision": "second",
+        "verification": "meta",
+        "evidence": "Original X article:published_time is 2026-12-07T15:13:23.000Z and its visible footer gives 3:13 PM on December 7. December 8 midnight in the curated feed is a discovery placeholder.",
+        "verified_at": "2026-12-08T13:05:05.345951Z",
+        "event": "original_publication"
+      },
+      "feed_snapshot": "docs/runs/2026-12-08-feed-snapshot.json",
+      "tldr": "Danco asks whether custom AI software’s lower build cost survives its operating costs. Compare the same job and the responsibility for maintaining it."
+    },
+    {
+      "article_id": "art_e8fe3514b24d4b29",
+      "slug": "distillation-formatting-and-model-judges",
+      "word_count": 312,
+      "format": "brief",
+      "hero": "omitted for focused brief",
+      "url": "https://yesterdai.tedt.org/articles/distillation-formatting-and-model-judges/",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.10488",
+        "published_at": "2026-12-08T01:00:00Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "The original v1 submission is 2026-12-07T07:21:24Z, preserved separately. The paper appears as new submission [89] in the arXiv cs.CL listing headed Tuesday, 8 December 2026. The official availability schedule releases the Friday 14:00–Monday 14:00 Eastern batch on Monday at 20:00 Eastern, or December 8 01:00 UTC. Both submission and verified public announcement fall within the 36-hour window. The ranked feed timestamp is discovery evidence only.",
+        "verified_at": "2026-12-08T13:05:05.345951Z",
+        "event": "first_public_announcement"
+      },
+      "feed_snapshot": "docs/runs/2026-12-08-feed-snapshot.json",
+      "tldr": "A distillation preprint finds inherited formatting changes some judge scores. It also finds a smaller factual gain, with a narrow model and document scope."
+    }
+  ],
+  "format_decisions": {
+    "briefs": 3,
+    "analyses": 0,
+    "quick_hits": 0,
+    "shortfall": 0,
+    "new_heroes": 0,
+    "generation_attempts": 0,
+    "retained_images": 28,
+    "reason": "Each finding supports a focused brief. No image generation attempted or failed; no analysis relabeled. Preserve all prior assets."
+  },
+  "capitalization": "Current explicit user AP sentence-style headline instruction overrides older checked-in AP-style title-case policy for newly authored headlines. No policy or published archive changes.",
+  "source_limits": [
+    "Carbon Arc/AWS is vendor-and-customer reporting, not an independent or causal comparison. August go-live is not announced as new. Eight-asset median delivery and 90-day early signals are not generalized; prose omits immature follow-up and best-case claims. $23 is model spend, not total delivered cost.",
+    "Danco’s strategic model remains attributed. No product launch, success rate, market outcome, financial valuation or historical quotation is independently asserted. Service-request example is explicitly hypothetical.",
+    "Distillation preprint: one Qwen3.5-9B student, one training seed, one Chinese aero-engine domain, asymmetric teacher prompts, one judge’s marker-removal sensitivity and two less-sensitive judges. Preserve modest factual improvement and remaining length/layout differences. Do not generalize to all distillation or all models. Code/release reproducibility is not claimed or hands-on tested."
+  ],
+  "scope": "Tracked changes only in editorial paths. No application code, policy, design fixture, approved screenshot, workflow, DNS, schedule or model edits.",
+  "publication_state": "Prepared and fully locally validated; pending guarded ship, exact-SHA deployment and public verification.",
+  "required_action": "Complete publication and final verification; no user input needed.",
+  "encoding_check": "Zero literal C1 controls across both saved feed inputs. No encoding repair.",
+  "local_preflight": "Initial missing locked Ruby dependency restored into temporary BUNDLE_PATH with BUNDLE_FROZEN=true; complete deterministic rerun passed. Initial failure retained in preflight-attempt-1.json."
+}
