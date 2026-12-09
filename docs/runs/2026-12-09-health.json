@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "expected_edition": "2026-12-09",
+  "latest_edition": "2026-12-09",
+  "observed_at": "2026-12-09T16:37:54.441413Z",
+  "wire_checked_at": "2026-12-09T16:24:09.809493Z",
+  "wire_changed_at": "2026-12-09T02:08:03.724243Z",
+  "errors": []
+}

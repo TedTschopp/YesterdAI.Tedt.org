@@ -18,6 +18,15 @@ Preparation used clean isolated worktree `/Users/tedtschopp/Developer/yesterdai-
 
 **Preflight:** all six deterministic stages passed: 44 Python tests; 39 editions / 126 articles validated; strict Jekyll build; 126 Pagefind articles; 178 HTML pages; four JavaScript tests and publication smoke. Additional local readback passed **923 checks across 43 URLs**. All **189** preexisting article/edition/image files, including **28** images, remain byte-identical. Homepage rendered main text is 386 words.
 
-**Publication:** completed content is ready for guarded ship. Exact-SHA hosted deployment and public readback are still pending; no publication success is claimed yet. This paragraph will be replaced by observed results.
+**Publication:** content commit `ab8e3ed9a9f72d6b5cc7c1ffcbb6abbc60e4d8b4` passed unchanged `scripts/publish.py ship`, including repeated deterministic preflight and normal push. No concurrent rebase or force push. [Build and publish run 48350638426](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/48350638426), attempt 1, passed hosted build, reader/accessibility, approved visual and analytics gates. Candidate mobile performance measurement was skipped by the existing push-workflow condition, not executed. GitHub Pages receipt **8415997374** deployed that exact SHA successfully at **2026-12-09T16:37:17Z**. Full public readback at **2026-12-09T16:37:54.231485Z** passed **923 checks across 43 URLs**. The independent public health check also passed, with the expected edition present and the successful feed check fresh. There were no failed hosted stages, deployment retries or public-readback retries.
 
-**Required action:** Automation continues verification and publication. No user input needed. Preserve the last successful public site if any required stage fails. Routine tracked changes stay inside editorial paths; application code, approved fixtures/screenshots, policies, workflows, DNS, schedule and model remain unchanged.
+Published URLs:
+
+- https://yesterdai.tedt.org/editions/2026-12-09/
+- https://yesterdai.tedt.org/articles/nemesiis-response-and-product-exposure/
+- https://yesterdai.tedt.org/articles/nano-banana-3-targeted-image-edits/
+- https://yesterdai.tedt.org/articles/earshot-browser-transcription-and-verification/
+
+The final documentation commit will also pass guarded ship and exact-SHA/public verification. Its observed final receipts stay in `/private/tmp/yesterdai-20261209/` and automation memory, avoiding another recursive evidence-only deployment.
+
+**Required action:** None for the user. Three briefs live; zero shortfall; no new heroes. Three old originals, two unresolved original times, one unavailable source and three prior-coverage duplicates were excluded. Two other candidates were screened but not selected after the target was met. Both feeds succeeded, with seven malformed ranked records excluded. Preserve the last successful public site if any final required verification stage fails. Routine tracked changes stay inside editorial paths; application code, approved fixtures/screenshots, policies, workflows, DNS, schedule and model remain unchanged.
