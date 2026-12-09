@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-09T16:33:33.013340Z",
+  "python": "Python 3.14.10",
+  "node": "v26.12.1",
+  "ruby": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]",
+  "bundle": "Frozen Gemfile.lock installed into /private/tmp/yesterdai-20261209/gems; Ruby shims used in checks and ship.",
+  "dependency_reuse": "Ignored .venv and node_modules cloned copy-on-write from previous worktree.",
+  "lockfile_changed": false
+}

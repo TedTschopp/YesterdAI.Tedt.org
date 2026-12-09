@@ -1,0 +1,414 @@
+[
+  {
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "retrieved_at": "2026-12-09T16:25:15.557819Z",
+    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis | Claude by Anthropic",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography."
+      },
+      {
+        "property": "og:title",
+        "content": "Updates to our Usage Policy and cyber safeguards for cryptanalysis"
+      },
+      {
+        "property": "og:description",
+        "content": "We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography."
+      },
+      {
+        "property": "twitter:title",
+        "content": "Updates to our Usage Policy and cyber safeguards for cryptanalysis"
+      },
+      {
+        "property": "twitter:description",
+        "content": "We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography."
+      }
+    ],
+    "times": []
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.07908",
+    "retrieved_at": "2026-12-09T16:24:44.415426Z",
+    "title": "[2612.07908] AI Agents Can Self-Govern",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Abstract page for arXiv paper 2612.07908: AI Agents Can Self-Govern"
+      },
+      {
+        "property": "og:title",
+        "content": "AI Agents Can Self-Govern"
+      },
+      {
+        "property": "og:description",
+        "content": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and report them (Paglieri et al., 2026). We investigate whether, given governance tools, agents can also autonomously stop misbehavior. Drawing on Ostrom's framework we cast swarm governance as governance of shared resources (Ostrom, 1990, 2005). We study a swarm of agents proving formal mathematical conjectures over a shared library and demonstrate that, given the right tools, agents can reliably self-govern without human intervention by retracting fraudulent proofs and expelling offenders. We address the critical question of how human operators can maintain necessary control by suggesting that agentic self-governance should be restricted to monitoring and sanctioning rule-breakers, and undoing the damage they cause, nested within human oversight that determines the rules and sets up the infrastructure."
+      },
+      {
+        "property": "twitter:title",
+        "content": "AI Agents Can Self-Govern"
+      },
+      {
+        "property": "twitter:description",
+        "content": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior...."
+      },
+      {
+        "property": "citation_title",
+        "content": "AI Agents Can Self-Govern"
+      },
+      {
+        "property": "citation_date",
+        "content": "2026/12/04"
+      },
+      {
+        "property": "citation_online_date",
+        "content": "2026/12/04"
+      }
+    ],
+    "times": []
+  },
+  {
+    "url": "https://x.com/rjwittams/status/2130394749550924055",
+    "retrieved_at": "2026-12-09T16:27:16.057339Z",
+    "title": "Robert Wittams on X: \"I wanted to see if I could get this live transcription working fully in the browser (on WebGPU) with a few more features (speaker diarization, some interesting waveform views!)\n\nTry it at: https://t.co/lxOmN1pVf9\nAmazing job on the model @cohere, and nice use case @simonw .\nFu… / X",
+    "metadata": [
+      {
+        "property": "apple-mobile-web-app-title",
+        "content": "X (formerly Twitter)"
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-12-08T20:11:03.000Z"
+      },
+      {
+        "property": "og:title",
+        "content": "Robert Wittams (@rjwittams) on X"
+      },
+      {
+        "property": "title",
+        "content": "Robert Wittams (@rjwittams) on X"
+      },
+      {
+        "property": "twitter:title",
+        "content": "Robert Wittams (@rjwittams) on X"
+      },
+      {
+        "property": "og:description",
+        "content": "I wanted to see if I could get this live transcription working fully in the browser (on WebGPU) with a few more features (speaker diarization, some interesting waveform views!)\n\nTry it at: https://t.co/lxOmN1pVf9\nAmazing job on the model @cohere, and nice use case @simonw .\nFull details at https://…"
+      },
+      {
+        "property": "description",
+        "content": "I wanted to see if I could get this live transcription working fully in the browser (on WebGPU) with a few more features (speaker diarization, some interesting waveform views!)\n\nTry it at: https://t.co/lxOmN1pVf9\nAmazing job on the model @cohere, and nice use case @simonw .\nFull details at https://…"
+      },
+      {
+        "property": "twitter:description",
+        "content": "I wanted to see if I could get this live transcription working fully in the browser (on WebGPU) with a few more features (speaker diarization, some interesting waveform views!)\n\nTry it at: https:/…"
+      }
+    ],
+    "times": []
+  },
+  {
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "retrieved_at": "2026-12-09T16:24:44.631195Z",
+    "title": "How Anthropic's engineers turn ideas into AI agents | Claude by Anthropic",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises."
+      },
+      {
+        "property": "og:title",
+        "content": "How Anthropic's engineers turn ideas into AI agents"
+      },
+      {
+        "property": "og:description",
+        "content": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises."
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-12-07"
+      },
+      {
+        "property": "twitter:title",
+        "content": "How Anthropic's engineers turn ideas into AI agents"
+      },
+      {
+        "property": "twitter:description",
+        "content": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises."
+      }
+    ],
+    "times": []
+  },
+  {
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "retrieved_at": "2026-12-09T16:24:44.613056Z",
+    "title": "State of AI 2026 | OpenRouter",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "A study of 3.1 quadrillion tokens"
+      },
+      {
+        "property": "og:title",
+        "content": "State of AI 2026 | OpenRouter"
+      },
+      {
+        "property": "og:description",
+        "content": "A study of 3.1 quadrillion tokens"
+      },
+      {
+        "property": "twitter:title",
+        "content": "State of AI 2026 | OpenRouter"
+      },
+      {
+        "property": "twitter:description",
+        "content": "A study of 3.1 quadrillion tokens"
+      }
+    ],
+    "times": []
+  },
+  {
+    "url": "https://robert.wittams.com/posts/earshot/",
+    "retrieved_at": "2026-12-09T16:27:15.457114Z",
+    "title": "Earshot: speech to text that stays on your device · Robert Wittams",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Cohere Transcribe 2 running in the browser on WebGPU, with word timings, speaker labels and live transcription. Nothing is uploaded."
+      }
+    ],
+    "times": [
+      {
+        "datetime": "2026-12-08",
+        "text": "8 December 2026"
+      }
+    ]
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "retrieved_at": "2026-12-09T16:24:44.434393Z",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost - The GitHub Blog",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index."
+      },
+      {
+        "property": "og:title",
+        "content": "Copilot Fusion: #1 among coding agents, at one-third the cost"
+      },
+      {
+        "property": "og:description",
+        "content": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index."
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-12-07T16:54:29.000Z"
+      },
+      {
+        "property": "article:modified_time",
+        "content": "2026-12-07T16:54:29.000Z"
+      }
+    ],
+    "times": [
+      {
+        "datetime": "2026-12-07T16:54:29.000Z",
+        "text": "December 7, 2026"
+      }
+    ]
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+    "retrieved_at": "2026-12-09T16:25:15.434856Z",
+    "title": "Earshot: speech to text that stays on your device",
+    "metadata": [
+      {
+        "property": "og:title",
+        "content": "Earshot: speech to text that stays on your device"
+      },
+      {
+        "property": "og:description",
+        "content": "I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, …"
+      },
+      {
+        "property": "og:updated_time",
+        "content": "1796769480"
+      }
+    ],
+    "times": []
+  },
+  {
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "retrieved_at": "2026-12-09T16:25:16.463668Z",
+    "title": "Introducing Nano Banana 3",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Google introduces Nano Banana 3, enabling precise image edits with transparent backgrounds and multi-turn consistency. See what’s new."
+      },
+      {
+        "property": "og:title",
+        "content": "Nano Banana 3 brings precise creative control to your images"
+      },
+      {
+        "property": "og:description",
+        "content": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits."
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-12-08"
+      },
+      {
+        "property": "twitter:title",
+        "content": "Nano Banana 3 brings precise creative control to your images"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits."
+      },
+      {
+        "property": "published_time",
+        "content": "2026-12-08T17:00:00+00:00"
+      }
+    ],
+    "times": []
+  },
+  {
+    "url": "https://worldlabs.ai/blog/atlas-paper",
+    "retrieved_at": "2026-12-09T16:25:15.635824Z",
+    "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation | World Labs",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Atlas is an autoregressive diffusion model that unifies generation and reconstruction through view synthesis."
+      },
+      {
+        "property": "og:title",
+        "content": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation"
+      },
+      {
+        "property": "og:description",
+        "content": "Atlas is an autoregressive diffusion model that unifies generation and reconstruction through view synthesis."
+      },
+      {
+        "property": "twitter:title",
+        "content": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Atlas is an autoregressive diffusion model that unifies generation and reconstruction through view synthesis."
+      }
+    ],
+    "times": [
+      {
+        "datetime": "2026-12-08",
+        "text": "December 8, 2026"
+      }
+    ]
+  },
+  {
+    "url": "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/",
+    "retrieved_at": "2026-12-09T16:25:15.823785Z",
+    "title": "McClatchy threatens Idaho and Washington reporters with disciplinary action if they don’t use AI - Poynter",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Unionized journalists say they were told to use an internal AI tool at least once a week to create new versions of their stories"
+      },
+      {
+        "property": "og:title",
+        "content": "McClatchy threatens Idaho and Washington reporters with disciplinary action if they don’t use AI - Poynter"
+      },
+      {
+        "property": "og:description",
+        "content": "Unionized journalists say they were told to use an internal AI tool at least once a week to create new versions of their stories"
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-12-07T21:19:01+00:00"
+      }
+    ],
+    "times": []
+  },
+  {
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "retrieved_at": "2026-12-09T16:24:44.713324Z",
+    "title": "Scaling a coordinated response to critical vulnerabilities | OpenAI",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      },
+      {
+        "property": "og:title",
+        "content": "Scaling a coordinated response to critical vulnerabilities"
+      },
+      {
+        "property": "og:description",
+        "content": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      },
+      {
+        "property": "twitter:title",
+        "content": "Scaling a coordinated response to critical vulnerabilities"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      }
+    ],
+    "times": [
+      {
+        "datetime": "2026-12-05T09:00",
+        "text": "Dec 5, 2026"
+      },
+      {
+        "datetime": "2026-12-02T00:00:00-08:00",
+        "text": "Dec 2, 2026"
+      },
+      {
+        "datetime": "2026-12-01T16:30:00Z",
+        "text": "Dec 1, 2026"
+      }
+    ]
+  },
+  {
+    "url": "https://netflixtechblog.medium.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "retrieved_at": "2026-12-09T16:27:15.341740Z",
+    "title": "Introducing Nano Banana 3",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Google introduces Nano Banana 3, enabling precise image edits with transparent backgrounds and multi-turn consistency. See what’s new."
+      },
+      {
+        "property": "og:title",
+        "content": "Nano Banana 3 brings precise creative control to your images"
+      },
+      {
+        "property": "og:description",
+        "content": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits."
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-12-08"
+      },
+      {
+        "property": "twitter:title",
+        "content": "Nano Banana 3 brings precise creative control to your images"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits."
+      },
+      {
+        "property": "published_time",
+        "content": "2026-12-08T17:00:00+00:00"
+      }
+    ],
+    "times": []
+  }
+]

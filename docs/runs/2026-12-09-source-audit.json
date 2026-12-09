@@ -1,0 +1,274 @@
+{
+  "recorded_at": "2026-12-09T16:31:36.403605Z",
+  "reader_contract": "2.0.3",
+  "article_contract": 2,
+  "edition_date": "2026-12-09",
+  "cutoff": "2026-12-09T05:00:00-08:00",
+  "window_start": "2026-12-08T01:00:00Z",
+  "base_commit": "d3598255a5620d61f4e7983f88ae3d30f7cc1a8c",
+  "discovery": {
+    "checked_at": "2026-12-09T16:24:09.809493Z",
+    "feeds": {
+      "curated": {
+        "valid_items": 244,
+        "excluded_items": [],
+        "sha256": "8c8b848c9ff930d6b0f6c3c2334eca7f84540cbc7f1ad0189842c165c1377b46"
+      },
+      "top": {
+        "valid_items": 73,
+        "excluded_items": [
+          {
+            "id": "sty_cf43c6fcaacd9d19",
+            "reason": "malformed item fields"
+          },
+          {
+            "id": "sty_7f358cc2c760ed7e",
+            "reason": "malformed item fields"
+          },
+          {
+            "id": "sty_ec01175fef61da88",
+            "reason": "malformed item fields"
+          },
+          {
+            "id": "sty_fb1aa3a4a998d132",
+            "reason": "malformed item fields"
+          },
+          {
+            "id": "sty_4735c3c46d0f7b85",
+            "reason": "malformed item fields"
+          },
+          {
+            "id": "sty_3ef29886619e283b",
+            "reason": "malformed item fields"
+          },
+          {
+            "id": "sty_d04493a92d1b2352",
+            "reason": "malformed item fields"
+          }
+        ],
+        "sha256": "c75f6b43691a966f6547e2fbc97cfd5f81f7919ed5f45cf363679598f5f4ee79"
+      }
+    },
+    "wire_items": 73,
+    "feed_failure": false,
+    "encoding_repair": false,
+    "midnight_utc": "Curated discovery placeholders, not exact original publication evidence."
+  },
+  "history": {
+    "prior_editions": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08"
+    ],
+    "article_count": 21,
+    "all_complete_bodies_read": true,
+    "missing_date": "2026-12-05",
+    "calendar_coverage": "All available December 2–8 coverage plus December 1 to read seven prior available editions."
+  },
+  "candidates": [
+    {
+      "name": "NemesIIS coordinated vulnerability response",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "status": "selected",
+      "evidence": {
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "published_at": "2026-12-08T18:00:00Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "OpenAI’s official news RSS item for this exact URL gives Tue, 08 Dec 2026 18:00:00 GMT. The complete original article visibly dates December 8. Microsoft’s own CNA advisory was public December 8 at 16:00 UTC; its last CNA update, December 8 20:49:34.389 UTC, precedes cutoff. No post-cutoff ADP enrichment was used.",
+        "event": "original_publication",
+        "verified_at": "2026-12-09T16:29:55.558291Z"
+      }
+    },
+    {
+      "name": "Nano Banana 3 object editing",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "status": "selected",
+      "evidence": {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "published_at": "2026-12-08T17:00:00Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "The canonical original Google NewsArticle JSON-LD datePublished and published_time metadata both give 2026-12-08T17:00:00+00:00. dateModified is 2026-12-08T18:57:28.179257+00:00, before cutoff. The discovered DeepMind URL resolves to this article. The ranked feed’s 14:20:38 discovery time does not control eligibility.",
+        "event": "original_publication",
+        "verified_at": "2026-12-09T16:29:55.558291Z"
+      }
+    },
+    {
+      "name": "Earshot browser transcription port",
+      "url": "https://x.com/rjwittams/status/2130394749550924055",
+      "status": "selected",
+      "evidence": {
+        "url": "https://x.com/rjwittams/status/2130394749550924055",
+        "published_at": "2026-12-08T20:11:03.000Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "The creator’s original public X announcement is id_str 2130394749550924055, user rjwittams, created_at 2026-12-08T20:11:03.000Z in X’s syndication API; original page article:published_time agrees. It links the browser demo. Willison’s original Atom published and updated times independently give 2026-12-08T22:38:00+00:00 for his later trial report. The creator blog’s date-only December 8 and midnight RSS placeholder are preserved separately and are not used as precise eligibility evidence.",
+        "event": "original_creator_announcement",
+        "verified_at": "2026-12-09T16:29:55.558291Z"
+      }
+    },
+    {
+      "name": "Copilot Fusion coding agent",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "status": "outside_window",
+      "reason": "Original JSON-LD datePublished, dateModified, article metadata and visible datetime agree on December 7 16:54:29 UTC. The later ranked discovery timestamp does not renew the post.",
+      "original_published_at": "2026-12-07T16:54:29.000Z"
+    },
+    {
+      "name": "McClatchy mandatory AI summaries",
+      "url": "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/",
+      "status": "outside_window",
+      "reason": "Original article:published_time gives December 7 21:19:01 UTC and visible date agrees. Read the complete original after web-reader failure; no verified later substantive update.",
+      "original_published_at": "2026-12-07T21:19:01+00:00"
+    },
+    {
+      "name": "AI Agents Can Self-Govern",
+      "url": "https://arxiv.org/abs/2612.07908",
+      "status": "outside_window",
+      "reason": "Original v1 submission is December 4 18:11:45 UTC. The official cs.AI recent listing places record 868 in Monday December 7; the official release schedule gives Sunday December 6 20:00 Eastern, December 7 01:00 UTC. Both dates precede the window. No full-paper review claimed.",
+      "submitted_at": "2026-12-04T18:11:45Z",
+      "public_release_at": "2026-12-07T01:00:00Z",
+      "date_evidence": "docs/runs/2026-12-09-arxiv-date-evidence.json"
+    },
+    {
+      "name": "OpenRouter State of AI 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "status": "unresolved_original_time",
+      "reason": "Original report specifies December 2026 and data through November 30. Report JSON-LD supplies no publication timestamp. Ranked discovery is insufficient; no precise original-date eligibility established."
+    },
+    {
+      "name": "Anthropic engineer agent playbook",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "status": "unresolved_original_time",
+      "reason": "Original datePublished and article:published_time supply December 7 without a time or evidenced timezone. Cannot place the whole source day within today’s exact window."
+    },
+    {
+      "name": "Netflix GenAI request visibility",
+      "url": "https://netflixtechblog.medium.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+      "status": "unavailable_original",
+      "reason": "Direct original returns HTTP 403. No new exact original timestamp verified in this run; not treated as quiet news."
+    },
+    {
+      "name": "Danco software economics essay",
+      "url": "https://x.com/Alex_Danco/status/2129957451847864729",
+      "status": "prior_coverage_duplicate",
+      "prior_article_id": "art_99190fc08c515a78",
+      "reason": "Complete December 8 coverage read; no later substantive development supplied."
+    },
+    {
+      "name": "Carbon Arc pipeline case study",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+      "status": "prior_coverage_duplicate",
+      "prior_article_id": "art_970eb7cfb3aeecff",
+      "reason": "Complete December 8 coverage read; no later substantive development supplied."
+    },
+    {
+      "name": "Nadella economics essay",
+      "url": "https://x.com/satyanadella/status/2129601701812592963",
+      "status": "prior_coverage_duplicate",
+      "prior_article_id": "art_1e78d032024c7e61",
+      "reason": "Complete December 7 coverage read; no later substantive development supplied."
+    },
+    {
+      "name": "World Labs Atlas technical report",
+      "url": "https://worldlabs.ai/blog/atlas-paper",
+      "status": "screened_not_selected",
+      "reason": "Read the original dated December 8. No exact timestamp or timezone established; no full paper review. The post distinguishes its new report from September introduction and November availability. Stopped selection after three other verified reader jobs."
+    },
+    {
+      "name": "Anthropic cryptanalysis safeguards",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "status": "screened_not_selected",
+      "reason": "Read the original scope and exceptions. No exact original timestamp established. A policy expansion would require a documented substantive follow-up to December 6 cryptography coverage; not selected after three other supported stories."
+    }
+  ],
+  "candidate_counts": {
+    "selected": 3,
+    "outside_window": 3,
+    "unresolved_original_time": 2,
+    "unavailable_original": 1,
+    "prior_coverage_duplicate": 3,
+    "screened_not_selected": 2
+  },
+  "selection": {
+    "article_count": 3,
+    "target": [
+      3,
+      5
+    ],
+    "shortfall": 0,
+    "stop_reason": "Three distinct fully supported stories found after checking candidates in both discovery feeds. No exhaustion or quiet-news claim.",
+    "lead_article_id": "art_ed1489c8631c87b3",
+    "articles": [
+      {
+        "path": "_articles/nemesiis-response-and-product-exposure.md",
+        "article_id": "art_ed1489c8631c87b3",
+        "title": "OpenAI’s NemesIIS response separates shared code from actual exposure",
+        "words": 309,
+        "format": "brief",
+        "hero": "omitted before drafting; focused brief",
+        "source_type": "vendor",
+        "eligibility": {
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "published_at": "2026-12-08T18:00:00Z",
+          "precision": "second",
+          "verification": "publisher_api",
+          "evidence": "OpenAI’s official news RSS item for this exact URL gives Tue, 08 Dec 2026 18:00:00 GMT. The complete original article visibly dates December 8. Microsoft’s own CNA advisory was public December 8 at 16:00 UTC; its last CNA update, December 8 20:49:34.389 UTC, precedes cutoff. No post-cutoff ADP enrichment was used.",
+          "event": "original_publication",
+          "verified_at": "2026-12-09T16:29:55.558291Z"
+        },
+        "reader_job": "How should an incident team turn an AI-assisted vulnerability finding in shared software into product-specific remediation?"
+      },
+      {
+        "path": "_articles/nano-banana-3-targeted-image-edits.md",
+        "article_id": "art_7bf182a7c57873d1",
+        "title": "Nano Banana 3 puts individual image edits inside a larger workflow",
+        "words": 292,
+        "format": "brief",
+        "hero": "omitted before drafting; focused brief",
+        "source_type": "vendor",
+        "eligibility": {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "published_at": "2026-12-08T17:00:00Z",
+          "precision": "second",
+          "verification": "jsonld",
+          "evidence": "The canonical original Google NewsArticle JSON-LD datePublished and published_time metadata both give 2026-12-08T17:00:00+00:00. dateModified is 2026-12-08T18:57:28.179257+00:00, before cutoff. The discovered DeepMind URL resolves to this article. The ranked feed’s 14:20:38 discovery time does not control eligibility.",
+          "event": "original_publication",
+          "verified_at": "2026-12-09T16:29:55.558291Z"
+        },
+        "reader_job": "What should a creative team verify before adopting Nano Banana 3 for repeated changes to approved visual assets?"
+      },
+      {
+        "path": "_articles/earshot-browser-transcription-and-verification.md",
+        "article_id": "art_188e94f946b5deba",
+        "title": "Earshot brings local transcription into a browser, with limits to check",
+        "words": 308,
+        "format": "brief",
+        "hero": "omitted before drafting; focused brief",
+        "source_type": "practitioner",
+        "eligibility": {
+          "url": "https://x.com/rjwittams/status/2130394749550924055",
+          "published_at": "2026-12-08T20:11:03.000Z",
+          "precision": "second",
+          "verification": "publisher_api",
+          "evidence": "The creator’s original public X announcement is id_str 2130394749550924055, user rjwittams, created_at 2026-12-08T20:11:03.000Z in X’s syndication API; original page article:published_time agrees. It links the browser demo. Willison’s original Atom published and updated times independently give 2026-12-08T22:38:00+00:00 for his later trial report. The creator blog’s date-only December 8 and midnight RSS placeholder are preserved separately and are not used as precise eligibility evidence.",
+          "event": "original_creator_announcement",
+          "verified_at": "2026-12-09T16:29:55.558291Z"
+        },
+        "reader_job": "What does Earshot’s browser demonstration establish before a team considers local transcription for work audio?"
+      }
+    ],
+    "analyses": 0,
+    "new_heroes": 0,
+    "hero_generation_attempts": 0,
+    "hero_decision": "Focused briefs chosen before drafting. All existing heroes preserved.",
+    "quick_hits": 0
+  },
+  "headline_policy": "Current user AP sentence-style instruction governs new text; older checked-in title-case policy remains unchanged.",
+  "authorship": "Yesterday in AI publication byline and existing footer/About AI disclosure preserved; no invented Ted experiences or personal review."
+}

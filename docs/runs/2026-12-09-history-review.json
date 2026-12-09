@@ -1,0 +1,1517 @@
+{
+  "editions": [
+    {
+      "path": "_editions/2026-12-01.md",
+      "metadata": {
+        "title": "AI roadmaps, document edits and data choices",
+        "description": "Three briefs examine Anthropic’s pretraining delay, AWS Quick’s source-linked document tools and Google’s separate control for search-history training.",
+        "edition_date": "2026-12-01",
+        "cutoff": "2026-12-01T05:00:00-08:00",
+        "window_start": "2026-11-30T01:00:00Z",
+        "prepared_at": "2026-12-01T13:12:33.406323Z",
+        "retrospective": false,
+        "editorial_contract": 2,
+        "discovery_status": "ok",
+        "source_snapshot": "docs/runs/2026-12-01-feed-snapshot.json",
+        "article_ids": [
+          "art_e0b4dc8399b8debf",
+          "art_0bb7c26a63fa0d9d",
+          "art_2e598992e77a1b9f"
+        ],
+        "lead_article_id": "art_e0b4dc8399b8debf",
+        "tldr": [
+          {
+            "article_id": "art_e0b4dc8399b8debf",
+            "text": "Anthropic says its next pretraining run moves to January, possibly later. Keep training, evaluation and customer availability separate when a project depends on its successor."
+          },
+          {
+            "article_id": "art_0bb7c26a63fa0d9d",
+            "text": "AWS plans source-linked suggestions inside Quick Docs, Sheets and Slides. Test how an owner checks a proposed update and recovers an earlier accepted version."
+          },
+          {
+            "article_id": "art_2e598992e77a1b9f",
+            "text": "Google is separating Search Services History from permission to train on future activity. Check the account, rollout and selected setting before relying on that choice."
+          }
+        ]
+      },
+      "articles": [
+        {
+          "path": "_articles/anthropic-training-delay-and-roadmap.md",
+          "title": "Anthropic delays its next pretraining run until at least January",
+          "summary": "Anthropic says its next pretraining run moves from November to January, with a further delay possible. Training, internal use and customer release need separate milestones.",
+          "section": "Big Moves",
+          "topics": [
+            "infrastructure",
+            "governance"
+          ],
+          "reader_job": "What does Anthropic’s announced training delay establish about the timing of a future model?",
+          "takeaways": [
+            "Anthropic says it delayed the next pretraining run by at least six weeks to improve model security and alignment, and may extend the delay.",
+            "January is a training milestone; the essay supplies no customer release date for the successor."
+          ],
+          "leader_action": "Ask suppliers to distinguish training, evaluation, internal deployment and customer availability in roadmap commitments.",
+          "individual_action": "Mark which project tasks depend on a future model and what observable evidence would allow them to proceed.",
+          "rank": 1,
+          "article_id": "art_e0b4dc8399b8debf",
+          "story_key": "https://x.com/DarioAmodei/status/2127395811915145423",
+          "edition_date": "2026-12-01",
+          "published_at": "2026-12-01T13:12:33.406323Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "evidence_type": "vendor",
+          "sources": [
+            {
+              "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+              "title": "Original announcement of We Must Pace the Frontier, Part 2",
+              "publisher": "Dario Amodei",
+              "published_at": "2026-11-30T13:34:21Z",
+              "kind": "vendor"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+              "title": "Anthropic delays pretraining of next AI model until January",
+              "publisher": "CNBC",
+              "published_at": "2026-11-30T15:32:21Z",
+              "kind": "reporting"
+            }
+          ],
+          "eligibility": {
+            "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+            "published_at": "2026-11-30T13:34:21Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "The original DarioAmodei announcement is verified by X’s public syndication API: id_str 2127395811915145423, user screen_name DarioAmodei, created_at 2026-11-30T13:34:21.000Z. Its visible text announces the second essay and five legislative principles. Read the complete linked essay and CNBC’s original reporting. The essay’s HTML time is day-only 2026-11-30; it is not used as an exact page-publication timestamp. Eligibility is the original public announcement.",
+            "event": "original_announcement",
+            "verified_at": "2026-12-01T13:12:33.406323Z"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_ed62cda438cbc00c",
+          "feed_title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs [ * ] [ ◼ ]",
+          "feed_summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+          "feed_published_at": "2026-11-30T19:31:33Z",
+          "feed_snapshot": "docs/runs/2026-12-01-feed-snapshot.json",
+          "rating": "Important",
+          "technical_rating": "Important"
+        },
+        {
+          "path": "_articles/aws-quick-source-linked-document-edits.md",
+          "title": "AWS Quick puts source-linked edits inside office documents",
+          "summary": "AWS plans Quick Docs preview in December and Sheets and Slides in January. Its proposed source-linked changes make review and recovery central to a useful pilot.",
+          "section": "Vendors",
+          "topics": [
+            "agents",
+            "economics-adoption"
+          ],
+          "reader_job": "What should a team test before trusting AWS Quick to keep shared documents current?",
+          "takeaways": [
+            "Quick Docs preview is planned for December 2026; Quick Sheets and Slides are planned for January 2027.",
+            "AWS says updates appear as source-linked suggestions. A pilot should check the evidence, acceptance and recovery of each change."
+          ],
+          "leader_action": "Choose a document workflow with clear owners and acceptance criteria before funding a suite-wide rollout.",
+          "individual_action": "Test a source correction and a conflicting update, then inspect the proposed edit and the path back to the previous version.",
+          "rank": 2,
+          "article_id": "art_0bb7c26a63fa0d9d",
+          "story_key": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "edition_date": "2026-12-01",
+          "published_at": "2026-12-01T13:12:33.406323Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "evidence_type": "vendor",
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+              "title": "AWS Quick’s new AI-native productivity tools transform how work gets done",
+              "publisher": "Amazon",
+              "published_at": "2026-11-30T08:01:16.041Z",
+              "kind": "vendor"
+            },
+            {
+              "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+              "title": "Amazon takes another shot at productivity software, this time with AI agents",
+              "publisher": "Ars Technica",
+              "published_at": "2026-11-30T20:13:36Z",
+              "kind": "reporting"
+            }
+          ],
+          "eligibility": {
+            "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+            "published_at": "2026-11-30T08:01:16.041Z",
+            "precision": "second",
+            "verification": "meta",
+            "evidence": "Amazon’s original article:published_time and visible time datetime both read 2026-11-30T08:01:16.041Z. The article:modified_time matches. Read the complete announcement and the independent Ars report, whose original datePublished is 2026-11-30T20:13:36Z. Use the original Amazon timestamp, not the later discovery time.",
+            "event": "original_publication",
+            "verified_at": "2026-12-01T13:12:33.406323Z"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_7a3edd5d43f841e9",
+          "feed_title": "Amazon launches AI-powered Quick Docs, Sheets, and Slides for businesses with proactive AI agents to edit and comment on documents, preview starting December 2026 [ * ] [ ◼ ]",
+          "feed_summary": "Amazon has introduced Quick Docs, Quick Sheets, and Quick Slides as part of its AWS Quick AI assistant suite, aiming to enhance business productivity with AI agents that proactively edit, comment, and update documents. These cloud-based apps allow AI agents to track project progress, respond to user queries, and integrate new information from emails or news into documents. The new productivity suite follows Amazon's earlier WorkDocs product, which was discontinued in 2025 after struggling against Microsoft and Google offerings. Quick Docs will be available for preview in December 2026, with Quick Sheets and Quick Slides following in January 2027, requiring an AWS Quick subscription starting at $3 per user per month. Amazon aims to compete in the AI-powered productivity space dominated by Microsoft, Google, OpenAI, and Anthropic by leveraging its AWS cloud infrastructure and AI capabilities.",
+          "feed_published_at": "2026-11-30T20:13:36Z",
+          "feed_snapshot": "docs/runs/2026-12-01-feed-snapshot.json",
+          "rating": "Important",
+          "technical_rating": "Important"
+        },
+        {
+          "path": "_articles/google-search-history-training-control.md",
+          "title": "Google separates search history from future AI training",
+          "summary": "Google is rolling out an option to retain Search Services History while excluding future activity from generative AI training. Availability and the account in use still need checking.",
+          "section": "Security",
+          "topics": [
+            "governance",
+            "security"
+          ],
+          "reader_job": "What does Google’s new Search Services History control let an employee decide, and what remains unspecified?",
+          "takeaways": [
+            "Google says users will be able to keep Search Services History while opting future Search, Maps and Shopping activity out of generative AI training.",
+            "The setting rolls out globally over coming months; defaults and the treatment of earlier training data remain unspecified."
+          ],
+          "leader_action": "Review guidance for business information entered through employees’ Google accounts against the specific history and training settings available.",
+          "individual_action": "Confirm the signed-in account and available Search Services History controls before deciding what activity to retain or exclude from training.",
+          "rank": 3,
+          "article_id": "art_2e598992e77a1b9f",
+          "story_key": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+          "edition_date": "2026-12-01",
+          "published_at": "2026-12-01T13:12:33.406323Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "evidence_type": "vendor",
+          "sources": [
+            {
+              "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+              "title": "We’re rolling out a new model training control for Search Services History",
+              "publisher": "Google",
+              "published_at": "2026-11-30T15:00:00Z",
+              "kind": "vendor"
+            },
+            {
+              "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+              "title": "Google backtracks on controversial AI training policy",
+              "publisher": "TechCrunch",
+              "published_at": "2026-11-30T16:44:41Z",
+              "kind": "reporting"
+            }
+          ],
+          "eligibility": {
+            "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+            "published_at": "2026-11-30T15:00:00Z",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "Google’s original NewsArticle JSON-LD datePublished and named published_time metadata both read 2026-11-30T15:00:00+00:00. JSON-LD dateModified is 2026-11-30T15:00:00.411312+00:00. Read the complete original announcement and TechCrunch’s original report at 2026-11-30T16:44:41Z. The exact primary timestamp controls eligibility.",
+            "event": "original_publication",
+            "verified_at": "2026-12-01T13:12:33.406323Z"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_b5961465966ec228",
+          "feed_title": "We're rolling out a new model training control for Search Services History. [ ~ ] [ ◻ ]",
+          "feed_summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+          "feed_published_at": "2026-11-30T15:00:00Z",
+          "feed_snapshot": "docs/runs/2026-12-01-feed-snapshot.json",
+          "rating": "Optional",
+          "technical_rating": "Informational"
+        }
+      ]
+    },
+    {
+      "path": "_editions/2026-12-02.md",
+      "metadata": {
+        "title": "Open weights, cyber access and the next experiment",
+        "description": "Three briefs examine Amazon Ergo’s deployment choices, OpenAI and AWS’s cyber expansion, and CellGemma’s context-dependent laboratory results.",
+        "edition_date": "2026-12-02",
+        "cutoff": "2026-12-02T05:00:00-08:00",
+        "window_start": "2026-12-01T01:00:00Z",
+        "prepared_at": "2026-12-02T13:07:12.585504Z",
+        "retrospective": false,
+        "editorial_contract": 2,
+        "discovery_status": "ok",
+        "source_snapshot": "docs/runs/2026-12-02-feed-snapshot.json",
+        "article_ids": [
+          "art_0cc8ad6c16bce674",
+          "art_0578a492dd719d53",
+          "art_aefb1c9234289f7f"
+        ],
+        "lead_article_id": "art_0cc8ad6c16bce674",
+        "tldr": [
+          {
+            "article_id": "art_0cc8ad6c16bce674",
+            "text": "Amazon releases Ergo with open weights and Bedrock pricing. Compare the intended license use and the full cost of operating acceptable finished work."
+          },
+          {
+            "article_id": "art_0578a492dd719d53",
+            "text": "OpenAI and AWS expand eligible cyber access and offer expiring Daybreak credits. Keep current access, forthcoming models and evidence for a repair separate."
+          },
+          {
+            "article_id": "art_aefb1c9234289f7f",
+            "text": "CellGemma helped prioritize laboratory candidates, with different effects across cell lines. Judge a research pilot by experimentally supported results in its intended context."
+          }
+        ]
+      },
+      "articles": [
+        {
+          "path": "_articles/amazon-ergo-open-weights-and-service-license.md",
+          "title": "Amazon releases Ergo with open weights and a licensing condition",
+          "summary": "Amazon’s Ergo adds downloadable weights and Bedrock pricing. Its license distinguishes internal use from model services, while self-hosting carries a substantial operating task.",
+          "section": "Big Moves",
+          "topics": [
+            "infrastructure",
+            "economics-adoption"
+          ],
+          "rank": 1,
+          "reader_job": "What should an enterprise compare before choosing hosted or self-operated Ergo?",
+          "takeaways": [
+            "Amazon lists Ergo on Bedrock at $1 per million input tokens and $3 per million output tokens; faster Turbo mode remains a limited preview with pricing pending.",
+            "Open weights come with a conditional license for some model-service operators. Download size and active parameters do not establish the resources needed to serve it."
+          ],
+          "leader_action": "Compare the full operating cost and applicable license terms for the intended deployment before choosing a hosting route.",
+          "individual_action": "Run a bounded coding task with the same completion checks and record model charges, elapsed time, retries and human repair.",
+          "evidence_type": "vendor",
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.com/amazon-ergo",
+              "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+              "publisher": "Amazon Frontier Model Research",
+              "published_at": "2026-12-01T17:45:05.191Z",
+              "kind": "vendor"
+            }
+          ],
+          "supplemental_evidence": [
+            {
+              "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/368c86648a928e769539f3f720a42aa85450d1eb/README.md",
+              "revision": "368c86648a928e769539f3f720a42aa85450d1eb",
+              "snapshot_modified_at": "2026-12-02T07:22:36Z",
+              "original_release_date": "2026-12-01",
+              "original_date_precision": "day"
+            },
+            {
+              "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/368c86648a928e769539f3f720a42aa85450d1eb/LICENSE.md",
+              "revision": "368c86648a928e769539f3f720a42aa85450d1eb",
+              "snapshot_modified_at": "2026-12-02T07:22:36Z",
+              "policy_date": "2026-12-01",
+              "original_date_precision": "day"
+            }
+          ],
+          "article_id": "art_0cc8ad6c16bce674",
+          "story_key": "https://www.aboutamazon.com/amazon-ergo",
+          "edition_date": "2026-12-02",
+          "published_at": "2026-12-02T13:07:12.585504Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "eligibility": {
+            "url": "https://www.aboutamazon.com/amazon-ergo",
+            "published_at": "2026-12-01T17:45:05.191Z",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "Amazon’s original Article JSON-LD datePublished, article:published_time and the main visible time datetime agree at 2026-12-01T17:45:05.191Z. dateModified matches. Read the complete launch, model card and license. The Hugging Face snapshot 368c86648a928e769539f3f720a42aa85450d1eb is last modified 2026-12-02T07:22:36Z, before cutoff; it is supplemental evidence, not a renewed launch date.",
+            "event": "original_publication",
+            "verified_at": "2026-12-02T13:07:12.585504Z"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_e2c471066facab92",
+          "feed_title": "Amazon releases Ergo, an open-weights AI model optimized for speed and cost efficiency with competitive benchmark performance [ ~ ] [ ◼ ]",
+          "feed_summary": "Amazon has introduced Ergo, a new open-weights AI model designed to deliver fast and cost-effective performance across various benchmarks. Ergo demonstrates competitive results in tasks such as code generation, physics simulations, and interactive web applications, often outperforming other open-weights models in speed and cost metrics. The model has been tested on diverse challenges including chess move generation, black hole light bending simulations, Fourier series drawing, and physics lab simulations, all built with minimal human input. Ergo's design emphasizes self-contained, efficient implementations suitable for real-world applications, highlighting its potential for broad adoption in AI-driven tasks.",
+          "feed_published_at": "2026-12-01T17:52:30Z",
+          "feed_snapshot": "docs/runs/2026-12-02-feed-snapshot.json",
+          "rating": "Optional",
+          "technical_rating": "Important"
+        },
+        {
+          "path": "_articles/cellgemma-cell-context-and-lab-validation.md",
+          "title": "CellGemma’s cancer-cell tests show why context still matters",
+          "summary": "CellGemma helped prioritize drugs for thyroid-cancer cell experiments. The preprint reports different responses across cell lines, with healthy-tissue effects and wider applicability unresolved.",
+          "section": "Enterprise Ops",
+          "topics": [
+            "evaluation",
+            "economics-adoption"
+          ],
+          "rank": 3,
+          "reader_job": "What does CellGemma’s laboratory demonstration establish for a team evaluating virtual research screens?",
+          "takeaways": [
+            "Google DeepMind’s CellGemma predicts cellular responses and helped prioritize candidates tested in thyroid-cancer cell lines.",
+            "The preprint reports improved CAR T activity in selected cell contexts, with another line remaining resistant. This is a laboratory proof of concept."
+          ],
+          "leader_action": "Judge a virtual-screening pilot by experimentally supported candidates in the intended cell contexts, including unsuccessful results.",
+          "individual_action": "Keep the cell context, predicted effect and measured laboratory result attached to each candidate, with a simple baseline for comparison.",
+          "evidence_type": "preprint",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+              "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+              "publisher": "Google DeepMind",
+              "published_at": "2026-12-01T17:00:00Z",
+              "kind": "vendor"
+            }
+          ],
+          "supplemental_evidence": [
+            {
+              "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+              "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+              "original_release_date": "2026-12-01",
+              "original_date_precision": "day",
+              "kind": "preprint",
+              "sha256": "2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8"
+            }
+          ],
+          "article_id": "art_aefb1c9234289f7f",
+          "story_key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+          "edition_date": "2026-12-02",
+          "published_at": "2026-12-02T13:07:12.585504Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "eligibility": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+            "published_at": "2026-12-01T17:00:00Z",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "The original Google NewsArticle JSON-LD datePublished and named published_time metadata agree at 2026-12-01T17:00:00+00:00. dateModified is 17:45:45.124606Z. The DeepMind discovery URL redirects to this canonical Google article. Read the original article and the linked 92-page preprint’s abstract, Section 3, Figure 6, discussion/limitations and Figure A.18. The PDF displays 2026-12-01 without an exact independent publication time; no exact PDF release time is invented.",
+            "event": "original_publication",
+            "verified_at": "2026-12-02T13:07:12.585504Z"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_2e42f3a3b2aa7805",
+          "feed_title": "Google DeepMind launches CellGemma, an open model predicting human cell responses to treatments, aiding cancer drug discovery and immunotherapy research [ ~ ] [ ◼ ]",
+          "feed_summary": "Google DeepMind introduced CellGemma, a next-generation open foundation model designed to predict how human cells respond to various treatments, including drugs, immune signals, and genetic changes. The model helps researchers virtually screen thousands of candidate therapies and prioritize promising strategies, accelerating cancer research and drug development. CellGemma operates efficiently on a single GPU workstation and was trained on over 564 million cell states. It captures complex biological interactions by treating genes as whole units and incorporating molecular and protein network context. In collaboration with academic partners, CellGemma's predictions have been experimentally validated, identifying drugs that sensitize resistant tumor cells to CAR T immunotherapy, demonstrating its practical impact in the lab.",
+          "feed_published_at": "2026-12-01T17:01:46Z",
+          "feed_snapshot": "docs/runs/2026-12-02-feed-snapshot.json",
+          "rating": "Optional",
+          "technical_rating": "Important"
+        },
+        {
+          "path": "_articles/openai-aws-cyber-access-and-credits.md",
+          "title": "OpenAI and AWS expand cyber access with expiring credits",
+          "summary": "Eligible AWS customers gain OpenAI cyber access and an offer of Daybreak credits expiring March 31. GPT-6.2 Cyber and a Continuum connection remain announced next steps.",
+          "section": "Security",
+          "topics": [
+            "security",
+            "agents",
+            "economics-adoption"
+          ],
+          "rank": 2,
+          "reader_job": "What can a security team evaluate now under the OpenAI and AWS expansion, and what remains forthcoming?",
+          "takeaways": [
+            "OpenAI offers up to $25 million in AWS credits for eligible essential-services customers, with $50,000 per eligible customer and expiry on March 31, 2027.",
+            "Current eligible access and forthcoming GPT-6.2 Cyber are separate. A pilot should retain exploitability evidence and tests for every proposed repair."
+          ],
+          "leader_action": "Confirm eligibility and define a completed-remediation measure that includes review and operating cost after credits expire.",
+          "individual_action": "Keep the affected code, reachability evidence, proposed change and regression results together for the person approving a fix.",
+          "evidence_type": "vendor",
+          "sources": [
+            {
+              "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+              "title": "OpenAI and AWS expand partnership at re:Invent",
+              "publisher": "OpenAI",
+              "published_at": "2026-12-01T16:30:00Z",
+              "kind": "vendor"
+            }
+          ],
+          "article_id": "art_0578a492dd719d53",
+          "story_key": "https://openai.com/index/openai-aws-reinvent-2026",
+          "edition_date": "2026-12-02",
+          "published_at": "2026-12-02T13:07:12.585504Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "eligibility": {
+            "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+            "published_at": "2026-12-01T16:30:00Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "The official OpenAI News RSS entry with link and GUID https://openai.com/index/openai-aws-reinvent-2026 has pubDate Tue, 01 Dec 2026 16:30:00 GMT. The complete original article visibly says December 1, 2026. Related-story time elements are not used as the article timestamp. RSS is parsed as XML for date verification.",
+            "event": "original_publication",
+            "verified_at": "2026-12-02T13:07:12.585504Z"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_1ab271a9f14c9bcc",
+          "feed_title": "OpenAI and AWS expand partnership to enhance enterprise cyber defenses and AI production with new models, credits, and joint engineering support [ * ] [ ◼ ]",
+          "feed_summary": "OpenAI and AWS announced an expansion of their partnership at re:Invent 2026 to help enterprises strengthen cybersecurity and deploy AI in production environments. The collaboration includes new Cyber models on Amazon Bedrock, AWS credits for eligible customers, and joint engineering support to accelerate AI adoption and security testing. The partnership enables AWS customers to access GPT-6 Cyber models for vulnerability detection and penetration testing, with JPMorgan Chase using these tools for faster security evaluations. OpenAI is offering up to $25 million in AWS credits to eligible customers in essential services industries to encourage adoption. Additionally, AWS Continuum will integrate with OpenAI Daybreak to prioritize and test fixes for code vulnerabilities, streamlining security workflows. To support enterprise AI deployment, OpenAI and AWS are launching a joint engineering program with forward deployed engineers working directly in customer environments. This initiative aims to help organizations implement AI solutions effectively while maintaining control over their data and systems.",
+          "feed_published_at": "2026-12-01T16:30:00Z",
+          "feed_snapshot": "docs/runs/2026-12-02-feed-snapshot.json",
+          "rating": "Important",
+          "technical_rating": "Important"
+        }
+      ]
+    },
+    {
+      "path": "_editions/2026-12-03.md",
+      "metadata": {
+        "title": "Demand, operational roles and the limits of a watermark",
+        "description": "Three briefs examine OpenAI’s frontier-model usage study, role-specific answers in enterprise agents and Mistral’s model-dependent watermark detection.",
+        "edition_date": "2026-12-03",
+        "cutoff": "2026-12-03T05:00:00-08:00",
+        "window_start": "2026-12-02T01:00:00Z",
+        "prepared_at": "2026-12-04T03:52:30.576957Z",
+        "retrospective": false,
+        "editorial_contract": 2,
+        "discovery_status": "ok",
+        "source_snapshot": "docs/runs/2026-12-03-feed-snapshot.json",
+        "cutoff_source_snapshot": "docs/runs/2026-12-03-cutoff-feed-snapshot.json",
+        "article_ids": [
+          "art_b29cd02dde08de01",
+          "art_959885d0838b29a8",
+          "art_f428fd236726746d"
+        ],
+        "lead_article_id": "art_b29cd02dde08de01",
+        "tldr": [
+          {
+            "article_id": "art_b29cd02dde08de01",
+            "text": "OpenAI reports 3.5 times as many large-reasoning-model requests per active business user. Connect demand to accepted work before expanding a model budget."
+          },
+          {
+            "article_id": "art_959885d0838b29a8",
+            "text": "An enterprise-agent pilot gives different correct answers to three operational roles. Compare supporting evidence and authority as well as the pooled score."
+          },
+          {
+            "article_id": "art_f428fd236726746d",
+            "text": "Mistral’s watermark detection varies sharply with model and text length. Retain the scheme, keys and test conditions beside a provenance flag."
+          }
+        ]
+      },
+      "articles": [
+        {
+          "path": "_articles/enterprise-agents-role-specific-correctness.md",
+          "title": "An enterprise agent’s correct answer depends on who is asking",
+          "summary": "A new service-operations benchmark changes the correct answer with the requester’s role. Its small synthetic pilot shows why pooled scores can hide different operational strengths.",
+          "section": "Enterprise Ops",
+          "topics": [
+            "agents",
+            "evaluation",
+            "governance"
+          ],
+          "reader_job": "How should a service-operations pilot test whether an agent answers the question of the person relying on it?",
+          "takeaways": [
+            "The benchmark makes incident managers, operations managers and process owners derive different answers from shared records.",
+            "Two models each solved five of 12 fully specified role tasks, with only three successes shared. The small, single-trial pilot cannot establish definitive rankings."
+          ],
+          "leader_action": "Specify each operational role’s objective, evidence and authority before comparing assistants by a pooled success score.",
+          "individual_action": "Replay one incident dataset under distinct operational roles and inspect diagnosis, supporting records and proposed action separately.",
+          "evidence_type": "preprint",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.03696",
+              "title": "Who’s Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
+              "publisher": "Trishala Jayesh Ahalpara and Jesica Bauer / arXiv",
+              "published_at": "2026-12-03T05:00:00Z",
+              "kind": "preprint"
+            }
+          ],
+          "article_id": "art_959885d0838b29a8",
+          "story_key": "https://arxiv.org/abs/2612.03696",
+          "edition_date": "2026-12-03",
+          "published_at": "2026-12-04T03:52:30.576957Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "eligibility": {
+            "url": "https://arxiv.org/abs/2612.03696",
+            "published_at": "2026-12-03T05:00:00Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "The official arXiv cs.AI RSS item identifies 2612.03696v1 as Announce Type: new, with pubDate Thu, 03 Dec 2026 00:00:00 -0500 (05:00 UTC). The cs.AI new-submissions listing for Thursday, 3 December contains it as entry 63. The abstract’s original deposit is separately recorded as December 2 12:04:07 UTC; no deposit or discovery timestamp is substituted for the official feed publication. Read version-one design, results, setup and limitations.",
+            "timestamp_url": "https://rss.arxiv.org/rss/cs.AI",
+            "verified_at": "2026-12-04T03:52:30.576957Z",
+            "event": "public_announcement",
+            "submitted_at": "2026-12-02T12:04:07Z"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_a8350906f073ee3f",
+          "feed_title": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents [ ~ ] [ ◻ ]",
+          "feed_summary": "arXiv:2612.03696v1 Announce Type: new Abstract: Enterprise agent benchmarks test whether a model can execute the work by opening an incident, routing it, closing it, but delegating judgment raises a harder question: can a model read the state of an operation and decide what to do, the way the person in a specific seat would? We show this question has no role-neutral answer. The same incident and audit data, read by an Incident Manager, Operations Manager, or Process Owner, yields different correct answers, because the three roles differ in objective, unit of analysis, and authority to act. We present a role-conditioned benchmark on an enterprise environment where every task is solvable by a scripted oracle through the agent's own tools. Ground truth is never stored: each answer is recomputed by an executable function against a frozen, fingerprint-verified copy of the instance, so the benchmark is designed to port to other instances without re-annotation, and a typed answer contract makes wrong-role answers mechanically detectable. Across eight models on 28 gate-admitted task instances, no model is best across roles: of twelve scenario-role tasks, gpt-5.1 and Claude Sonnet 4.6 each solve five, but only three are the same, so a pooled score ranks them equal despite different strengths. Models also answer in another role's frame and default to different perspectives when no role is stated. These findings highlight the need for modern operational benchmarks to evaluate agents across multiple roles, as the correct answer in enterprise service operations depends on who is asking.",
+          "feed_published_at": "2026-12-03T05:00:00Z",
+          "feed_snapshot": "docs/runs/2026-12-03-feed-snapshot.json",
+          "rating": "Optional",
+          "technical_rating": "Informational"
+        },
+        {
+          "path": "_articles/mistral-keyrings-textorca-model-and-length.md",
+          "title": "Mistral’s watermark test shows why model and length matter",
+          "summary": "Mistral’s Keyrings watermark and TextOrca detector show strong results in selected tests, with much lower detection on another model. Keys, text length and false-positive assumptions remain part of the decision.",
+          "section": "Vendors",
+          "topics": [
+            "evaluation",
+            "governance",
+            "infrastructure"
+          ],
+          "reader_job": "What must a text-watermark trial establish before a detector result is used as provenance evidence?",
+          "takeaways": [
+            "At a nominal 0.1% false-positive target, selected methods detected 91.3%–95.1% of 256-token ML4 outputs in the vendor’s autoregressive test.",
+            "The corresponding Qwen3.6-27B result was 24.4%–33.2%. A keyed watermark test does not establish general detection of all AI-written text."
+          ],
+          "leader_action": "Require provenance evidence to retain the watermark method, model, text length, key handling and decision threshold.",
+          "individual_action": "Test marked and unmarked text from the intended workflow, including shortened and edited copies, and retain misses and false alarms.",
+          "evidence_type": "vendor",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+              "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+              "publisher": "Mistral",
+              "published_at": "2026-12-02T10:46:44.258Z",
+              "kind": "vendor"
+            }
+          ],
+          "article_id": "art_f428fd236726746d",
+          "story_key": "https://mistral.ai/news/keyrings-textorca-watermark",
+          "edition_date": "2026-12-03",
+          "published_at": "2026-12-04T03:52:30.576957Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "eligibility": {
+            "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+            "published_at": "2026-12-02T10:46:44.258Z",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "Original Mistral BlogPosting JSON-LD datePublished is 2026-12-02T10:46:44.258Z. dateModified is 2026-12-02T16:29:49.182Z and is not used to renew eligibility. The visible date is December 2. Read sampler and detector definitions, null assumptions, Section 7 results, serving/quality qualifications and model-specific comparisons.",
+            "timestamp_url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+            "verified_at": "2026-12-04T03:52:30.576957Z",
+            "event": "original_publication"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_d4a88a2a376e0447",
+          "feed_title": "Mistral introduces Keyrings, a distortion-free LLM watermarking method with secret PRF keys and TextOrca detector achieving 91-95% detection at 0.1% FPR while preserving output diversity [ ~ ] [ ◼ ]",
+          "feed_summary": "Mistral has developed Keyrings, a watermarking technique for large language models that uses Gumbel-max sampling with secret pseudorandom function keys to produce undistorted token distributions and maintain text diversity. Its detector, TextOrca, provides exact conservative p-values and outperforms existing detectors in identifying watermarked text without requiring calibration. The system supports speculative decoding and preserves output quality, validated by machine-checked proofs. Keyrings samples from multiple hidden keyrings per request to restore diversity and optionally mixes keyed Gaussian noise with private noise to balance detection power and diversity. TextOrca scores both Keyrings and other watermarking outputs, detecting 91-95% of watermarked responses at a 0.1% false positive rate on various models and benchmarks. The approach avoids logit bias and reweighting, ensuring the generated text remains natural while embedding detectable watermarks.",
+          "feed_published_at": "2026-12-03T00:48:14Z",
+          "feed_snapshot": "docs/runs/2026-12-03-cutoff-feed-snapshot.json",
+          "rating": "Optional",
+          "technical_rating": "Important"
+        },
+        {
+          "path": "_articles/openai-frontier-demand-and-completed-work.md",
+          "title": "OpenAI’s usage study separates model demand from useful work",
+          "summary": "OpenAI reports growing use of large reasoning models among active business users. Its observational study leaves productivity and the value of completed work to be measured.",
+          "section": "Big Moves",
+          "topics": [
+            "economics-adoption",
+            "evaluation"
+          ],
+          "reader_job": "What does growing frontier-model usage establish when allocating an enterprise AI budget?",
+          "takeaways": [
+            "Weekly large-reasoning-model requests per active user rose 3.5 times in OpenAI’s sample; overall requests rose 1.4 times.",
+            "Benchmark improvement and usage growth were correlated across departments. The study does not establish a productivity gain or a causal effect."
+          ],
+          "leader_action": "Allocate model access by the value and cost of completed business work, with usage retained as a separate demand signal.",
+          "individual_action": "Compare two available model routes on a recurring task and retain accepted output, elapsed time, review effort and charges.",
+          "evidence_type": "vendor",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+              "title": "The demand for frontier intelligence",
+              "publisher": "OpenAI Economic Research",
+              "published_at": "2026-12-02T20:00:00Z",
+              "kind": "vendor"
+            }
+          ],
+          "article_id": "art_b29cd02dde08de01",
+          "story_key": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "edition_date": "2026-12-03",
+          "published_at": "2026-12-04T03:52:30.576957Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "eligibility": {
+            "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+            "published_at": "2026-12-02T20:00:00Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "The original OpenAI News XML RSS item for this exact report gives pubDate Wed, 02 Dec 2026 20:00:00 GMT. The complete report visibly says December 2. Unrelated September/October time elements belong to recommended articles and are not used. Read the complete report and its sample, frontier-model definition and GDPval footnotes.",
+            "timestamp_url": "https://openai.com/news/rss.xml",
+            "verified_at": "2026-12-04T03:52:30.576957Z",
+            "event": "original_publication"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_07fa56e09733eb5f",
+          "feed_title": "OpenAI Economic Research finds business requests to frontier reasoning models tripled over seven months, with higher usage in technical roles and correlation to benchmark improvements",
+          "feed_summary": "OpenAI Economic Research analyzed business use of its frontier reasoning models, finding that requests tripled between April and November 2026, especially among technical departments like engineering and IT. The study linked increased usage to improvements in benchmark performance across different work categories, indicating growing demand for more capable AI in business contexts. The research examined usage patterns around the release of GPT-5.5, GPT-5.6, and GPT-6, noting that departments with larger gains in the GDPval benchmark saw faster growth in frontier model usage. While benchmark improvements partially explained usage trends, other factors also influence adoption. This analysis provides insight into how businesses are integrating advanced AI capabilities and how demand for frontier intelligence may evolve as models improve.",
+          "feed_published_at": "2026-12-02T20:00:00Z",
+          "feed_snapshot": "docs/runs/2026-12-03-cutoff-feed-snapshot.json",
+          "rating": "",
+          "technical_rating": ""
+        }
+      ]
+    },
+    {
+      "path": "_editions/2026-12-04.md",
+      "metadata": {
+        "title": "Changing agent rules, measuring alignment and tracing business risk",
+        "description": "Three briefs examine Gemini’s mid-session instruction preview, OpenAI’s alignment-measurement limits and Intuit’s reported NightFalcon security findings.",
+        "edition_date": "2026-12-04",
+        "cutoff": "2026-12-04T05:00:00-08:00",
+        "window_start": "2026-12-03T01:00:00Z",
+        "prepared_at": "2026-12-04T13:06:31.103749Z",
+        "retrospective": false,
+        "editorial_contract": 2,
+        "discovery_status": "ok",
+        "source_snapshot": "docs/runs/2026-12-04-feed-snapshot.json",
+        "article_ids": [
+          "art_4346a676d698d15a",
+          "art_945434b71ed25cba",
+          "art_4cb875fa8c036c79"
+        ],
+        "lead_article_id": "art_4346a676d698d15a",
+        "tldr": [
+          {
+            "article_id": "art_4346a676d698d15a",
+            "text": "Gemini’s preview changes session instructions and function tools without discarding earlier cached turns. Keep backend permissions authoritative when a rule changes."
+          },
+          {
+            "article_id": "art_945434b71ed25cba",
+            "text": "OpenAI describes three complementary ways to measure alignment. A test score or discovered failure needs its setting and limits beside it."
+          },
+          {
+            "article_id": "art_4cb875fa8c036c79",
+            "text": "Intuit says 87% of NightFalcon findings were confirmed vulnerabilities that were fixed. Check for missing business rules and missed defects as well as reported successes."
+          }
+        ]
+      },
+      "articles": [
+        {
+          "path": "_articles/gemini-mid-conversation-rules-and-authorization.md",
+          "title": "Gemini changes session rules while keeping earlier turns cached",
+          "summary": "Google’s Gemini API preview adds instructions and changes function tools mid-conversation. Earlier turns remain cache-eligible; the application still has to authorize each action.",
+          "section": "Enterprise Ops",
+          "topics": [
+            "agents",
+            "infrastructure",
+            "security"
+          ],
+          "reader_job": "How can an agent change its rules and available tools during a session without losing the conversation cache?",
+          "takeaways": [
+            "The Interactions API preview can append system-level instructions and add or remove function tools while preserving the earlier prompt prefix.",
+            "The preview covers Gemini 4 models, excludes MCP server tool updates, and leaves backend authorization with the application."
+          ],
+          "leader_action": "Assign ownership of session-rule changes and backend permissions before enabling dynamic tools in an agent.",
+          "individual_action": "Exercise a refund-permission change mid-session and compare the recorded instructions, attempted function calls and backend decisions.",
+          "evidence_type": "vendor",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+              "title": "Introducing mid-conversation instructions in the Gemini API",
+              "publisher": "Google",
+              "published_at": "2026-12-03T18:00:00Z",
+              "kind": "vendor"
+            }
+          ],
+          "article_id": "art_4346a676d698d15a",
+          "story_key": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "edition_date": "2026-12-04",
+          "published_at": "2026-12-04T13:06:31.103749Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "eligibility": {
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+            "published_at": "2026-12-03T18:00:00Z",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "The original Google NewsArticle JSON-LD datePublished and named published_time metadata both give 2026-12-03T18:00:00+00:00. dateModified is 2026-12-03T18:18:47.849701+00:00 and is not used to renew eligibility. Read the complete announcement, both code examples, persistence and conflict rules, function-tool restriction, authorization warning, pricing and preview availability. The linked AI Studio documentation returned a shell without readable technical detail, so no additional documentation claim is made.",
+            "timestamp_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+            "verified_at": "2026-12-04T13:06:31.103749Z",
+            "event": "original_publication"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_fb6d03669d5d4571",
+          "feed_title": "Introducing mid-conversation instructions in the Gemini API [ * ] [ ◼ ]",
+          "feed_summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+          "feed_published_at": "2026-12-03T18:00:00Z",
+          "feed_snapshot": "docs/runs/2026-12-04-feed-snapshot.json",
+          "rating": "Important",
+          "technical_rating": "Important"
+        },
+        {
+          "path": "_articles/intuit-nightfalcon-findings-and-business-rules.md",
+          "title": "Intuit’s NightFalcon report connects findings to business rules",
+          "summary": "Intuit reports that 87% of NightFalcon findings were confirmed vulnerabilities that were fixed. Its cross-service review still needs the application’s rules, reachability evidence and engineer validation.",
+          "section": "Security",
+          "topics": [
+            "security",
+            "agents",
+            "evaluation"
+          ],
+          "reader_job": "What does NightFalcon’s reported finding-confirmation rate establish about reviewing a business workflow?",
+          "takeaways": [
+            "Intuit reports that 87% of NightFalcon findings were confirmed vulnerabilities that were fixed; this does not measure missed vulnerabilities.",
+            "The review connects code across services with business rules, then challenges higher-severity findings before engineering review."
+          ],
+          "leader_action": "Give a cross-service security review an accountable business-rule owner and an engineering route to validate findings.",
+          "individual_action": "Retain the reviewed code version, approval rule and deployment reachability evidence with each candidate finding.",
+          "evidence_type": "vendor",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://openai.com/business/customer-stories/intuit",
+              "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+              "publisher": "OpenAI and Intuit",
+              "published_at": "2026-12-03T14:00:00Z",
+              "kind": "vendor"
+            },
+            {
+              "url": "https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/",
+              "title": "Open-sourcing NightFalcon: Intuit’s context-aware security harness",
+              "publisher": "Intuit",
+              "published_at": "2026-12-03T14:00:00Z",
+              "kind": "vendor"
+            },
+            {
+              "url": "https://github.com/intuit/NightFalcon/blob/4fea7efa6c15c98b779a3fe9182c09e4a0b3b499/README.md",
+              "title": "NightFalcon README at 4fea7ef",
+              "publisher": "Intuit",
+              "published_at": "2026-10-27T08:34:49Z",
+              "kind": "vendor",
+              "date_note": "Repository version timestamp from the GitHub commit API; not a claim of a new December software release."
+            }
+          ],
+          "article_id": "art_4cb875fa8c036c79",
+          "story_key": "https://openai.com/business/customer-stories/intuit",
+          "edition_date": "2026-12-04",
+          "published_at": "2026-12-04T13:06:31.103749Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "eligibility": {
+            "url": "https://openai.com/business/customer-stories/intuit",
+            "published_at": "2026-12-03T14:00:00Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "The official OpenAI News XML RSS item gives Thu, 03 Dec 2026 14:00:00 GMT for the exact customer-story URL. The original Intuit release article independently has article:published_time 2026-12-03T14:00:00+00:00. Read both complete reports and the versioned README. This article reports the newly published operational account and its 87% result, not a new repository version: the latest pre-cutoff public repository commit is 4fea7efa6c15c98b779a3fe9182c09e4a0b3b499, dated October 27. The reimbursement scenario is explicitly hypothetical in the sources.",
+            "timestamp_url": "https://openai.com/news/rss.xml",
+            "verified_at": "2026-12-04T13:06:31.103749Z",
+            "event": "original_publication"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_7cc2caea52cedbe4",
+          "feed_title": "Intuit and OpenAI launch NightFalcon to automate security reviews of complex business workflows using AI models [ * ] [ ◼ ]",
+          "feed_summary": "Intuit and OpenAI collaborated to create NightFalcon, an AI-powered system that automates security investigations across complex business workflows by combining Intuit's application knowledge with OpenAI's cyber capabilities. NightFalcon maps services, data, and workflows to identify vulnerabilities such as authorization gaps and excessive permissions, providing engineers with context, evidence, and remediation steps. In Intuit's use of NightFalcon, 87% of findings were confirmed vulnerabilities that were fixed, while the rest were deemed benign. The system uses AI agents to trace business logic across services, perform adversarial reviews of high-severity issues, and generate detailed reports to help security and engineering teams efficiently validate and address potential security flaws.",
+          "feed_published_at": "2026-12-03T14:00:00Z",
+          "feed_snapshot": "docs/runs/2026-12-04-feed-snapshot.json",
+          "rating": "Important",
+          "technical_rating": "Important"
+        },
+        {
+          "path": "_articles/openai-alignment-evidence-and-deployment-frequency.md",
+          "title": "OpenAI explains what its alignment tests leave unmeasured",
+          "summary": "OpenAI describes fixed evaluations, deployment observations and adversarial auditing as complementary alignment evidence. A discovered failure still does not establish its frequency in production.",
+          "section": "Big Moves",
+          "topics": [
+            "evaluation",
+            "governance",
+            "agents"
+          ],
+          "reader_job": "What evidence should accompany an alignment score before an enterprise expands an agent’s authority?",
+          "takeaways": [
+            "OpenAI’s new account combines repeatable evaluations, training and deployment observations, and adversarial auditing.",
+            "Each method has limits: realistic monitoring can miss failures, and an auditor’s successful search does not measure a production failure rate."
+          ],
+          "leader_action": "Require the claimed behavior, test setting and remaining uncertainty beside an alignment score used in a release decision.",
+          "individual_action": "Compare fixed cases, observed work and adversarial attempts separately, preserving what each result can and cannot establish.",
+          "evidence_type": "vendor",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://openai.com/index/how-we-measure-alignment",
+              "title": "How we measure alignment",
+              "publisher": "OpenAI",
+              "published_at": "2026-12-03T12:00:00Z",
+              "kind": "vendor"
+            }
+          ],
+          "article_id": "art_945434b71ed25cba",
+          "story_key": "https://openai.com/index/how-we-measure-alignment",
+          "edition_date": "2026-12-04",
+          "published_at": "2026-12-04T13:06:31.103749Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "eligibility": {
+            "url": "https://openai.com/index/how-we-measure-alignment",
+            "published_at": "2026-12-03T12:00:00Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "The official OpenAI News XML RSS item for this exact URL gives pubDate Thu, 03 Dec 2026 12:00:00 GMT. The complete original visibly says December 3, 2026. November time elements on the page belong to recommended articles. Read all three approaches, external-validity and evaluation-awareness discussion, deployment-simulation limits and adversarial-auditing qualifications. The news is the new measurement account; previously disclosed incidents are not treated as new discoveries.",
+            "timestamp_url": "https://openai.com/news/rss.xml",
+            "verified_at": "2026-12-04T13:06:31.103749Z",
+            "event": "original_publication"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_169fae3670b02836",
+          "feed_title": "How we measure alignment [ ~ ] [ ◻ ]",
+          "feed_summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "feed_published_at": "2026-12-03T12:00:00Z",
+          "feed_snapshot": "docs/runs/2026-12-04-feed-snapshot.json",
+          "rating": "Optional",
+          "technical_rating": "Informational"
+        }
+      ]
+    },
+    {
+      "path": "_editions/2026-12-06.md",
+      "metadata": {
+        "title": "Cryptography plans, model-call evidence and the next engineer",
+        "description": "Three briefs examine the labs’ cryptography migration statement, Datasette’s new model-call telemetry and the mentoring decisions behind engineering AI adoption.",
+        "edition_date": "2026-12-06",
+        "cutoff": "2026-12-06T05:00:00-08:00",
+        "window_start": "2026-12-05T01:00:00Z",
+        "prepared_at": "2026-12-06T17:37:56.302466Z",
+        "retrospective": false,
+        "editorial_contract": 2,
+        "discovery_status": "ok",
+        "source_snapshot": "docs/runs/2026-12-06-feed-snapshot.json",
+        "article_ids": [
+          "art_4f74d0be62886077",
+          "art_a2efeeb2a86a06e1",
+          "art_0adba4022caf53f2"
+        ],
+        "lead_article_id": "art_4f74d0be62886077",
+        "tldr": [
+          {
+            "article_id": "art_4f74d0be62886077",
+            "text": "OpenAI and Anthropic target the first half of 2027 for their own cryptography migration. Their new statement says NIST’s post-quantum standards are unaffected."
+          },
+          {
+            "article_id": "art_a2efeeb2a86a06e1",
+            "text": "Datasette’s prerelease traces model calls without prompt text in its instruments. Its cached-token counts still need provider-specific accounting before they become cost estimates."
+          },
+          {
+            "article_id": "art_0adba4022caf53f2",
+            "text": "Engineering executives describe faster routine work. Keeping time for mentoring helps junior staff learn the judgment needed to check the resulting designs."
+          }
+        ]
+      },
+      "articles": [
+        {
+          "path": "_articles/datasette-llm-tracing-and-cached-token-costs.md",
+          "title": "Datasette’s new LLM release separates tracing from prompt contents",
+          "summary": "The datasette-llm 0.2a0 prerelease adds call spans and token metrics without recording prompt text in those instruments. Its documentation explains why cached-token counts cannot reliably estimate cost.",
+          "section": "Enterprise Ops",
+          "topics": [
+            "infrastructure",
+            "agents",
+            "economics-adoption"
+          ],
+          "evidence_type": "practitioner",
+          "rank": 2,
+          "reader_job": "What can datasette-llm’s new telemetry explain about a model call, and where do privacy and cost inferences stop?",
+          "takeaways": [
+            "The prerelease records model, purpose, actor presence and call outcomes while omitting prompt and response text from its own telemetry.",
+            "Instrumentation needs an OpenTelemetry SDK and providers; cached-token accounting varies by model plugin and cannot reliably price cached workloads."
+          ],
+          "leader_action": "Specify the operational fields a model service may export and keep a separate, provider-aware method for cost accounting.",
+          "individual_action": "Exercise successful, failed and cancelled calls with synthetic data, then inspect exported fields and cached-token behavior.",
+          "article_id": "art_a2efeeb2a86a06e1",
+          "story_key": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
+          "edition_date": "2026-12-06",
+          "published_at": "2026-12-06T17:37:56.302466Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "sources": [
+            {
+              "url": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
+              "title": "datasette-llm 0.2a0 release notes",
+              "publisher": "Datasette",
+              "published_at": "2026-12-05T23:12:52Z",
+              "kind": "practitioner"
+            },
+            {
+              "url": "https://github.com/datasette/datasette-llm/blob/4019a333a5815965230763ae70b5856d83e78ca8/README.md",
+              "title": "datasette-llm README at release 0.2a0",
+              "publisher": "Datasette",
+              "published_at": "2026-12-05T23:11:32Z",
+              "kind": "practitioner",
+              "date_note": "Timestamp of the pinned release commit; not a claim that the entire README was first published at that instant."
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+              "title": "Release: datasette-llm 0.2a0",
+              "publisher": "Simon Willison",
+              "published_at": "2026-12-05T23:12:52Z",
+              "kind": "practitioner"
+            }
+          ],
+          "eligibility": {
+            "url": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
+            "published_at": "2026-12-05T23:12:52Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "The GitHub publisher release API reports published_at 2026-12-05T23:12:52Z and prerelease true for 0.2a0, distinct from created_at 23:11:32Z. The original Simon Willison post and official Atom feed independently give 23:12:52 UTC. Read the full release notes and README at tag 0.2a0, resolved to commit 4019a333a5815965230763ae70b5856d83e78ca8 dated 23:11:32 UTC, including cancellation/abandonment, SDK setup, fixed purpose identifiers and cached-token caveats. The same-day Agent demonstration is context, not a new launch of the older Agent product.",
+            "timestamp_url": "https://api.github.com/repos/datasette/datasette-llm/releases/tags/0.2a0",
+            "verified_at": "2026-12-06T17:37:56.302466Z",
+            "event": "original_release"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_4eafa51407ff2c89",
+          "feed_title": "datasette-llm 0.2a0 [ ~ ] [ ◻ ]",
+          "feed_summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH. Tags: llm, datasette, generative-ai, datasette-agent, ai, llms",
+          "feed_published_at": "2026-12-05T23:12:52Z",
+          "feed_snapshot": "docs/runs/2026-12-06-precutoff-discovery.json",
+          "rating": "Optional",
+          "technical_rating": "Informational"
+        },
+        {
+          "path": "_articles/engineering-ai-time-and-mentoring.md",
+          "title": "Engineering’s AI gains still need time for mentoring",
+          "summary": "CNBC’s engineering interviews connect faster routine work with a harder management choice: whether experienced staff get time to teach the judgment needed to check AI-assisted designs.",
+          "section": "Enterprise Ops",
+          "topics": [
+            "economics-adoption",
+            "evaluation",
+            "governance"
+          ],
+          "evidence_type": "reporting",
+          "rank": 3,
+          "reader_job": "How can engineering managers use time saved by AI without weakening the development of professional judgment?",
+          "takeaways": [
+            "Engineering executives describe faster inspection and research tasks, but the interviews do not measure a reduction in the skills shortage.",
+            "The staffing decision includes protected time for experienced engineers to explain errors and review designs with junior colleagues."
+          ],
+          "leader_action": "Make mentoring and independent design explanation explicit uses of time saved during an engineering AI pilot.",
+          "individual_action": "Retain a generated result, the evidence used to check it and the explanation of any correction for a junior colleague to review.",
+          "article_id": "art_0adba4022caf53f2",
+          "story_key": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+          "edition_date": "2026-12-06",
+          "published_at": "2026-12-06T17:37:56.302466Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "sources": [
+            {
+              "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+              "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+              "publisher": "CNBC",
+              "published_at": "2026-12-06T06:00:01Z",
+              "kind": "reporting"
+            }
+          ],
+          "eligibility": {
+            "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+            "published_at": "2026-12-06T06:00:01Z",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "The original CNBC NewsArticle JSON-LD datePublished, article:published_time and visible publication time all give 2026-12-06T06:00:01+0000. dateModified is identical. Read the complete Lindsay Dodgson report and all three executive interviews. The 2025 IET survey and apprenticeship history are background, not new December research. The linked IET page returned 403, so no claim of independently verifying that report is made. This workforce-development question is distinct from November 29 construction-capacity coverage.",
+            "timestamp_url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+            "verified_at": "2026-12-06T17:37:56.302466Z",
+            "event": "original_publication"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_871d59f000f5fb41",
+          "feed_title": "AI is changing engineering's grunt work. Could that help solve its skills shortage? [ * ] [ ◼ ]",
+          "feed_summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+          "feed_published_at": "2026-12-06T06:00:01Z",
+          "feed_snapshot": "docs/runs/2026-12-06-feed-snapshot.json",
+          "rating": "Important",
+          "technical_rating": "Important"
+        },
+        {
+          "path": "_articles/openai-anthropic-cryptography-migration-targets.md",
+          "title": "OpenAI and Anthropic advance their cryptography migration plans",
+          "summary": "The labs target the first half of 2027 for their own migration and say their newly described findings do not affect NIST’s post-quantum standards or pose an immediate public threat.",
+          "section": "Security",
+          "topics": [
+            "security",
+            "infrastructure",
+            "governance"
+          ],
+          "evidence_type": "vendor",
+          "rank": 1,
+          "reader_job": "What does the labs’ new cryptography statement establish, and which migration decisions can an enterprise make from it?",
+          "takeaways": [
+            "The labs say their findings do not affect NIST’s post-quantum standards and are not an immediate public threat.",
+            "Their accelerated first-half-of-2027 migration target concerns their own systems; the statement does not publish the methods needed to assess the findings independently."
+          ],
+          "leader_action": "Name the owners and supplier dependencies for a bounded cryptography migration, with a tested upgrade and recovery path.",
+          "individual_action": "Record the algorithms and update mechanisms used by one service before accepting a supplier’s migration claim.",
+          "article_id": "art_4f74d0be62886077",
+          "story_key": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "edition_date": "2026-12-06",
+          "published_at": "2026-12-06T17:37:56.302466Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "sources": [
+            {
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+              "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+              "publisher": "OpenAI and Anthropic",
+              "published_at": "2026-12-05T09:00:00Z",
+              "kind": "vendor"
+            }
+          ],
+          "eligibility": {
+            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+            "published_at": "2026-12-05T09:00:00Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "The official OpenAI News XML RSS item for this exact URL gives Sat, 05 Dec 2026 09:00:00 GMT, independently matching the saved pre-cutoff ranked discovery record. The complete original visibly says December 5. Anthropic’s parallel copy has datePublished 2026-12-05T00:00:00.000Z, one hour before this window; that timestamp and its later modification are preserved in the source audit and are not substituted for the precise OpenAI publication time. This article covers the new OpenAI-hosted joint statement and company migration commitment, not the undisclosed discoveries or the December 2 government announcement as new events.",
+            "timestamp_url": "https://openai.com/news/rss.xml",
+            "verified_at": "2026-12-06T17:37:56.302466Z",
+            "event": "original_publication"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_f323650dffcbf843",
+          "feed_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography [ * ] [ ◼ ]",
+          "feed_summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST's post-quantum standards, which are unaffected.",
+          "feed_published_at": "2026-12-05T09:00:00Z",
+          "feed_snapshot": "docs/runs/2026-12-06-precutoff-discovery.json",
+          "rating": "Important",
+          "technical_rating": "Important"
+        }
+      ]
+    },
+    {
+      "path": "_editions/2026-12-07.md",
+      "metadata": {
+        "title": "AI outcomes, content removals and the terms of access",
+        "description": "Three briefs examine Nadella’s model-routing argument, Tidal’s coming music removals and Reynolds’ position on UK AI regulation.",
+        "edition_date": "2026-12-07",
+        "cutoff": "2026-12-07T05:00:00-08:00",
+        "window_start": "2026-12-06T01:00:00Z",
+        "prepared_at": "2026-12-07T13:07:10.089664Z",
+        "retrospective": false,
+        "editorial_contract": 2,
+        "discovery_status": "ok",
+        "source_snapshot": "docs/runs/2026-12-07-feed-snapshot.json",
+        "article_ids": [
+          "art_1e78d032024c7e61",
+          "art_25187c8352bb32f8",
+          "art_ed2cb3fed68f07d6"
+        ],
+        "lead_article_id": "art_1e78d032024c7e61",
+        "tldr": [
+          {
+            "article_id": "art_1e78d032024c7e61",
+            "text": "Nadella puts model choice inside an outcome-and-cost loop. A cheaper route needs evidence about escalations and the work left to reviewers."
+          },
+          {
+            "article_id": "art_25187c8352bb32f8",
+            "text": "New reporting examines Tidal’s previously announced December 9 cleanup. The recording definition, appeal and restoration process belong beside the detector."
+          },
+          {
+            "article_id": "art_ed2cb3fed68f07d6",
+            "text": "Reynolds argues that a UK AI slowdown could cost model access. The BBC also reports the case for sales conditions; neither argument is an enacted rule."
+          }
+        ]
+      },
+      "articles": [
+        {
+          "path": "_articles/nadella-ai-cost-outcome-and-model-routing.md",
+          "title": "Nadella puts AI’s value in the system around the model",
+          "summary": "Satya Nadella’s new essay argues for allocating model effort by business outcome. His Unilever example remains a supplier account, with routing and review costs still needing evidence.",
+          "section": "Big Moves",
+          "topics": [
+            "economics-adoption",
+            "evaluation",
+            "infrastructure"
+          ],
+          "evidence_type": "vendor",
+          "reader_job": "How can an enterprise test whether a cheaper model and routing policy preserve the outcome it is buying?",
+          "takeaways": [
+            "Nadella proposes matching model effort to the task, supported by context, tools and outcome-based tests.",
+            "The Unilever example has no published cost figures; a routing trial needs to expose escalation and reviewer work."
+          ],
+          "leader_action": "Give the owner of a claims workflow authority to compare model routes against the same accepted business result.",
+          "individual_action": "Inspect ordinary, disputed and incomplete claims across routes, including the cases a reviewer sends back.",
+          "rank": 1,
+          "article_id": "art_1e78d032024c7e61",
+          "story_key": "https://x.com/satyanadella/status/2129601701812592963",
+          "edition_date": "2026-12-07",
+          "published_at": "2026-12-07T13:07:10.089664Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "sources": [
+            {
+              "url": "https://x.com/satyanadella/status/2129601701812592963",
+              "title": "The Two Frontiers of Intelligence",
+              "publisher": "Satya Nadella",
+              "published_at": "2026-12-06T15:39:46.000Z",
+              "kind": "vendor"
+            }
+          ],
+          "eligibility": {
+            "url": "https://x.com/satyanadella/status/2129601701812592963",
+            "published_at": "2026-12-06T15:39:46.000Z",
+            "precision": "second",
+            "verification": "meta",
+            "evidence": "The original X article exposes article:published_time 2026-12-06T15:39:46.000Z and visibly displays 3:39 PM on December 6. The curated December 7 midnight value is a date-only discovery placeholder, not original publication evidence.",
+            "verified_at": "2026-12-07T13:07:10.089664Z",
+            "event": "original_publication"
+          },
+          "feed_name": "Ted Tschopp's AI News",
+          "feed_id": "e880e1be877c78f7d2a727a9a078ae87",
+          "feed_url": "https://x.com/satyanadella/status/2129601701812592963",
+          "feed_title": "The Two Frontiers of Intelligence [ * ] (Estimated)",
+          "feed_summary": "Estimated GAI-style rating: Important. Rationale (estimate): Estimated from similar historically rated GAI selections. Selected in GAI Insights' briefing dated 2026-12-07. Briefing source: https://gaiinsights.com/articles.",
+          "feed_published_at": "2026-12-07T00:00:00+00:00",
+          "feed_snapshot": "docs/runs/2026-12-07-feed-snapshot.json"
+        },
+        {
+          "path": "_articles/reynolds-uk-ai-law-and-model-access.md",
+          "title": "Reynolds links a UK AI slowdown law to model access",
+          "summary": "In a new BBC interview, Jonathan Reynolds argues that slowing AI by UK law could cost access to overseas models. The report also presents the competing argument for conditions on market access.",
+          "section": "Policy",
+          "topics": [
+            "governance",
+            "economics-adoption"
+          ],
+          "evidence_type": "reporting",
+          "reader_job": "What does Reynolds’ public position establish, and how should a UK AI buyer distinguish access assumptions from concrete policy decisions?",
+          "takeaways": [
+            "Reynolds argues a unilateral slowdown law could jeopardize model access; that is his forecast, rather than an enacted requirement.",
+            "The BBC reports a competing case for UK sales conditions; buyers need separate owners for availability and policy changes."
+          ],
+          "leader_action": "Keep the service’s access assumptions and policy assumptions attached to the decisions that could actually change them.",
+          "individual_action": "Follow the published proposal, legislative stage and supplier availability commitment separately in a procurement record.",
+          "rank": 3,
+          "article_id": "art_ed2cb3fed68f07d6",
+          "story_key": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+          "edition_date": "2026-12-07",
+          "published_at": "2026-12-07T13:07:10.089664Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "sources": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+              "title": "Business secretary warns against laws to slow AI development",
+              "publisher": "BBC News",
+              "published_at": "2026-12-06T11:14:41.339Z",
+              "kind": "reporting"
+            }
+          ],
+          "eligibility": {
+            "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+            "published_at": "2026-12-06T11:14:41.339Z",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "The original BBC NewsArticle JSON-LD datePublished and visible time datetime both give 2026-12-06T11:14:41.339Z; dateModified is 2026-12-06T14:43:37.990Z, also before cutoff. The ranked feed’s Guardian report led to the same Sunday interview development. BBC is the original broadcaster and the full directly read reporting source; its actual original publication controls eligibility.",
+            "verified_at": "2026-12-07T13:07:10.089664Z",
+            "event": "original_publication"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_037b2dac8a99b862",
+          "feed_url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+          "feed_title": "UK business secretary rejects calls for new law to regulate AI [ ~ ] [ ◻ ]",
+          "feed_summary": "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing. Jonathan Reynolds said on Sunday that enacting a new AI law would be counterproductive because it would put British access to cutting-edge technology being developed abroad at risk. Continue reading...",
+          "feed_published_at": "2026-12-06T10:28:41Z",
+          "feed_snapshot": "docs/runs/2026-12-06-feed-snapshot.json"
+        },
+        {
+          "path": "_articles/tidal-ai-music-removals-and-appeals.md",
+          "title": "Tidal’s coming AI music removals put appeals beside detection",
+          "summary": "WIRED’s new interview examines Tidal’s December 9 removals, which were announced earlier. The policy’s wholly generated recording boundary and appeal route matter when a label is wrong.",
+          "section": "Enterprise Ops",
+          "topics": [
+            "governance",
+            "economics-adoption",
+            "evaluation"
+          ],
+          "evidence_type": "reporting",
+          "reader_job": "What operational checks does a content marketplace need when an AI-content classification can remove a creator’s work?",
+          "takeaways": [
+            "The new interview estimates 29 million tracks face removal; the earlier announced cleanup is still ahead.",
+            "Tidal defines wholly generated recordings and provides an appeal route, making restoration part of the operating process."
+          ],
+          "leader_action": "Assign an accountable reviewer and restoration path before a content classifier can remove a contributor’s work.",
+          "individual_action": "Test submission, notice, appeal and restoration using human, wholly generated and disputed recordings.",
+          "rank": 2,
+          "article_id": "art_25187c8352bb32f8",
+          "story_key": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+          "edition_date": "2026-12-07",
+          "published_at": "2026-12-07T13:07:10.089664Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "sources": [
+            {
+              "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+              "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+              "publisher": "WIRED",
+              "published_at": "2026-12-06T12:00:00.000Z",
+              "kind": "reporting"
+            },
+            {
+              "url": "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+              "title": "AI Policy",
+              "publisher": "Tidal",
+              "published_at": "2026-06-23T12:16:33Z",
+              "modified_at": "2026-11-24T13:56:17Z",
+              "kind": "vendor",
+              "timestamp_evidence": "Official Zendesk API article created_at and updated_at; current version predates the coverage cutoff."
+            }
+          ],
+          "eligibility": {
+            "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+            "published_at": "2026-12-06T12:00:00.000Z",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "The original WIRED NewsArticle datePublished and dateModified are 2026-12-06T07:00:00.000-05:00, matching article:published_time 2026-12-06T12:00:00.000Z and the visible December 6 7 a.m. time. This is new interview/reporting, not a newly announced ban; the original Tidal announcement visibly dates November 25.",
+            "verified_at": "2026-12-07T13:07:10.089664Z",
+            "event": "original_publication"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_900f9938ca0572c1",
+          "feed_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+          "feed_title": "Tidal Is Building a Safe Haven From AI Music Slop [ ~ ] [ ◻ ]",
+          "feed_summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It's part of an effort to appease artists and listeners.",
+          "feed_published_at": "2026-12-06T12:00:00Z",
+          "feed_snapshot": "docs/runs/2026-12-06-feed-snapshot.json"
+        }
+      ]
+    },
+    {
+      "path": "_editions/2026-12-08.md",
+      "metadata": {
+        "title": "AI build costs, delivery queues and the scores between them",
+        "description": "Three briefs examine Carbon Arc’s pipeline delivery, Danco’s software-cost argument and a preprint tracing distillation scores to formatting and judges.",
+        "edition_date": "2026-12-08",
+        "cutoff": "2026-12-08T05:00:00-08:00",
+        "window_start": "2026-12-07T01:00:00Z",
+        "prepared_at": "2026-12-08T13:05:05.345951Z",
+        "retrospective": false,
+        "editorial_contract": 2,
+        "discovery_status": "ok",
+        "source_snapshot": "docs/runs/2026-12-08-feed-snapshot.json",
+        "article_ids": [
+          "art_970eb7cfb3aeecff",
+          "art_99190fc08c515a78",
+          "art_e8fe3514b24d4b29"
+        ],
+        "lead_article_id": "art_970eb7cfb3aeecff",
+        "tldr": [
+          {
+            "article_id": "art_970eb7cfb3aeecff",
+            "text": "Carbon Arc reports 152-minute code builds, yet a 36-day delivery median. Review capacity remains part of the business case for faster generation."
+          },
+          {
+            "article_id": "art_99190fc08c515a78",
+            "text": "Danco asks whether custom AI software’s lower build cost survives its operating costs. Compare the same job and the responsibility for maintaining it."
+          },
+          {
+            "article_id": "art_e8fe3514b24d4b29",
+            "text": "A distillation preprint finds inherited formatting changes some judge scores. It also finds a smaller factual gain, with a narrow model and document scope."
+          }
+        ]
+      },
+      "articles": [
+        {
+          "path": "_articles/carbon-arc-pipeline-generation-and-delivery.md",
+          "title": "Carbon Arc’s faster pipeline builds leave review on the critical path",
+          "summary": "Carbon Arc reports 152-minute automated pipeline builds and a 36-day delivery median. Its new AWS case study shows why code-generation time and customer delivery need separate measures.",
+          "section": "Enterprise Ops",
+          "topics": [
+            "agents",
+            "economics-adoption",
+            "evaluation"
+          ],
+          "evidence_type": "vendor",
+          "reader_job": "How should a data team measure whether faster agent-generated pipeline code improves delivery to customers?",
+          "takeaways": [
+            "Carbon Arc reports a median 152-minute code build and $23 in model costs, while first-commit-to-delivery time remains 36 days.",
+            "People retain review and merge authority; the case study identifies review capacity as the next constraint."
+          ],
+          "leader_action": "Plan reviewer capacity and end-to-end delivery measures alongside the budget for automated pipeline builds.",
+          "individual_action": "Keep the data specification, generated change, test results and review waiting time together for each pipeline.",
+          "rank": 1,
+          "article_id": "art_970eb7cfb3aeecff",
+          "story_key": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore",
+          "edition_date": "2026-12-08",
+          "published_at": "2026-12-08T13:05:05.345951Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "sources": [
+            {
+              "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+              "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+              "publisher": "AWS and Carbon Arc",
+              "published_at": "2026-12-07T16:03:32Z",
+              "kind": "vendor"
+            }
+          ],
+          "eligibility": {
+            "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+            "published_at": "2026-12-07T16:03:32Z",
+            "precision": "second",
+            "verification": "meta",
+            "evidence": "The original AWS article:published_time and article:modified_time both give 2026-12-07T08:03:32-08:00; visible time datetime agrees. This is newly published customer reporting about an August deployment, not a new platform launch.",
+            "verified_at": "2026-12-08T13:05:05.345951Z",
+            "event": "original_publication"
+          },
+          "feed_name": "Ted Tschopp's AI News",
+          "feed_id": "8ee41571c09150a76a73f2327becbe9a",
+          "feed_url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+          "feed_title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore [ ~ ] (Estimated)",
+          "feed_summary": "Estimated GAI-style rating: Optional. Rationale (estimate): Estimated from similar historically rated GAI selections. Selected in GAI Insights' briefing dated 2026-12-08. Briefing source: https://gaiinsights.com/articles.",
+          "feed_published_at": "2026-12-08T00:00:00+00:00",
+          "feed_snapshot": "docs/runs/2026-12-08-feed-snapshot.json"
+        },
+        {
+          "path": "_articles/danco-ai-software-cost-and-disruption.md",
+          "title": "Danco asks whether AI software can be undercut from below",
+          "summary": "Alex Danco’s new essay applies disruption theory to custom AI software. Cheaper development and the cost of repeated model decisions create separate questions for a buyer.",
+          "section": "Big Moves",
+          "topics": [
+            "economics-adoption",
+            "infrastructure"
+          ],
+          "evidence_type": "practitioner",
+          "reader_job": "Which costs should a buyer compare when choosing broad purchased software, a narrow custom application or a model-assisted workflow?",
+          "takeaways": [
+            "Danco argues that narrow custom software can avoid some costs of designing a product for many customers.",
+            "He also argues that model-heavy applications can face cheaper alternatives; these are strategic propositions, not measured product rankings."
+          ],
+          "leader_action": "Compare alternatives over the same required work, including maintenance responsibility and recurring operating costs.",
+          "individual_action": "Exercise routine and ambiguous service requests across alternatives, recording correction effort and category changes.",
+          "rank": 2,
+          "article_id": "art_99190fc08c515a78",
+          "story_key": "https://x.com/Alex_Danco/status/2129957451847864729",
+          "edition_date": "2026-12-08",
+          "published_at": "2026-12-08T13:05:05.345951Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "sources": [
+            {
+              "url": "https://x.com/Alex_Danco/status/2129957451847864729",
+              "title": "The Innovator's DiLLMa",
+              "publisher": "Alex Danco",
+              "published_at": "2026-12-07T15:13:23.000Z",
+              "kind": "practitioner"
+            }
+          ],
+          "eligibility": {
+            "url": "https://x.com/Alex_Danco/status/2129957451847864729",
+            "published_at": "2026-12-07T15:13:23.000Z",
+            "precision": "second",
+            "verification": "meta",
+            "evidence": "Original X article:published_time is 2026-12-07T15:13:23.000Z and its visible footer gives 3:13 PM on December 7. December 8 midnight in the curated feed is a discovery placeholder.",
+            "verified_at": "2026-12-08T13:05:05.345951Z",
+            "event": "original_publication"
+          },
+          "feed_name": "Ted Tschopp's AI News",
+          "feed_id": "6d39d70c2e0bcb5c97a206043cbf81c3",
+          "feed_url": "https://x.com/Alex_Danco/status/2129957451847864729",
+          "feed_title": "The Innovator's DiLLMa [ ~ ] (Estimated)",
+          "feed_summary": "Estimated GAI-style rating: Optional. Rationale (estimate): Estimated from similar historically rated GAI selections. Selected in GAI Insights' briefing dated 2026-12-08. Briefing source: https://gaiinsights.com/articles.",
+          "feed_published_at": "2026-12-08T00:00:00+00:00",
+          "feed_snapshot": "docs/runs/2026-12-08-feed-snapshot.json"
+        },
+        {
+          "path": "_articles/distillation-formatting-and-model-judges.md",
+          "title": "A distillation study traces score gains to formatting and judges",
+          "summary": "A preprint on one Qwen3.5-9B student and Chinese technical documentation finds inherited formatting can alter judge scores, alongside a smaller factual-grounding gain.",
+          "section": "Enterprise Ops",
+          "topics": [
+            "evaluation",
+            "infrastructure"
+          ],
+          "evidence_type": "preprint",
+          "reader_job": "What evidence distinguishes a fine-tuned model’s reasoning or factual improvement from inherited formatting and judge preference?",
+          "takeaways": [
+            "Removing Markdown nearly erased one judge’s measured answer-source advantage while two other judges changed little.",
+            "The experiment also found a modest factual-grounding gain; one model, one training seed and asymmetric prompts limit broader conclusions."
+          ],
+          "leader_action": "Require evidence specific to the claimed improvement before accepting a fine-tuning score as a release justification.",
+          "individual_action": "Inspect answer samples with training provenance, decoding settings and judge versions, plus checks tied to the actual task.",
+          "rank": 3,
+          "article_id": "art_e8fe3514b24d4b29",
+          "story_key": "https://arxiv.org/abs/2612.10488",
+          "edition_date": "2026-12-08",
+          "published_at": "2026-12-08T13:05:05.345951Z",
+          "format": "brief",
+          "reading_minutes": 2,
+          "writing_style": "ted-writing-style",
+          "writing_style_version": "1.0.0",
+          "editorial_contract": 2,
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.10488",
+              "title": "Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers",
+              "publisher": "Jiawei Xin and Minjie Chen / arXiv",
+              "published_at": "2026-12-08T01:00:00Z",
+              "kind": "preprint",
+              "submitted_at": "2026-12-07T07:21:24Z",
+              "version": "v1",
+              "timestamp_evidence": "Verified public announcement, distinct from preserved v1 submission time; see eligibility evidence and source audit."
+            },
+            {
+              "url": "https://arxiv.org/html/2612.10488v1",
+              "title": "Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers (full text)",
+              "publisher": "Jiawei Xin and Minjie Chen / arXiv",
+              "published_at": "2026-12-08T01:00:00Z",
+              "kind": "preprint",
+              "submitted_at": "2026-12-07T07:21:24Z",
+              "version": "v1",
+              "timestamp_evidence": "Verified public announcement, distinct from preserved v1 submission time; see eligibility evidence and source audit."
+            }
+          ],
+          "eligibility": {
+            "url": "https://arxiv.org/abs/2612.10488",
+            "published_at": "2026-12-08T01:00:00Z",
+            "precision": "second",
+            "verification": "visible",
+            "evidence": "The original v1 submission is 2026-12-07T07:21:24Z, preserved separately. The paper appears as new submission [89] in the arXiv cs.CL listing headed Tuesday, 8 December 2026. The official availability schedule releases the Friday 14:00–Monday 14:00 Eastern batch on Monday at 20:00 Eastern, or December 8 01:00 UTC. Both submission and verified public announcement fall within the 36-hour window. The ranked feed timestamp is discovery evidence only.",
+            "verified_at": "2026-12-08T13:05:05.345951Z",
+            "event": "first_public_announcement"
+          },
+          "feed_name": "TedTschopp News Graph - Top Stories",
+          "feed_id": "sty_01939a5b52af49dd",
+          "feed_url": "https://arxiv.org/abs/2612.10488",
+          "feed_title": "Researchers find that distillation gains in LLMs stem mainly from output formatting style rather than reasoning capability, invariant across question types [ ~ ] [ ◻ ]",
+          "feed_summary": "A study on Qwen3.5-9B using a 2x2x2 provenance ablation and 64,000 generations scored by four LLM judges reveals that improvements attributed to distillation are primarily due to changes in answer formatting, such as markdown usage, rather than enhanced reasoning ability. This effect is consistent across both factoid and reasoning questions and disappears without chain-of-thought prompting. The researchers demonstrate that stripping formatting markers eliminates the perceived gain for some judges, confirming that style, not content, drives the observed improvements. They recommend reporting protocols that include stratifying by question type and decoding mode, and caution against relying on a single judge from the model family that produced the distillation data.",
+          "feed_published_at": "2026-12-08T05:00:00Z",
+          "feed_snapshot": "docs/runs/2026-12-08-feed-snapshot.json"
+        }
+      ]
+    }
+  ],
+  "reviewed_at": "2026-12-09T16:29:55.558291Z",
+  "complete_bodies_read": true,
+  "absent_edition": "2026-12-05",
+  "calendar_window": "December 2–8; seven preceding available editions December 1–8 include all available preceding-calendar-week coverage."
+}

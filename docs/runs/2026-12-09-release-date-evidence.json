@@ -1,0 +1,65 @@
+{
+  "retrieved_at": "2026-12-09T16:26:37.760209Z",
+  "robert_rss": [
+    {
+      "title": "Earshot: speech to text that stays on your device",
+      "link": "https://robert.wittams.com/posts/earshot/",
+      "guid": "https://robert.wittams.com/posts/earshot/",
+      "description": "Cohere Transcribe 2 running in the browser on WebGPU, with word timings, speaker labels and live transcription. Nothing is uploaded.",
+      "pubDate": "Tue, 08 Dec 2026 00:00:00 GMT"
+    }
+  ],
+  "simon_atom": [
+    {
+      "{http://www.w3.org/2005/Atom}title": "Earshot: speech to text that stays on your device",
+      "{http://www.w3.org/2005/Atom}link": null,
+      "{http://www.w3.org/2005/Atom}published": "2026-12-08T22:38:00+00:00",
+      "{http://www.w3.org/2005/Atom}updated": "2026-12-08T22:38:00+00:00",
+      "{http://www.w3.org/2005/Atom}id": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "{http://www.w3.org/2005/Atom}summary": "\n    \n<p><strong><a href=\"https://robert.wittams.com/posts/earshot/\">Earshot: speech to text that stays on your device</a></strong></p>\nI <a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">wrote about Cohere Transcript 2 Nano</a> yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...</p>\n<p>... or so I thought. Robert Wittams used Opus 5.5 to help <a href=\"https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4\">port the model to ONNX</a> and quantize it to 4 bits, reducing it in size to ~290 MB. Then he got it working in a browser - here's <a href=\"https://huggingface.co/spaces/rjwittams/earshot\">the Hugging Face Spaces demo</a>, which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone!\n\n    <p><small></small>Via <a href=\"https://twitter.com/rjwittams/status/2130394749550924055\">@rjwittams</a></small></p>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/cohere\">cohere</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/speech-to-text\">speech-to-text</a></p>\n\n\n\n",
+      "{http://www.w3.org/2005/Atom}category": null
+    }
+  ],
+  "msrc": {
+    "document_tracking": {
+      "Identification": {
+        "ID": {
+          "Value": "2026-Dec"
+        },
+        "Alias": {
+          "Value": "2026-Dec"
+        }
+      },
+      "Status": 2,
+      "Version": "1.0",
+      "RevisionHistory": [
+        {
+          "Number": "1833",
+          "Date": "2026-12-09T01:19:05",
+          "Description": {
+            "Value": "December 2026 Security Updates"
+          }
+        }
+      ],
+      "InitialReleaseDate": "2026-12-08T08:00:00",
+      "CurrentReleaseDate": "2026-12-09T01:19:05"
+    },
+    "vulnerability": {
+      "CVE": "CVE-2026-142748",
+      "title": {
+        "Value": ".NET Framework Remote Code Execution Vulnerability"
+      },
+      "revision_history": [
+        {
+          "Number": "1.0",
+          "Date": "2026-12-08T08:00:00",
+          "Description": {
+            "Value": "<p>Information published.</p>\n"
+          }
+        }
+      ],
+      "scope_review": "Read original vendor Description and FAQ: ASP.NET runtime compilation in .NET Framework; not limited to Exchange/SharePoint; applicable Windows updates and restart; .NET 5+ and .NET Core unaffected.",
+      "initial_revision_date_timezone": "CVRF omits offset; do not infer an exact UTC time from this field."
+    }
+  }
+}
