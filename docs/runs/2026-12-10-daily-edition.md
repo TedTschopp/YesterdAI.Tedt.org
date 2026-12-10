@@ -22,13 +22,15 @@ Worktree **/Users/tedtschopp/Developer/yesterdai-daily-20261210**, branch **code
 
 **Preflight:** all six deterministic stages passed: **44 Python tests**, **40 editions / 129 articles** validated, strict Jekyll, **129 Pagefind articles**, **182 HTML pages**, four JavaScript tests and publication smoke. Additional local readback passed **936 checks across 43 URLs**, including complete new bodies, metadata/bylines/dates, feeds, search, archive, sitemap, disclosures, freshness and retained images. Homepage main text is **399 words**.
 
-**Publication:** Prepared, fully validated and awaiting the authorized guarded ship. Public publication success has not yet been observed. The final publication/deployment/readback receipts will replace this pending outcome after observation.
+**Publication:** Content commit `2bb99e92285a305ed13405eb9152de7d61a31058` passed unchanged `scripts/publish.py ship`, repeating all six deterministic stages and completing a normal non-force push. No concurrent rebase was needed. [Build and publish run 48583619919](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/48583619919), attempt 1, passed hosted reader/accessibility, responsive-layout, approved visual and analytics gates. Optional mobile performance measurement was skipped by the existing push condition; it was not executed. GitHub Pages receipt **8445864233** successfully deployed that exact SHA at **2026-12-10T15:45:18Z**. Public readback at **2026-12-10T15:45:39.128360Z** passed **936 checks across 43 URLs**. Independent public health also passed, with the expected edition present and feed check fresh. No failed hosted stage, deployment retry or public-readback retry occurred.
 
-Intended URLs:
+Published URLs:
 
 - https://yesterdai.tedt.org/editions/2026-12-10/
 - https://yesterdai.tedt.org/articles/mazda-ai-design-local-and-whole-vehicle-results/
 - https://yesterdai.tedt.org/articles/otknow-device-facts-and-ideal-documentation/
 - https://yesterdai.tedt.org/articles/screenshot-agent-gates-and-deceptive-popups/
 
-**Required action:** Continue authorized guarded publication and exact-SHA deployment/public verification. No user action is required at this stage. Routine tracked writes remain in editorial paths; no application, fixture, approved screenshot, policy, workflow, DNS, schedule or model change.
+The final documentation commit will also pass guarded ship and exact-SHA/public verification. Its final observed receipts remain in `/private/tmp/yesterdai-20261210/` and automation memory, avoiding a recursive evidence-only deployment loop.
+
+**Required action:** None for the user. Three briefs are live; zero shortfall, no new heroes. Four old originals, four unresolved dates, one incomplete source and four prior-coverage duplicates were excluded. Two further candidates were screened but not selected after the target was met. Both feeds succeeded without malformed-record exclusions. Preserve the last successful public site on any final required-stage failure. Routine tracked writes remain in editorial paths; no application, fixture, approved screenshot, policy, workflow, DNS, schedule or model change.
