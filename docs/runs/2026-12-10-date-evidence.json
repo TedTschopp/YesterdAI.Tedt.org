@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://openai.com/news/rss.xml",
+    "retrieved_at": "2026-12-10T15:36:10.971291Z",
+    "items": [
+      {
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "pubDate": "Wed, 09 Dec 2026 16:00:00 GMT",
+        "guid": "https://openai.com/index/mazda-openai-automotive-design-astra"
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/list/cs.LG/new",
+    "retrieved_at": "2026-12-10T15:36:10.867373Z",
+    "page_title": "Machine Learning  ",
+    "headings": [
+      "Showing new listings for Thursday, 10 December 2026",
+      "New submissions (showing 125 of 125 entries)",
+      "Cross submissions (showing 104 of 104 entries)",
+      "Replacement submissions (showing 159 of 159 entries)"
+    ],
+    "matches": [
+      {
+        "href": "/abs/2612.14401",
+        "heading": "New submissions (showing 125 of 125 entries)",
+        "record": "[50] arXiv:2612.14401 [ pdf , html , other ]",
+        "title": "Title: Safety Gates for Vision Language Agents That Act on Screenshots Orkhan Javadli , Anni Zimina , Javad Javadov Comments: 19 pages, 6 figures, 8 tables. Code, prompts, split manifests and cached model outputs are in the ancillary files Subjects: Machine Learning (cs.LG) ; Artificial Intelligence (cs.AI); Cryptography and Security (cs.CR); Computer Vision and Pattern Recognition (cs.CV) Vision language agents that control computers from screenshots often click the wrong element. Existing guardrails check clicks before execution, yet report benchmark accuracy without bounding executed error rates and call a slow vision language model on every step. We study a two-stage visual gate that exe"
+      },
+      {
+        "href": "/abs/2612.15217",
+        "heading": "New submissions (showing 125 of 125 entries)",
+        "record": "[105] arXiv:2612.15217 [ pdf , html , other ]",
+        "title": "Title: OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs Gary Hahn , Samuel Hildebrand , Patience Yockey , Ethan Holland , Aaron Werth , Raymond Borges Hink , Sean Oesch Comments: 22 pages, 10 figures, 1 table Subjects: Machine Learning (cs.LG) ; Artificial Intelligence (cs.AI); Computation and Language (cs.CL); Cryptography and Security (cs.CR) Before LLM-based agents can safely operate and configure operational technology (OT) devices, we need to measure their baseline knowledge about those devices from their training data alone. Existing benchmarks use closely related methodology or apply to a similar domain, but none of those reviewed combine close"
+      }
+    ]
+  },
+  {
+    "url": "https://info.arxiv.org/help/availability.html",
+    "retrieved_at": "2026-12-10T15:36:10.853051Z",
+    "evidence": "Tuesday 14:00–Wednesday 14:00 submissions are announced Wednesday 20:00 Eastern US and mailed Wednesday night/Thursday morning. December 9 is not a listed 2026 holiday. Thursday December 10 new listing corresponds to December 9 20:00 EST / December 10 01:00 UTC.",
+    "public_release_at": "2026-12-10T01:00:00Z"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.15217",
+    "retrieved_at": "2026-12-10T15:35:23.413169Z",
+    "submission_history": "Submission history\nFrom: Gary Hahn [\nview email\n]\n[v1]\nWed, 9 Dec 2026 16:05:04 UTC (294 KB)"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.14433",
+    "retrieved_at": "2026-12-10T15:35:23.405409Z",
+    "submission_history": "Submission history\nFrom: Gongce Cao [\nview email\n]\n[v1]\nWed, 9 Dec 2026 06:33:31 UTC (448 KB)"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.14401",
+    "retrieved_at": "2026-12-10T15:35:23.406371Z",
+    "submission_history": "Submission history\nFrom: Anni Zimina [\nview email\n]\n[v1]\nWed, 9 Dec 2026 06:02:10 UTC (1,681 KB)"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.14463",
+    "retrieved_at": "2026-12-10T15:35:23.405768Z",
+    "submission_history": "Submission history\nFrom: Bhaskarjit Sarmah [\nview email\n]\n[v1]\nWed, 9 Dec 2026 07:02:43 UTC (968 KB)"
+  }
+]

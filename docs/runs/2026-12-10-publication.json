@@ -1,0 +1,25 @@
+{
+  "recorded_at": "2026-12-10T15:41:35.849003Z",
+  "stage": "fully_validated_prepared",
+  "public_published_at": null,
+  "prepared_at": "2026-12-10T15:38:58.058952Z",
+  "contract": "2.0.3",
+  "articles": 3,
+  "shortfall": 0,
+  "new_heroes": 0,
+  "exclusions": {
+    "selected": 3,
+    "outside_window": 4,
+    "unresolved_original_time": 4,
+    "incomplete_original": 1,
+    "screened_not_selected": 2,
+    "prior_coverage_duplicate": 4
+  },
+  "intended_urls": [
+    "https://yesterdai.tedt.org/editions/2026-12-10/",
+    "https://yesterdai.tedt.org/articles/mazda-ai-design-local-and-whole-vehicle-results/",
+    "https://yesterdai.tedt.org/articles/otknow-device-facts-and-ideal-documentation/",
+    "https://yesterdai.tedt.org/articles/screenshot-agent-gates-and-deceptive-popups/"
+  ],
+  "required_action": "Continue authorized guarded ship and exact-SHA/public verification."
+}

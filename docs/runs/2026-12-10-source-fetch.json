@@ -1,0 +1,1052 @@
+[
+  {
+    "url": "https://neocognition.io/blog/continual-learning-is-world-modeling",
+    "retrieved_at": "2026-12-10T15:35:23.534917Z",
+    "title": "Continual learning is world modeling",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Symbolic world models enable recursive self-improvement on the job."
+      },
+      {
+        "property": "og:title",
+        "content": "Continual learning is world modeling"
+      },
+      {
+        "property": "og:description",
+        "content": "Symbolic world models enable recursive self-improvement on the job."
+      },
+      {
+        "property": "twitter:title",
+        "content": "Continual learning is world modeling"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Symbolic world models enable recursive self-improvement on the job."
+      }
+    ],
+    "jsonld": [],
+    "times": [],
+    "readable_characters": 0,
+    "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.15217",
+    "retrieved_at": "2026-12-10T15:35:23.413169Z",
+    "title": "[2612.15217] OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Abstract page for arXiv paper 2612.15217: OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs"
+      },
+      {
+        "property": "og:title",
+        "content": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs"
+      },
+      {
+        "property": "og:description",
+        "content": "Before LLM-based agents can safely operate and configure operational technology (OT) devices, we need to measure their baseline knowledge about those devices from their training data alone. Existing benchmarks use closely related methodology or apply to a similar domain, but none of those reviewed combine closed-book recall of actionable OT device facts (settings, commands, point maps) with an oracle-RAG control condition. This study presents the OTKnow benchmark, consisting of 486 questions sourced from vendor and regulatory documentation across protective relays/meters, programmable logic controllers (PLCs), nuclear safety instrumentation and control, and drones. We ran the evaluation across eleven models, grouped into three tiers (small open-weight, mid, frontier), and under closed-book and oracle-RAG (the correct supporting passage supplied directly with each question) conditions. Closed-book accuracy for the best-performing models reaches 44-57% for all domains except PLC, which reaches 85%. The oracle-RAG condition improves accuracy, reaching 86-97% for every model overall. This shows that even small open-weight models can be competitive with frontier models when given the correct context. Because many OT environments are air-gapped and involve sensitive data, this finding supports small open-weight models that can be run locally as a practical option for OT agent deployments. However, the oracle-RAG results do not measure the accuracy of a particular retrieval implementation."
+      },
+      {
+        "property": "twitter:title",
+        "content": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational..."
+      },
+      {
+        "property": "twitter:description",
+        "content": "Before LLM-based agents can safely operate and configure operational technology (OT) devices, we need to measure their baseline knowledge about those devices from their training data alone...."
+      },
+      {
+        "property": "citation_title",
+        "content": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs"
+      },
+      {
+        "property": "citation_date",
+        "content": "2026/12/09"
+      },
+      {
+        "property": "citation_online_date",
+        "content": "2026/12/09"
+      }
+    ],
+    "jsonld": [],
+    "times": [],
+    "readable_characters": 4779,
+    "text_sha256": "78b4a47795be9ab3151de14bd18b840b672f1c50c613753f59e70c0f8313ab3b"
+  },
+  {
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "retrieved_at": "2026-12-10T15:34:54.000052Z",
+    "title": "Unhobbling agent harnesses / claude.dev Blog",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Common anti-patterns to avoid."
+      },
+      {
+        "property": "og:title",
+        "content": "Unhobbling agent harnesses / claude.dev Blog"
+      },
+      {
+        "property": "og:description",
+        "content": "Common anti-patterns to avoid."
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-12-08"
+      },
+      {
+        "property": "twitter:title",
+        "content": "Unhobbling agent harnesses / claude.dev Blog"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Common anti-patterns to avoid."
+      }
+    ],
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Unhobbling agent harnesses",
+        "description": "Common anti-patterns to avoid.",
+        "author": {
+          "@type": "Person",
+          "name": "Lance Martin"
+        },
+        "datePublished": "2026-12-08",
+        "articleSection": "Playbooks",
+        "timeRequired": "PT8M",
+        "mainEntityOfPage": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com"
+        }
+      }
+    ],
+    "times": [],
+    "readable_characters": 14360,
+    "text_sha256": "aca855f07b29a927280c923bbdd4508273b91da9226cc2a590f7f7b56a1d4857"
+  },
+  {
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+    "retrieved_at": "2026-12-10T15:34:53.869939Z",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra | OpenAI",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+      },
+      {
+        "property": "og:title",
+        "content": "How Mazda and OpenAI are rethinking automotive design with Astra"
+      },
+      {
+        "property": "og:description",
+        "content": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+      },
+      {
+        "property": "twitter:title",
+        "content": "How Mazda and OpenAI are rethinking automotive design with Astra"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+      }
+    ],
+    "jsonld": [],
+    "times": [
+      {
+        "datetime": "2026-10-22T06:00",
+        "text": "Oct 22, 2026"
+      },
+      {
+        "datetime": "2026-09-01T17:00:00.000Z",
+        "text": "Sep 1, 2026"
+      },
+      {
+        "datetime": "2026-08-25",
+        "text": "Aug 25, 2026"
+      }
+    ],
+    "readable_characters": 11922,
+    "text_sha256": "dda0f4598f20d211247299e743f1327e6a7a826a6ad727c4a1b9e0c3875146a7"
+  },
+  {
+    "url": "https://research.meta.ai/blog/muse-ember-1-1",
+    "retrieved_at": "2026-12-10T15:34:54.070811Z",
+    "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Muse Ember 1.1 pushes the intelligence-efficiency frontier further: it’s smarter across agents, coding, and multimodal work"
+      },
+      {
+        "property": "og:title",
+        "content": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier"
+      },
+      {
+        "property": "og:description",
+        "content": "Muse Ember 1.1 pushes the intelligence-efficiency frontier further: it’s smarter across agents, coding, and multimodal work"
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-12-08T00:00:00.000Z"
+      },
+      {
+        "property": "article:modified_time",
+        "content": "2026-12-08T00:00:00.000Z"
+      },
+      {
+        "property": "twitter:title",
+        "content": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Muse Ember 1.1 pushes the intelligence-efficiency frontier further: it’s smarter across agents, coding, and multimodal work"
+      }
+    ],
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://research.meta.ai/blog/muse-ember-1-1#article",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "mainEntityOfPage": "https://research.meta.ai/blog/muse-ember-1-1",
+        "headline": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+        "description": "Muse Ember 1.1 pushes the intelligence-efficiency frontier further: it’s smarter across agents, coding, and multimodal work",
+        "inLanguage": "en-US",
+        "datePublished": "2026-12-08T00:00:00.000Z",
+        "dateModified": "2026-12-08T00:00:00.000Z",
+        "author": [
+          {
+            "@type": "Organization",
+            "name": "Meta AI Research",
+            "url": "https://research.meta.ai/"
+          }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Meta AI",
+          "url": "https://ai.meta.com/"
+        },
+        "isPartOf": {
+          "@type": "Blog",
+          "name": "Meta AI Research",
+          "url": "https://research.meta.ai/blog"
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Language models"
+          }
+        ],
+        "keywords": "Language models",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://research.meta.ai/articles/muse-ember-1-1/hero/blog-header-light-v2.webp",
+          "width": 2560,
+          "height": 1440,
+          "caption": "Abstract illustration of nested blue hexagonal frames and diagonal lines inside two crossing ellipses, with arrows and points tracing paths around a small central hexagon."
+        },
+        "copyrightHolder": {
+          "@type": "Organization",
+          "name": "Meta Platforms, Inc.",
+          "url": "https://about.meta.com/"
+        }
+      }
+    ],
+    "times": [
+      {
+        "datetime": "2026-12-08",
+        "text": "December 8, 2026"
+      }
+    ],
+    "readable_characters": 8114,
+    "text_sha256": "3352d1148ae199be5bb8659a775ca02dcc212a332a4b46cf0552ab422aa9f979"
+  },
+  {
+    "url": "https://weightspacelabs.ai/theta/",
+    "retrieved_at": "2026-12-10T15:34:54.949772Z",
+    "title": "Introducing Theta",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Theta: the first foundation model of neural networks, by Weight Space Labs."
+      },
+      {
+        "property": "citation_title",
+        "content": "Theta: A Foundation Model of Neural Networks"
+      },
+      {
+        "property": "citation_publication_date",
+        "content": "2026/12/08"
+      }
+    ],
+    "jsonld": [],
+    "times": [],
+    "readable_characters": 44495,
+    "text_sha256": "e6df9411d9aaa92e159810163e21cc1c27c9ebb57282b08ba9ba9390bb6b1a0e"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.14433",
+    "retrieved_at": "2026-12-10T15:35:23.405409Z",
+    "title": "[2612.14433] Same Checkpoint, Different Verdict: An Audit of How Forgetting Is Evaluated",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Abstract page for arXiv paper 2612.14433: Same Checkpoint, Different Verdict: An Audit of How Forgetting Is Evaluated"
+      },
+      {
+        "property": "og:title",
+        "content": "Same Checkpoint, Different Verdict: An Audit of How Forgetting Is Evaluated"
+      },
+      {
+        "property": "og:description",
+        "content": "Unlearning benchmarks such as TOFU declare that a model has forgotten some data when a statistical test fails to tell it apart from a model that never saw the data. Such a verdict should not depend on how much of the model's output the test reads. It does. On the official evaluator's outputs, TOFU's released NPO checkpoint fails the test when all twenty forget authors are read and passes when almost any two are (189 of the 190 pairs). Across all 398 public TOFU checkpoints, and on FIUBench, smaller evaluations pass models that larger ones reject, and not the other way round. Forgetting is a claim of equivalence, yet the benchmarks presume it whenever a test fails to find a difference; the burden of proof falls on the evaluation, and the less it sees, the more forgetting it finds. We confirm three further predictions of this account: only rules that count a non-significant test as a pass loosen as evaluations shrink; carrying such a rule into MUSE carries the reversal with it; and the same presumption lets the evaluation's other blind spots, such as a single reference model or averages over authors, settle the verdict. We then put the burden of proof back on the claim. A model counts as forgotten only when an equivalence test, resampling whole authors, places its distance from the reference within a declared margin and each author lies within the range of models that never saw the data; an evaluation too small to decide says \"not enough evidence\". On 124 control models with known ground truth, TOFU's test errs on 13.3% of two-author evaluations and this rule on none; at no size does the rule err on more than 3.2%. Of the 74 TOFU checkpoints that pass the benchmark's test, at most three pass ours. Much of the forgetting reported on these benchmarks measures how little was read. A model may be said to have forgotten only when the evaluation could have shown that it had not."
+      },
+      {
+        "property": "twitter:title",
+        "content": "Same Checkpoint, Different Verdict: An Audit of How Forgetting Is Evaluated"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Unlearning benchmarks such as TOFU declare that a model has forgotten some data when a statistical test fails to tell it apart from a model that never saw the data. Such a verdict should not..."
+      },
+      {
+        "property": "citation_title",
+        "content": "Same Checkpoint, Different Verdict: An Audit of How Forgetting Is Evaluated"
+      },
+      {
+        "property": "citation_date",
+        "content": "2026/12/09"
+      },
+      {
+        "property": "citation_online_date",
+        "content": "2026/12/09"
+      }
+    ],
+    "jsonld": [],
+    "times": [],
+    "readable_characters": 5159,
+    "text_sha256": "ac8384c9278d53ae2d5881060a95b1f8279888e4ccc4e354661e8b59440fa170"
+  },
+  {
+    "url": "https://www.iconiq.com/growth/insights/product-velocity-is-the-new-pipeline",
+    "retrieved_at": "2026-12-10T15:34:54.102246Z",
+    "title": "ICONIQ | Product Velocity is the New Pipeline",
+    "metadata": [
+      {
+        "property": "description",
+        "content": ""
+      },
+      {
+        "property": "og:title",
+        "content": "ICONIQ | Product Velocity is the New Pipeline"
+      },
+      {
+        "property": "og:description",
+        "content": ""
+      },
+      {
+        "property": "twitter:title",
+        "content": "ICONIQ | Product Velocity is the New Pipeline"
+      },
+      {
+        "property": "twitter:description",
+        "content": ""
+      }
+    ],
+    "jsonld": [],
+    "times": [],
+    "readable_characters": 8635,
+    "text_sha256": "37b26bcdc9f4b9d40af06fe2819e7e8dc3007888f3449f8258292b1495c5fe9d"
+  },
+  {
+    "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+    "retrieved_at": "2026-12-10T15:34:53.769176Z",
+    "title": "The unreasonable effectiveness of ticketing systems for agents",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them."
+      },
+      {
+        "property": "og:title",
+        "content": "The unreasonable effectiveness of ticketing systems for agents"
+      },
+      {
+        "property": "og:description",
+        "content": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them."
+      },
+      {
+        "property": "twitter:title",
+        "content": "The unreasonable effectiveness of ticketing systems for agents"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them."
+      }
+    ],
+    "jsonld": [
+      {
+        "@type": "Article",
+        "dateModified": "2026-12-06T22:21:18.142Z",
+        "datePublished": "2026-12-06T22:21:00.000Z",
+        "description": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.",
+        "headline": "The unreasonable effectiveness of ticketing systems for agents",
+        "mainEntityOfPage": "http://langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+        "url": "http://langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+        "author": {
+          "@type": "Person",
+          "name": "LangChain Accounts"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b15df6c13f121e02623af94_6b15df009cd9141ebe34e1a8_ticketing-systems-matrix.png"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/69cbbfc0ca79c1ce905c52e5_Vector-31.svg"
+          },
+          "name": "LangChain Blog",
+          "url": "http://langchain.com/blog"
+        }
+      }
+    ],
+    "times": [],
+    "readable_characters": 6955,
+    "text_sha256": "67d9e431ca4dca28188d6598af7397bb652cee7fedf170a2aba76bd247904fc8"
+  },
+  {
+    "url": "https://cohere.com/blog/transcribe-2",
+    "retrieved_at": "2026-12-10T15:34:54.130120Z",
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps."
+      },
+      {
+        "property": "og:title",
+        "content": "Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere"
+      },
+      {
+        "property": "og:description",
+        "content": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps."
+      },
+      {
+        "property": "twitter:title",
+        "content": "Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps."
+      }
+    ],
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Cohere",
+        "url": "https://cohere.com",
+        "logo": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/5b7ba1e2dedf61f5bc9285a0cce50b8e8cda9a72-118x20.svg",
+        "foundingDate": "2019"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://cohere.com/blog/transcribe-2"
+        },
+        "headline": "Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere",
+        "description": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps.",
+        "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+        "datePublished": "2026-12-07T14:00:59.654Z",
+        "dateModified": "2026-12-07T14:00:00.000Z",
+        "author": [
+          {
+            "@type": "Person",
+            "name": "Cohere Team",
+            "url": "/blog/authors/Cohere Team"
+          }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Cohere",
+          "logo": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/5b7ba1e2dedf61f5bc9285a0cce50b8e8cda9a72-118x20.svg"
+        }
+      }
+    ],
+    "times": [],
+    "readable_characters": 21763,
+    "text_sha256": "483e305543c8ceadc35a050b65c1205b81cbad2bfb113f9b0bc91bb1b6ede544"
+  },
+  {
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "retrieved_at": "2026-12-10T15:35:23.425253Z",
+    "title": "State of AI 2026 | OpenRouter",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "A study of 3.1 quadrillion tokens"
+      },
+      {
+        "property": "og:title",
+        "content": "State of AI 2026 | OpenRouter"
+      },
+      {
+        "property": "og:description",
+        "content": "A study of 3.1 quadrillion tokens"
+      },
+      {
+        "property": "twitter:title",
+        "content": "State of AI 2026 | OpenRouter"
+      },
+      {
+        "property": "twitter:description",
+        "content": "A study of 3.1 quadrillion tokens"
+      }
+    ],
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://openrouter.ai/#organization",
+        "name": "OpenRouter",
+        "description": "The unified interface for every model. Find the best models & prices for your prompts",
+        "url": "https://openrouter.ai",
+        "logo": "https://openrouter.ai/brand/v2/openrouter-glyph-light.svg",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "support@openrouter.ai",
+          "url": "https://openrouter.ai/support"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "169 Madison Avenue",
+          "addressLocality": "New York",
+          "addressRegion": "NY",
+          "postalCode": "10016",
+          "addressCountry": "US"
+        },
+        "sameAs": [
+          "https://x.com/openrouter",
+          "https://github.com/OpenRouterTeam",
+          "https://www.linkedin.com/company/104068329"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://openrouter.ai/#website",
+        "name": "OpenRouter",
+        "url": "https://openrouter.ai",
+        "publisher": {
+          "@id": "https://openrouter.ai/#organization"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Report",
+        "name": "State of AI 2026",
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "creativeWorkStatus": "Published",
+        "inLanguage": "en",
+        "author": {
+          "@type": "Person",
+          "name": "Peter Walker",
+          "url": "https://x.com/PeterJ_Walker"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "OpenRouter",
+          "url": "https://openrouter.ai/"
+        },
+        "encoding": [
+          {
+            "@type": "MediaObject",
+            "contentUrl": "https://openrouter.ai/state-of-ai-2026.json",
+            "encodingFormat": "application/json"
+          },
+          {
+            "@type": "MediaObject",
+            "contentUrl": "https://openrouter.ai/state-of-ai-2026.md",
+            "encodingFormat": "text/markdown"
+          },
+          {
+            "@type": "MediaObject",
+            "contentUrl": "https://openrouter.ai/state-of-ai/2026/llms.txt",
+            "encodingFormat": "text/markdown"
+          }
+        ],
+        "hasPart": [
+          {
+            "@type": "Chapter",
+            "position": "Part I",
+            "name": "Introduction",
+            "url": "https://openrouter.ai/state-of-ai/2026#ch-intro",
+            "hasPart": []
+          },
+          {
+            "@type": "Chapter",
+            "position": "Part II",
+            "name": "The year in numbers",
+            "url": "https://openrouter.ai/state-of-ai/2026#ch-0",
+            "hasPart": [
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. II.1: 25× the tokens, 9× the spend",
+                "description": "",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-II.1"
+              }
+            ]
+          },
+          {
+            "@type": "Chapter",
+            "position": "Part III",
+            "name": "Agentic takeoff",
+            "url": "https://openrouter.ai/state-of-ai/2026#ch-1",
+            "hasPart": [
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. III.1: Agentic tokens passed human tokens in the week of February 2",
+                "description": "Weekly tokens by API key activity type.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-III.1"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. III.2: How the agentic classifier works",
+                "description": "API keys by monthly agentic score, October.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-III.2"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. III.3: Agents are becoming the dominant consumers of tokens, even though most generations come from non-agentic keys",
+                "description": "Agentic share of traffic by tokens, spend, API keys, and generations.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-III.3"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. III.4: Agentic generations are 24× longer than human ones",
+                "description": "API key activity type by month.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-III.4"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. III.5: Agentic keys now read over 90% of input tokens from cache",
+                "description": "Cached share of prompt tokens by key type.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-III.5"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. III.6: Not every lab went agentic at the same time",
+                "description": "Weekly share of tokens sent by agentic API keys, Anthropic vs. DeepSeek.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-III.6"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. III.7: By November, most labs were majority agentic",
+                "description": "Agentic share of each lab’s tokens, monthly.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-III.7"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. III.8: What each lab's tokens are used for",
+                "description": "Share of each lab’s tokens by task.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-III.8"
+              }
+            ]
+          },
+          {
+            "@type": "Chapter",
+            "position": "Part IV",
+            "name": "The model race",
+            "url": "https://openrouter.ai/state-of-ai/2026#ch-2",
+            "hasPart": [
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. IV.1: Open-weight share of tokens and spend",
+                "description": "Excludes stealth models.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.1"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. IV.2: DeepSeek leads open-weight tokens and spend, with Z.ai close behind on spend",
+                "description": "Share of open-weight totals by model lab, stealth tokens excluded.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.2"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. IV.3: Top 13 open-weight model families",
+                "description": "Share of open-weight tokens by month.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.3"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. IV.4: The closed-model frontier race",
+                "description": "Share of closed-model spend by lab. Monthly: models at 2% or more of closed spend in any month. Last 12 weeks: each lab's top three models in the last two weeks; the rest are Other.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.4"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. IV.5: Open-weight models win on volume, closed models win on spend",
+                "description": "Top model for each task by share of tokens or spend. Click a group bar to see tasks.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.5"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. IV.6: The top coding model, week by week",
+                "description": "The #1 model's weekly share of programming tokens (or spend), weeks of Dec 1, 2025–Nov 23. Requests classified as programming by topic classifier; the key names each leader.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.6"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. IV.7: DeepSeek went from 3% to 36% of coding tokens, but Anthropic still takes the most coding spend",
+                "description": "Share of programming tokens (or spend) by lab, 4-week rolling average. Ten largest labs.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.7"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. IV.8: The smartest models are not always the most used",
+                "description": "November share of OpenRouter tokens or spend. Dot size shows the other measure.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.8"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. IV.9: Model half-lives have gotten shorter",
+                "description": "Weekly share of OpenRouter tokens for the 25 most-used models in 2026.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.9"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. IV.10: Tokens flow quickly to new models",
+                "description": "Monthly share of tokens by model age.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.10"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. IV.11: Lab retention varies widely over time",
+                "description": "Accounts using a lab N months after their first month, relative to month 1 (month 1 = 100%), cohorts by first month usage. Cohorts run Dec 2025–Oct 2026. Active means at least 100K tokens to that lab in the month (the same bar sets each account’s first month). All labs shows the Dec 2025–Apr 2026 cohorts combined, sorted by month 6.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.11"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. IV.12: Launch cohorts have higher retention than users who come later",
+                "description": "Share each weekly cohort still using the model N weeks after its first week.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-IV.12"
+              }
+            ]
+          },
+          {
+            "@type": "Chapter",
+            "position": "Part V",
+            "name": "Price per million tokens",
+            "url": "https://openrouter.ai/state-of-ai/2026#ch-3",
+            "hasPart": [
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. V.1: Blended price per 1M tokens fell 84%",
+                "description": "Weekly spend per 1M paid tokens, Jan–Nov.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-V.1"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. V.2: Why has price per token fallen?",
+                "description": "Decline in blended price per 1M tokens split into component parts. Shapley decomposition: each driver's effect is averaged over every order of applying the drivers, then shown as its share of the log change in % of the Jan 5 price; each model keeps its own cached and output shares; the caching and I/O steps shift every model by the platform-wide change. “Billed vs list price” is what remains: billed spend against list prices (cache writes, long-context tiers, provider discounts, fees). Covers text models with list prices, about 99% of tokens. January list prices predate our pricing history for most endpoints, so same-model price cuts are measured from each endpoint's first recorded price. Where an endpoint's billed spend is far from its recorded list price (new Gemini models bill at half their recorded price; Claude Haiku 5.5 bills above), its list prices are rescaled to billing.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-V.2"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. V.3: Inference providers improved agentic cache rates dramatically",
+                "description": "Each bubble is an inference provider, open-weight models only. Agentic cache rate is the cached share of agentic prompt tokens. Providers with 5B+ agentic prompt tokens and at least 10% cache rate.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-V.3"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. V.4: Open-weight tokens grew faster and prices declined further",
+                "description": "Change in weekly paid tokens, total spend, and price per token, indexed to the week of Jan 5.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-V.4"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. V.5: Agentic keys now send 94 input tokens per output token",
+                "description": "Paid input tokens divided by output tokens, split by key type.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-V.5"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. V.6: 7 of 11 successor models launch at lower list prices",
+                "description": "List price per 1M tokens of each family’s most-used January model and its November successor, priced at the January platform input, output, and cache mix.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-V.6"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. V.7: Each lab saw prices fall for different reasons",
+                "description": "Blended price per 1M paid tokens by lab. The model category combines list price cuts, the open vs. closed mix, and newer models.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-V.7"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. V.8: Agentic traffic saw larger price declines than human traffic",
+                "description": "Blended price per 1M paid tokens split by API key type.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-V.8"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. V.9: Media creation remains costly per 1M tokens",
+                "description": "Share of classified tokens vs. average price per 1M tokens. Bubble size shows the number of requests.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-V.9"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. V.10: The cheapest model in a lab’s family is not always the most used",
+                "description": "Models with paid traffic for the ten largest labs, Oct 5–Nov 1. Each row is a lab, ordered from highest to lowest token-weighted average price. Each bubble is one model, placed by blended price per 1M paid tokens (log scale). Paid usage only (see M.2).",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-V.10"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. V.11: Tokens up 52× in 2026, spend up 8.4×",
+                "description": "Weekly paid tokens, spend, and average price per token, indexed to the week of Jan 5 (1×), through the week of Nov 23. Paid usage only: excludes free models, bring-your-own-key (BYOK) traffic, resellers, and internal accounts (see M.2).",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-V.11"
+              }
+            ]
+          },
+          {
+            "@type": "Chapter",
+            "position": "Part VI",
+            "name": "Inference marketplace",
+            "url": "https://openrouter.ai/state-of-ai/2026#ch-4",
+            "hasPart": [
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. VI.1: Open-weight traffic is served by ever more providers",
+                "description": "Providers serving each open-weight model with traffic, monthly. The purple dashed line is the 90th percentile: only one in ten open-weight models has more providers.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-VI.1"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. VI.2: DeepSeek V4.1 Flash 1017 has 50 providers and a 17× price range",
+                "description": "Effective price per 1M tokens by provider serving DeepSeek V4.1 Flash. One bubble per provider; size = total tokens.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-VI.2"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. VI.3: The models with high traffic have the most provider attention",
+                "description": "Open-weight models by cost and provider count; bubble size = total tokens.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-VI.3"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. VI.4: No single provider has a permanent lead",
+                "description": "Rank among the top providers by share of open-weight tokens served monthly on OpenRouter.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-VI.4"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. VI.5: The live marketplace incentivizes faster, higher quality tokens",
+                "description": "Each dot is one provider endpoint, daily, Oct 11–Nov 30. Green zone = where the router sends the bulk of requests.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-VI.5"
+              }
+            ]
+          },
+          {
+            "@type": "Chapter",
+            "position": "Part VII",
+            "name": "AI in organizations",
+            "url": "https://openrouter.ai/state-of-ai/2026#ch-5",
+            "hasPart": [
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. VII.1: The most multi-model AI startups now use 19 models a month",
+                "description": "Distinct models (or labs) each paid account used per calendar month, Jan–Nov 2026, by customer type. AI startups are private companies identified as AI companies; enterprises are managed accounts and organizations with 500+ employees; developers are other accounts with coding signals (coding-app traffic, heavy tool calling, or an engineering title). The median account uses more models than half of its segment, and the 90th percentile account uses more than nine in ten.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-VII.1"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. VII.2: 57% of enterprises used more tokens in November than June, yet nearly a third saw spending fall",
+                "description": "Enterprise accounts (managed accounts and organizations with 500+ employees) with $100 in spend in June and November. An account spent more if its spending rose at least 10%.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-VII.2"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. VII.3: Which limits do organizations care about most?",
+                "description": "Share of guardrails by customer type.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-VII.3"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. VII.4: Spend limits are common and rarely reached",
+                "description": "100,000+ guardrails set a spend limit in October and % that hit said limit.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-VII.4"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. VII.5: ZDR is a prerequisite for more and more usage",
+                "description": "Accounts with ZDR enforcement (current setting), monthly share.",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-VII.5"
+              }
+            ]
+          },
+          {
+            "@type": "Chapter",
+            "position": "Part VIII",
+            "name": "Data and methodology",
+            "url": "https://openrouter.ai/state-of-ai/2026#ch-M",
+            "hasPart": [
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. VIII.1: Year over year, tokens grew 2,365% and generations 595%",
+                "description": "",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-VIII.1"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Fig. VIII.2: Definitions",
+                "description": "",
+                "url": "https://openrouter.ai/state-of-ai/2026#fig-VIII.2"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "times": [],
+    "readable_characters": 51378,
+    "text_sha256": "244bb1bc2b30e61ca8789f728ee0d73a0ea4c092f8d3cc2c51d3fff5bb20a1d7"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.14401",
+    "retrieved_at": "2026-12-10T15:35:23.406371Z",
+    "title": "[2612.14401] Safety Gates for Vision Language Agents That Act on Screenshots",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Abstract page for arXiv paper 2612.14401: Safety Gates for Vision Language Agents That Act on Screenshots"
+      },
+      {
+        "property": "og:title",
+        "content": "Safety Gates for Vision Language Agents That Act on Screenshots"
+      },
+      {
+        "property": "og:description",
+        "content": "Vision language agents that control computers from screenshots often click the wrong element. Existing guardrails check clicks before execution, yet report benchmark accuracy without bounding executed error rates and call a slow vision language model on every step. We study a two-stage visual gate that executes a click or holds it for user confirmation. A fast image-text encoder inspects local crops to resolve clear cases directly, deferring only borderline clicks to a single-pass visual verifier. Using Learn then Test on a calibration split, we select routing thresholds jointly so executed unintended clicks stay below a chosen risk limit with high probability. On ScreenSpot-v2 click grounding (ordinary misclicks rather than labeled harms, analyzed overall and on state-modifying instructions), the calibrated cascade enforces its risk limit across repeated calibration draws where naive thresholding and expected-risk conformal risk control frequently exceed the target, while skipping most verifier calls and lowering confirmation friction with a stronger verifier. Under shift, the guarantee breaks on dense web pages and task-echoing pop-ups; target recalibration restores the bound under pop-ups only by holding nearly every click, halting autonomy rather than solving the attack."
+      },
+      {
+        "property": "twitter:title",
+        "content": "Safety Gates for Vision Language Agents That Act on Screenshots"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Vision language agents that control computers from screenshots often click the wrong element. Existing guardrails check clicks before execution, yet report benchmark accuracy without bounding..."
+      },
+      {
+        "property": "citation_title",
+        "content": "Safety Gates for Vision Language Agents That Act on Screenshots"
+      },
+      {
+        "property": "citation_date",
+        "content": "2026/12/09"
+      },
+      {
+        "property": "citation_online_date",
+        "content": "2026/12/09"
+      }
+    ],
+    "jsonld": [],
+    "times": [],
+    "readable_characters": 5615,
+    "text_sha256": "63420ed6cf664417590dacaf8f45806b11e1387842d0fceee09d762a124e5ed6"
+  },
+  {
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+    "retrieved_at": "2026-12-10T15:34:53.989363Z",
+    "title": "How Commonwealth Bank of Australia built agentic data lineage | Artificial Intelligence",
+    "metadata": [
+      {
+        "property": "og:title",
+        "content": "How Commonwealth Bank of Australia built agentic data lineage | Amazon Web Services"
+      },
+      {
+        "property": "og:description",
+        "content": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%."
+      },
+      {
+        "property": "og:updated_time",
+        "content": "2026-12-07T08:45:13-08:00"
+      },
+      {
+        "property": "article:published_time",
+        "content": "2026-12-07T08:45:13-08:00"
+      },
+      {
+        "property": "article:modified_time",
+        "content": "2026-12-07T08:45:13-08:00"
+      },
+      {
+        "property": "twitter:title",
+        "content": "How Commonwealth Bank of Australia built agentic data lineage | Amazon Web Services"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%."
+      }
+    ],
+    "jsonld": [],
+    "times": [
+      {
+        "datetime": "2026-12-07T08:45:13-08:00",
+        "text": "07 DEC 2026"
+      }
+    ],
+    "readable_characters": 16556,
+    "text_sha256": "3a74458401bcd6272bc0a45a705858561f6ed294bb31eac204802c84b947c01d"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.14463",
+    "retrieved_at": "2026-12-10T15:35:23.405768Z",
+    "title": "[2612.14463] FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL",
+    "metadata": [
+      {
+        "property": "description",
+        "content": "Abstract page for arXiv paper 2612.14463: FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL"
+      },
+      {
+        "property": "og:title",
+        "content": "FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL"
+      },
+      {
+        "property": "og:description",
+        "content": "Large language models perform well on single-turn text-to-SQL but degrade on multi-turn, ambiguous, or analytically complex questions. Existing benchmarks test these capabilities separately, and none combines a per-turn decision to answer, ask for clarification, or refuse with compound queries and adversarial variants of the same turns. We address this gap in finance. A seeded planner fixes each conversation's structure over 43 protocols in six series before an LLM writes any text, yielding FINCH 2.0: 16 databases in 7 financial verticals, with 469 tables, 3,674 columns, 13,024 conversations, and 176,860 turns, of which 158,118 are answerable question-SQL pairs. Automated checks validate every turn, and seven domain experts rate 86.0% of 1,287 sampled turns fully correct (95.7% in the test split). On a 2,400-conversation test split, three open-weight models refuse unanswerable questions reliably (recall 89.5-95.3%) but ask on only 34.9-57.7% of turns that need clarification; all fall below the 94.0% Action Accuracy of always answering; on turns a text-only classifier misjudges, ASK recall drops to 20.1-48.8%. SQL quality falls from 0.53-0.57 on easy queries to 0.28-0.33 on hard ones."
+      },
+      {
+        "property": "twitter:title",
+        "content": "FINCH 2.0: Knowing When Not to Answer in Conversational Financial..."
+      },
+      {
+        "property": "twitter:description",
+        "content": "Large language models perform well on single-turn text-to-SQL but degrade on multi-turn, ambiguous, or analytically complex questions. Existing benchmarks test these capabilities separately, and..."
+      },
+      {
+        "property": "citation_title",
+        "content": "FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL"
+      },
+      {
+        "property": "citation_date",
+        "content": "2026/12/09"
+      },
+      {
+        "property": "citation_online_date",
+        "content": "2026/12/09"
+      }
+    ],
+    "jsonld": [],
+    "times": [],
+    "readable_characters": 4256,
+    "text_sha256": "639d3121a87596e390a60059550c411208500b13470d8e10d055038f192d2c94"
+  }
+]
