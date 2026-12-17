@@ -20,7 +20,7 @@ All six deterministic stages passed: **44 Python tests**, **41 editions / 132 co
 
 Publication authorship and truthful footer/About AI disclosure remain intact. There is no invented Ted experience or claim of personal review. Routine tracked writes stay in editorial paths. No application, policy, fixture, approved screenshot, DNS, workflow, schedule or model change occurred.
 
-**Preparation outcome:** Complete and locally validated. **Publication outcome:** Guarded shipping and exact-commit deployment/public verification pending. **Required action:** Continue authorized `scripts/publish.py ship`; verify the exact pushed commit and all public URLs before reporting success.
+**Preparation outcome:** Complete and locally validated. **Publication outcome:** Published and publicly verified. Guarded ship pushed **4ff71fd0b9d79b5cfad3861eda2269a1863be025** with a normal fast-forward and no concurrent rebase or force push. [Build and publish run 50175290510](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/50175290510) passed hosted reader, accessibility, responsive, fixed-visual and analytics gates, then deployed that exact commit at **2026-12-17T22:44:05Z**. Optional pull-request mobile performance was skipped by workflow conditions, not executed. The Pages deployment receipt is **8647797643**, with successful status tied to the exact SHA. **Required action:** None for the content release; final evidence commit receives the same guarded ship and exact-commit/public verification.
 
 Intended edition: https://yesterdai.tedt.org/editions/2026-12-17/
 
@@ -28,4 +28,4 @@ Intended edition: https://yesterdai.tedt.org/editions/2026-12-17/
 - https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/
 - https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/
 
-The final publication receipt will be recorded after the required hosted gates and public readback.
+Public readback at **2026-12-17T22:46:29.945024Z** passed **406 checks across 41 URLs**. Complete article prose, article/publication metadata, bylines and timestamps, JSON/RSS identities and content, section order, article-linked TL;DR, archive/search/sitemap, footer/About disclosure, health and all **28** retained image hashes passed. The current public edition is December 17. The first custom readback assumed equal-date search-result ordering and rejected that comparison. All 132 complete keyed HTML results and the surrounding search content matched; the verifier now checks identity, full content, unique count and descending dates while allowing unspecified ties. No application change was made. Final post-documentation deployment and readback receipts remain in `/private/tmp/yesterdai-20261217/` and automation memory, avoiding an evidence-only deployment loop.
