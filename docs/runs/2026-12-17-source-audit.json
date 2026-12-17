@@ -1,0 +1,114 @@
+{
+  "reviewed_at": "2026-12-17T22:37:40.233463Z",
+  "contract_version": "2.0.3",
+  "cutoff": "2026-12-17T13:00:00Z",
+  "window_start": "2026-12-16T01:00:00Z",
+  "discovery": "Both live feeds succeeded; both archived pre-cutoff feeds recovered successfully.",
+  "current_feed_usable": {
+    "curated": 255,
+    "top": 77
+  },
+  "current_malformed_exclusions": {
+    "curated": 0,
+    "top": 3
+  },
+  "archived_feed_usable": {
+    "curated": 255,
+    "top": 200
+  },
+  "archived_malformed_exclusions": 0,
+  "records": [
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "decision": "selected",
+      "verification": "jsonld",
+      "full_original_read": true,
+      "date_evidence_file": "2026-12-17-source-fetch.json"
+    },
+    {
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "decision": "selected",
+      "verification": "jsonld",
+      "full_original_read": true,
+      "date_evidence_file": "2026-12-17-source-fetch.json"
+    },
+    {
+      "url": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache/",
+      "decision": "selected",
+      "verification": "jsonld",
+      "full_original_read": true,
+      "date_evidence_file": "2026-12-17-source-fetch.json"
+    },
+    {
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "decision": "outside_window_original",
+      "reason": "Official OpenAI news RSS gives December 15 at 06:00 UTC. Original visible date agrees. Outside the window; no verified substantive later update."
+    },
+    {
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "decision": "outside_window_original",
+      "reason": "Article metadata and JSON-LD give December 15 at 00:00 UTC. December 16 modified time alone does not establish a substantive update; none verified."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "decision": "outside_window_original",
+      "reason": "Google NewsArticle JSON-LD gives December 15 at 21:00 UTC; modified 22:01:53.005678 UTC. Both precede the window."
+    },
+    {
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "decision": "outside_window_original",
+      "reason": "Original metadata and BlogPosting JSON-LD give December 14. Outside the window in any plausible timezone; no substantive later update verified."
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent",
+      "decision": "outside_window_original",
+      "reason": "Original published_time is December 14 at 14:00:04 -0800; original page metadata and JSON-LD agree on December 14. Outside the window."
+    },
+    {
+      "url": "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
+      "decision": "outside_window_original",
+      "reason": "Original BlogPosting JSON-LD gives December 14 at 17:30 UTC. Outside the window."
+    },
+    {
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "decision": "unresolved_original_time",
+      "reason": "Original visible publication date is December 15 without an evidenced timezone or exact clock. The complete source day cannot be established inside the window; no verified later substantive update."
+    },
+    {
+      "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+      "decision": "unavailable_original",
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.allstate.com/serviceupdate",
+      "decision": "unavailable_original",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://hbr.org/2026/12/companies-cant-just-adopt-ai-they-need-to-rethink-how-theyre-organized",
+      "decision": "screened_not_selected",
+      "reason": "Publisher metadata establishes December 16 at 13:15:18 UTC. Preview and metadata screened; no completed full original review claimed. Three focused distinct reader jobs were already supported."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.26974",
+      "decision": "screened_not_selected",
+      "reason": "Abstract and v1 submission history screened. No full-paper review or verified first public-release time claimed. Three distinct supported stories selected; submission time was not treated as release time."
+    }
+  ],
+  "counts": {
+    "outside_window_original": 6,
+    "screened_not_selected": 2,
+    "selected": 3,
+    "unavailable_original": 2,
+    "unresolved_original_time": 1
+  },
+  "developments_screened": 14,
+  "selection_stopping_reason": "Three distinct complete supported articles. Continued beyond older curated originals to ranked candidates. Viable-candidate exhaustion is not claimed.",
+  "article_count": 3,
+  "shortfall": 0,
+  "new_quick_hits": 0,
+  "date_rules": "Publisher original publication or verified substantive update controls. Midnight curated timestamps are placeholders; feed discovery clocks do not establish original publication. Later discovery can identify an evidenced before-cutoff original.",
+  "lmcache_date_discrepancy": "Visible December 16 and URL path retained as source context; two agreeing precise publication fields establish December 17 04:40 UTC. The earlier modified time is recorded separately, never used as an update event.",
+  "deduplication": "Seven preceding available editions and all 21 article bodies reviewed. December 10 is the only available edition in the seven preceding calendar days. December 11-16 are absent and were not fabricated.",
+  "required_action": "None for research. Validation, guarded shipping and exact-commit/public verification remain required."
+}

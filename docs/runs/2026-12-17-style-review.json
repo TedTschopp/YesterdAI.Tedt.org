@@ -1,0 +1,20 @@
+{
+  "reviewed_at": "2026-12-17T22:37:40.233841Z",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass_complete": true,
+  "read_as_continuous_prose": true,
+  "review": [
+    "Concrete opening and early claim in each brief.",
+    "Mechanisms, attributed evidence and local applicability checked against complete originals.",
+    "Distinct consequences: accountable remediation, cache recomputation and overlapping conversational events.",
+    "Supplier claims retained as claims; LMCache maintainer runs distinct from official InferenceX and meaningful answer quality.",
+    "Language and access differences retained, with staged availability qualified.",
+    "Removed ambiguity about cache start versus timed measurement.",
+    "No invented first-person experience, opinion, installation, hands-on benchmark or claim of Ted review.",
+    "New headlines use user-requested AP sentence-style capitalization and preserve branded spelling.",
+    "Publication byline and footer/About AI disclosure are retained; no policy or archive capitalization edits."
+  ],
+  "format": "Three briefs; no analyses, generated heroes or generation attempts."
+}

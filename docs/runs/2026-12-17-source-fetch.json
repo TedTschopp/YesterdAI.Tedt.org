@@ -1,0 +1,904 @@
+{
+  "recorded_at": "2026-12-17T22:36:40.800641Z",
+  "sources": [
+    {
+      "url": "https://hbr.org/2026/12/companies-cant-just-adopt-ai-they-need-to-rethink-how-theyre-organized",
+      "retrieved_at": "2026-12-17T22:33:05.270127Z",
+      "title": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized.",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "As AI makes information processing and managerial coordination cheaper and more scalable, competitive advantage will increasingly hinge on companies’ ability to translate intelligence into action and continually transform themselves. Research on dynamic capabilities and the experiences of Apple, Haier, and Bayer, illuminate three approaches to organizational redesign: rethinking how expertise flows, how companies tap their ecosystems, and how decision-making authority is distributed. It also examines the implications for the CEO’s role."
+        },
+        {
+          "property": "og:description",
+          "content": "As AI makes information processing and managerial coordination cheaper and more scalable, competitive advantage will increasingly hinge on companies’ ability to translate intelligence into action and continually transform themselves. Research on dynamic capabilities and the experiences of Apple, Haier, and Bayer, illuminate three approaches to organizational redesign: rethinking how expertise flows, how companies tap their ecosystems, and how decision-making authority is distributed. It also examines the implications for the CEO’s role."
+        },
+        {
+          "property": "og:title",
+          "content": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-16T13:15:18.000+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": null
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Companies Can&rsquo;t Just Adopt AI. They Need to Rethink How They&rsquo;re Organized.",
+          "description": "Apple, Haier, and Bayer offer three different models.",
+          "abstract": "As AI makes information processing and managerial coordination cheaper and more scalable, competitive advantage will increasingly hinge on companies’ ability to translate intelligence into action and continually transform themselves. Research on dynamic capabilities and the experiences of Apple, Haier, and Bayer, illuminate three approaches to organizational redesign: rethinking how expertise flows, how companies tap their ecosystems, and how decision-making authority is distributed. It also examines the implications for the CEO’s role.",
+          "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_16_1126105069.jpg",
+          "datePublished": "2026-12-16T13:15:18.000+00:00",
+          "url": "https://hbr.org/2026/12/companies-cant-just-adopt-ai-they-need-to-rethink-how-theyre-organized",
+          "isAccessibleForFree": false,
+          "publisher": {
+            "name": "Harvard Business Review",
+            "url": "https://hbr.org/"
+          }
+        }
+      ],
+      "times": [],
+      "readable_text_characters": 1601,
+      "text_sha256": "b3dd9c61fcded7e8d2c22dbdd7d413a8e6f0d841230c489481bcf63c5187e0ea"
+    },
+    {
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "retrieved_at": "2026-12-17T22:32:39.592946Z",
+      "title": "Evidence from scaling agents at Anthropic \\ Anthropic",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond."
+        },
+        {
+          "property": "og:title",
+          "content": "Evidence from scaling agents at Anthropic"
+        },
+        {
+          "property": "og:description",
+          "content": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond."
+        },
+        {
+          "property": "twitter:title",
+          "content": "Evidence from scaling agents at Anthropic"
+        },
+        {
+          "property": "twitter:description",
+          "content": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond."
+        }
+      ],
+      "jsonld": [],
+      "times": [
+        {
+          "datetime": "2026-12-15"
+        },
+        {
+          "datetime": "2026-12-15"
+        }
+      ],
+      "readable_text_characters": 33908,
+      "text_sha256": "09569764ff59f79d71bdc2ad1ca2110c8a4168b9d4fca5fd748b9d4e3ef84497"
+    },
+    {
+      "url": "https://www.allstate.com/serviceupdate",
+      "error": "The read operation timed out",
+      "readable_text_characters": 0,
+      "text_sha256": null
+    },
+    {
+      "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+      "error": "HTTP Error 403: Forbidden",
+      "readable_text_characters": 0,
+      "text_sha256": null
+    },
+    {
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "retrieved_at": "2026-12-17T22:32:39.790032Z",
+      "title": "AI use is accelerating. So is the gap between companies. | OpenAI",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+        },
+        {
+          "property": "og:title",
+          "content": "AI use is accelerating. So is the gap between companies."
+        },
+        {
+          "property": "og:description",
+          "content": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+        },
+        {
+          "property": "twitter:title",
+          "content": "AI use is accelerating. So is the gap between companies."
+        },
+        {
+          "property": "twitter:description",
+          "content": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+        }
+      ],
+      "jsonld": [],
+      "times": [
+        {
+          "datetime": "2026-12-14T12:00:00Z"
+        },
+        {
+          "datetime": "2026-12-09T09:00:00.000Z"
+        },
+        {
+          "datetime": "2026-12-08T05:00"
+        }
+      ],
+      "readable_text_characters": 10169,
+      "text_sha256": "c503acd957ed751ceff88dc376b5b5648799c02324f186b00623e710d27dbe8c"
+    },
+    {
+      "url": "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
+      "retrieved_at": "2026-12-17T22:32:40.630846Z",
+      "title": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks | Databricks Blog",
+      "metadata": [
+        {
+          "property": "title",
+          "content": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks | Databricks Blog"
+        },
+        {
+          "property": "description",
+          "content": "*Vision:*"
+        },
+        {
+          "property": "twitter:title",
+          "content": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks | Databricks Blog"
+        },
+        {
+          "property": "twitter:description",
+          "content": "*Vision:*"
+        },
+        {
+          "property": "og:title",
+          "content": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks"
+        },
+        {
+          "property": "og:description",
+          "content": "*Vision:*"
+        },
+        {
+          "property": "article:published_time",
+          "content": "Mon, 12/14/2026 - 17:30"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "Mon, 12/14/2026 - 17:08"
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "headline": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks ",
+          "description": "* **Vision:** AT&T is doing what telcos are not expected to do: training and open-sourcing its own telecom foundation models, **Open Telco (OTel)**. OTel 2.5 adds four core models and uses synthetic data to close the gap in operational telecom knowledge. Databricks has broken molds of its own, from open-sourcing Spark to creating the lakehouse, opensourcing Delta Lake and MLflow, and is now helping AT&T continue its journey as an **AI-first** company.\r\n* **The challenge:** Generic models are expensive, inefficient and often fall short on expert-heavy, domain-specific work; They miss telecom context, which is why OTel is trained on material from 3GPP, ETSI, ITU, GSMA, O-RAN, CAMARA, Mplify and TM Forum. Expanding that knowledge base for OTel 2.5 meant processing more than 3 trillion tokens of training data from many models, training on about a trillion of them, and doing both on GPUs on demand across more than one cloud, without AT&T researchers managing infrastructure.\r\n* **The approach:** Databricks supported OTel data preprocessing and training with a platform that is agnostic by design. Data generation drew on open and frontier models from multiple providers, and models were served through Unity Gateway as a governed access layer that made cost and usage visible. Preprocessing cleaned new data on serverless compute, and training ran on serverless AI Runtime GPUs. Genie worked as an AI coworker for the research team, and Unity Catalog governed the training data, the container image and every model output, so AI engineering ran next to the data, nothing was re-platformed between clouds, and AT&T could mix models, providers and clouds without committing to a single AI stack.",
+          "datePublished": "2026-12-14T17:30:00+0000",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Razi Bayati"
+            },
+            {
+              "@type": "Person",
+              "name": "Daniel Perez Garcia"
+            },
+            {
+              "@type": "Person",
+              "name": "Max Carduner"
+            }
+          ]
+        }
+      ],
+      "times": [
+        {
+          "datetime": null
+        }
+      ],
+      "readable_text_characters": 16417,
+      "text_sha256": "e04e49051090672191751ccdbcd52da1e26c75b91bc972c615a5b235ee7319b4"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.26974",
+      "retrieved_at": "2026-12-17T22:33:04.894936Z",
+      "title": "[2612.26974] Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Abstract page for arXiv paper 2612.26974: Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation"
+        },
+        {
+          "property": "og:title",
+          "content": "Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation"
+        },
+        {
+          "property": "og:description",
+          "content": "F1 score counts every test item as an independent case. Many test sets contain near-copies or items from the training data, and these repeated items inflate the score. Padding a test set with copies of items that one model answers correctly also moves that model up the ranking. Exact deduplication removes identical copies only, and near-duplicate filters need a similarity threshold. Similarity Weighted F1 (SW-F1) gives each test item a weight that decreases with the number of similar items in the test set. An item and its near-copies thus share a single vote, and the score reports the effective number of independent cases behind it. SW-F1 was evaluated in 26 experiments on synthetic, tabular and image data, with expected outcomes recorded in advance. Under padding, it removed 53-78% of the favored model's ranking gain on ten tabular test sets and about three quarters on CIFAR-10. On test sets without repeated items, its rankings remained close to those of the traditional measures. On six test sets that partly repeat their training data, accuracy differed from accuracy on new cases by 2.5-10 points. The weighting removed 14-78% of this gap on five of the six sets. Two extensions were less successful: credit for hard items failed on independent data, and under distribution shift the score helped only for tabular covariate shift. SW-F1 is recommended next to F1 whenever a test set may contain repeated, overlapping or padded items."
+        },
+        {
+          "property": "twitter:title",
+          "content": "Similarity Weighted F1: How Similarity between Objects Affects..."
+        },
+        {
+          "property": "twitter:description",
+          "content": "F1 score counts every test item as an independent case. Many test sets contain near-copies or items from the training data, and these repeated items inflate the score. Padding a test set with..."
+        },
+        {
+          "property": "citation_title",
+          "content": "Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation"
+        },
+        {
+          "property": "citation_date",
+          "content": "2026/12/16"
+        },
+        {
+          "property": "citation_online_date",
+          "content": "2026/12/16"
+        }
+      ],
+      "jsonld": [],
+      "times": [],
+      "readable_text_characters": 4554,
+      "text_sha256": "ae87fe750db27da1a0e12420cfffd5c9358f741bbe82e305cf36bad95edbbc95"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent",
+      "retrieved_at": "2026-12-17T22:32:40.483857Z",
+      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent | Google Cloud Blog",
+      "metadata": [
+        {
+          "property": "apple-mobile-web-app-title",
+          "content": "Google Cloud Blog"
+        },
+        {
+          "property": "description",
+          "content": "Pyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early by connecting more than 20 services with Gemini."
+        },
+        {
+          "property": "og:title",
+          "content": "How Pyl.Tech automated its project delivery governance with the Gemini agent | Google Cloud Blog"
+        },
+        {
+          "property": "og:description",
+          "content": "Pyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early by connecting more than 20 services with Gemini."
+        },
+        {
+          "property": "twitter:title",
+          "content": "How Pyl.Tech automated its project delivery governance with the Gemini agent | Google Cloud Blog"
+        },
+        {
+          "property": "twitter:description",
+          "content": "Pyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early by connecting more than 20 services with Gemini."
+        },
+        {
+          "property": "track-metadata-page_post_title",
+          "content": "How Pyl.Tech automated its project delivery governance with the Gemini agent"
+        },
+        {
+          "property": "track-metadata-page_first_published",
+          "content": "2026-12-14 14:12:00"
+        },
+        {
+          "property": "published_time",
+          "content": "2026-12-14T14:00:04-0800"
+        },
+        {
+          "property": "track-metadata-page_last_published",
+          "content": "2026-12-14 14:12:00"
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "@id": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent",
+          "headline": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+          "description": "Pyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early by connecting more than 20 services with Gemini.",
+          "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/AI__ML.max-2500x2500.jpg",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Samer El Housseini",
+              "url": ""
+            },
+            {
+              "@type": "Person",
+              "name": "Anant Nawalgaria",
+              "url": ""
+            }
+          ],
+          "datePublished": "2026-12-14",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Google Cloud",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.gstatic.com/cgc/google-cloud-logo.svg"
+            }
+          },
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent",
+          "keywords": [
+            "AI & Machine Learning",
+            "Customers",
+            "Partners"
+          ],
+          "timeRequired": "PT9M"
+        }
+      ],
+      "times": [],
+      "readable_text_characters": 12258,
+      "text_sha256": "3c87f8d1bd0bc3f8be37b8d3155f97e9c367dced085abfa8af88e269e735b292"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "retrieved_at": "2026-12-17T22:32:40.288018Z",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new."
+        },
+        {
+          "property": "og:title",
+          "content": "Gemini Decision 2: A frontier decision model"
+        },
+        {
+          "property": "og:description",
+          "content": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-15"
+        },
+        {
+          "property": "twitter:title",
+          "content": "Gemini Decision 2: A frontier decision model"
+        },
+        {
+          "property": "twitter:description",
+          "content": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks."
+        },
+        {
+          "property": "published_time",
+          "content": "2026-12-15T21:00:00+00:00"
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "NewsArticle",
+          "mainEntityOfPage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "headline": "Gemini Decision 2: A frontier decision model",
+          "datePublished": "2026-12-15T21:00:00+00:00",
+          "dateModified": "2026-12-15T22:01:53.005678+00:00",
+          "description": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+          "author": {
+            "@type": "Person",
+            "name": "Felix Yu"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Google",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261214-1839",
+              "width": "200",
+              "height": "200"
+            }
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+            "width": "1440",
+            "height": "810"
+          },
+          "speakable": {
+            "@type": "SpeakableSpecification"
+          }
+        }
+      ],
+      "times": [],
+      "readable_text_characters": 8509,
+      "text_sha256": "06289890f79daadd954ac79bf30176abd525f886cc4c0d09e0483b7bb9448054"
+    },
+    {
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "retrieved_at": "2026-12-17T22:32:39.209334Z",
+      "title": "Anthropic Economic Index report: Undercurrents \\ Anthropic",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing."
+        },
+        {
+          "property": "og:title",
+          "content": "Anthropic Economic Index report: Undercurrents"
+        },
+        {
+          "property": "og:description",
+          "content": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-15T00:00:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-16T19:06:11.713Z"
+        },
+        {
+          "property": "twitter:title",
+          "content": "Anthropic Economic Index report: Undercurrents"
+        },
+        {
+          "property": "twitter:description",
+          "content": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing."
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Anthropic Economic Index report: Undercurrents",
+          "description": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+          "image": [
+            "https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg"
+          ],
+          "datePublished": "2026-12-15T00:00:00.000Z",
+          "dateModified": "2026-12-16T19:06:11.713Z",
+          "author": {
+            "@type": "Organization",
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com"
+          },
+          "mainEntityOfPage": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-15"
+        }
+      ],
+      "readable_text_characters": 72970,
+      "text_sha256": "fb27e211eb5ffcdac4db1af52fc3f1a6e8728bcd84d1a7be6aa914650eebf690"
+    },
+    {
+      "url": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache/",
+      "retrieved_at": "2026-12-17T22:33:05.026543Z",
+      "title": "PD Disaggregation with LMCache – LMCache Blog",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "A second cache node lifts PD disaggregation throughput by 30 percent (36 percent with prefill tuning), via the LMCache peer-to-peer write feature."
+        },
+        {
+          "property": "description",
+          "content": "A second cache node lifts PD disaggregation throughput by 30 percent (36 percent with prefill tuning), via the LMCache peer-to-peer write feature."
+        },
+        {
+          "property": "og:title",
+          "content": "PD Disaggregation with LMCache"
+        },
+        {
+          "property": "og:description",
+          "content": "A second cache node lifts PD disaggregation throughput by 30 percent (36 percent with prefill tuning), via the LMCache peer-to-peer write feature."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-17T04:40:00+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-17T04:37:34+00:00"
+        },
+        {
+          "property": "twitter:text:title",
+          "content": "PD Disaggregation with LMCache"
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://blog.lmcache.ai/#organization",
+              "name": "LMCache Blog",
+              "url": "https://blog.lmcache.ai/",
+              "description": "This is the blog of the LMCache community. It provides caching knowledge for your LLM , Accelerating and optimizing your GPU KVcache",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://blog.lmcache.ai/wp-content/uploads/2026/05/logo.svg",
+                "width": 114,
+                "height": 20
+              }
+            },
+            {
+              "@type": "Person",
+              "@id": "https://blog.lmcache.ai/en/author/yihua98/#person",
+              "name": "Yihua Cheng",
+              "image": "https://secure.gravatar.com/avatar/dd3cc82c07be50cdfe049adb9d49f01c200f83eea7e56b60ca947ab05e061f51?s=512&d=identicon&r=g",
+              "url": "https://blog.lmcache.ai/en/author/yihua98/",
+              "worksFor": {
+                "@id": "https://blog.lmcache.ai/#organization"
+              }
+            },
+            {
+              "@type": "Article",
+              "headline": "PD Disaggregation with LMCache",
+              "datePublished": "2026-12-17T04:40:00+00:00",
+              "dateModified": "2026-12-17T04:37:34+00:00",
+              "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache/"
+              },
+              "image": "https://i0.wp.com/blog.lmcache.ai/wp-content/uploads/2026/12/lmcache-pd-disaggregation-fig2-two-node-cache.png?fit=2400%2C1260&ssl=1",
+              "description": "A second cache node lifts PD disaggregation throughput by 30 percent (36 percent with prefill tuning), via the LMCache peer-to-peer write feature.",
+              "publisher": {
+                "@id": "https://blog.lmcache.ai/#organization"
+              },
+              "author": {
+                "@id": "https://blog.lmcache.ai/en/author/yihua98/#person"
+              }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://blog.lmcache.ai/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "PD Disaggregation with LMCache"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "times": [],
+      "readable_text_characters": 9800,
+      "text_sha256": "6bec1ec2bd79f76c195ae2ff099e61b984b48f9ad711fb11462ccbf2cd82700f"
+    },
+    {
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "retrieved_at": "2026-12-17T22:32:39.264411Z",
+      "title": "Introducing a model router for Claude Enterprise | Claude by Anthropic",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise."
+        },
+        {
+          "property": "og:title",
+          "content": "Introducing a model router for Claude Enterprise"
+        },
+        {
+          "property": "og:description",
+          "content": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-14"
+        },
+        {
+          "property": "twitter:title",
+          "content": "Introducing a model router for Claude Enterprise"
+        },
+        {
+          "property": "twitter:description",
+          "content": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise."
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebSite",
+              "@id": "https://claude.com/#website",
+              "name": "Claude",
+              "url": "https://claude.com",
+              "publisher": {
+                "@id": "https://www.anthropic.com/#organization"
+              }
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.anthropic.com/#organization",
+              "name": "Anthropic",
+              "legalName": "Anthropic PBC",
+              "url": "https://www.anthropic.com",
+              "logo": "https://claude.com/icon.png",
+              "sameAs": [
+                "https://www.anthropic.com",
+                "https://en.wikipedia.org/wiki/Anthropic",
+                "https://www.linkedin.com/company/anthropicresearch",
+                "https://x.com/AnthropicAI",
+                "https://github.com/anthropics",
+                "https://www.youtube.com/@anthropic-ai"
+              ]
+            },
+            {
+              "@type": "Brand",
+              "@id": "https://claude.com/#brand",
+              "name": "Claude",
+              "url": "https://claude.com",
+              "sameAs": [
+                "https://x.com/claudeai",
+                "https://www.linkedin.com/showcase/claude/",
+                "https://www.instagram.com/claudeai",
+                "https://www.youtube.com/@claude"
+              ]
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "headline": "Introducing a model router for Claude Enterprise",
+          "description": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.",
+          "datePublished": "2026-12-14",
+          "url": "https://claude.com/resources/articles/auto-model-router",
+          "mainEntityOfPage": "https://claude.com/resources/articles/auto-model-router",
+          "inLanguage": "en",
+          "publisher": {
+            "@type": "Organization",
+            "@id": "https://www.anthropic.com/#organization",
+            "name": "Anthropic"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Resources",
+              "item": "https://claude.com/resources"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Articles",
+              "item": "https://claude.com/resources/articles"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Introducing a model router for Claude Enterprise"
+            }
+          ]
+        }
+      ],
+      "times": [],
+      "readable_text_characters": 5365,
+      "text_sha256": "b25bdbe092e41edeeb4d78c5a199dacf40db2ec3351b088a6f83b991a4ae881d"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "retrieved_at": "2026-12-17T22:32:40.419229Z",
+      "title": "Introducing Gemini Titanium for frontier cyber defense",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Google introduces Gemini Titanium, a frontier cybersecurity model for vulnerability discovery, patching, and red teaming. See what's new."
+        },
+        {
+          "property": "og:title",
+          "content": "Advancing frontier cyber defense with Gemini Titanium"
+        },
+        {
+          "property": "og:description",
+          "content": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-16"
+        },
+        {
+          "property": "twitter:title",
+          "content": "Advancing frontier cyber defense with Gemini Titanium"
+        },
+        {
+          "property": "twitter:description",
+          "content": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+        },
+        {
+          "property": "published_time",
+          "content": "2026-12-16T16:00:00+00:00"
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "NewsArticle",
+          "mainEntityOfPage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "headline": "Advancing frontier cyber defense with Gemini Titanium",
+          "datePublished": "2026-12-16T16:00:00+00:00",
+          "dateModified": "2026-12-16T16:09:36.892899+00:00",
+          "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+          "author": {
+            "@type": "Person",
+            "name": "Raluca Ada Popa"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Google",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261214-1839",
+              "width": "200",
+              "height": "200"
+            }
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+            "width": "1440",
+            "height": "810"
+          },
+          "speakable": {
+            "@type": "SpeakableSpecification"
+          }
+        }
+      ],
+      "times": [],
+      "readable_text_characters": 15553,
+      "text_sha256": "64c8e5e50b54bb1445375b8d0bbe67fa3dd813a0371ae20b46de439b46a2bdf6"
+    },
+    {
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "retrieved_at": "2026-12-17T22:33:05.966800Z",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Google launches Gemini Live 1 and Gemini Live Duplex 1 to power real-time, full-duplex audio and video conversations. Get the details."
+        },
+        {
+          "property": "og:title",
+          "content": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        },
+        {
+          "property": "og:description",
+          "content": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-16"
+        },
+        {
+          "property": "twitter:title",
+          "content": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        },
+        {
+          "property": "twitter:description",
+          "content": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
+        },
+        {
+          "property": "published_time",
+          "content": "2026-12-16T20:00:00+00:00"
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "NewsArticle",
+          "mainEntityOfPage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "datePublished": "2026-12-16T20:00:00+00:00",
+          "dateModified": "2026-12-16T20:00:39.525673+00:00",
+          "description": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+          "author": {
+            "@type": "Person",
+            "name": "Slav Petrov"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Google",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261214-1839",
+              "width": "200",
+              "height": "200"
+            }
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+            "width": "1440",
+            "height": "810"
+          },
+          "speakable": {
+            "@type": "SpeakableSpecification"
+          }
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "VideoObject",
+          "name": "Introducing Gemini Live Duplex 1",
+          "description": "a YouTube video showing Gemini Live Duplex 1",
+          "thumbnailUrl": "https://i.ytimg.com/vi_webp/fUG4HaMqnek/maxresdefault.webp",
+          "uploadDate": "2026-12-16T20:00:00+00:00",
+          "contentUrl": "https://www.youtube.com/watch?v=fUG4HaMqnek",
+          "embedUrl": "https://www.youtube.com/embed/fUG4HaMqnek"
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "VideoObject",
+          "name": "Live pitch coach",
+          "description": "live pitch coach YouTube video",
+          "thumbnailUrl": "https://i.ytimg.com/vi_webp/Hq7G5xrB_gQ/maxresdefault.webp",
+          "uploadDate": "2026-12-16T20:00:00+00:00",
+          "contentUrl": "https://www.youtube.com/watch?v=Hq7G5xrB_gQ",
+          "embedUrl": "https://www.youtube.com/embed/Hq7G5xrB_gQ"
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "VideoObject",
+          "name": "Is a hot dog a sandwich?",
+          "description": "Is a hot dog a sandwich? YouTube video",
+          "thumbnailUrl": "https://i.ytimg.com/vi_webp/ze5cdMlyFbA/maxresdefault.webp",
+          "uploadDate": "2026-12-16T20:00:00+00:00",
+          "contentUrl": "https://www.youtube.com/watch?v=ze5cdMlyFbA",
+          "embedUrl": "https://www.youtube.com/embed/ze5cdMlyFbA"
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "VideoObject",
+          "name": "Drawing game: Guess the object",
+          "description": "Drawing game: Guess the object YouTube video",
+          "thumbnailUrl": "https://i.ytimg.com/vi_webp/eTyFbLpzOGE/maxresdefault.webp",
+          "uploadDate": "2026-12-16T20:00:00+00:00",
+          "contentUrl": "https://www.youtube.com/watch?v=eTyFbLpzOGE",
+          "embedUrl": "https://www.youtube.com/embed/eTyFbLpzOGE"
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "VideoObject",
+          "name": "Drawing game: Guess the person",
+          "description": "Drawing game: Guess the person YouTube video",
+          "thumbnailUrl": "https://i.ytimg.com/vi_webp/zyLWGZQDfd8/maxresdefault.webp",
+          "uploadDate": "2026-12-16T20:00:00+00:00",
+          "contentUrl": "https://www.youtube.com/watch?v=zyLWGZQDfd8",
+          "embedUrl": "https://www.youtube.com/embed/zyLWGZQDfd8"
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "VideoObject",
+          "name": "Turn a pile of receipts into an expense sheet, just by talking with Gemini Live",
+          "description": "a YouTube video showing how to use Gemini Live to do everyday tasks",
+          "thumbnailUrl": "https://i.ytimg.com/vi_webp/jrb1LY0w0pY/maxresdefault.webp",
+          "uploadDate": "2026-12-16T20:00:00+00:00",
+          "contentUrl": "https://www.youtube.com/watch?v=jrb1LY0w0pY",
+          "embedUrl": "https://www.youtube.com/embed/jrb1LY0w0pY"
+        }
+      ],
+      "times": [],
+      "readable_text_characters": 11227,
+      "text_sha256": "53efedcb7a54e5ab0a80b13eb15d57c2ecff9f4e8cda49cf56c2fa6b39682e6c"
+    }
+  ]
+}
