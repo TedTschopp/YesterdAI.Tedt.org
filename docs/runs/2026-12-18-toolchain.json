@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-18T13:09:07.400785Z",
+  "versions": {
+    "python": "Python 3.15.2",
+    "node": "v26.12.1",
+    "npm": "11.20.0",
+    "ruby": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]",
+    "bundler": "Bundler version 2.7.2"
+  },
+  "dependencies": "Fresh ignored venv from declared requirements; npm ci from unchanged lock; locked Ruby 3.2.9 and frozen existing gems verified.",
+  "bundle_path": "/private/tmp/yesterdai-20261217/gems",
+  "notes": [
+    "Initial shell used system Ruby despite available shims. Explicit rbenv shims first on PATH resolved dependency check without any policy, lock or workflow change.",
+    "Initial sandbox Git DNS failure resolved through authorized network retry.",
+    "No application dependency update or npm audit fix performed during this bounded editorial run."
+  ]
+}

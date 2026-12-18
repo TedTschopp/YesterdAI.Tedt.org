@@ -1,0 +1,56 @@
+{
+  "prepared_at": "2026-12-18T13:06:34.033989Z",
+  "reader_contract": "2.0.3",
+  "article_contract": 2,
+  "article_target": [
+    3,
+    5
+  ],
+  "article_count": 3,
+  "shortfall": 0,
+  "lead_article_id": "art_12be5a024826a820",
+  "articles": [
+    {
+      "id": "art_12be5a024826a820",
+      "slug": "mistral-5-preview-and-commercial-conditions",
+      "title": "Mistral 5 previews pair smaller models with commercial conditions",
+      "section": "Vendors",
+      "format": "brief",
+      "body_words": 314,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/",
+      "source_url": "https://mistral.ai/news/mistral-5/",
+      "source_published_at": "2026-12-17T12:00:06.000Z",
+      "published_at": "2026-12-18T13:06:34.033989Z",
+      "hero_decision": "New brief; no hero needed or generated."
+    },
+    {
+      "id": "art_259b49d0f833a9c1",
+      "slug": "benchmark-audit-graders-and-purchasing-decisions",
+      "title": "A benchmark audit puts the grader beside the score",
+      "section": "Big Moves",
+      "format": "brief",
+      "body_words": 326,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/",
+      "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source_published_at": "2026-12-17T08:00:00Z",
+      "published_at": "2026-12-18T13:06:34.033989Z",
+      "hero_decision": "New brief; no hero needed or generated."
+    },
+    {
+      "id": "art_2caa4e973268a5b3",
+      "slug": "diffcontext-prompt-savings-and-answer-loss",
+      "title": "DiffContext trades prompt tokens against measured answer loss",
+      "section": "Enterprise Ops",
+      "format": "brief",
+      "body_words": 339,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/",
+      "source_url": "https://arxiv.org/abs/2612.28907",
+      "source_published_at": "2026-12-18T01:00:00Z",
+      "published_at": "2026-12-18T13:06:34.033989Z",
+      "hero_decision": "New brief; no hero needed or generated."
+    }
+  ],
+  "new_heroes": 0,
+  "image_attempts": 0,
+  "quick_hits": 0
+}
