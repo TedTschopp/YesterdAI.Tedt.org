@@ -1,0 +1,36 @@
+{
+  "recorded_at": "2026-12-18T13:12:41.115830Z",
+  "contract_version": "2.0.3",
+  "prepared_at": "2026-12-18T13:06:34.033989Z",
+  "outcome": "published and publicly verified",
+  "content_sha": "bd92e66647ee6a7318b8753be7a9acd0a4bdf6f1",
+  "actual_publication_at": "2026-12-18T13:12:13Z",
+  "deployment_id": 8663775547,
+  "workflow_run": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/50301931221",
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-18/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/",
+    "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/",
+    "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+  ],
+  "article_count": 3,
+  "shortfall": 0,
+  "format": "three briefs",
+  "new_heroes": 0,
+  "image_attempts": 0,
+  "preserved_images": 28,
+  "public_verification": {
+    "passed": true,
+    "checked_at": "2026-12-18T13:12:35.025448Z",
+    "checks": 411,
+    "urls": 41
+  },
+  "exclusions": {
+    "outside_window": 4,
+    "seven_day_duplicate": 2,
+    "unresolved_time": 2,
+    "screened_not_selected": 2
+  },
+  "malformed_feed_exclusions": 0,
+  "required_action": "None for content release. Automation ships this evidence with the same guard, then verifies its exact commit and public site; final receipts remain outside source to avoid another evidence-only deployment loop."
+}

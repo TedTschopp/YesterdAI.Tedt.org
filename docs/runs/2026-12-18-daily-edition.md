@@ -22,10 +22,12 @@ All six deterministic preflight stages passed: **44 Python tests**, **42 edition
 
 Publication authorship and truthful footer/About AI disclosure are intact. No invented Ted experience, personal opinion or review claim was added. Tracked changes stay in `_articles/`, `_editions/`, `_data/` and `docs/runs/`. No application, policy, fixture, approved screenshot, workflow, DNS, schedule or model change occurred.
 
-**Preparation outcome:** Complete and locally validated. **Publication outcome:** Awaiting guarded ship and exact-commit hosted deployment; source preparation is not public publication. **Required action:** Automation must run the unmodified `scripts/publish.py ship`, verify the exact pushed commit's hosted gates and Pages receipt, then verify the public edition, articles and retained images. Preserve the last successful site on any required-stage failure.
+**Preparation outcome:** Complete and validated. **Publication outcome:** Published and publicly verified. Guarded ship pushed **bd92e66647ee6a7318b8753be7a9acd0a4bdf6f1** without a concurrent rebase or force push. [Build and publish run 50301931221](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/50301931221) passed hosted reader, accessibility, responsive, fixed-visual and analytics gates, then deployed that exact commit at **2026-12-18T13:12:13Z**. Pages receipt **8663775547** ties successful deployment to the exact content SHA. Optional pull-request mobile performance was skipped by workflow condition, not executed. **Required action:** None for the content release. Automation ships this evidence with the same guard and verifies the final exact commit and public site. Final receipts stay in `/private/tmp/yesterdai-20261218/` and automation memory to avoid an evidence-only deployment loop.
 
 Edition: https://yesterdai.tedt.org/editions/2026-12-18/
 
 - https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/
 - https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/
 - https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/
+
+Public readback at **2026-12-18T13:12:35.025448Z** passed **411 checks across 41 URLs**. The complete article prose, reviewed headlines, dates/bylines, article/publication metadata, JSON/RSS identities and content, section order, TL;DR links, archive/search/sitemap, AI disclosure, current edition and all **28** retained image hashes passed. Homepage main text is **398 words**. There were no failed hosted gates or transient deployment/public-readback retries.
