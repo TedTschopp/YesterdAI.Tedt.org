@@ -2,7 +2,7 @@
 
 Reader contract **2.0.3**, article contract **2**, `ted-writing-style` **1.0.0**, technology/strategy mode, completed source check, editing pass, continuous-prose read-through and body diagnostics. Current explicit user instruction governs **AP sentence-style** headlines. Historical titles and checked-in policies are preserved.
 
-Cutoff: **December 19, 2026, 05:00 America/Los_Angeles / 13:00 UTC**. The preceding 36 elapsed hours begin **December 18 at 01:00 UTC**. Actual preparation: **2026-12-19T13:10:28.244683Z**. Public deployment time remains unclaimed until the exact commit is verified.
+Cutoff: **December 19, 2026, 05:00 America/Los_Angeles / 13:00 UTC**. The preceding 36 elapsed hours begin **December 18 at 01:00 UTC**. Actual preparation: **2026-12-19T13:10:28.244683Z**. The content was publicly deployed at **2026-12-19T13:16:02Z**, as verified by the exact-commit receipt below.
 
 Both live discovery feeds succeeded at **2026-12-19T13:05:38.709881Z**: **255 curated / 200 ranked records**, **199** normalized URLs and **zero** malformed exclusions. A repeated URL in the ranked feed is normalized without disturbing upstream order. No historical feed recovery was needed. Original publisher evidence controls eligibility, not discovery time or the curated midnight placeholder.
 
@@ -20,14 +20,16 @@ All six deterministic checks passed: **44 Python tests**, **43 editions / 138 ar
 
 Publication authorship and truthful footer/About AI disclosure remain intact. Routine tracked writes are restricted to `_articles/`, `_editions/`, `_data/` and `docs/runs/`. No application, policy, fixture, approved screenshot, workflow, DNS, schedule or model change.
 
-**Preparation outcome:** Complete and locally validated. **Publication outcome:** Awaiting guarded ship and exact-commit Pages/public verification. **Required action:** Automation continues the authorized ship and verification; retain checkpoints on failure.
+**Preparation outcome:** Complete and validated. **Publication outcome:** Published and publicly verified. Guarded ship pushed **1a4824e8aa4bf3f8eac95669431266d273719d1b** without a concurrent rebase or force push. [Build and publish run 50491665721](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/50491665721) passed hosted reader, accessibility, responsive, approved-visual and analytics gates, deploying that exact commit at **2026-12-19T13:16:02Z**. Successful Pages receipt **8687607739** matches the content SHA. Optional pull-request mobile performance was skipped by workflow condition. **Required action:** None for the content release. Automation ships this evidence with the same guard and verifies the final exact commit and public site. Final receipts remain in `/private/tmp/yesterdai-20261219/` and automation memory to avoid another evidence-only deployment loop.
 
 ## Scheduled
 
-December 19 prepared: three briefs, zero shortfall, contract 2.0.3, no new heroes. Five old originals, two duplicate developments and one unresolved-time candidate excluded. Publication is pending the guarded ship and public verification; no user decision is required.
+December 19 published and publicly verified: three briefs, zero shortfall, contract 2.0.3, no new heroes. Five old originals, two duplicate developments and one unresolved-time candidate excluded. No user action is required; automation verifies the evidence commit next.
 
 Edition: https://yesterdai.tedt.org/editions/2026-12-19/
 
 - https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/
 - https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/
 - https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/
+
+Public readback at **2026-12-19T13:16:26.243065Z** passed **415 checks across 41 URLs**. Complete article prose, reviewed headlines, truthful dates/bylines, article/publication metadata, JSON/RSS identities and content, fixed section order, linked TL;DR, archive/search/sitemap, AI disclosure, current edition, health and all **28** retained image hashes passed. Homepage main text: **374 words**. No failed hosted gates or transient deployment/readback retries.
