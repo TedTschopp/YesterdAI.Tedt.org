@@ -1,0 +1,104 @@
+{
+  "recorded_at": "2026-12-19T13:12:41.970551Z",
+  "contract_version": "2.0.3",
+  "cutoff": "2026-12-19T05:00:00-08:00",
+  "window_start": "2026-12-18T01:00:00Z",
+  "both_live_feeds_succeeded": true,
+  "feed_counts": {
+    "curated": 255,
+    "top": 200
+  },
+  "normalized_wire_count": 199,
+  "malformed_feed_exclusions": 0,
+  "screened_developments": 11,
+  "counts": {
+    "selected": 3,
+    "outside_window": 5,
+    "seven_day_duplicate": 2,
+    "unresolved_time": 1
+  },
+  "articles_selected": 3,
+  "shortfall": 0,
+  "research_stop": "Three distinct complete supported articles established after screening candidates from both feeds. Remaining candidates were not exhausted or all verified.",
+  "candidates": [
+    {
+      "candidate": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "decision": "selected",
+      "source_time": "2026-12-18T16:00:00+00:00",
+      "evidence": "Agreeing original NewsArticle JSON-LD and precise published_time metadata; full original announcement reviewed. Supplier comparisons retain thinking settings and measured quantity."
+    },
+    {
+      "candidate": "GPT-Live-1.2",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "decision": "selected",
+      "source_time": "2026-12-18T08:00:00Z",
+      "evidence": "Official OpenAI RSS pubDate Fri, 18 Dec 2026 08:00:00 GMT, matching article URL and visible day. Full release reviewed. Different vendor and new release from the prior Gemini Live development; focuses on response control and false step completion."
+    },
+    {
+      "candidate": "Rattle parser syntax report",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "decision": "selected",
+      "source_time": "2026-12-19T00:00:00+01:00",
+      "evidence": "Publisher JSON-LD, article metadata, time datetime and own Atom published/updated values agree. Equivalent to December 18 23:00 UTC. Full report and immutable toolchain README reviewed. Attribution preserves proof/specification distinction; no independent reproduction claimed."
+    },
+    {
+      "candidate": "Meta Muse Video 2 and Image 2",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "decision": "outside_window",
+      "source_time": "2026-12-16T00:00:00.000Z",
+      "evidence": "Original BlogPosting JSON-LD and article metadata; dateModified identical. Curated December 18 placeholder does not renew the original."
+    },
+    {
+      "candidate": "Deutsche Telekom customer story",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
+      "decision": "outside_window",
+      "source_time": "2026-12-16T00:00:00Z",
+      "evidence": "Official OpenAI RSS pubDate Wed, 16 Dec 2026 00:00:00 GMT. The extracted related-story dates are not this article’s original clock."
+    },
+    {
+      "candidate": "AI economics of fraud",
+      "url": "https://hbr.org/2026/12/ai-is-rewriting-the-economics-of-fraud",
+      "decision": "outside_window",
+      "source_time": "2026-12-17T13:15:01.000+00:00",
+      "evidence": "Original article:published_time; no verified substantive later update. Date-screened, not selected for full editorial treatment."
+    },
+    {
+      "candidate": "Churchill Downs Paddock PRO",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "decision": "outside_window",
+      "source_time": "2026-12-15T12:43:18-08:00",
+      "evidence": "Original published and modified metadata agree with visible time; curated date is later discovery."
+    },
+    {
+      "candidate": "Anthropic AI-research safeguards",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "decision": "outside_window",
+      "source_time": "2026-12-18T00:00:00.000Z",
+      "evidence": "Original NewsArticle JSON-LD and article:published_time are one hour before window start. dateModified 2026-12-19T01:40:05.251Z has no evidenced substantive change; do not substitute later ranked-feed discovery."
+    },
+    {
+      "candidate": "Hamel Husain and Antaripa Saha benchmark audit",
+      "url": "https://hamel.dev/blog/posts/benchmarks/index.html",
+      "decision": "seven_day_duplicate",
+      "prior_article_id": "art_259b49d0f833a9c1",
+      "prior_edition": "2026-12-18",
+      "evidence": "Both /benchmarks/ and /benchmarks/index.html refer to the same audit covered in the previous full article. No later substantive development established."
+    },
+    {
+      "candidate": "Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "decision": "seven_day_duplicate",
+      "prior_article_id": "art_aca19848d698d837",
+      "prior_edition": "2026-12-17",
+      "evidence": "Same vendor release and capabilities as the complete prior article; no later substantive development established."
+    },
+    {
+      "candidate": "Meta Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "decision": "unresolved_time",
+      "source_time": null,
+      "evidence": "Retrieved original landing page has no publication metadata, JSON-LD clock or time element. Discovery time cannot establish original publication; not pursued after three distinct supported articles were complete."
+    }
+  ]
+}

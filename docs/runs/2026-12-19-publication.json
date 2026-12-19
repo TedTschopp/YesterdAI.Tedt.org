@@ -1,0 +1,29 @@
+{
+  "recorded_at": "2026-12-19T13:12:41.970551Z",
+  "contract_version": "2.0.3",
+  "prepared_at": "2026-12-19T13:10:28.244683Z",
+  "outcome": "prepared and locally validated; awaiting ship",
+  "actual_publication_at": null,
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-19/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/",
+    "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/",
+    "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+  ],
+  "published_urls": [],
+  "article_count": 3,
+  "shortfall": 0,
+  "formats": {
+    "brief": 3,
+    "analysis": 0
+  },
+  "new_heroes": 0,
+  "image_attempts": 0,
+  "preserved_images": 28,
+  "exclusions": {
+    "outside_window": 5,
+    "seven_day_duplicate": 2,
+    "unresolved_time": 1
+  },
+  "required_action": "Automation continues guarded ship, exact-SHA Pages receipt and public readback. No user decision required."
+}

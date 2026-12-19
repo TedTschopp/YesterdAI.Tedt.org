@@ -1,0 +1,27 @@
+{
+  "recorded_at": "2026-12-19T13:12:42.366070Z",
+  "versions": {
+    "python": {
+      "exit_code": 0,
+      "output": "Python 3.15.2"
+    },
+    "node": {
+      "exit_code": 0,
+      "output": "v26.12.1"
+    },
+    "ruby": {
+      "exit_code": 0,
+      "output": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]"
+    },
+    "bundler": {
+      "exit_code": 0,
+      "output": "Bundler version 2.7.2"
+    }
+  },
+  "dependencies": "Copy-on-write reuse of prior ignored Python venv and locked node_modules; frozen bundle verified through rbenv shims with existing gem cache.",
+  "gem_cache": "/private/tmp/yesterdai-20261217/gems",
+  "setup_diagnostics": [
+    "Initial sandbox Git fetch could not resolve github.com; authorized network retry succeeded before worktree creation.",
+    "First bundle check incorrectly used GEM_HOME/GEM_PATH; corrected to BUNDLE_PATH and confirmed every locked dependency available. No dependencies or application files changed."
+  ]
+}
