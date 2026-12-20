@@ -27,3 +27,5 @@ Routine tracked writes remain within editorial paths. Application code, visual f
 December 20 prepared: three briefs, zero shortfall, contract 2.0.3, no new heroes. Eight old originals, two duplicates, two unresolved cases, one source access failure and three priority exclusions recorded. All deterministic checks and 373 local readback checks passed. Publication and exact-commit public verification are pending guarded ship.
 
 Edition: https://yesterdai.tedt.org/editions/2026-12-20/
+
+The first guarded ship stopped before pushing at the Mac’s plain Bundler shebang: `psych` could not load the local libyaml path after environment stripping. The supplied `ruby -S bundle` invocation passed the full local preflight. A temporary external bundle launcher now applies that same invocation inside the unchanged ship command; no pipeline stage is bypassed. The last public site remains unchanged while ship is retried.

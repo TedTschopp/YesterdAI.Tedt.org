@@ -1,0 +1,16 @@
+{
+  "started_at": "2026-12-20T13:10:00.638874+00:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/publish.py",
+    "ship"
+  ],
+  "before_sha": "2e34091de3d868733be08b1f9120abfb45e30d76",
+  "completed_at": "2026-12-20T13:10:01.991611+00:00",
+  "exit_code": 1,
+  "after_sha": "2e34091de3d868733be08b1f9120abfb45e30d76",
+  "origin_main": "3a4f12437f1ba586e48b448d511593b8d6c5d63d",
+  "failed_stage": "bundle exec jekyll: psych cannot load /opt/homebrew/opt/libyaml/lib/libyaml-0.2.dylib after shebang environment stripping",
+  "pushed": false,
+  "remedy": "Temporary external launcher uses ruby -S bundle and sources authorized env.sh; no repository application or pipeline changes."
+}
