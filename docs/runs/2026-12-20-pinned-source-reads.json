@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-12-20T13:09:12Z",
+  "records": [
+    {
+      "url": "https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE",
+      "blob_sha": "52c7eee9b8e8f71d992f3824ba33809580a2261d",
+      "encoding": "utf-8",
+      "complete_file_read": true,
+      "tool": "GitHub connector"
+    },
+    {
+      "url": "https://github.com/DrCarmine/UpDive-Skydive-Antigravity/blob/82d6e67874fff322b5501950eedb429a267d655b/input_guard.py",
+      "blob_sha": "2353bd90a5fa86d4e0389579123654064429a32b",
+      "encoding": "utf-8",
+      "complete_file_read": true,
+      "tool": "GitHub connector"
+    }
+  ],
+  "notes": "Read the complete MITNC license and UpDive input guard at immutable references. Source code was inspected as evidence; it was not installed or executed."
+}

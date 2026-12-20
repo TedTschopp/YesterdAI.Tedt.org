@@ -1,0 +1,170 @@
+{
+  "recorded_at": "2026-12-20T13:06:16.371817Z",
+  "contract_version": "2.0.3",
+  "cutoff": "2026-12-20T05:00:00-08:00",
+  "window_start": "2026-12-19T01:00:00Z",
+  "feeds": {
+    "checked_at": "2026-12-20T13:00:51.634007Z",
+    "curated": 248,
+    "top": 200,
+    "normalized_wire": 200,
+    "malformed_exclusions": {
+      "curated": 0,
+      "top": 0
+    }
+  },
+  "counts": {
+    "selected": 3,
+    "outside_window": 8,
+    "seven_day_duplicate": 2,
+    "editorial_priority": 3,
+    "source_access_failure": 1,
+    "unverified_original_time": 1,
+    "unverified_original_development": 1
+  },
+  "screened_developments": 19,
+  "decisions": [
+    {
+      "title": "Worley Puts AI Power Plans Against Construction Constraints",
+      "outcome": "selected",
+      "feed": "top",
+      "url": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/",
+      "reason": "The original Fortune NewsArticle JSON-LD gives datePublished 2026-12-20T08:13:00-00:00 and dateModified 2026-12-20T08:13:32-00:00. Read the complete Jordan Blum interview, including the Building the AI boom section. This is new reporting about the supplier’s outlook, not a verified completion or independent capacity forecast."
+    },
+    {
+      "title": "MITNC Adds an Anthropic Exclusion to MIT-Style Terms",
+      "outcome": "selected",
+      "feed": "top",
+      "url": "https://github.com/the-shop/mitnc",
+      "reason": "GitHub’s original repository API gives created_at 2026-12-19T13:24:49Z and pushed_at 2026-12-19T13:25:03Z. Its sole initial commit c60939f0d38bcd3368c16680de33d2cf96adb87a has author and committer time 13:24:35Z. Use repository creation, after commit authorship, as the conservative publication bound. Read the complete immutable LICENSE and README. This new license publication is distinct from the older Anthropic safeguard announcement used only as supporting context."
+    },
+    {
+      "title": "UpDive Brings Windows Desktop Actions Into Antigravity",
+      "outcome": "selected",
+      "feed": "top",
+      "url": "https://github.com/DrCarmine/UpDive",
+      "reason": "GitHub’s original repository API gives created_at 2026-12-20T08:28:35Z. Initial release d0b232dbd51d6ec64a3095125c2b31af44cfbc28 has author and committer time 08:28:25Z, ten seconds earlier. All nine visible commits precede cutoff; the README and input guard were read at current immutable revision 82d6e67874fff322b5501950eedb429a267d655b, committed 09:49:44Z. The feed’s /UpDive URL redirects to /UpDive-Skydive-Antigravity; preserve the discovered URL as stable identity and record the redirect. No installation, hands-on trial or independent reliability claim."
+    },
+    {
+      "title": "Meta Muse Video 2 and Image 2",
+      "outcome": "outside_window",
+      "feed": "curated",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "reason": "Publisher JSON-LD and meta original and modified 2026-12-16T00:00:00Z."
+    },
+    {
+      "title": "Deutsche Telekom translation",
+      "outcome": "outside_window",
+      "feed": "curated",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
+      "reason": "Original page visibly dates December 16, 2026; even the latest instant of that date cannot enter this window."
+    },
+    {
+      "title": "HBR fraud economics",
+      "outcome": "outside_window",
+      "feed": "curated",
+      "url": "https://hbr.org/2026/12/ai-is-rewriting-the-economics-of-fraud",
+      "reason": "Original JSON-LD/meta 2026-12-17T13:15:01Z."
+    },
+    {
+      "title": "Benchmark audit",
+      "outcome": "seven_day_duplicate",
+      "feed": "curated",
+      "url": "https://hamel.dev/blog/posts/benchmarks/index.html",
+      "reason": "Same Hamel Husain and Antaripa Saha audit already covered December 18; /index.html is a URL variant."
+    },
+    {
+      "title": "Gemini Live Duplex",
+      "outcome": "seven_day_duplicate",
+      "feed": "curated",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "reason": "Same release already covered December 17, no verified later substantive development."
+    },
+    {
+      "title": "Churchill Downs Paddock PRO",
+      "outcome": "outside_window",
+      "feed": "curated",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "reason": "Publisher meta and visible time original/modified 2026-12-15T12:43:18-08:00."
+    },
+    {
+      "title": "API cost comparison",
+      "outcome": "outside_window",
+      "feed": "top",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "reason": "Original dcterms.date and visible date December 15; body and plotted snapshot explicitly December 15. December 19 discovery does not renew it."
+    },
+    {
+      "title": "Digital archive bot overload",
+      "outcome": "outside_window",
+      "feed": "top",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "reason": "Original JSON-LD/meta/time December 3 14:45 UTC, modified December 8 19:03:10 UTC. December 20 discovery is not publication."
+    },
+    {
+      "title": "ARTEX field guide",
+      "outcome": "outside_window",
+      "feed": "top",
+      "url": "https://7ai.com/research/artex",
+      "reason": "Publisher JSON-LD original November 18 and modified December 18, both day-only; visible update December 18. No evidenced substantive update in this window."
+    },
+    {
+      "title": "Nvidia cloud customer vetting",
+      "outcome": "outside_window",
+      "feed": "top",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+      "reason": "December 19 Tom’s Hardware article follows CNBC’s original December 18 report; original CNBC metadata/time 2026-12-18T13:21:41Z, modified 13:49:13Z, outside window. No distinct new reporting verified in the later article."
+    },
+    {
+      "title": "Raschka research roundup",
+      "outcome": "editorial_priority",
+      "feed": "top",
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "reason": "Original roundup December 19 12:51:30 UTC verified, but it collects previously shared architecture and experiment notes. Prefer the three distinct new operational developments; do not present older model releases as new."
+    },
+    {
+      "title": "Xibe terminal agent",
+      "outcome": "editorial_priority",
+      "feed": "top",
+      "url": "https://github.com/xibe-ai/xibe",
+      "reason": "Repository README inspected for candidate selection. Prefer broader infrastructure delivery, license terms and distinct desktop-control decisions. Original publication time not verified; no eligibility or performance claim."
+    },
+    {
+      "title": "Google engineer resignation",
+      "outcome": "source_access_failure",
+      "feed": "top",
+      "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
+      "reason": "Web reader could not access the original; direct AP request returned HTTP 403. No article built from incomplete feed context."
+    },
+    {
+      "title": "Video-to-bug-report workflow",
+      "outcome": "unverified_original_time",
+      "feed": "top",
+      "url": "https://cloud.tencent.com/developer/article/2816195",
+      "reason": "Original subjectTime metadata gives 2026-12-20 15:41:42 without timezone in the inspected evidence; no precise original clock accepted."
+    },
+    {
+      "title": "Oxa NexSys safety certificate",
+      "outcome": "unverified_original_development",
+      "feed": "top",
+      "url": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/",
+      "reason": "Reporting JSON-LD original December 19 17:10:19 UTC, but it refers to the company announcing yesterday. Underlying original announcement/certificate time and precise certified scope were not fully verified; no certificate or legal claim published."
+    },
+    {
+      "title": "BSL glossary creation process",
+      "outcome": "editorial_priority",
+      "feed": "top",
+      "url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
+      "reason": "New process interview original JSON-LD/meta December 20 08:00:03 UTC verified. The underlying 100-sign launch is December 16. Prefer the three selected decisions; do not call the launch new today."
+    }
+  ],
+  "target": [
+    3,
+    5
+  ],
+  "selected": 3,
+  "shortfall": 0,
+  "viable_candidates_exhausted": false,
+  "research_stopping_reason": "Three distinct fully supported articles reached after continued research across both supplied feeds. Remaining candidates were not all verified; no exhaustion or quiet-news claim.",
+  "supporting_context": "Anthropic’s December 18 safeguard original is older context for the newly published MITNC response; its modified timestamp does not renew eligibility. OSI’s definition page created July 7, 2006 and modified February 16, 2024 is older, date-only supporting policy, not new news."
+}

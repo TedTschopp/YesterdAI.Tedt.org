@@ -1,0 +1,454 @@
+{
+  "recorded_at": "2026-12-20T13:06:16.371817Z",
+  "preceding_seven_available_editions": [
+    {
+      "date": "2026-12-07",
+      "article_ids": [
+        "art_1e78d032024c7e61",
+        "art_25187c8352bb32f8",
+        "art_ed2cb3fed68f07d6"
+      ],
+      "articles": [
+        {
+          "article_id": "art_1e78d032024c7e61",
+          "title": "Nadella puts AI’s value in the system around the model",
+          "story_key": "https://x.com/satyanadella/status/2129601701812592963",
+          "eligibility": {
+            "url": "https://x.com/satyanadella/status/2129601701812592963",
+            "published_at": "2026-12-06T15:39:46.000Z",
+            "precision": "second",
+            "verification": "meta",
+            "evidence": "The original X article exposes article:published_time 2026-12-06T15:39:46.000Z and visibly displays 3:39 PM on December 6. The curated December 7 midnight value is a date-only discovery placeholder, not original publication evidence.",
+            "verified_at": "2026-12-07T13:07:10.089664Z",
+            "event": "original_publication"
+          },
+          "words": 299,
+          "body_sha256": "d3dcc21f69391d476470eeb4161f7e7a6148d26dc1bdfe950858f8d481e81d4e",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_25187c8352bb32f8",
+          "title": "Tidal’s coming AI music removals put appeals beside detection",
+          "story_key": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+          "eligibility": {
+            "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+            "published_at": "2026-12-06T12:00:00.000Z",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "The original WIRED NewsArticle datePublished and dateModified are 2026-12-06T07:00:00.000-05:00, matching article:published_time 2026-12-06T12:00:00.000Z and the visible December 6 7 a.m. time. This is new interview/reporting, not a newly announced ban; the original Tidal announcement visibly dates November 25.",
+            "verified_at": "2026-12-07T13:07:10.089664Z",
+            "event": "original_publication"
+          },
+          "words": 284,
+          "body_sha256": "dd31294b9ae6b7b6bc93c7205f3543d5b78baccc89fbcfb1b634962b804a9780",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_ed2cb3fed68f07d6",
+          "title": "Reynolds links a UK AI slowdown law to model access",
+          "story_key": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+          "eligibility": {
+            "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+            "published_at": "2026-12-06T11:14:41.339Z",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "The original BBC NewsArticle JSON-LD datePublished and visible time datetime both give 2026-12-06T11:14:41.339Z; dateModified is 2026-12-06T14:43:37.990Z, also before cutoff. The ranked feed’s Guardian report led to the same Sunday interview development. BBC is the original broadcaster and the full directly read reporting source; its actual original publication controls eligibility.",
+            "verified_at": "2026-12-07T13:07:10.089664Z",
+            "event": "original_publication"
+          },
+          "words": 311,
+          "body_sha256": "55447ec46354aef613b53ec7dbf1f380ebbbf8f058d52d0c55f5fb19f89256bc",
+          "complete_body_read": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "article_ids": [
+        "art_970eb7cfb3aeecff",
+        "art_99190fc08c515a78",
+        "art_e8fe3514b24d4b29"
+      ],
+      "articles": [
+        {
+          "article_id": "art_970eb7cfb3aeecff",
+          "title": "Carbon Arc’s faster pipeline builds leave review on the critical path",
+          "story_key": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore",
+          "eligibility": {
+            "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+            "published_at": "2026-12-07T16:03:32Z",
+            "precision": "second",
+            "verification": "meta",
+            "evidence": "The original AWS article:published_time and article:modified_time both give 2026-12-07T08:03:32-08:00; visible time datetime agrees. This is newly published customer reporting about an August deployment, not a new platform launch.",
+            "verified_at": "2026-12-08T13:05:05.345951Z",
+            "event": "original_publication"
+          },
+          "words": 306,
+          "body_sha256": "a69a4d0abdf7e71da289b4b669a3f6fe44fc0ccba44bbdfb5c6f86b93bd45808",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_99190fc08c515a78",
+          "title": "Danco asks whether AI software can be undercut from below",
+          "story_key": "https://x.com/Alex_Danco/status/2129957451847864729",
+          "eligibility": {
+            "url": "https://x.com/Alex_Danco/status/2129957451847864729",
+            "published_at": "2026-12-07T15:13:23.000Z",
+            "precision": "second",
+            "verification": "meta",
+            "evidence": "Original X article:published_time is 2026-12-07T15:13:23.000Z and its visible footer gives 3:13 PM on December 7. December 8 midnight in the curated feed is a discovery placeholder.",
+            "verified_at": "2026-12-08T13:05:05.345951Z",
+            "event": "original_publication"
+          },
+          "words": 294,
+          "body_sha256": "d05f6ede66533743d3bcf4264a136ab9ffa076ad91f6c8aa049354b783c94e1e",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_e8fe3514b24d4b29",
+          "title": "A distillation study traces score gains to formatting and judges",
+          "story_key": "https://arxiv.org/abs/2612.10488",
+          "eligibility": {
+            "url": "https://arxiv.org/abs/2612.10488",
+            "published_at": "2026-12-08T01:00:00Z",
+            "precision": "second",
+            "verification": "visible",
+            "evidence": "The original v1 submission is 2026-12-07T07:21:24Z, preserved separately. The paper appears as new submission [89] in the arXiv cs.CL listing headed Tuesday, 8 December 2026. The official availability schedule releases the Friday 14:00–Monday 14:00 Eastern batch on Monday at 20:00 Eastern, or December 8 01:00 UTC. Both submission and verified public announcement fall within the 36-hour window. The ranked feed timestamp is discovery evidence only.",
+            "verified_at": "2026-12-08T13:05:05.345951Z",
+            "event": "first_public_announcement"
+          },
+          "words": 312,
+          "body_sha256": "b1aa7b686f3cbb92a0177bf83bbb9bcff168867dc80f3bb103b7f609608c4ef9",
+          "complete_body_read": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "article_ids": [
+        "art_ed1489c8631c87b3",
+        "art_7bf182a7c57873d1",
+        "art_188e94f946b5deba"
+      ],
+      "articles": [
+        {
+          "article_id": "art_ed1489c8631c87b3",
+          "title": "OpenAI’s NemesIIS response separates shared code from actual exposure",
+          "story_key": "https://openai.com/index/vulnerability-response-with-ai",
+          "eligibility": {
+            "url": "https://openai.com/index/vulnerability-response-with-ai",
+            "published_at": "2026-12-08T18:00:00Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "OpenAI’s official news RSS item for this exact URL gives Tue, 08 Dec 2026 18:00:00 GMT. The complete original article visibly dates December 8. Microsoft’s own CNA advisory was public December 8 at 16:00 UTC; its last CNA update, December 8 20:49:34.389 UTC, precedes cutoff. No post-cutoff ADP enrichment was used.",
+            "event": "original_publication",
+            "verified_at": "2026-12-09T16:29:55.558291Z"
+          },
+          "words": 309,
+          "body_sha256": "a334bebfbe52ed144c46e4eab4f7fd91ab59814ec96e5417bf4903f812fbc7a6",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_7bf182a7c57873d1",
+          "title": "Nano Banana 3 puts individual image edits inside a larger workflow",
+          "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+          "eligibility": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "published_at": "2026-12-08T17:00:00Z",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "The canonical original Google NewsArticle JSON-LD datePublished and published_time metadata both give 2026-12-08T17:00:00+00:00. dateModified is 2026-12-08T18:57:28.179257+00:00, before cutoff. The discovered DeepMind URL resolves to this article. The ranked feed’s 14:20:38 discovery time does not control eligibility.",
+            "event": "original_publication",
+            "verified_at": "2026-12-09T16:29:55.558291Z"
+          },
+          "words": 292,
+          "body_sha256": "6624d19b44a139860868a6a160ef7a158b2bd49b4ea9ea1a796aedbedbfbf7ea",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_188e94f946b5deba",
+          "title": "Earshot brings local transcription into a browser, with limits to check",
+          "story_key": "https://x.com/rjwittams/status/2130394749550924055",
+          "eligibility": {
+            "url": "https://x.com/rjwittams/status/2130394749550924055",
+            "published_at": "2026-12-08T20:11:03.000Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "The creator’s original public X announcement is id_str 2130394749550924055, user rjwittams, created_at 2026-12-08T20:11:03.000Z in X’s syndication API; original page article:published_time agrees. It links the browser demo. Willison’s original Atom published and updated times independently give 2026-12-08T22:38:00+00:00 for his later trial report. The creator blog’s date-only December 8 and midnight RSS placeholder are preserved separately and are not used as precise eligibility evidence.",
+            "event": "original_creator_announcement",
+            "verified_at": "2026-12-09T16:29:55.558291Z"
+          },
+          "words": 308,
+          "body_sha256": "cdddad32ff31c213329f23aa73c3d979b927be3b091875aabce8e9f261196586",
+          "complete_body_read": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "article_ids": [
+        "art_8e6b1c07d0ac437b",
+        "art_d49ffb7040ccc920",
+        "art_c1d2f417a56096a1"
+      ],
+      "articles": [
+        {
+          "article_id": "art_8e6b1c07d0ac437b",
+          "title": "Mazda’s AI design trial improves a panel while worsening total drag",
+          "story_key": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "eligibility": {
+            "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+            "published_at": "2026-12-09T16:00:00Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "OpenAI’s official news RSS gives Wed, 09 Dec 2026 16:00:00 GMT for this exact article URL; the complete original visibly dates December 9. Curated December 10 midnight is a date-only discovery placeholder. Related-story dates in page time elements do not date this article.",
+            "event": "original_publication",
+            "verified_at": "2026-12-10T15:38:58.058952Z"
+          },
+          "words": 311,
+          "body_sha256": "9bc08ca1fc1dace55ff819735ff8bdf7b6cfcf4d7595d57abc119668a627b61c",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_d49ffb7040ccc920",
+          "title": "OTKnow tests device knowledge with the right manual already supplied",
+          "story_key": "https://arxiv.org/abs/2612.15217",
+          "eligibility": {
+            "url": "https://arxiv.org/abs/2612.15217",
+            "published_at": "2026-12-10T01:00:00Z",
+            "precision": "second",
+            "verification": "visible",
+            "evidence": "Official cs.LG new listing for Thursday, December 10 identifies this paper as new submission [105]. The official announcement schedule places that mailing at Wednesday December 9 20:00 Eastern, December 10 01:00 UTC. Original v1 submission history separately gives December 9 16:05:04 UTC; submission is not public release. Full version 1 paper read.",
+            "event": "first_public_arxiv_release",
+            "submitted_at": "2026-12-09T16:05:04Z",
+            "verified_at": "2026-12-10T15:38:58.058952Z"
+          },
+          "words": 307,
+          "body_sha256": "064d4d83efe0f1c834e05d182abda5639bf24401085cb99f6fedd1933a082a8d",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_c1d2f417a56096a1",
+          "title": "A screenshot-agent gate loses its error bound on deceptive pop-ups",
+          "story_key": "https://arxiv.org/abs/2612.14401",
+          "eligibility": {
+            "url": "https://arxiv.org/abs/2612.14401",
+            "published_at": "2026-12-10T01:00:00Z",
+            "precision": "second",
+            "verification": "visible",
+            "evidence": "Official cs.LG new listing for Thursday, December 10 identifies this paper as new submission [50]. The official announcement schedule places that mailing at Wednesday December 9 20:00 Eastern, December 10 01:00 UTC. Original v1 submission history separately gives December 9 06:02:10 UTC. Submission, public release and ranked-feed discovery are distinct. Version 1 paper, methods, results, scope and appendices read; no independent reproduction performed.",
+            "event": "first_public_arxiv_release",
+            "submitted_at": "2026-12-09T06:02:10Z",
+            "verified_at": "2026-12-10T15:38:58.058952Z"
+          },
+          "words": 314,
+          "body_sha256": "eee052f4f3f23450fc498123a2869a2514e2552f70dea157ba5094b9431bc8e9",
+          "complete_body_read": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "article_ids": [
+        "art_624afa75f327c5f9",
+        "art_3546459e5362e6dc",
+        "art_aca19848d698d837"
+      ],
+      "articles": [
+        {
+          "article_id": "art_624afa75f327c5f9",
+          "title": "Gemini Titanium adds a stricter access tier for cyber defense",
+          "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "eligibility": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+            "published_at": "2026-12-16T16:00:00+00:00",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "Original Google NewsArticle JSON-LD datePublished and published_time metadata agree on December 16 at 16:00 UTC; dateModified is 16:09:36.892899 UTC, before cutoff. Curated December 17 midnight is a date-only discovery placeholder.",
+            "event": "original_publication",
+            "verified_at": "2026-12-17T22:36:41.209432Z"
+          },
+          "words": 300,
+          "body_sha256": "a55b6a596981a1222f2f147ce94f73d6d82b1dc18f83275401ae8c7114adab5d",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_3546459e5362e6dc",
+          "title": "LMCache’s second cache node reduces repeated prompt work",
+          "story_key": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache",
+          "eligibility": {
+            "url": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache/",
+            "published_at": "2026-12-17T04:40:00+00:00",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "Original Article JSON-LD datePublished and article:published_time both give December 17 at 04:40 UTC. Visible December 16 and the URL path differ; precise publisher metadata controls eligibility. dateModified is separately 04:37:34 UTC, earlier than datePublished. Ranked discovery at 19:35:32 UTC is after cutoff, but the evidenced original is before cutoff.",
+            "event": "original_publication",
+            "verified_at": "2026-12-17T22:36:41.209432Z"
+          },
+          "words": 346,
+          "body_sha256": "49f449e0df1847601b55872059c7c9caad60ffdbd2011ac231be207889cd6d7d",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_aca19848d698d837",
+          "title": "Gemini Live Duplex keeps listening while it speaks",
+          "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+          "eligibility": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+            "published_at": "2026-12-16T20:00:00+00:00",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "Original Google NewsArticle JSON-LD datePublished and published_time metadata give December 16 at 20:00 UTC; dateModified is 20:00:39.525673 UTC. The archived ranked DeepMind discovery URL redirects to this canonical Google article and is separately timed 20:03:38 UTC.",
+            "event": "original_publication",
+            "verified_at": "2026-12-17T22:36:41.209432Z"
+          },
+          "words": 335,
+          "body_sha256": "5e7d7d5b3ca56a223a8cade7619e3dd6e1e6da6578dfd778224f850b502a43a5",
+          "complete_body_read": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "article_ids": [
+        "art_12be5a024826a820",
+        "art_259b49d0f833a9c1",
+        "art_2caa4e973268a5b3"
+      ],
+      "articles": [
+        {
+          "article_id": "art_12be5a024826a820",
+          "title": "Mistral 5 previews pair smaller models with commercial conditions",
+          "story_key": "https://mistral.ai/news/mistral-5",
+          "eligibility": {
+            "url": "https://mistral.ai/news/mistral-5/",
+            "published_at": "2026-12-17T12:00:06.000Z",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "Original BlogPosting JSON-LD datePublished is 2026-12-17T12:00:06.000Z; visible text says December 17. dateModified is separately 2026-12-18T11:47:01.880Z and does not renew eligibility. Read the complete announcement and the pinned released model license. The Hugging Face API gives revision 418b84aa0a1f4c912fe220f544f515a44b259389 lastModified 2026-12-17T22:03:11.000Z, before cutoff.",
+            "timestamp_url": "https://mistral.ai/news/mistral-5/",
+            "verified_at": "2026-12-18T13:06:34.033989Z",
+            "event": "original_publication"
+          },
+          "words": 314,
+          "body_sha256": "05a2a31327da892aa5d6902fb71958cb78c68501faa56e3dd1f6909a06721955",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_259b49d0f833a9c1",
+          "title": "A benchmark audit puts the grader beside the score",
+          "story_key": "https://hamel.dev/blog/posts/benchmarks",
+          "eligibility": {
+            "url": "https://hamel.dev/blog/posts/benchmarks/",
+            "published_at": "2026-12-17T08:00:00Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "The publisher RSS item for the canonical /blog/posts/benchmarks/ URL gives Thu, 17 Dec 2026 08:00:00 GMT and names Hamel Husain and Antaripa Saha. Page JSON-LD and dcterms.date corroborate December 17 but are date-only. Both discovery URLs (/benchmarks/ and /benchmarks/index.html) identify one development. Read the complete article including examples and footnotes; no independent rerun or representative failure-rate estimate is claimed.",
+            "timestamp_url": "https://hamel.dev/index.xml",
+            "verified_at": "2026-12-18T13:06:34.033989Z",
+            "event": "original_publication"
+          },
+          "words": 326,
+          "body_sha256": "dd1e0f2bba70e00b9e7539f8c121b5fcd4d6103aad7d4a2b8ac657ce02c01015",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_2caa4e973268a5b3",
+          "title": "DiffContext trades prompt tokens against measured answer loss",
+          "story_key": "https://arxiv.org/abs/2612.28907",
+          "eligibility": {
+            "url": "https://arxiv.org/abs/2612.28907",
+            "published_at": "2026-12-18T01:00:00Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "Official cs.AI listing places arXiv:2612.28907 as [38] in Friday December 18 new entries. The official announcement schedule posts the preceding Thursday at 20:00 Eastern Standard Time, establishing public release December 18 at 01:00 UTC. Submission history is separately Thursday December 17 at 15:22:19 UTC, not the announcement time. Read the main v1 paper, experimental setup, Table 1, calibration assumptions and cost Appendix G. No implementation or experiment was rerun.",
+            "timestamp_url": "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000",
+            "verified_at": "2026-12-18T13:06:34.033989Z",
+            "event": "original_publication"
+          },
+          "words": 339,
+          "body_sha256": "32bfe79aa20e850c342edc88c7be823b741e4924ab276b98040cb998517ee04f",
+          "complete_body_read": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "article_ids": [
+        "art_bbc9f70e777a5d3f",
+        "art_59a3bc9939b05d6b",
+        "art_316b1e8d862ccac3"
+      ],
+      "articles": [
+        {
+          "article_id": "art_bbc9f70e777a5d3f",
+          "title": "Gemini Helium puts thinking settings inside the cost comparison",
+          "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+          "eligibility": {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "published_at": "2026-12-18T16:00:00+00:00",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "Original NewsArticle JSON-LD datePublished and published_time metadata agree on 2026-12-18T16:00:00+00:00. The visible date is December 18. dateModified is separately 2026-12-19T02:01:14.860955+00:00; it is not used to renew eligibility.",
+            "timestamp_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "verified_at": "2026-12-19T13:10:28.244683Z",
+            "event": "original_publication"
+          },
+          "words": 305,
+          "body_sha256": "0a3791198cebad5ec2f92d0f5867997ab0f57fde19f6d1c5beb045f1c5af199d",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_59a3bc9939b05d6b",
+          "title": "GPT-Live-1.2 adds video, with timing and completion to check",
+          "story_key": "https://openai.com/index/introducing-gpt-live-1-2",
+          "eligibility": {
+            "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+            "published_at": "2026-12-18T08:00:00Z",
+            "precision": "second",
+            "verification": "publisher_api",
+            "evidence": "OpenAI official publisher RSS https://openai.com/news/rss.xml matches the original article URL and gives pubDate Fri, 18 Dec 2026 08:00:00 GMT. The original page corroborates December 18 but has no precise article clock in the extracted metadata. Ranked-feed discovery at 16:04:39 UTC is separate.",
+            "timestamp_url": "https://openai.com/news/rss.xml",
+            "verified_at": "2026-12-19T13:10:28.244683Z",
+            "event": "original_publication"
+          },
+          "words": 306,
+          "body_sha256": "176ec61b190c54dc65aa62cfc28b4699adc414538b3148b6dc3eba5a8ba664b1",
+          "complete_body_read": true
+        },
+        {
+          "article_id": "art_316b1e8d862ccac3",
+          "title": "Rattle’s parser report puts the specification beside the proof",
+          "story_key": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+          "eligibility": {
+            "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+            "published_at": "2026-12-19T00:00:00+01:00",
+            "precision": "second",
+            "verification": "jsonld",
+            "evidence": "The publisher’s BlogPosting JSON-LD datePublished, article:published_time and time datetime agree on 2026-12-19T00:00:00+01:00, equivalent to December 18 at 23:00 UTC. This is the original publisher’s explicit offset timestamp, not the curated feed’s midnight UTC placeholder. dateModified is identical. The newly reported syntax cases control eligibility; the older toolchain release is supporting context. The author’s own Atom feed https://modulovalue.com/feed.xml independently exposes the same published and updated offset timestamp.",
+            "timestamp_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+            "verified_at": "2026-12-19T13:10:28.244683Z",
+            "event": "original_publication"
+          },
+          "words": 286,
+          "body_sha256": "797cf25548038f0ad5588ac48f649d0195ac2e95a9eeb6d95f831637cdf21d70",
+          "complete_body_read": true
+        }
+      ]
+    }
+  ],
+  "preceding_seven_calendar_days": "2026-12-13 through 2026-12-19",
+  "available_in_calendar_window": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+  ],
+  "missing_calendar_dates": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+  ],
+  "reviewed_complete_article_bodies": 21,
+  "development_deduplication": "No selected development duplicates preceding seven calendar days. MITNC is a new license, not a republication of the older safeguard announcement; UpDive is a distinct Windows plugin, not the earlier vendor voice releases. No update_of required."
+}

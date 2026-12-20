@@ -1,0 +1,846 @@
+{
+  "recorded_at": "2026-12-20T13:06:16.371817Z",
+  "base_commit": "3a4f12437f1ba586e48b448d511593b8d6c5d63d",
+  "isolated_worktree": "/private/tmp/yesterdai-20261220/worktree",
+  "original_checkout": "/Users/tedtschopp/Documents/ChatGPT/YesterdAI.Tedt.org",
+  "preserved_files": [
+    {
+      "path": "_articles/agent-handoffs-check-actual-state.md",
+      "sha256": "28e2038e36784a8cb69dc49dc797f13bae052d493a95d50df88cf8bfe4e3bcd0"
+    },
+    {
+      "path": "_articles/agent-harness-state.md",
+      "sha256": "30fb339a827e6c42e5f7f1245593fd75443fe008cf97d8672627cbdf685c5701"
+    },
+    {
+      "path": "_articles/agent-optimization-budget.md",
+      "sha256": "27b4411ffe01defe841eebc62fae948978d5ea4dbbbb08392e411350cf9bb9b7"
+    },
+    {
+      "path": "_articles/agent-substrate-state-and-compute.md",
+      "sha256": "06d560a2165d73bbe124239e8ee4fde3f765c887a550525fbe28aa1643a2c4de"
+    },
+    {
+      "path": "_articles/agentic-web-access-control.md",
+      "sha256": "f53a87a583977be3ff38ca3c8a97b1386547de19bc04ee02173656cef3d27de5"
+    },
+    {
+      "path": "_articles/ai-capacity-construction-workers.md",
+      "sha256": "9df5d148b2d523a477d71e0ab4168b1fcf2fbb989c4aaf39efce516a6637bab6"
+    },
+    {
+      "path": "_articles/ai-recommendation-bias.md",
+      "sha256": "dbd62847d98e55ccfb5b55260658fce0b156fedf3ed1f39e00dad8dc2fa5992d"
+    },
+    {
+      "path": "_articles/ai-reporting-lines-executive-incentives.md",
+      "sha256": "0dab8d7350f4242e1eee02dba19c4437f88787b686d47f93edd86c0648c11d0a"
+    },
+    {
+      "path": "_articles/alphaproof-signal-binary-scope.md",
+      "sha256": "ab489d5f9f1c3ca8ce0f6131b37d5a61f7157b4dc23f21901980d76c4fae73dc"
+    },
+    {
+      "path": "_articles/amazon-ergo-open-weights-and-service-license.md",
+      "sha256": "e00532d9945fc95af51cd6e24974067e829a1ef9d8282049c950f4fa64d88642"
+    },
+    {
+      "path": "_articles/anthropic-amended-filing-compute-commitments.md",
+      "sha256": "7a5e4fd9ef9f0ec8a180b78517e651d76199b8237bbbf586d2cc5e63eefacb9c"
+    },
+    {
+      "path": "_articles/anthropic-s1-board-control.md",
+      "sha256": "938ab67c5c0ea41deca97b93c1df8314d86a958c0030ebebb66a5201955d2376"
+    },
+    {
+      "path": "_articles/anthropic-training-delay-and-roadmap.md",
+      "sha256": "6c560ffc2f78783035340782782a64c28be0fa8ca66202d79a961b4954f35a83"
+    },
+    {
+      "path": "_articles/asic-ai-cold-calls-sales-oversight.md",
+      "sha256": "cfb7bed8be01a8c854a387015cee4b99b5241b69835e99a7708f524560aca3a9"
+    },
+    {
+      "path": "_articles/asterism-multi-image-reasoning-shortcuts.md",
+      "sha256": "a486ab871e96f62ea084ec1d83299f38138b5ed1c621a505f9ea0b8aaf4fbe2e"
+    },
+    {
+      "path": "_articles/authorization-agent-boundaries.md",
+      "sha256": "49a169e1f567bf6b28c0aaf868ca0bee9011d5ba1e7cdb3e3e32eb5a107ccdac"
+    },
+    {
+      "path": "_articles/autorefine-code-judge-workflow-outcomes.md",
+      "sha256": "96f69d65d84a634c9dd9b85a45b08bb4c46a75ad064f1ad35940efebd57f0f86"
+    },
+    {
+      "path": "_articles/aws-quick-source-linked-document-edits.md",
+      "sha256": "a0537fca334893b68d8c7163d5fbd97a95a7c65b1f23ccaefe9ed35315808c2d"
+    },
+    {
+      "path": "_articles/benchmark-audit-graders-and-purchasing-decisions.md",
+      "sha256": "6e86c18f464aed7f574dd054204465fb9558692343da61147e6d571f15095b7c"
+    },
+    {
+      "path": "_articles/calibrated-disposition-drift.md",
+      "sha256": "ff82bb66f379fd790053b83e12166e438b035b1d1651d99cb59209f17d5ffd6a"
+    },
+    {
+      "path": "_articles/carag-required-clause-evidence.md",
+      "sha256": "8b8bd85081a4a1d09e04b99af35e0572d7454f486fcdad889859cbdfd271aa3c"
+    },
+    {
+      "path": "_articles/carbon-arc-pipeline-generation-and-delivery.md",
+      "sha256": "cc19df699df0ccc45dd0846691d292d38f1b155093ca529e01c088d6436d686c"
+    },
+    {
+      "path": "_articles/catalog-field-grounding.md",
+      "sha256": "928bf01d359aae346b3a94bab122640bd360ad69c3c14a3a1b17f70f99480e2c"
+    },
+    {
+      "path": "_articles/cellgemma-cell-context-and-lab-validation.md",
+      "sha256": "bfc0478df5ce502e439d1ae69814664cb500ee5761a31ca822e33ff9b803f5ea"
+    },
+    {
+      "path": "_articles/china-ai-overseas-compute-constraint.md",
+      "sha256": "099357b8c846994878226fa9a510a78076e9b1e89691fc75a66c1b099a52cbc1"
+    },
+    {
+      "path": "_articles/ciso-survey-security-deployment.md",
+      "sha256": "17fdbecef7093dc753f039cadbe471fd63c5d72c0a36b43cb71a959af53d15e7"
+    },
+    {
+      "path": "_articles/citation-relevance-verification.md",
+      "sha256": "3524ae8affa5631123894ef0e723147e261338fc7d8ef003590ea7bbfedb28b4"
+    },
+    {
+      "path": "_articles/claude-batch-review-evidence.md",
+      "sha256": "ee6478365605b3fba2645df468ba2fe00c56a90a452b7ae5e69a879cb030eece"
+    },
+    {
+      "path": "_articles/claude-fable-5-2-copilot-approval.md",
+      "sha256": "e209aec8b76d6ad8732c7bc8fb86a8997a200d540279ee3c6dd9b98af455502a"
+    },
+    {
+      "path": "_articles/claude-meetings-google-meet-beta.md",
+      "sha256": "1c01f5f0a69841879a6924196422859bd3c15a7b73af5137db8b78d484cab449"
+    },
+    {
+      "path": "_articles/claude-shared-workspaces-data-access.md",
+      "sha256": "b4e549725b1be593cea4e53e51a1f2b63b63803b588d12caeb99416100e426b1"
+    },
+    {
+      "path": "_articles/claude-watermark-rollout-detection-limits.md",
+      "sha256": "1b66aa06038d8ac43502a526b91b491e135c49cef867f9584a36d2248be7fd9f"
+    },
+    {
+      "path": "_articles/cloudflare-cache-isolation-tests.md",
+      "sha256": "103e130e142fdf25760ee6384c07b6db8271739d5687e6e92aa82ce7c6b9a7f9"
+    },
+    {
+      "path": "_articles/coding-agents-first-correct-patch.md",
+      "sha256": "7f7fe25bd295e9ef81dad1ae21f9304e83373ce88f52fb1569753392f0c810f5"
+    },
+    {
+      "path": "_articles/confidence-gates-automation-distribution-shift.md",
+      "sha256": "0867bcd7104dff15ec354f9e575d916ab299754ca34d4f2681cd8e91b70683ba"
+    },
+    {
+      "path": "_articles/confidential-containers-gpu-attestation.md",
+      "sha256": "13f1fd6e1493436db35c86b8b07c04afcadc556c05e506f173f60af589adca1a"
+    },
+    {
+      "path": "_articles/context-sensitive-model-boundaries.md",
+      "sha256": "61a33c99b9d6bb97a2df3116843a9ccda690d2d94badf5101fb6e28d58f1bcc7"
+    },
+    {
+      "path": "_articles/coordination-agent-economics.md",
+      "sha256": "897cb1184b78f174f23f918c80685f38d57d614f85de35ba06f6399ae34da695"
+    },
+    {
+      "path": "_articles/copied-reports-ai-evidence.md",
+      "sha256": "a1daa62f77baa4da5db38b882589d3ff5d90d16cd4b6d6dfefe5b72fd2774343"
+    },
+    {
+      "path": "_articles/copilot-fusion-model-policy.md",
+      "sha256": "84ce2920168371cc5a37d6266e6aff80ebae73feb0ff4f58d1ef930580da523f"
+    },
+    {
+      "path": "_articles/cost-aware-ticket-routing.md",
+      "sha256": "273bee341ab990d063b125447a0ecb0f545d5d06ce3f4139c5650e566cb7f18f"
+    },
+    {
+      "path": "_articles/cursor-extension-persistence-recovery.md",
+      "sha256": "d0c655c67d0fcea41b4641949fdc1d11e57c2184d06bee1fdb681794e596e318"
+    },
+    {
+      "path": "_articles/danco-ai-software-cost-and-disruption.md",
+      "sha256": "5a88025cbf2f48dfaaa70e7a100419d0f34f85a7bb2e9a4045a739baf45dc878"
+    },
+    {
+      "path": "_articles/databricks-genie-ontology-business-definitions.md",
+      "sha256": "621ddc2a6cd4d1e801a93b59bd15cd1516b3c034e786d8ddedc4c43cc25adfc7"
+    },
+    {
+      "path": "_articles/datasette-llm-tracing-and-cached-token-costs.md",
+      "sha256": "603b457f2464e239ca3ddc6a59c708cde886d50095f8f1c7f9bf8ccfb43f4d66"
+    },
+    {
+      "path": "_articles/diffcontext-prompt-savings-and-answer-loss.md",
+      "sha256": "02b83c8846428858d079a0b3ca13791e99deb16d743dd84b95babd2528d44b2f"
+    },
+    {
+      "path": "_articles/distillation-formatting-and-model-judges.md",
+      "sha256": "ded871d34fc6309269182ce44e8955d7ec8edfe193b343ed7255b6ae1b806b71"
+    },
+    {
+      "path": "_articles/doctorow-ai-control-at-work.md",
+      "sha256": "3d4d1641f67f9d949163e6002356b200d1173b17228ca45de517cd66858d8aec"
+    },
+    {
+      "path": "_articles/earshot-browser-transcription-and-verification.md",
+      "sha256": "d246d7106ab87d0f9fff734050bec380ebb3b25d7a29533968153d7f12afa287"
+    },
+    {
+      "path": "_articles/engineering-ai-time-and-mentoring.md",
+      "sha256": "1f9362d361ae4ddcabce2275f36e46f7aeed36958d6d0087577860f97649c8c5"
+    },
+    {
+      "path": "_articles/enterprise-agents-role-specific-correctness.md",
+      "sha256": "c687c33ec769f6385c2eaa0d171daec236e96505ce7b0bfc23e318f37a66bc34"
+    },
+    {
+      "path": "_articles/fowler-writing-and-understanding.md",
+      "sha256": "3c4bcb5fb74c386e0ea937b86d9b26e940b0b6310ee4cdb2170a98dbbbe170ce"
+    },
+    {
+      "path": "_articles/fractile-series-c-inference-chips.md",
+      "sha256": "40a6f9bed86abd62adf4c2babbf9ef3724f0b3bdb6d5ec2fe9e5c394c2b72f8e"
+    },
+    {
+      "path": "_articles/gemini-4-hydrogen-model-routing.md",
+      "sha256": "1d07f90766446549a13610e390fb83c9c90b30a3320e3590d7a240ef43831fe8"
+    },
+    {
+      "path": "_articles/gemini-carbon-restricted-rollout.md",
+      "sha256": "75d75afe6e53291feb93b9cc640ca5d1915fdd23745993f8b1ea21b485f70c1e"
+    },
+    {
+      "path": "_articles/gemini-decisions-api-bounded-choices.md",
+      "sha256": "67a7b1dbd3126cc98a5cd90782cb8f0c384648e2832a4f44488fe2fc123d8cad"
+    },
+    {
+      "path": "_articles/gemini-helium-thinking-settings-and-completed-work.md",
+      "sha256": "d4f9dfb0cbedba5f9e12c473e271c79ac0d128ff1157f32375f9454c40f09fc1"
+    },
+    {
+      "path": "_articles/gemini-live-duplex-and-conversation-control.md",
+      "sha256": "2abd16087a343fd9e71883c2241dfe304599e96d44cab1aca89809fceddbcd18"
+    },
+    {
+      "path": "_articles/gemini-mid-conversation-rules-and-authorization.md",
+      "sha256": "3b038e9fce43bd50f7c63e16b69f60c27daf761c2f32eb384bf9f10c3626e179"
+    },
+    {
+      "path": "_articles/gemini-omni-1-2-video-workflow.md",
+      "sha256": "7cec7ff1fa15c8e783e82dcee0668bbe5d3bb8350da0970990cb55961c7db3b8"
+    },
+    {
+      "path": "_articles/gemini-titanium-access-and-test-scope.md",
+      "sha256": "4907071cc8562f370303b989de0b69b757283ccfa78186249130cfb96b307129"
+    },
+    {
+      "path": "_articles/genie-4-preview-simulation.md",
+      "sha256": "f07e3526464194cf4866cd4748a5ca8d8ed9572e1ce962b2486004aa7918afa7"
+    },
+    {
+      "path": "_articles/google-agent-guidance-enforcement.md",
+      "sha256": "70b526d0e477d81da0b2b342ffd67fb617b0ab7d4f304f240339043e793de733"
+    },
+    {
+      "path": "_articles/google-school-search-ai-access-controls.md",
+      "sha256": "ed0c467aff9254ba067b8d151093203a4ff851de09863970afc78dd732e71c88"
+    },
+    {
+      "path": "_articles/google-search-history-training-control.md",
+      "sha256": "3761a9a509bb2518f1f6f0d96e26d10f1ae38c7458b826aded97aee30a77727e"
+    },
+    {
+      "path": "_articles/gpt-6-1-terra-computer-use-trials.md",
+      "sha256": "586566f03844d89f9ff0fb38bb361be79a19c7db6394e03840e0b10914e63a61"
+    },
+    {
+      "path": "_articles/gpt-6-cyber-scope-and-access.md",
+      "sha256": "2f71b7d7bbc5e8600ce511281260d9c5bb941028b0bd6cb0ebcde1b527817210"
+    },
+    {
+      "path": "_articles/gpt-live-video-speech-timing-and-step-verification.md",
+      "sha256": "8cf41cee04e6343e33eaca54e11ff20b14a4d2d5a9e15c6dc3cf345324f3d5c0"
+    },
+    {
+      "path": "_articles/hidden-instructions-public-pages.md",
+      "sha256": "f5cbe46502510c58f383644e29ebac496724382f6a19be2176b214b39c9b9280"
+    },
+    {
+      "path": "_articles/intuit-nightfalcon-findings-and-business-rules.md",
+      "sha256": "ee2acf3ffa67d481e378d52038d6723abb8a7c3766c42163c16a200c095bb333"
+    },
+    {
+      "path": "_articles/kapitsa-local-inference-operations.md",
+      "sha256": "27d9b32d8e8b8d03b72259c8c3421628c2f230b0bca303e75e973c50decf73a0"
+    },
+    {
+      "path": "_articles/legospec-draft-acceptance-and-serving-speed.md",
+      "sha256": "1a5d2e918bd25908b834def739e70774dd9d0ebb6b4ce050bfbf674a1a456692"
+    },
+    {
+      "path": "_articles/litellm-release-authority.md",
+      "sha256": "7a427d3eb8193a51fe147cb87b4fb8f3908dfeed6cbe4001e2e6f83490a2ed71"
+    },
+    {
+      "path": "_articles/llm-proxy-visibility.md",
+      "sha256": "b3e5a17a3965687f312208d6d300a7eb1a5ea6d4991b2ba0e714efcfcd4feced"
+    },
+    {
+      "path": "_articles/lmcache-two-node-cache-and-throughput.md",
+      "sha256": "4f47732e0063adea09c23c81b6edad3527f01cda25dca885737e5a711021e5b6"
+    },
+    {
+      "path": "_articles/materials-structure-ml.md",
+      "sha256": "23856de588f7e0b68251958597e3c568d8c0c7c9f768db6e3af72edf77c6f45d"
+    },
+    {
+      "path": "_articles/mazda-ai-design-local-and-whole-vehicle-results.md",
+      "sha256": "75346954cbbffbca34b815db6a1906e1bf4fbf496288408aa354c5f68be2405c"
+    },
+    {
+      "path": "_articles/memory-needs-relevance.md",
+      "sha256": "f40272eea4d7b78c4a5feb610d6c286d52191a8cc0704619eddfa272684326ee"
+    },
+    {
+      "path": "_articles/memorydojo-cross-session-poisoning.md",
+      "sha256": "89a34bdad574d96334a36b7e58da1c9d51f5de0c2d53df0bae083cf59a8b6671"
+    },
+    {
+      "path": "_articles/menlo-enterprise-ai-spending-run-rate.md",
+      "sha256": "39d3a6c2a16a49e0e682f3b8fe7db065dbec7201225189dfd86e759ff644463a"
+    },
+    {
+      "path": "_articles/mercor-series-d-enterprise-evaluations.md",
+      "sha256": "54a1c14df3b5be8ce7ec342392756f5ea753a622508331b55e06889378de692e"
+    },
+    {
+      "path": "_articles/mercury-diffusion-serving.md",
+      "sha256": "e9521d0add84a14d25d6c4f182c6ee8822f7098d683d8b97982696f2ff1c5265"
+    },
+    {
+      "path": "_articles/meta-terms-data-governance.md",
+      "sha256": "703a04935248946af266b5d00e80a81d617fe842d2cc29b897244200a4617c05"
+    },
+    {
+      "path": "_articles/microsoft-buyouts-ai-staffing.md",
+      "sha256": "62750e3b60c7588a7a8c166df04348b159ee77b658827e64b8c11dc5fee6c805"
+    },
+    {
+      "path": "_articles/minimax-flash-task-economics.md",
+      "sha256": "06ca327617b83905b833af16202835b5a6144967387fe650a456be70e900f0c6"
+    },
+    {
+      "path": "_articles/mistral-5-preview-and-commercial-conditions.md",
+      "sha256": "5a229d76aab3cc892f0f9ddd04223572328dcf6da68d58df31ebe0249b1a49d5"
+    },
+    {
+      "path": "_articles/mistral-keyrings-textorca-model-and-length.md",
+      "sha256": "9db08eaec8a02d5c1d84ca17be8830c3de617faec531c8f68444344f9c7414d6"
+    },
+    {
+      "path": "_articles/mistral-large-4-weights-license.md",
+      "sha256": "3301f4d548867a26beb21ae3eabd37161c5bea31481b09e3557410cbcfe01317"
+    },
+    {
+      "path": "_articles/model-price-cuts-cache-accounting.md",
+      "sha256": "bb4e699116cbcbdd2a30acfcb8c2621a7b67dfac1d77f1c56d9b1fafa9782b92"
+    },
+    {
+      "path": "_articles/modern-web-guidance-coding-agents.md",
+      "sha256": "4678a360390d3ff8ac8f7e992381e7800da331a556a5d0a1016feec77f310932"
+    },
+    {
+      "path": "_articles/multiagent-review-tradeoffs.md",
+      "sha256": "ff565d16b0cbc4f2cb2833b3414dbdb65de6e41016d6c403fb7faa5b4d51418b"
+    },
+    {
+      "path": "_articles/multilingual-safety-template-evidence.md",
+      "sha256": "5500f0967a52b44dc965e688d02cf788aa3ab0537e685a2214291693cc995ce3"
+    },
+    {
+      "path": "_articles/muse-ember-long-prompt-pricing.md",
+      "sha256": "fc33f54599bfb99493e798bbf9aa20ec42e5529744a86f94b75f24834e55ad90"
+    },
+    {
+      "path": "_articles/nadella-ai-cost-outcome-and-model-routing.md",
+      "sha256": "05ba609a64fbbdfb55c384b79ebf629db88a19bf34f13e865f31f372a29c3372"
+    },
+    {
+      "path": "_articles/nano-banana-3-targeted-image-edits.md",
+      "sha256": "5a8e7ae98ace6b4ca84292034f2fc2a31ee7e1517d8ace796d45994c7a9b595a"
+    },
+    {
+      "path": "_articles/nebius-capacity-financing-delivery.md",
+      "sha256": "9483409361c3c0d6b44912af7cd1dfb67234673adfec9c0cb1e93325e1750806"
+    },
+    {
+      "path": "_articles/nemesiis-response-and-product-exposure.md",
+      "sha256": "910f9829ac74609b5a33eb6dab6ab38169f4e3af2053b8d3b0464ba1abe33a8e"
+    },
+    {
+      "path": "_articles/new-york-raise-act-registration.md",
+      "sha256": "72a9c61866d7a88518bbadcadb0c51fee74f42b7bf98eec3d6a23987b930571b"
+    },
+    {
+      "path": "_articles/notion-fireworks-ai-chat-exposure.md",
+      "sha256": "d1f78ec1ab22dfb8f7ff38d850cd24ea3023491474ae7b747b52010a897dcf7c"
+    },
+    {
+      "path": "_articles/nvidia-kress-interim-ceo.md",
+      "sha256": "0e32db50465396724b644224b442eda00b6aee371d6682af619d81f2928fe7d3"
+    },
+    {
+      "path": "_articles/openai-alignment-evidence-and-deployment-frequency.md",
+      "sha256": "81217928511f259560ca0aacc519ac7d5b6c87d869bea8784ade7056ba9f6359"
+    },
+    {
+      "path": "_articles/openai-anthropic-cryptography-migration-targets.md",
+      "sha256": "cff7161d46f86d7d3d613fee8fa14ef3808110967a84f5122d19289233eba763"
+    },
+    {
+      "path": "_articles/openai-aws-cyber-access-and-credits.md",
+      "sha256": "5d50722622ac9d71ea986cb909b806bec81323ab368b0b4f365a440445c980c1"
+    },
+    {
+      "path": "_articles/openai-frontier-demand-and-completed-work.md",
+      "sha256": "0108f6de9a1696c4df5788e379add0165a2c24f43cc94dc7d9339155c3a632d1"
+    },
+    {
+      "path": "_articles/openai-funding-target-continuity.md",
+      "sha256": "620c2facc5db98fcc8b4c2e3331e2bf89020e60e9e5bca4c3b999b3f7797636c"
+    },
+    {
+      "path": "_articles/openai-grid-protectors-demand-flexibility.md",
+      "sha256": "a1e743b2bca5cefb54672215eecaba7379c3cacb6003ab4c37b013e4cc7aaee0"
+    },
+    {
+      "path": "_articles/openai-linux-patch-validation.md",
+      "sha256": "a6d95da71984d0e9c3663821018c93cc2ccf81b3ca139f7ee1dfd5d79b4d7997"
+    },
+    {
+      "path": "_articles/openai-physical-engineering-manufacturing-review.md",
+      "sha256": "e17e455421b86ecbce6f23fd904297d69f35c4ccc627070e43fd93f50ec8a868"
+    },
+    {
+      "path": "_articles/openai-pierre-code-review-acquisition.md",
+      "sha256": "6832bab758b6a69fad113dfb458b9f54adde91e5a7e64499765c9bcd3082f975"
+    },
+    {
+      "path": "_articles/openmeter-local-ai-meter-queries.md",
+      "sha256": "96b574490e21a1334562b5ea78d812bd0f9207da6c818d29b6832fa81f6dbfe7"
+    },
+    {
+      "path": "_articles/otknow-device-facts-and-ideal-documentation.md",
+      "sha256": "c7e8b5599e0a943a0421e611e6324088ec47d5b86dc3a11416e63607654651c8"
+    },
+    {
+      "path": "_articles/partial-routing-cost-and-waiting.md",
+      "sha256": "f373bd60f3fcfb7641857fe239e8c67031f7b85272f3bb3e9f8adc42d7318e10"
+    },
+    {
+      "path": "_articles/pew-task-level-adoption.md",
+      "sha256": "94771fdb0b37e5f0a9a5184f5319b5e1f3c2bd6c87fb64a1ace593db00181a0c"
+    },
+    {
+      "path": "_articles/php-old-flaws-operating-pressure.md",
+      "sha256": "8ba708edd9b993403d202198f98bf3214039b1c95cf2e5008febbad8492a3ed1"
+    },
+    {
+      "path": "_articles/prompt-judge-evaluation.md",
+      "sha256": "f8ec436c28008de3d86e48b0e937d402863a3a0adc9bfbd9d817753ba42ecd28"
+    },
+    {
+      "path": "_articles/proton-engineering-workflow-bottlenecks.md",
+      "sha256": "7fcbb3f41c4425442f2531f08492bf659751808bd0df7f8c43ad97e6ddd2ca0c"
+    },
+    {
+      "path": "_articles/qant-photonic-energy-hardware.md",
+      "sha256": "fed9e456dda2f68eca5777d5fd37cd40adddd5e3fd3a7e43aa3d961d5d667b99"
+    },
+    {
+      "path": "_articles/rao-ai-adoption-unserved-work.md",
+      "sha256": "7b71eab3a86b0453b9ab95e5c7787da7e6553d2118a56b49e80fe3302b5847b3"
+    },
+    {
+      "path": "_articles/rattle-parser-report-and-specification-boundaries.md",
+      "sha256": "5f7a0638ff45e8a294b7e468c3ae4019333f13d22bd8abb3f36295ea9603a26a"
+    },
+    {
+      "path": "_articles/rba-ai-shared-operational-dependencies.md",
+      "sha256": "74be187706bda94b89f02a0a01e71cb4cb82611c42a7f819c73aa9ccb9350b08"
+    },
+    {
+      "path": "_articles/recoverable-agent-changes.md",
+      "sha256": "e796351f53a8bb8ff10e5c2738723107aaff2ade58798864514bd0f2c6d00619"
+    },
+    {
+      "path": "_articles/reynolds-uk-ai-law-and-model-access.md",
+      "sha256": "e2da48800e58e319d8c1331ca00f193d1d7db6472ba42668cafb00150afcb07f"
+    },
+    {
+      "path": "_articles/ryanair-ai-productivity-cost-review.md",
+      "sha256": "a3bebf27c49ed4b1784cc8bafeebaf1e44220efcbd0b11e21b677150edb699e7"
+    },
+    {
+      "path": "_articles/scarlet-video-review-workflow.md",
+      "sha256": "ab6b1e46e480a0018614b22fcea0fa907e94e7e3d69dd72fbeaaa58f76e611f5"
+    },
+    {
+      "path": "_articles/scope-executable-policy.md",
+      "sha256": "10669b500b510553c2a71c0bdafddb0310a796dc2e4b8c8422463f60925e39ad"
+    },
+    {
+      "path": "_articles/screenshot-agent-gates-and-deceptive-popups.md",
+      "sha256": "e014e842a21a25694974e491aadcafce08e05751ce4e841d35814802af4bd8f1"
+    },
+    {
+      "path": "_articles/skillsbench-gating-and-test-noise.md",
+      "sha256": "ae3507ddec4e92a175a23329b1e1e81f3c707d34d15c3f43f2f0a87126d3b454"
+    },
+    {
+      "path": "_articles/stripe-agent-shopping-denominator.md",
+      "sha256": "a2463ba4404e57a1b65d17e57fff7055a2c12cd48dcabe32ce162cde89439345"
+    },
+    {
+      "path": "_articles/suse-workforce-reduction-ai-rationale.md",
+      "sha256": "2a061d4a80454b13ceb8bb048db5a40f9486f01a5bb7463db16fa0160a3c9eeb"
+    },
+    {
+      "path": "_articles/synthcorp-tests-data-agents-business-rules.md",
+      "sha256": "dbac0ae9ebfd9844f0ea68197b67cd71940a9f2029fcaed8d51f6793e107ae95"
+    },
+    {
+      "path": "_articles/tidal-ai-music-removals-and-appeals.md",
+      "sha256": "e6a987e85a15e56b68ec4f238158434c150b70ed3f50b0b81ac05c5fedfe7327"
+    },
+    {
+      "path": "_articles/turbotap-confirmed-phone-actions.md",
+      "sha256": "aa6ae579005924ecf58786019450aed28697969974fa32513850b081ced8bb31"
+    },
+    {
+      "path": "_articles/typed-decisions.md",
+      "sha256": "ef36d94a81f42c0d9f3ee96e926995bb8bbaedc6e7e2beb000bfe8f16e0c55ee"
+    },
+    {
+      "path": "_articles/u-mobile-agentcore-routing-review.md",
+      "sha256": "11baa65b1a4eec5056408fdf7311ea167200a60b38c33086e5abe60b257bc710"
+    },
+    {
+      "path": "_articles/united-ai-agent-booking-restrictions.md",
+      "sha256": "acb45f32a7350916428b21ce1145b81923b408dd0d0662e1458b02b688ca18b7"
+    },
+    {
+      "path": "_articles/volta-infostealer-victim-profiling.md",
+      "sha256": "09c23f19f45d02778fd696ee5f80ec0c4f0f6a83637a87d650d3503ed4cd18e7"
+    },
+    {
+      "path": "_articles/voxtral-voice-workflow.md",
+      "sha256": "822244e80bc80e114cc1c1458c06848e7b93e3a6febe55ed30d610f1c497cb50"
+    },
+    {
+      "path": "_articles/xai-pollution-lawsuit-dismissal-denied.md",
+      "sha256": "83042a63920606544f33cc6fcb2d1f033b2f2f61e576ab385ca2372d5b5515cf"
+    },
+    {
+      "path": "_editions/2026-10-18.md",
+      "sha256": "9c7f8a77f5f9f117c2fdb4d3f62183d99522fa474c8019a544326f626ae417fd"
+    },
+    {
+      "path": "_editions/2026-10-19.md",
+      "sha256": "eadf0d2d77f8d7fda3003e8086398499e0c818d4d6f91522acbabbe3b50cb46c"
+    },
+    {
+      "path": "_editions/2026-10-20.md",
+      "sha256": "171dcb97b2786d51fd0eee72228bbe933f8be7b5f197ea3ca2b5209705fac4a4"
+    },
+    {
+      "path": "_editions/2026-10-21.md",
+      "sha256": "b343ec4a4071c4af34077d5ad08d1f98ffb3d38363aea711eb64829b8758325b"
+    },
+    {
+      "path": "_editions/2026-10-22.md",
+      "sha256": "578f864a629021230ab37e23a392e38d42e286cf44111011ad394a2b9be532f6"
+    },
+    {
+      "path": "_editions/2026-10-23.md",
+      "sha256": "b2c8a98d71902ebd1b04f6480b1d6a0ff56b3207f8b584c1722cbb766f6ee782"
+    },
+    {
+      "path": "_editions/2026-10-24.md",
+      "sha256": "f377e552ba9653b4a0d9e8da11623700a7e90ec592453298c6183c654db4af4e"
+    },
+    {
+      "path": "_editions/2026-10-25.md",
+      "sha256": "235fd2ef72c4ece0a07202cd5912a074aaae131ba7a6b776e81b62610aa969a1"
+    },
+    {
+      "path": "_editions/2026-10-26.md",
+      "sha256": "c9bdb705a98b1406c948a228847ec3b1a8976beea1da0a64f3d1e41f4a96cbba"
+    },
+    {
+      "path": "_editions/2026-10-27.md",
+      "sha256": "c0f7fddd7eabe330f201c73ed1effecc655e4c5caf6b6043517cc0172f1bdeba"
+    },
+    {
+      "path": "_editions/2026-10-28.md",
+      "sha256": "14a1472cec757e791fd58b973f919cfc23a72dc668eaf73d97f9c15b1a4b20dd"
+    },
+    {
+      "path": "_editions/2026-10-29.md",
+      "sha256": "279b947e4d3706f41e0d8b4b17e4b4bae477964b58d76801f36a7f6fd1dd6ae0"
+    },
+    {
+      "path": "_editions/2026-10-30.md",
+      "sha256": "e6b1a4b850a9c8abd78682484ab8db7da07d51c7f57685ac7f70b406520cb54b"
+    },
+    {
+      "path": "_editions/2026-10-31.md",
+      "sha256": "1ba507ecb20b4dc25fdc4acdfb52b3996c057e52c909a6ec48a2ffdacfc0e860"
+    },
+    {
+      "path": "_editions/2026-11-01.md",
+      "sha256": "b19c432ef6519f0d46380b7ac0252e053a00c570559effa4520f4b3fbf10e563"
+    },
+    {
+      "path": "_editions/2026-11-02.md",
+      "sha256": "0366e8fa3b0a317dd5a87b7d3ed0bd31840dc98ce0f01603aa256b10174b55d7"
+    },
+    {
+      "path": "_editions/2026-11-03.md",
+      "sha256": "304889682ab93f82dbf2c7aa232d0acf40fb0eb41af600973312242046821354"
+    },
+    {
+      "path": "_editions/2026-11-04.md",
+      "sha256": "1f4f1b37965681db1218bcb7a38a624a47f2f942a1cb964cf3c998126f620c76"
+    },
+    {
+      "path": "_editions/2026-11-05.md",
+      "sha256": "47adcf3d2cf69dc7ad4622602872dde5a2ba17a638f00ea64451cdd4576edf7f"
+    },
+    {
+      "path": "_editions/2026-11-06.md",
+      "sha256": "787f2b065e8611c670f9c319eafe0a2bf230b0fbd5ce85099b01a76667af6fab"
+    },
+    {
+      "path": "_editions/2026-11-09.md",
+      "sha256": "65790917ceca96642a9beb8a5b551c072912f5107f947fe7282931e180fd47f9"
+    },
+    {
+      "path": "_editions/2026-11-10.md",
+      "sha256": "029e0eb1b397e9e61f5a6a31ba0c6ca5ed870872f2fa84016b56e2d509bb3e07"
+    },
+    {
+      "path": "_editions/2026-11-11.md",
+      "sha256": "7ef62ba14f92cb1f81bedbbb71f843f3a1e416287e52136e7631605e1007beab"
+    },
+    {
+      "path": "_editions/2026-11-12.md",
+      "sha256": "28d54e3c5b5bc6edcb7c9fce5c81e69a56bf4cbfe38d6b1cdfed5dc7d0c961fb"
+    },
+    {
+      "path": "_editions/2026-11-13.md",
+      "sha256": "f46db56adefb19a24e14545998b396fe4117c5358d6469bd5c9c4a0bf60d207c"
+    },
+    {
+      "path": "_editions/2026-11-14.md",
+      "sha256": "0ce74aa12c9b53c55a76d40ee7ba2cba43b69cd72724b826df90a8f48127e643"
+    },
+    {
+      "path": "_editions/2026-11-26.md",
+      "sha256": "b97f3547059d1122e3d43c4905e78e47f99f2f9622be221b561d57f916556857"
+    },
+    {
+      "path": "_editions/2026-11-27.md",
+      "sha256": "af8813de68b0c279fbf4526b14c7847e4fa5a5a13af97d1297f05a284233ce5c"
+    },
+    {
+      "path": "_editions/2026-11-28.md",
+      "sha256": "96e82132d279e936e5633bee7b1adf7330c593f8b5811b9100386c33e923e19b"
+    },
+    {
+      "path": "_editions/2026-11-29.md",
+      "sha256": "25cfab2d619433d44e1351648630d6a274dcfb3561b7e83e93ac9f7c67f48ea8"
+    },
+    {
+      "path": "_editions/2026-11-30.md",
+      "sha256": "62e85e2005d0f908ee380edec0cd38c4aea9ebc830b5b56f6ba4e65999ac9944"
+    },
+    {
+      "path": "_editions/2026-12-01.md",
+      "sha256": "76228b69e8a12d6879a8805dedc84187e4188cb9b9332f98de7828e371c9acd3"
+    },
+    {
+      "path": "_editions/2026-12-02.md",
+      "sha256": "cd7c88509d907645ecd15ed06e2549f508fee7d054d360e4b33f62dfc4f86943"
+    },
+    {
+      "path": "_editions/2026-12-03.md",
+      "sha256": "81a8eaec7a19557d8b01099864797c95506f8db851ac9825596027d91eeef929"
+    },
+    {
+      "path": "_editions/2026-12-04.md",
+      "sha256": "777572c3a0fb76b654e5029723d6068b817f2e040bdf1af551322c3a72c23a47"
+    },
+    {
+      "path": "_editions/2026-12-06.md",
+      "sha256": "3129a8b7e36af329dc09c1310fe36e9df365015104bcd96f79241c9416121706"
+    },
+    {
+      "path": "_editions/2026-12-07.md",
+      "sha256": "322babaf3bd56b8c2f6be88e3242fd943bddfe9d0b3deb1bb46cad2805679fb5"
+    },
+    {
+      "path": "_editions/2026-12-08.md",
+      "sha256": "c63631771a8ce9127ede27223949668d054a1db6f1b2efca183dcbd7a8fad7de"
+    },
+    {
+      "path": "_editions/2026-12-09.md",
+      "sha256": "d25418f1c51c89a4ee7fcd2add50cde6e38c436b8bb5654e3606d0e1df4caa15"
+    },
+    {
+      "path": "_editions/2026-12-10.md",
+      "sha256": "12a75229bca37b516afb8f2ce5fe88b9663a73912893358411ecf4895f44feed"
+    },
+    {
+      "path": "_editions/2026-12-17.md",
+      "sha256": "74608c1ce58336adbe33f9de4f0b8e37a647a0ec332f23c0cb5040d12eddbc87"
+    },
+    {
+      "path": "_editions/2026-12-18.md",
+      "sha256": "bfa2833cb979a6bb17b32b86c1188a33c5fb62ae68b50e515b8f3a6f0b1d5e5e"
+    },
+    {
+      "path": "_editions/2026-12-19.md",
+      "sha256": "192b7c1bc6734bb21eff03c132f9e64da6a7838d4bbd39b71569b60de22a4b06"
+    },
+    {
+      "path": "assets/images/agent-harness-state.webp",
+      "sha256": "01f33bd223cecf2d8b7f65697077d2ebcf045ba52a0405747c8bb955c8c92e8e"
+    },
+    {
+      "path": "assets/images/ai-recommendation-bias.webp",
+      "sha256": "0330e5f93ef8b3264243e93ae7927a1e29b62841a3fd3e7205f35d70455e4275"
+    },
+    {
+      "path": "assets/images/ai-reporting-lines-executive-incentives.webp",
+      "sha256": "4a3b8e0918295fd08ea32b7b6614ed21d0c63efc3d8b3133fcd0ccdd4153f3b2"
+    },
+    {
+      "path": "assets/images/alphaproof-signal-binary-scope.webp",
+      "sha256": "e5a450f227eef193b61caa39138827f4323f8fe9ed6dd70de3416c0b831c492e"
+    },
+    {
+      "path": "assets/images/authorization-agent-boundaries.webp",
+      "sha256": "bb93931f1b71df3f00926a43f2a485b35ea2d5e35deae6268bd283420fda5f6c"
+    },
+    {
+      "path": "assets/images/calibrated-disposition-drift.webp",
+      "sha256": "df21d8cd80995e3abd76886530e517849b23f4aac6d855a4b6d33c8ec6f5f429"
+    },
+    {
+      "path": "assets/images/catalog-field-grounding.webp",
+      "sha256": "f1e08e789daf9ba09aa19e7ad7e971a43cbc96241c9557d6e0b417d2b6bd444c"
+    },
+    {
+      "path": "assets/images/citation-relevance-verification.webp",
+      "sha256": "e687d422fee1df642045b636707f177d18b594525de2f329604276698d4cfc49"
+    },
+    {
+      "path": "assets/images/context-sensitive-model-boundaries.webp",
+      "sha256": "5117036f5ef059cffe4987548c6593021543954c4ed106c2e1c4c6c12bbd4641"
+    },
+    {
+      "path": "assets/images/cost-aware-ticket-routing.webp",
+      "sha256": "b1f9163851f711cdb7f9238104e0c2ab12dd01abbc40afaa83cb6bb5dae9c623"
+    },
+    {
+      "path": "assets/images/google-agent-guidance-enforcement.webp",
+      "sha256": "808fccc3a6a15f40f4b541b6eaf229b52b4cd7a2b4ab690e66db4923f9d87ef6"
+    },
+    {
+      "path": "assets/images/hidden-instructions-public-pages.webp",
+      "sha256": "016b9b119ce5d731cc67cadf2b38dc26fd1590c662cad299ead11b2dc45f3877"
+    },
+    {
+      "path": "assets/images/kapitsa-local-inference-operations.webp",
+      "sha256": "45b905c593a8e8c822174ecb6d3c1ff11214451ce9f2dbba8721b635a309e9e3"
+    },
+    {
+      "path": "assets/images/litellm-release-authority.webp",
+      "sha256": "1491003f2bbfb855e732c16b2050f2261ab51c458340eac7e55101405c81b9b8"
+    },
+    {
+      "path": "assets/images/llm-proxy-visibility.webp",
+      "sha256": "95fca92c613e59e7e542f0cf97a67f27d08c0b1ba281d790577269c332c5a854"
+    },
+    {
+      "path": "assets/images/materials-structure-ml.webp",
+      "sha256": "2e4753999801b1201884cf398ca60ceea3f6960c849d9ecc6285e70da4a5f349"
+    },
+    {
+      "path": "assets/images/memory-needs-relevance.webp",
+      "sha256": "2af6aeb1d6a6e1560fc588e172dbf26e7bc63ec7a3b649f02c40c0ac3ec22785"
+    },
+    {
+      "path": "assets/images/mercury-diffusion-serving.webp",
+      "sha256": "01abeb13d3369f555670aa3d0c887aadb435c49df8bb85334cbe0e8808b729e8"
+    },
+    {
+      "path": "assets/images/meta-terms-data-governance.webp",
+      "sha256": "19cf2ca1f5bbd305e72979a952e626ef27260b423c84e26ebc7f7658913f2a09"
+    },
+    {
+      "path": "assets/images/minimax-flash-task-economics.webp",
+      "sha256": "c1b41276b71964cdcd0d4c6b1323b9e8f17a0113dbf3f3baa018e5ba12d65041"
+    },
+    {
+      "path": "assets/images/multiagent-review-tradeoffs.webp",
+      "sha256": "5a13cd070dd0778a8042e9e7d5703b71561a03733e67e4fa32d3497b9197af1a"
+    },
+    {
+      "path": "assets/images/pew-task-level-adoption.webp",
+      "sha256": "4cbc77641c9207738a8ca47f6c789c94dd97df411742f02a9e2bf428018ef105"
+    },
+    {
+      "path": "assets/images/prompt-judge-evaluation.webp",
+      "sha256": "765639f144e74ee4b3fef1a2149487b0a6e676b9ea6dfc04fb86e5ffac64adbc"
+    },
+    {
+      "path": "assets/images/publication-share.png",
+      "sha256": "017139d2962cae546fd63339351c583b1ca3692e447377a9877e6d3a66cac610"
+    },
+    {
+      "path": "assets/images/recoverable-agent-changes.webp",
+      "sha256": "77139497bef5e6e3f097c7e99cc97aa4f230fbadd093d5339a2c80b03b33d1c2"
+    },
+    {
+      "path": "assets/images/scope-executable-policy.webp",
+      "sha256": "0beccf5367405185c6157597050aa413b52da7d77c46b7c7db59fbea0338d46f"
+    },
+    {
+      "path": "assets/images/typed-decisions.webp",
+      "sha256": "03c44008a2ae7b30813124e1d0a355019f8d36171a9cf846d7065338b07e9ebf"
+    },
+    {
+      "path": "assets/images/voxtral-voice-workflow.webp",
+      "sha256": "26a880597e2f66da2c1b9aaa836a0d81dd45d4a6935f133a3cd3b2f003b1e9e5"
+    }
+  ],
+  "preserved_count": 209,
+  "preserved_images": 28
+}
