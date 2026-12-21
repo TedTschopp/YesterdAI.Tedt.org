@@ -1,0 +1,48 @@
+{
+  "prepared_at": "2026-12-21T13:13:10.213506Z",
+  "contract_version": "2.0.3",
+  "article_contract": 2,
+  "articles": [
+    {
+      "article_id": "art_1ad4e3ad81c65266",
+      "slug": "cedar-policy-compilation-and-runtime-evidence",
+      "title": "A Cedar Policy Study Tests the Runtime Evidence Behind Authorization",
+      "section": "Security",
+      "words": 309,
+      "format": "brief",
+      "hero": "omitted; focused brief selected before drafting; no generation attempts",
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/",
+      "source_original_publication": "2026-12-21T01:00:00Z",
+      "source_submission": "2026-12-18T02:35:37Z",
+      "tldr": "A Cedar study separates valid compilation from correct authorization. Review runtime facts and prohibited cases before trusting a generated gate."
+    },
+    {
+      "article_id": "art_c7f43032efa6efc8",
+      "slug": "orchelio-routing-cost-and-data-boundaries",
+      "title": "Orchelio Tests Model Routing With a Narrower Data Boundary",
+      "section": "Enterprise Ops",
+      "words": 307,
+      "format": "brief",
+      "hero": "omitted; focused brief selected before drafting; no generation attempts",
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/",
+      "source_original_publication": "2026-12-21T01:00:00Z",
+      "source_submission": "2026-12-18T01:57:24Z",
+      "tldr": "Orchelio reports lower benchmark costs while sending its routing service only coarse features. Check the selected providers, baseline and actual workload before projecting savings."
+    },
+    {
+      "article_id": "art_45a3b6636388143c",
+      "slug": "newslabs-evaluation-and-unflagged-errors",
+      "title": "NewsLabs Puts Confirmed Errors Beside Writing Time and Cost",
+      "section": "Enterprise Ops",
+      "words": 315,
+      "format": "brief",
+      "hero": "omitted; focused brief selected before drafting; no generation attempts",
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/",
+      "source_original_publication": "2026-12-21T01:00:00Z",
+      "source_submission": "2026-12-18T10:50:52Z",
+      "tldr": "NewsLabs tests real writing requests and confirms flagged errors with people. Audit some passing outputs too: an unflagged mistake remains outside that score."
+    }
+  ],
+  "article_count": 3,
+  "shortfall": 0
+}

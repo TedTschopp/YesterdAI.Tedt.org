@@ -1,0 +1,85 @@
+{
+  "started_at": "2026-12-21T13:14:12.523035Z",
+  "stages": [
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests"
+      ],
+      "started_at": "2026-12-21T13:14:12.523038Z",
+      "completed_at": "2026-12-21T13:14:12.969302Z",
+      "exit_code": 0,
+      "stdout": "{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T12:00:00Z\"}\n{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T13:00:00Z\"}\n",
+      "stderr": "............................................\n----------------------------------------------------------------------\nRan 44 tests in 0.336s\n\nOK\n"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "scripts/publish.py",
+        "validate"
+      ],
+      "started_at": "2026-12-21T13:14:12.969604Z",
+      "completed_at": "2026-12-21T13:14:13.265650Z",
+      "exit_code": 0,
+      "stdout": "Validated 45 editions and 144 complete researched stories.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ruby",
+        "-S",
+        "bundle",
+        "exec",
+        "jekyll",
+        "build",
+        "--strict_front_matter"
+      ],
+      "started_at": "2026-12-21T13:14:13.266028Z",
+      "completed_at": "2026-12-21T13:14:14.308133Z",
+      "exit_code": 0,
+      "stdout": "Configuration file: /private/tmp/yesterdai-20261221/worktree/_config.yml\n            Source: /private/tmp/yesterdai-20261221/worktree\n       Destination: /private/tmp/yesterdai-20261221/worktree/_site\n Incremental build: disabled. Enable with --incremental\n      Generating... \n                    done in 0.717 seconds.\n Auto-regeneration: disabled. Use --watch to enable.\n",
+      "stderr": "`/Users/tedtschopp` is not writable.\nBundler will use `/var/folders/cc/gm1cjrt97tv_97d1l2z_mwdr0000gn/T/bundler20261221-5152-qt78z55152' as your home directory temporarily.\n"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "index"
+      ],
+      "started_at": "2026-12-21T13:14:14.308380Z",
+      "completed_at": "2026-12-21T13:14:14.541258Z",
+      "exit_code": 0,
+      "stdout": "\n> index\n> pagefind --site _site --glob 'articles/**/index.html'\n\n\nRunning Pagefind v1.5.2 (Extended)\nRunning from: \"/private/tmp/yesterdai-20261221/worktree\"\nSource:       \"_site\"\nOutput:       \"_site/pagefind\"\n\n[Walking source directory]\nFound 144 files matching articles/**/index.html\n\n[Parsing files]\nFound a data-pagefind-body element on the site.\n\u21b3 Ignoring pages without this tag.\n\n[Reading languages]\nDiscovered 1 language: en\n\n[Building search indexes]\nTotal: \n  Indexed 1 language\n  Indexed 144 pages\n  Indexed 5152 words\n  Indexed 2 filters\n  Indexed 0 sorts\n\nFinished in 0.078 seconds\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "scripts/check_site.py"
+      ],
+      "started_at": "2026-12-21T13:14:14.541789Z",
+      "completed_at": "2026-12-21T13:14:15.500676Z",
+      "exit_code": 0,
+      "stdout": "Checked 202 HTML pages, internal links, accessibility metadata, feeds, and sitemap; 6.1 MB.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "test:smoke"
+      ],
+      "started_at": "2026-12-21T13:14:15.501060Z",
+      "completed_at": "2026-12-21T13:14:15.673283Z",
+      "exit_code": 0,
+      "stdout": "\n> test:smoke\n> node --test tests/js/*.test.mjs && node scripts/publication-smoke.mjs\n\n\u2714 the current edition stays quiet and the prior one gets a grace period (19.075167ms)\n\u2714 the seven-am deadline follows both DST transitions (0.402875ms)\n\u2714 midnight does not warn about an edition that is not due yet (0.062916ms)\n\u2714 recent successful checks stay quiet even if the content was unchanged (0.111208ms)\n\u2139 tests 4\n\u2139 suites 0\n\u2139 pass 4\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 55.445292\nStatic publication smoke passed: client syntax, stable search identities, Pagefind bundle, and pinned fonts.\nInteractive browser, accessibility, and visual checks run as the GitHub deployment gate.\n",
+      "stderr": ""
+    }
+  ],
+  "ok": true,
+  "completed_at": "2026-12-21T13:14:15.673637Z"
+}

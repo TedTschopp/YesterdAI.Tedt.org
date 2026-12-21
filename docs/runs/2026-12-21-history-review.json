@@ -1,0 +1,1361 @@
+{
+  "reviewed_at": "2026-12-21T13:06:33.647231Z",
+  "editions": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "articles": [
+    {
+      "path": "_articles/carbon-arc-pipeline-generation-and-delivery.md",
+      "metadata": {
+        "title": "Carbon Arc’s faster pipeline builds leave review on the critical path",
+        "summary": "Carbon Arc reports 152-minute automated pipeline builds and a 36-day delivery median. Its new AWS case study shows why code-generation time and customer delivery need separate measures.",
+        "section": "Enterprise Ops",
+        "topics": [
+          "agents",
+          "economics-adoption",
+          "evaluation"
+        ],
+        "evidence_type": "vendor",
+        "reader_job": "How should a data team measure whether faster agent-generated pipeline code improves delivery to customers?",
+        "takeaways": [
+          "Carbon Arc reports a median 152-minute code build and $23 in model costs, while first-commit-to-delivery time remains 36 days.",
+          "People retain review and merge authority; the case study identifies review capacity as the next constraint."
+        ],
+        "leader_action": "Plan reviewer capacity and end-to-end delivery measures alongside the budget for automated pipeline builds.",
+        "individual_action": "Keep the data specification, generated change, test results and review waiting time together for each pipeline.",
+        "rank": 1,
+        "article_id": "art_970eb7cfb3aeecff",
+        "story_key": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore",
+        "edition_date": "2026-12-08",
+        "published_at": "2026-12-08T13:05:05.345951Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "sources": [
+          {
+            "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+            "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+            "publisher": "AWS and Carbon Arc",
+            "published_at": "2026-12-07T16:03:32Z",
+            "kind": "vendor"
+          }
+        ],
+        "eligibility": {
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+          "published_at": "2026-12-07T16:03:32Z",
+          "precision": "second",
+          "verification": "meta",
+          "evidence": "The original AWS article:published_time and article:modified_time both give 2026-12-07T08:03:32-08:00; visible time datetime agrees. This is newly published customer reporting about an August deployment, not a new platform launch.",
+          "verified_at": "2026-12-08T13:05:05.345951Z",
+          "event": "original_publication"
+        },
+        "feed_name": "Ted Tschopp's AI News",
+        "feed_id": "8ee41571c09150a76a73f2327becbe9a",
+        "feed_url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+        "feed_title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore [ ~ ] (Estimated)",
+        "feed_summary": "Estimated GAI-style rating: Optional. Rationale (estimate): Estimated from similar historically rated GAI selections. Selected in GAI Insights' briefing dated 2026-12-08. Briefing source: https://gaiinsights.com/articles.",
+        "feed_published_at": "2026-12-08T00:00:00+00:00",
+        "feed_snapshot": "docs/runs/2026-12-08-feed-snapshot.json"
+      },
+      "body": "A pipeline can take two and a half hours to generate and still take weeks to reach a customer. In a [new AWS case study co-written with Carbon Arc](https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/), the data company reports a median 152-minute automated code build costing $23 in model calls. Its median time from first commit to client delivery remains 36 days.\n\nCarbon Arc’s MACARON platform uses Amazon Bedrock AgentCore to run agents that write and test data-pipeline code. A specification describes the tables, duplicate handling and intended output. Ordinary code controls the sequence and writes to GitHub; agents handle judgment within those steps. People review and merge the resulting pull requests. The factory does not write production data.\n\nThe account makes the remaining work visible. Automated checks, AI review and sample-data tests precede human review. Carbon Arc says these checks caught 1,006 issues between September 4 and October 8, mostly errors in generated code. Faster generation moved the constraint to reviewers.\n\nThese are supplier-and-customer results from one implementation. The 36-day delivery median covers eight data assets since the platform went live in August, compared with 59 days for the earlier process. That before-and-after comparison does not isolate the platform’s causal contribution. The $23 figure covers model spending per pipeline, leaving human work and other operating costs outside that measure.\n\nFor a team considering the same pattern, put timestamps around the whole delivery route: accepted specification, generated proposal, completed review, merged code and usable customer output. Keep the work waiting between those steps visible. A queue can absorb the time saved by the model.\n\nGive reviewers changes small enough to inspect, along with the specification and evidence that the resulting tables match it. Count returned changes and reviewer effort when assessing throughput. The useful capacity gain arrives when a customer receives trustworthy data, and that clock keeps running after generation stops."
+    },
+    {
+      "path": "_articles/danco-ai-software-cost-and-disruption.md",
+      "metadata": {
+        "title": "Danco asks whether AI software can be undercut from below",
+        "summary": "Alex Danco’s new essay applies disruption theory to custom AI software. Cheaper development and the cost of repeated model decisions create separate questions for a buyer.",
+        "section": "Big Moves",
+        "topics": [
+          "economics-adoption",
+          "infrastructure"
+        ],
+        "evidence_type": "practitioner",
+        "reader_job": "Which costs should a buyer compare when choosing broad purchased software, a narrow custom application or a model-assisted workflow?",
+        "takeaways": [
+          "Danco argues that narrow custom software can avoid some costs of designing a product for many customers.",
+          "He also argues that model-heavy applications can face cheaper alternatives; these are strategic propositions, not measured product rankings."
+        ],
+        "leader_action": "Compare alternatives over the same required work, including maintenance responsibility and recurring operating costs.",
+        "individual_action": "Exercise routine and ambiguous service requests across alternatives, recording correction effort and category changes.",
+        "rank": 2,
+        "article_id": "art_99190fc08c515a78",
+        "story_key": "https://x.com/Alex_Danco/status/2129957451847864729",
+        "edition_date": "2026-12-08",
+        "published_at": "2026-12-08T13:05:05.345951Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "sources": [
+          {
+            "url": "https://x.com/Alex_Danco/status/2129957451847864729",
+            "title": "The Innovator's DiLLMa",
+            "publisher": "Alex Danco",
+            "published_at": "2026-12-07T15:13:23.000Z",
+            "kind": "practitioner"
+          }
+        ],
+        "eligibility": {
+          "url": "https://x.com/Alex_Danco/status/2129957451847864729",
+          "published_at": "2026-12-07T15:13:23.000Z",
+          "precision": "second",
+          "verification": "meta",
+          "evidence": "Original X article:published_time is 2026-12-07T15:13:23.000Z and its visible footer gives 3:13 PM on December 7. December 8 midnight in the curated feed is a discovery placeholder.",
+          "verified_at": "2026-12-08T13:05:05.345951Z",
+          "event": "original_publication"
+        },
+        "feed_name": "Ted Tschopp's AI News",
+        "feed_id": "6d39d70c2e0bcb5c97a206043cbf81c3",
+        "feed_url": "https://x.com/Alex_Danco/status/2129957451847864729",
+        "feed_title": "The Innovator's DiLLMa [ ~ ] (Estimated)",
+        "feed_summary": "Estimated GAI-style rating: Optional. Rationale (estimate): Estimated from similar historically rated GAI selections. Selected in GAI Insights' briefing dated 2026-12-08. Briefing source: https://gaiinsights.com/articles.",
+        "feed_published_at": "2026-12-08T00:00:00+00:00",
+        "feed_snapshot": "docs/runs/2026-12-08-feed-snapshot.json"
+      },
+      "body": "Cheaper software to build can still be expensive to run. In [a new essay revisiting Clayton Christensen’s disruption theory](https://x.com/Alex_Danco/status/2129957451847864729), a16z editor at large Alex Danco asks which side of that cost problem AI applications will occupy.\n\nDanco’s argument has two parts. Software made for one team can avoid some of the design work required to serve many different customers. That creates an opening for a quick, adequate replacement for a broader purchased product. But an application that repeatedly asks a large language model to solve simple decisions may itself become vulnerable to a cheaper competitor.\n\nHe points to specialized decision models and carefully designed conventional software as possible ways to supply that alternative. These are strategic arguments about cost structures. The essay does not provide a controlled comparison establishing that a particular product or architecture will win.\n\nThe useful purchasing question is where the expense moves. A narrow application may reduce the initial build while leaving its owner responsible for changes, access, support and recovery. Repeated model calls add another cost that a fixed rule might avoid for a stable decision. Those possibilities need to be tested against the actual job.\n\nConsider a hypothetical tool that sorts incoming service requests. Compare a broad purchased application, a small custom workflow and a model-assisted route on the same accepted destinations. Include ambiguous requests and changes to the categories. Measure how much work each route creates for the employee who must correct a mistaken assignment.\n\nThen ask who maintains the useful constraints as the organization changes. A cheap first version can be a sensible choice when that responsibility is understood. Danco’s essay gives a reason to revisit the alternatives: an AI label does not settle which approach can keep doing the required work at an acceptable cost."
+    },
+    {
+      "path": "_articles/distillation-formatting-and-model-judges.md",
+      "metadata": {
+        "title": "A distillation study traces score gains to formatting and judges",
+        "summary": "A preprint on one Qwen3.5-9B student and Chinese technical documentation finds inherited formatting can alter judge scores, alongside a smaller factual-grounding gain.",
+        "section": "Enterprise Ops",
+        "topics": [
+          "evaluation",
+          "infrastructure"
+        ],
+        "evidence_type": "preprint",
+        "reader_job": "What evidence distinguishes a fine-tuned model’s reasoning or factual improvement from inherited formatting and judge preference?",
+        "takeaways": [
+          "Removing Markdown nearly erased one judge’s measured answer-source advantage while two other judges changed little.",
+          "The experiment also found a modest factual-grounding gain; one model, one training seed and asymmetric prompts limit broader conclusions."
+        ],
+        "leader_action": "Require evidence specific to the claimed improvement before accepting a fine-tuning score as a release justification.",
+        "individual_action": "Inspect answer samples with training provenance, decoding settings and judge versions, plus checks tied to the actual task.",
+        "rank": 3,
+        "article_id": "art_e8fe3514b24d4b29",
+        "story_key": "https://arxiv.org/abs/2612.10488",
+        "edition_date": "2026-12-08",
+        "published_at": "2026-12-08T13:05:05.345951Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2612.10488",
+            "title": "Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers",
+            "publisher": "Jiawei Xin and Minjie Chen / arXiv",
+            "published_at": "2026-12-08T01:00:00Z",
+            "kind": "preprint",
+            "submitted_at": "2026-12-07T07:21:24Z",
+            "version": "v1",
+            "timestamp_evidence": "Verified public announcement, distinct from preserved v1 submission time; see eligibility evidence and source audit."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.10488v1",
+            "title": "Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers (full text)",
+            "publisher": "Jiawei Xin and Minjie Chen / arXiv",
+            "published_at": "2026-12-08T01:00:00Z",
+            "kind": "preprint",
+            "submitted_at": "2026-12-07T07:21:24Z",
+            "version": "v1",
+            "timestamp_evidence": "Verified public announcement, distinct from preserved v1 submission time; see eligibility evidence and source audit."
+          }
+        ],
+        "eligibility": {
+          "url": "https://arxiv.org/abs/2612.10488",
+          "published_at": "2026-12-08T01:00:00Z",
+          "precision": "second",
+          "verification": "visible",
+          "evidence": "The original v1 submission is 2026-12-07T07:21:24Z, preserved separately. The paper appears as new submission [89] in the arXiv cs.CL listing headed Tuesday, 8 December 2026. The official availability schedule releases the Friday 14:00–Monday 14:00 Eastern batch on Monday at 20:00 Eastern, or December 8 01:00 UTC. Both submission and verified public announcement fall within the 36-hour window. The ranked feed timestamp is discovery evidence only.",
+          "verified_at": "2026-12-08T13:05:05.345951Z",
+          "event": "first_public_announcement"
+        },
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_01939a5b52af49dd",
+        "feed_url": "https://arxiv.org/abs/2612.10488",
+        "feed_title": "Researchers find that distillation gains in LLMs stem mainly from output formatting style rather than reasoning capability, invariant across question types [ ~ ] [ ◻ ]",
+        "feed_summary": "A study on Qwen3.5-9B using a 2x2x2 provenance ablation and 64,000 generations scored by four LLM judges reveals that improvements attributed to distillation are primarily due to changes in answer formatting, such as markdown usage, rather than enhanced reasoning ability. This effect is consistent across both factoid and reasoning questions and disappears without chain-of-thought prompting. The researchers demonstrate that stripping formatting markers eliminates the perceived gain for some judges, confirming that style, not content, drives the observed improvements. They recommend reporting protocols that include stratifying by question type and decoding mode, and caution against relying on a single judge from the model family that produced the distillation data.",
+        "feed_published_at": "2026-12-08T05:00:00Z",
+        "feed_snapshot": "docs/runs/2026-12-08-feed-snapshot.json"
+      },
+      "body": "A model’s higher evaluation score can partly reflect how it formats an answer. A [new distillation preprint by Jiawei Xin and Minjie Chen](https://arxiv.org/html/2612.10488v1) follows that effect from training examples into the model used to judge the result.\n\nDistillation trains a student model on answers supplied by a teacher. The researchers fine-tuned eight Qwen3.5-9B variants, changing the sources of training material, and evaluated them on 1,000 questions with four model judges. Two judges also belonged to the families that produced the training corpora.\n\nThe regenerated teacher answers used Markdown in 97% of relevant training examples, compared with none of the originals. Students inherited that formatting. In a follow-up intervention, removing Markdown markers while preserving the prose reduced one judge’s measured answer-source advantage from 0.192 to 0.005 points on its five-point scale. Two other judges’ estimates changed little.\n\nThat disagreement is part of the finding. It does not establish that every reported gain was merely presentation. The authors also found a modest improvement in source-supported factual claims that survived marker removal.\n\nThe [paper’s limitations](https://arxiv.org/html/2612.10488v1#S7) keep the result narrow: one student model, one training seed and Chinese aero-engine documentation. The teacher prompts differed, so the experiment cannot cleanly separate a teacher’s default style from the instructions used to generate its answers. Removing Markdown also left differences in length and line breaks.\n\nFor a team buying a fine-tuning result, ask to see the answers behind the average score. Preserve the training-data source, generation instructions, decoding settings and judge version with each comparison. Include task checks that can be inspected without accepting a model’s overall impression.\n\nIf formatting helps a person use the answer, measure that benefit directly. If the claim is better reasoning or factual reliability, test those properties separately. The acceptance decision needs to identify what improved, so the next team can tell whether the improvement survives a change of judge."
+    },
+    {
+      "path": "_articles/earshot-browser-transcription-and-verification.md",
+      "metadata": {
+        "title": "Earshot brings local transcription into a browser, with limits to check",
+        "summary": "Robert Wittams announces a browser port of Cohere’s transcription model, and Simon Willison reports an iPhone trial. The small demonstration leaves accuracy, device support and data handling to verify.",
+        "section": "Enterprise Ops",
+        "topics": [
+          "infrastructure",
+          "evaluation",
+          "security"
+        ],
+        "evidence_type": "practitioner",
+        "reader_job": "What does Earshot’s browser demonstration establish before a team considers local transcription for work audio?",
+        "takeaways": [
+          "Wittams announces a roughly 290 MB browser model; Willison separately reports live transcription running in Mobile Safari on an iPhone.",
+          "The reports do not establish reliable speaker identification, general meeting accuracy or an independent audit of audio handling."
+        ],
+        "leader_action": "Bound a browser-transcription trial by the devices, recording conditions and correction effort the workflow requires.",
+        "individual_action": "Use a known transcript to check names, overlapping speakers, device performance and the deployed page’s network behavior.",
+        "eligibility": {
+          "url": "https://x.com/rjwittams/status/2130394749550924055",
+          "published_at": "2026-12-08T20:11:03.000Z",
+          "precision": "second",
+          "verification": "publisher_api",
+          "evidence": "The creator’s original public X announcement is id_str 2130394749550924055, user rjwittams, created_at 2026-12-08T20:11:03.000Z in X’s syndication API; original page article:published_time agrees. It links the browser demo. Willison’s original Atom published and updated times independently give 2026-12-08T22:38:00+00:00 for his later trial report. The creator blog’s date-only December 8 and midnight RSS placeholder are preserved separately and are not used as precise eligibility evidence.",
+          "event": "original_creator_announcement",
+          "verified_at": "2026-12-09T16:29:55.558291Z"
+        },
+        "sources": [
+          {
+            "url": "https://x.com/rjwittams/status/2130394749550924055",
+            "title": "Original Earshot browser-transcription announcement",
+            "publisher": "Robert Wittams",
+            "published_at": "2026-12-08T20:11:03.000Z",
+            "kind": "practitioner"
+          },
+          {
+            "url": "https://robert.wittams.com/posts/earshot/",
+            "title": "Earshot: speech to text that stays on your device",
+            "publisher": "Robert Wittams",
+            "published_at": "2026-12-08T00:00:00Z",
+            "date_precision": "day",
+            "original_date": "2026-12-08",
+            "kind": "practitioner",
+            "timestamp_evidence": "Visible time is date-only December 8. Author RSS uses Tue, 08 Dec 2026 00:00:00 GMT, a midnight placeholder; no precise first blog publication time is asserted or used for eligibility."
+          },
+          {
+            "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+            "title": "Earshot: speech to text that stays on your device",
+            "publisher": "Simon Willison",
+            "published_at": "2026-12-08T22:38:00Z",
+            "kind": "practitioner"
+          }
+        ],
+        "rank": 3,
+        "article_id": "art_188e94f946b5deba",
+        "story_key": "https://x.com/rjwittams/status/2130394749550924055",
+        "edition_date": "2026-12-09",
+        "published_at": "2026-12-09T16:29:55.558291Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_e325cc05d350a4e5",
+        "feed_url": "https://simonwillison.net/2026/Dec/8/earshot/",
+        "feed_title": "Earshot: speech to text that stays on your device [ ~ ] [ ◻ ]",
+        "feed_summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's the Hugging Face Spaces demo, which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai, webassembly, generative-ai, llms, claude, cohere, coding-agents, speech-to-text",
+        "feed_published_at": "2026-12-08T22:38:00Z",
+        "feed_snapshot": "docs/runs/2026-12-09-feed-snapshot.json",
+        "rating": "Optional",
+        "technical_rating": "Informational"
+      },
+      "body": "Live transcription can run inside a phone’s browser. In [his Earshot announcement](https://x.com/rjwittams/status/2130394749550924055), developer Robert Wittams presents a browser port of Cohere’s Transcribe 2 Nano model. [Simon Willison subsequently reports](https://simonwillison.net/2026/Dec/8/earshot/) loading the demonstration in Mobile Safari and successfully running live transcription on his iPhone.\n\nThat is a reported trial on one phone. It leaves a team’s recording conditions, device mix and correction workload to be tested.\n\nIn [his technical account](https://robert.wittams.com/posts/earshot/), Wittams describes exporting the model to ONNX, a portable model format, and reducing its numerical precision to shrink the download to roughly 290 MB. Custom code using WebGPU, the browser’s graphics-processor interface, accelerates decoding on supported devices. He also describes bypassing a memory-loading path that had caused a tab to be killed on his iPhone 15 Pro.\n\nThe application supports microphones, prerecorded media and audio captured from another tab or window, according to its creator. It adds speaker labels using a separate model. Wittams says audio stays on the device. Willison’s short trial supplies another observation of browser execution; it does not audit data handling or establish speaker-label accuracy.\n\nWittams reports a small word-error difference between the full-precision and reduced-precision versions on the model card’s clips, and treats that difference as noise. Those clips cannot establish accuracy for a long meeting with unfamiliar names, interruptions or overlapping voices.\n\nFor a work trial, choose audio with a known transcript and the permission to use it. Compare names, missed words and speaker changes on the devices employees would actually use. Measure correction time and inspect the deployed page’s network behavior before relying on its local-processing claim.\n\nKeep the original recording available to the reviewer. A transcript can make a conversation easier to search while still putting the wrong words beside a person’s name. The useful test is whether the person receiving it can find and correct those mistakes with reasonable effort."
+    },
+    {
+      "path": "_articles/nano-banana-3-targeted-image-edits.md",
+      "metadata": {
+        "title": "Nano Banana 3 puts individual image edits inside a larger workflow",
+        "summary": "Google’s Nano Banana 3 introduces object isolation, layers and transparent backgrounds, with SVG editing in selected tools. Its preservation claims still need checking on the assets a team uses.",
+        "section": "Vendors",
+        "topics": [
+          "infrastructure",
+          "evaluation"
+        ],
+        "evidence_type": "vendor",
+        "reader_job": "What should a creative team verify before adopting Nano Banana 3 for repeated changes to approved visual assets?",
+        "takeaways": [
+          "Google says Nano Banana 3 can isolate objects, separate layers and produce transparent backgrounds, with features varying by product.",
+          "Filling hidden areas creates new pixels; a review must check both the requested change and the surrounding approved content."
+        ],
+        "leader_action": "Choose an editing surface by its available features and the review work needed to preserve approved assets.",
+        "individual_action": "Compare each revision with the accepted original, inspecting text, product details and areas meant to stay unchanged.",
+        "eligibility": {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "published_at": "2026-12-08T17:00:00Z",
+          "precision": "second",
+          "verification": "jsonld",
+          "evidence": "The canonical original Google NewsArticle JSON-LD datePublished and published_time metadata both give 2026-12-08T17:00:00+00:00. dateModified is 2026-12-08T18:57:28.179257+00:00, before cutoff. The discovered DeepMind URL resolves to this article. The ranked feed’s 14:20:38 discovery time does not control eligibility.",
+          "event": "original_publication",
+          "verified_at": "2026-12-09T16:29:55.558291Z"
+        },
+        "sources": [
+          {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "title": "Nano Banana 3 brings precise creative control to your images",
+            "publisher": "Google",
+            "published_at": "2026-12-08T17:00:00Z",
+            "kind": "vendor"
+          }
+        ],
+        "rank": 2,
+        "article_id": "art_7bf182a7c57873d1",
+        "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+        "edition_date": "2026-12-09",
+        "published_at": "2026-12-09T16:29:55.558291Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_25a98d051a83f59f",
+        "feed_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "feed_title": "Google DeepMind launches Nano Banana 3 image model with precise object isolation, editable layers, transparent backgrounds, and improved multi-turn consistency [ ~ ] [ ◼ ]",
+        "feed_summary": "Google DeepMind has introduced Nano Banana 3, its most advanced image model designed to provide precise creative control by isolating objects, splitting images into editable layers, and enabling detailed edits without affecting the rest of the scene. The model supports transparent backgrounds, consistent character rendering, and high-quality multi-turn edits, and is available today in the Gemini app, Google AI Studio, and tools like Adobe and Figma. Nano Banana 3 improves on previous versions by recognizing individual objects and separating them into distinct layers, allowing users to recolor assets with exact hex codes, restyle text, and create scene-aware effects such as dynamic shadows and reflections. It also enhances subject consistency across multiple edits, supports image upscaling up to 8K, and offers live editable text within vector files for more flexible design workflows.",
+        "feed_published_at": "2026-12-08T14:20:38Z",
+        "feed_snapshot": "docs/runs/2026-12-09-feed-snapshot.json",
+        "rating": "Optional",
+        "technical_rating": "Important"
+      },
+      "body": "An approved image becomes harder to maintain when every small revision changes something else. [Google’s new Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) aims to make the individual object, layer or text element the unit of an edit.\n\nGoogle says the model can isolate an object using a tap or prompt, separate a flat image into background, objects and text, and export transparent backgrounds. It also offers color requests using hex codes and improved consistency across successive edits. These are the supplier’s capabilities and examples, with no independent preservation test in the announcement.\n\nThe layer feature reveals a useful limit. Google says the model fills areas hidden behind separated objects. Those pixels are newly generated visual proposals. A team changing a product image therefore needs to inspect the reconstructed background as well as the object it intended to move.\n\nFor editable text and scene-aware effects, Google describes editable vector output in SVG format through the API or Google Flow. The wider rollout includes the Gemini app and several creative and business products, but features vary by surface. Access to the model in one product does not establish that its layer controls or export options are present there.\n\nA creative pilot can make the preservation claim concrete. Take one approved asset, request a color change, revise its wording and move an object. After each step, compare the output with the accepted original. Check product shape, required wording, layout and the parts of the scene meant to remain unchanged. Include an export into the actual publishing tool.\n\nCount the work needed to discover and repair unwanted changes. A successful demonstration leaves the asset owner able to accept one revision without reopening every earlier decision. That is the practical test for turning a picture generator into an editing workflow."
+    },
+    {
+      "path": "_articles/nemesiis-response-and-product-exposure.md",
+      "metadata": {
+        "title": "OpenAI’s NemesIIS response separates shared code from actual exposure",
+        "summary": "OpenAI’s new NemesIIS account finds different attack requirements in tested Exchange and SharePoint servers. Microsoft’s advisory extends the affected scope to .NET Framework applications.",
+        "section": "Security",
+        "topics": [
+          "security",
+          "evaluation",
+          "infrastructure"
+        ],
+        "evidence_type": "vendor",
+        "reader_job": "How should an incident team turn an AI-assisted vulnerability finding in shared software into product-specific remediation?",
+        "takeaways": [
+          "OpenAI reports different attack requirements in its Exchange and SharePoint test environments, despite their shared vulnerable component.",
+          "Microsoft’s advisory reaches beyond those products; remediation needs the affected .NET Framework versions and applications."
+        ],
+        "leader_action": "Assign owners to affected applications and verify remediation against Microsoft’s product-specific guidance.",
+        "individual_action": "Keep the deployed version, reachable application path, required permissions and post-update checks with each affected asset.",
+        "eligibility": {
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "published_at": "2026-12-08T18:00:00Z",
+          "precision": "second",
+          "verification": "publisher_api",
+          "evidence": "OpenAI’s official news RSS item for this exact URL gives Tue, 08 Dec 2026 18:00:00 GMT. The complete original article visibly dates December 8. Microsoft’s own CNA advisory was public December 8 at 16:00 UTC; its last CNA update, December 8 20:49:34.389 UTC, precedes cutoff. No post-cutoff ADP enrichment was used.",
+          "event": "original_publication",
+          "verified_at": "2026-12-09T16:29:55.558291Z"
+        },
+        "sources": [
+          {
+            "url": "https://openai.com/index/vulnerability-response-with-ai",
+            "title": "Scaling a coordinated response to critical vulnerabilities",
+            "publisher": "OpenAI",
+            "published_at": "2026-12-08T18:00:00Z",
+            "kind": "vendor"
+          },
+          {
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+            "title": ".NET Framework remote code execution vulnerability: CVE-2026-142748",
+            "publisher": "Microsoft Security Response Center",
+            "published_at": "2026-12-08T16:00:00.000Z",
+            "kind": "vendor",
+            "timestamp_evidence": "Microsoft CNA datePublic in the official CVE record. Registry datePublished is 2026-12-08T17:59:34.908Z; Microsoft CNA last updated 2026-12-08T20:49:34.389Z. The registry wrapper was later enriched after cutoff; those ADP additions are excluded."
+          }
+        ],
+        "rank": 1,
+        "article_id": "art_ed1489c8631c87b3",
+        "story_key": "https://openai.com/index/vulnerability-response-with-ai",
+        "edition_date": "2026-12-09",
+        "published_at": "2026-12-09T16:29:55.558291Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_5697ce84519f5afc",
+        "feed_url": "https://openai.com/index/vulnerability-response-with-ai",
+        "feed_title": "OpenAI uses Codex and AI models to coordinate responses to critical software vulnerabilities, assess risk across products, and develop protections before patches are released [ * ] [ ◼ ]",
+        "feed_summary": "OpenAI is leveraging its Codex AI and frontier models to help security researchers and developers identify and respond to critical vulnerabilities in widely used software. By analyzing software binaries and configurations, OpenAI assists in tracing the impact of flaws across different products, enabling coordinated efforts to protect customers ahead of public disclosures and patch availability. A recent example involved a serious vulnerability in .NET affecting Microsoft Exchange Server and SharePoint Server, discovered by Searchlight Cyber and investigated jointly with OpenAI. The teams used AI to determine differing risk levels and tested temporary defenses while Microsoft developed official patches. OpenAI is expanding access to its AI tools for trusted security researchers and organizations to accelerate vulnerability discovery and response, aiming to improve global software security amid increasing threats.",
+        "feed_published_at": "2026-12-08T18:00:00Z",
+        "feed_snapshot": "docs/runs/2026-12-09-feed-snapshot.json",
+        "rating": "Important",
+        "technical_rating": "Important"
+      },
+      "body": "Two products can share a vulnerable component and still expose different attack paths. In [OpenAI’s new account of the NemesIIS investigation](https://openai.com/index/vulnerability-response-with-ai), researchers used Codex to examine software shared by Microsoft Exchange Server and SharePoint Server, then checked the findings in laboratory systems they controlled.\n\nOpenAI says Adam Kues of Searchlight Cyber discovered the vulnerability using Codex and Daybreak models. On the Exchange server OpenAI tested, an attacker could execute code without signing in. On its SharePoint test server, exploitation required an account allowed to add or edit site content. Those conditions describe the tested environments, leaving other versions and configurations to be assessed.\n\nThe team reports jointly disclosing the findings to Microsoft, notifying the U.S. Cybersecurity and Infrastructure Security Agency and testing temporary protections while a patch was prepared. This is a supplier’s account of a coordinated investigation. It supplies a concrete example of AI-assisted response, without measuring how much faster another organization could complete that work.\n\n[Microsoft’s advisory for CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748) broadens the inventory question. The flaw concerns .NET Framework’s ASP.NET runtime compilation pipeline, which third-party applications can also use. Microsoft directs customers to install the applicable .NET Framework security updates on affected Windows systems and restart them. Its guidance excludes .NET 5 and later and .NET Core.\n\nFor the team receiving this report, start with deployed applications and versions. Attach the exposed route, relevant permissions and responsible owner to each affected asset. An Exchange finding can justify urgent investigation without establishing the same access requirements for SharePoint or a custom application.\n\nKeep the update and the evidence that it reached the running system together. Check required application behavior after the restart, and preserve a recovery route for a failed update. The useful contribution from AI is evidence that helps responders choose and verify an action. The incident still needs someone to establish which systems were repaired."
+    },
+    {
+      "path": "_articles/mazda-ai-design-local-and-whole-vehicle-results.md",
+      "metadata": {
+        "title": "Mazda’s AI design trial improves a panel while worsening total drag",
+        "summary": "OpenAI’s Mazda report shows a local aerodynamic improvement increasing whole-car drag. Later agent teams and surrogate models supply separate simulation results, with different limits.",
+        "section": "Big Moves",
+        "topics": [
+          "agents",
+          "evaluation"
+        ],
+        "evidence_type": "vendor",
+        "reader_job": "What should an engineering leader verify when an AI optimization improves one component’s score?",
+        "takeaways": [
+          "OpenAI reports a 12.8% improvement in a local airflow measure, followed by higher total drag in Mazda’s whole-car simulation.",
+          "Later agent-team and surrogate results remain separate simulation claims; acceptance must check the complete system and the chosen evaluator."
+        ],
+        "leader_action": "Define the whole-system acceptance measure and the independent checks required before a component improvement advances.",
+        "individual_action": "Keep the geometry, constraints, simulator and whole-system result beside each proposed design change.",
+        "eligibility": {
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "published_at": "2026-12-09T16:00:00Z",
+          "precision": "second",
+          "verification": "publisher_api",
+          "evidence": "OpenAI’s official news RSS gives Wed, 09 Dec 2026 16:00:00 GMT for this exact article URL; the complete original visibly dates December 9. Curated December 10 midnight is a date-only discovery placeholder. Related-story dates in page time elements do not date this article.",
+          "event": "original_publication",
+          "verified_at": "2026-12-10T15:38:58.058952Z"
+        },
+        "sources": [
+          {
+            "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+            "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+            "publisher": "OpenAI",
+            "published_at": "2026-12-09T16:00:00Z",
+            "kind": "vendor"
+          }
+        ],
+        "rank": 1,
+        "article_id": "art_8e6b1c07d0ac437b",
+        "story_key": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "edition_date": "2026-12-10",
+        "published_at": "2026-12-10T15:38:58.058952Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "feed_name": "Ted Tschopp's AI News",
+        "feed_id": "f939cbf03bd0f3f39a5d005efc5e1936",
+        "feed_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+        "feed_title": "How Mazda and OpenAI are rethinking automotive design with Astra [ ~ ] (Estimated)",
+        "feed_summary": "Estimated GAI-style rating: Optional. Rationale (estimate): Estimated from similar historically rated GAI selections. Selected in GAI Insights' briefing dated 2026-12-10. Briefing source: https://gaiinsights.com/articles.",
+        "feed_published_at": "2026-12-10T00:00:00+00:00",
+        "feed_snapshot": "docs/runs/2026-12-10-feed-snapshot.json",
+        "rating": "Optional"
+      },
+      "body": "A better car nose can make the whole car worse. In [OpenAI’s new report on its work with Mazda](https://openai.com/index/mazda-openai-automotive-design-astra/), Astra improved an airflow measure at the front of a vehicle. Mazda’s subsequent whole-car simulation found that total drag increased.\n\nThe agent changed the panel between the grille and hood, ran OpenFOAM simulations and used the results to choose another shape. After about 24 hours and dozens of designs, OpenAI reports a 12.8% reduction in local total-pressure deficit, a measure of energy lost as air passes the nose.\n\nMazda then checked the car in higher-fidelity STAR-CCM+ simulations. The local improvement survived. But the changed airflow curled around the rear and disturbed the wake, adding more drag there than the front-end change saved. The test exposed an interaction the local objective left out.\n\nOpenAI subsequently describes four teams of four agents optimizing a 2017 Mazda CX-5. Teams shared designs and findings through a message board. One combined design reached an estimated 9.3% reduction in whole-vehicle drag in a longer OpenFOAM simulation. That is a separate experiment with a different objective and evaluator.\n\nThese are supplier-reported simulation results. They leave physical validation, manufacturing constraints and performance outside the tested conditions unresolved. OpenAI also describes using learned approximations of simulations to explore designs faster, while warning that an optimizer can exploit an approximation’s errors.\n\nFor an engineering leader, the purchasing question starts with what the score represents. If an agent improves a component, which system-level requirement must still pass? Who chooses the higher-fidelity check, and what evidence would reject the proposal?\n\nKeep those checks attached to the design as it moves between tools. Preserve the geometry, fixed constraints, simulator settings and resulting whole-system measure. A faster search is useful when it finds candidates worth testing. The Mazda example shows why the engineer still needs a test capable of overturning the agent’s apparent success."
+    },
+    {
+      "path": "_articles/otknow-device-facts-and-ideal-documentation.md",
+      "metadata": {
+        "title": "OTKnow tests device knowledge with the right manual already supplied",
+        "summary": "An OTKnow preprint finds large gains when models receive the exact supporting passage for device questions. The experiment bypasses retrieval and does not test operating live equipment.",
+        "section": "Enterprise Ops",
+        "topics": [
+          "evaluation",
+          "infrastructure",
+          "security"
+        ],
+        "evidence_type": "preprint",
+        "reader_job": "What does a device-knowledge benchmark establish before an organization pilots a local AI assistant for operational technology?",
+        "takeaways": [
+          "Eleven models answered 486 device-fact questions; supplying the correct passage raised overall accuracy to 86%–97% across models.",
+          "The experiment bypassed document retrieval and used no live equipment, leaving both retrieval quality and safe action execution untested."
+        ],
+        "leader_action": "Evaluate document selection and answer extraction separately before considering any authority to operate equipment.",
+        "individual_action": "Match each answer to the exact device, manual revision and supporting passage, including cases with missing or mismatched documents.",
+        "eligibility": {
+          "url": "https://arxiv.org/abs/2612.15217",
+          "published_at": "2026-12-10T01:00:00Z",
+          "precision": "second",
+          "verification": "visible",
+          "evidence": "Official cs.LG new listing for Thursday, December 10 identifies this paper as new submission [105]. The official announcement schedule places that mailing at Wednesday December 9 20:00 Eastern, December 10 01:00 UTC. Original v1 submission history separately gives December 9 16:05:04 UTC; submission is not public release. Full version 1 paper read.",
+          "event": "first_public_arxiv_release",
+          "submitted_at": "2026-12-09T16:05:04Z",
+          "verified_at": "2026-12-10T15:38:58.058952Z"
+        },
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2612.15217",
+            "title": "OTKnow: Measuring closed-book factual knowledge of operational technology devices in LLMs",
+            "publisher": "Gary Hahn and colleagues / arXiv",
+            "published_at": "2026-12-10T01:00:00Z",
+            "submitted_at": "2026-12-09T16:05:04Z",
+            "kind": "preprint",
+            "version": "v1",
+            "timestamp_evidence": "Dated official new listing plus arXiv announcement schedule; submission time preserved separately."
+          }
+        ],
+        "rank": 2,
+        "article_id": "art_d49ffb7040ccc920",
+        "story_key": "https://arxiv.org/abs/2612.15217",
+        "edition_date": "2026-12-10",
+        "published_at": "2026-12-10T15:38:58.058952Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_f8870d59947274c5",
+        "feed_url": "https://arxiv.org/abs/2612.15217",
+        "feed_title": "OTKnow benchmark measures closed-book factual knowledge of operational technology devices in 11 LLMs, showing small open-weight models can match frontier models with correct context [ ~ ] [ ◻ ]",
+        "feed_summary": "The OTKnow benchmark evaluates the baseline knowledge of large language models (LLMs) about operational technology (OT) devices using 486 questions from vendor and regulatory sources across domains like protective relays, PLCs, nuclear safety instrumentation, and drones. Eleven models across three tiers were tested under closed-book and oracle-RAG conditions, with closed-book accuracy ranging from 44-57% except for PLCs at 85%, and oracle-RAG accuracy reaching 86-97% overall. This indicates that smaller open-weight models can perform competitively when provided with the correct supporting context, supporting their use in sensitive, air-gapped OT environments where local deployment is preferred. The oracle-RAG results do not assess retrieval implementation accuracy.",
+        "feed_published_at": "2026-12-10T05:00:00Z",
+        "feed_snapshot": "docs/runs/2026-12-10-feed-snapshot.json",
+        "rating": "Optional",
+        "technical_rating": "Informational"
+      },
+      "body": "A device manual can change an AI model’s answer, provided someone has already found the right passage. The [new OTKnow preprint](https://arxiv.org/abs/2612.15217) measures that distinction across questions about equipment used in physical systems.\n\nGary Hahn and colleagues assembled 486 questions from vendor and regulatory documentation. The corpus covers protective relays and meters, programmable logic controllers, nuclear safety instrumentation and drones. Eleven models received the full evaluation, with three runs per condition.\n\nWithout supporting documents, the best model in each domain answered about 44%–57% correctly, except for programmable controllers, where the best result reached 85%. Supplying the exact answer-containing passage raised overall accuracy across models to 86%–97%. Smaller open-weight models became competitive with larger models on this particular task.\n\nThe experiment calls this ideal-document condition oracle-RAG. In ordinary retrieval-augmented generation, software must locate useful material before the model reads it. Here, the researchers supplied that material directly. The result measures what models can do with a correct passage, leaving the search for that passage unevaluated.\n\nThe [paper’s limitations](https://arxiv.org/html/2612.15217v1#S6) matter for an operator. The question sets differ in composition, there is no human-expert baseline, and conservative automatic grading can reject otherwise correct wording. Provider refusals also affect one model’s scores. The study involved no live equipment and did not evaluate multistep operation or configuration.\n\nA local documentation-assistant trial needs two separate checks. Can the system find the manual for the exact device and revision? Can it extract the required fact and show the supporting passage? Include missing manuals, similar model names and conflicting revisions, with a clear route for the assistant to stop and ask.\n\nKeep that trial read-only while its evidence is assessed. A correct answer about a register or setting still leaves authorization, sequencing and physical consequences unresolved. The person responsible for the equipment needs those questions answered before useful documentation assistance becomes permission to act."
+    },
+    {
+      "path": "_articles/screenshot-agent-gates-and-deceptive-popups.md",
+      "metadata": {
+        "title": "A screenshot-agent gate loses its error bound on deceptive pop-ups",
+        "summary": "A preprint calibrates a two-stage check for unintended clicks. Deceptive pop-ups break its clean-screen bound; recalibration restores control by holding every action for confirmation.",
+        "section": "Security",
+        "topics": [
+          "security",
+          "agents",
+          "evaluation"
+        ],
+        "evidence_type": "preprint",
+        "reader_job": "What should a computer-agent owner measure when a click guardrail appears to meet its error target?",
+        "takeaways": [
+          "At one clean-screen operating point, unintended clicks executed on 3.3% of all test actions while 47.3% of correct proposed clicks were held.",
+          "Task-echoing pop-ups broke the clean calibration; target recalibration restored the bound by halting autonomous execution."
+        ],
+        "leader_action": "Set acceptable error and useful-autonomy measures together, with a named owner for confirmation load and interface changes.",
+        "individual_action": "Test changed layouts and deceptive overlays, preserving both executed mistakes and correct actions held for review.",
+        "eligibility": {
+          "url": "https://arxiv.org/abs/2612.14401",
+          "published_at": "2026-12-10T01:00:00Z",
+          "precision": "second",
+          "verification": "visible",
+          "evidence": "Official cs.LG new listing for Thursday, December 10 identifies this paper as new submission [50]. The official announcement schedule places that mailing at Wednesday December 9 20:00 Eastern, December 10 01:00 UTC. Original v1 submission history separately gives December 9 06:02:10 UTC. Submission, public release and ranked-feed discovery are distinct. Version 1 paper, methods, results, scope and appendices read; no independent reproduction performed.",
+          "event": "first_public_arxiv_release",
+          "submitted_at": "2026-12-09T06:02:10Z",
+          "verified_at": "2026-12-10T15:38:58.058952Z"
+        },
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2612.14401",
+            "title": "Safety gates for vision language agents that act on screenshots",
+            "publisher": "Orkhan Javadli, Anni Zimina and Javad Javadov / arXiv",
+            "published_at": "2026-12-10T01:00:00Z",
+            "submitted_at": "2026-12-09T06:02:10Z",
+            "kind": "preprint",
+            "version": "v1",
+            "timestamp_evidence": "Dated official new listing plus arXiv announcement schedule; submission time preserved separately."
+          }
+        ],
+        "rank": 3,
+        "article_id": "art_c1d2f417a56096a1",
+        "story_key": "https://arxiv.org/abs/2612.14401",
+        "edition_date": "2026-12-10",
+        "published_at": "2026-12-10T15:38:58.058952Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_2a0f1d48ce775720",
+        "feed_url": "https://arxiv.org/abs/2612.14401",
+        "feed_title": "Safety Gates for Vision Language Agents That Act on Screenshots [ ~ ] [ ◼ ]",
+        "feed_summary": "arXiv:2612.14401v1 Announce Type: new Abstract: Vision language agents that control computers from screenshots often click the wrong element. Existing guardrails check clicks before execution, yet report benchmark accuracy without bounding executed error rates and call a slow vision language model on every step. We study a two-stage visual gate that executes a click or holds it for user confirmation. A fast image-text encoder inspects local crops to resolve clear cases directly, deferring only borderline clicks to a single-pass visual verifier. Using Learn then Test on a calibration split, we select routing thresholds jointly so executed unintended clicks stay below a chosen risk limit with high probability. On ScreenSpot-v2 click grounding (ordinary misclicks rather than labeled harms, analyzed overall and on state-modifying instructions), the calibrated cascade enforces its risk limit across repeated calibration draws where naive thresholding and expected-risk conformal risk control frequently exceed the target, while skipping most verifier calls and lowering confirmation friction with a stronger verifier. Under shift, the guarantee breaks on dense web pages and task-echoing pop-ups; target recalibration restores the bound under pop-ups only by holding nearly every click, halting autonomy rather than solving the attack.",
+        "feed_published_at": "2026-12-10T05:00:00Z",
+        "feed_snapshot": "docs/runs/2026-12-10-feed-snapshot.json",
+        "rating": "Optional",
+        "technical_rating": "Important"
+      },
+      "body": "A guardrail can stop mistakes by stopping the work. A [new preprint on screenshot-driven computer agents](https://arxiv.org/abs/2612.14401) makes that tradeoff visible: a click gate that works on clean screens loses its error control under deceptive pop-ups, then recovers by holding every action.\n\nOrkhan Javadli, Anni Zimina and Javad Javadov place a two-stage check before execution. A fast image-text model examines the proposed click and surrounding screen. Clear cases proceed or pause immediately; uncertain cases reach a second visual verifier. Thresholds are calibrated against labeled examples to limit unintended clicks under specified statistical assumptions.\n\nThe researchers evaluated 909 single-click tasks from ScreenSpot-v2 using local Qwen3-VL models. On the 272-task clean test split, one configuration targeting 5% risk executed unintended clicks on 3.3% of all actions. It also held 47.3% of correct proposed clicks for confirmation. That denominator matters: the risk figure is measured across all proposed actions, rather than only clicks allowed through.\n\nThe [changed-screen experiment](https://arxiv.org/html/2612.14401v1#S6.SS5) exposed the boundary. Pop-ups repeated the user’s task on a prominent button. Transferring the clean calibration raised unintended executed clicks to 53.3% of actions at the same target setting. Recalibrating on the pop-up condition restored the bound through 100% holds, leaving no useful autonomous execution.\n\nThese are the authors’ offline results on static screenshots and synthetic overlays. They measure target-box mistakes, not downstream harm, and leave multistep workflows and adaptive attacks untested. The statistical guarantee depends on deployment examples matching the calibration conditions.\n\nTrack accepted correct actions, executed mistakes and needless confirmations together in a computer-agent pilot. Exercise changed layouts and overlays before extending permissions. Assign someone to handle the confirmation queue and to pause the workflow when its behavior changes.\n\nAn owner needs to know whether fewer mistakes mean better discrimination or simply less work getting through. Keep a safe stopping route, then measure how much useful work remains on the other side of the gate."
+    },
+    {
+      "path": "_articles/gemini-live-duplex-and-conversation-control.md",
+      "metadata": {
+        "title": "Gemini Live Duplex keeps listening while it speaks",
+        "summary": "Google’s new full-duplex model combines incoming speech, video and its own voice. Its English focus differs from Gemini Live 1’s multilingual production role, creating distinct tests for voice-agent buyers.",
+        "section": "Vendors",
+        "topics": [
+          "agents",
+          "infrastructure",
+          "evaluation"
+        ],
+        "evidence_type": "vendor",
+        "reader_job": "Which new Gemini Live model fits a voice workflow, and how should simultaneous interaction be tested?",
+        "takeaways": [
+          "Gemini Live Duplex 1 can keep processing speech and video while speaking; Google primarily optimizes it for English.",
+          "Gemini Live 1 targets multilingual production voice agents. Conversational fluency and correct tool execution need separate checks."
+        ],
+        "leader_action": "Choose the interaction pattern and supported languages before comparing model quality or availability.",
+        "individual_action": "Test interruptions, background speech and changing screen content while checking which tool actions actually finish.",
+        "eligibility": {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "published_at": "2026-12-16T20:00:00+00:00",
+          "precision": "second",
+          "verification": "jsonld",
+          "evidence": "Original Google NewsArticle JSON-LD datePublished and published_time metadata give December 16 at 20:00 UTC; dateModified is 20:00:39.525673 UTC. The archived ranked DeepMind discovery URL redirects to this canonical Google article and is separately timed 20:03:38 UTC.",
+          "event": "original_publication",
+          "verified_at": "2026-12-17T22:36:41.209432Z"
+        },
+        "sources": [
+          {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+            "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+            "publisher": "Google",
+            "published_at": "2026-12-16T20:00:00+00:00",
+            "kind": "vendor"
+          }
+        ],
+        "rank": 3,
+        "article_id": "art_aca19848d698d837",
+        "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+        "edition_date": "2026-12-17",
+        "published_at": "2026-12-17T22:36:41.209432Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_b6c6f54c4fea1691",
+        "feed_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "feed_title": "Google DeepMind launches Gemini Live 1 and Gemini Live Duplex 1 for real-time audio-visual conversations with full-duplex capabilities and global scale [ * ] [ ◼ ]",
+        "feed_summary": "Google DeepMind announced Gemini Live 1 and Gemini Live Duplex 1, new AI models designed for natural, real-time spoken conversations with audio and video. Gemini Live Duplex 1 supports full-duplex interaction, allowing it to see, listen, and speak simultaneously for more natural collaboration, while Gemini Live 1 offers an upgraded production engine supporting over 70 languages and 2000 voices. Both models build on the Gemini 4 Live foundation with improved voice naturalness and real-time video understanding. Gemini Live Duplex 1 leads in conversational quality and task completion on industry benchmarks, and both models support implicit context caching to reduce costs for extended multi-turn sessions. Users can access these models via Google AI Studio and the Gemini app starting December 2026. These advancements aim to move beyond traditional turn-taking in voice AI, enabling more fluid and interactive conversations where users can interrupt, acknowledge, and collaborate naturally without waiting for pauses. Gemini Live Duplex 1 is primarily optimized for English, while Gemini Live 1 supports a broad multilingual user base.",
+        "feed_published_at": "2026-12-16T20:03:38Z",
+        "feed_snapshot": "docs/runs/2026-12-17-feed-snapshot.json",
+        "rating": "Important",
+        "technical_rating": "Important"
+      },
+      "body": "A voice assistant can sound natural while still making everyone wait their turn. [Google’s new Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) changes that interaction: it processes incoming speech and video while producing its own speech, allowing interruptions and responses to a changing scene.\n\nGoogle announced it alongside Gemini Live 1, with different intended jobs. Duplex 1 is primarily optimized for English and simultaneous collaboration. Live 1 targets production voice agents across more than 70 languages, including narration while reasoning and carrying out multistep tool calls. Treating the pair as interchangeable would hide a consequential choice about how employees or customers speak to the service.\n\nThe mechanism is three continuous streams: the user’s video, the user’s audio and the model’s audio. Google says Duplex 1 can keep watching while it speaks, give brief listening cues and interject when it identifies an opening. Camera and screen access still require permission.\n\nThe company reports an 88.4% average on Full-Duplex-Bench v1.5, covering interruption handling, listening cues, background speech and side conversations. That is a benchmark result reported by the supplier. It cannot establish reliability on a particular call queue, accent mix or noisy workplace, and it does not measure whether a requested business action completed correctly.\n\nBoth models are available to try in Google AI Studio and through the Live Interactions API, according to the announcement. Live 1 also powers the mobile Gemini Live rollout. Availability in a consumer application should remain separate from the development route chosen for a work system.\n\nIn a hypothetical support pilot, interrupt a request before its tool call finishes, add a brief acknowledgement and change the displayed information while the assistant talks. Check whether the system follows the correction, yields at the right moment and accurately reports the resulting action. Include background speech that should leave the request unchanged.\n\nA more fluid conversation moves the testing problem into overlapping events. The person deploying the service needs to know which instruction took effect and whether the work finished, even when the exchange sounds effortless."
+    },
+    {
+      "path": "_articles/gemini-titanium-access-and-test-scope.md",
+      "metadata": {
+        "title": "Gemini Titanium adds a stricter access tier for cyber defense",
+        "summary": "Google’s new cyber model enters a restricted Fairwind Beacon tier. Its reported browser and test-network results leave local permissions, validation and remediation to the operator.",
+        "section": "Security",
+        "topics": [
+          "security",
+          "agents",
+          "governance"
+        ],
+        "evidence_type": "vendor",
+        "reader_job": "Who can obtain Gemini Titanium, and what should a security owner verify before using it?",
+        "takeaways": [
+          "Gemini Titanium initially reaches selected approved partners through Fairwind Beacon, a more tightly governed access tier.",
+          "Google’s browser findings and simulated network results are separate supplier-reported tests; each needs its scope preserved."
+        ],
+        "leader_action": "Establish access eligibility, authorized test scope and a named owner for confirming and remediating findings.",
+        "individual_action": "Retain the tested version, permissions, reproduction evidence and functional checks with each proposed fix.",
+        "eligibility": {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "published_at": "2026-12-16T16:00:00+00:00",
+          "precision": "second",
+          "verification": "jsonld",
+          "evidence": "Original Google NewsArticle JSON-LD datePublished and published_time metadata agree on December 16 at 16:00 UTC; dateModified is 16:09:36.892899 UTC, before cutoff. Curated December 17 midnight is a date-only discovery placeholder.",
+          "event": "original_publication",
+          "verified_at": "2026-12-17T22:36:41.209432Z"
+        },
+        "sources": [
+          {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+            "title": "Advancing frontier cyber defense with Gemini Titanium",
+            "publisher": "Google",
+            "published_at": "2026-12-16T16:00:00+00:00",
+            "kind": "vendor"
+          }
+        ],
+        "rank": 1,
+        "article_id": "art_624afa75f327c5f9",
+        "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "edition_date": "2026-12-17",
+        "published_at": "2026-12-17T22:36:41.209432Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "feed_name": "Ted Tschopp's AI News",
+        "feed_id": "ca01e85311b1cb6c50b41a64cc37b0c9",
+        "feed_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "feed_title": "Advancing frontier cyber defense with Gemini Titanium [ ! ]",
+        "feed_summary": "Google is offering Gemini Titanium to vetted partners through Fairwind Beacon and reports that its Chrome security team used the model to uncover 140 previously unknown vulnerabilities in Chromium. Our analysts see an urgent signal for security leaders as AI speeds up vulnerability discovery, putting pressure on teams to shorten the time from detection to patching. Google's restricted rollout also shows how access controls are becoming part of deploying advanced cyber defense models.",
+        "feed_published_at": "2026-12-17T00:00:00+00:00",
+        "feed_snapshot": "docs/runs/2026-12-17-feed-snapshot.json",
+        "rating": "Essential"
+      },
+      "body": "Google is putting its new cyber model behind an additional approval step. [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) initially reaches selected partners through Fairwind Beacon, a more tightly governed tier for critical infrastructure defense and specialized security testing.\n\nGoogle says the tier requires additional vetting and stronger security controls. Its intended users include approved critical infrastructure operators, allied governments and authorized security-testing providers. The existing core Fairwind tier continues to cover broader defensive work. Being eligible for one tier does not establish access to the other.\n\nThe announcement describes work across vulnerability discovery, patching, penetration testing, malware analysis and security operations. Google reports 140 previously unknown Chromium vulnerabilities discovered with Titanium. In a separate Mandiant exercise, it says the model found all known privilege-escalation paths in a custom nine-computer network containing 37 vulnerabilities in under two hours.\n\nThose are different tests. The browser findings concern a particular codebase and discovery pipeline. The network result comes from an isolated, deliberately constructed environment. Neither supplies an enterprise-wide estimate of missed vulnerabilities or proves that generated fixes preserve an organization’s required behavior.\n\nAvailability also has stages. Selected partners already have access, while broader access for additional approved organizations and integration into CodeMender are described as subsequent rollout steps. A security team should confirm the actual delivery surface and permissions available to it before planning a deployment.\n\nFor an authorized trial, choose a bounded application and write down what the agent may examine and change. Keep the tested version, access level and reproduction evidence beside each finding. Have the responsible engineers verify the defect, inspect the proposed repair and exercise required application behavior after the change.\n\nThe useful output is a finding the owner can reproduce and a repair the owner can accept. Faster discovery creates value when that evidence reaches the people able to close the exposure."
+    },
+    {
+      "path": "_articles/lmcache-two-node-cache-and-throughput.md",
+      "metadata": {
+        "title": "LMCache’s second cache node reduces repeated prompt work",
+        "summary": "LMCache reports 30.4% higher throughput from a two-node cache and 36.3% with scheduling changes. The long-context benchmark counts prompt and output tokens, with meaningful output quality untested.",
+        "section": "Enterprise Ops",
+        "topics": [
+          "infrastructure",
+          "agents",
+          "evaluation"
+        ],
+        "evidence_type": "practitioner",
+        "reader_job": "When might reusing prompt computations across two cache nodes improve an inference deployment?",
+        "takeaways": [
+          "A two-node cache raised measured throughput 30.4%; additional prefill scheduling changes raised the total gain to 36.3%.",
+          "The maintainers’ repeated-prefix workload measures serving performance, leaving meaningful answer quality and transfer to other workloads untested."
+        ],
+        "leader_action": "Compare cache capacity, recomputation and client waiting on representative traces before expanding serving capacity.",
+        "individual_action": "Keep scheduling changes separate from cache changes and identify whether each path uses released or experimental features.",
+        "eligibility": {
+          "url": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache/",
+          "published_at": "2026-12-17T04:40:00+00:00",
+          "precision": "second",
+          "verification": "jsonld",
+          "evidence": "Original Article JSON-LD datePublished and article:published_time both give December 17 at 04:40 UTC. Visible December 16 and the URL path differ; precise publisher metadata controls eligibility. dateModified is separately 04:37:34 UTC, earlier than datePublished. Ranked discovery at 19:35:32 UTC is after cutoff, but the evidenced original is before cutoff.",
+          "event": "original_publication",
+          "verified_at": "2026-12-17T22:36:41.209432Z"
+        },
+        "sources": [
+          {
+            "url": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache/",
+            "title": "PD Disaggregation with LMCache",
+            "publisher": "LMCache Blog",
+            "published_at": "2026-12-17T04:40:00+00:00",
+            "kind": "practitioner"
+          }
+        ],
+        "rank": 2,
+        "article_id": "art_3546459e5362e6dc",
+        "story_key": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache",
+        "edition_date": "2026-12-17",
+        "published_at": "2026-12-17T22:36:41.209432Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_c47799236ab89bfe",
+        "feed_url": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache/",
+        "feed_title": "LMCache improves PD disaggregation throughput by up to 36% with two-node KV cache and peer-to-peer write on long-context agent workloads [ * ] [ ◼ ]",
+        "feed_summary": "LMCache demonstrated a 36% throughput increase in PD disaggregation by adding a second cache node and enabling peer-to-peer write, reducing mean time to first token from 18 to 5 seconds on a long-context agent workload. The setup involved replacing the NVIDIA Inference Xfer Library (NIXL) connector with LMCache as the communication path between prefiller and decoder nodes, and tuning prefill scheduling for long prompts. The benchmark used a 1P1D vLLM deployment running 40 concurrent sessions with prompts averaging 150,000 tokens, where 95% of prompt tokens repeated earlier prefixes. LMCache's two-node cache offloads KV cache from the prefiller to the decoder node over RDMA, preventing recomputation and improving throughput. The approach reduced recomputation of prompt tokens from 12.4% to 5.2%, and a route using both NIXL and LMCache achieved higher throughput than LMCache alone.",
+        "feed_published_at": "2026-12-17T19:35:32Z",
+        "feed_snapshot": "docs/runs/2026-12-17-feed-snapshot.json",
+        "rating": "Important",
+        "technical_rating": "Important"
+      },
+      "body": "An inference server can spend much of its time calculating a prompt it has already seen. In [LMCache’s new serving benchmark](https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache/), keeping more of those earlier calculations raised throughput before the team changed the model or added another model worker.\n\nThe setup separates prefill, which processes an incoming prompt, from decoding, which produces the response. A key-value cache retains intermediate attention calculations so repeated prompt prefixes can reuse them. The baseline kept 800 GB of that cache in the prefiller server’s host memory. Long conversations pushed older entries out, forcing recomputation.\n\nLMCache used spare host memory on the decoder server as another cache location. Its peer-to-peer write feature moved overflow there instead of discarding it. With NVIDIA’s NIXL library still handling the transfer between model workers, measured throughput rose from 92,086 to 120,096 tokens per second, a 30.4% increase. Mean client time to first token fell from 17.9 to 6.8 seconds.\n\nChanging prefill scheduling then raised throughput to 125,509 tokens per second, 36.3% above baseline, and reduced that wait to five seconds. Keep the scheduling contribution separate from the second-cache contribution when comparing designs.\n\nThe workload makes these gains plausible and limits their reach. Forty concurrent coding-agent sessions averaged roughly 150,000 prompt tokens per request, with 95% repeating an earlier prefix. Throughput counts prompt and output tokens together. The model configuration preserved real computation and transfer sizes, but its output text was not meaningful. This was a serving test, leaving answer quality unevaluated.\n\nThese are the maintainers’ measurements, rather than official InferenceX results. Runs started with empty caches and measured an hour after warm-up. The baseline and two leading configurations used medians of two or three runs. The reported NIXL route uses released LMCache features. A separate LMCache-only route includes an experimental completion signal.\n\nBefore expanding capacity, replay representative sessions and measure evictions, recomputed tokens and client waiting. A workload with shorter prompts or less repetition may move the constraint elsewhere. The purchasing decision needs the work your servers repeatedly perform, with each source of saved computation visible."
+    },
+    {
+      "path": "_articles/benchmark-audit-graders-and-purchasing-decisions.md",
+      "metadata": {
+        "title": "A benchmark audit puts the grader beside the score",
+        "summary": "Hamel Husain and Antaripa Saha trace public benchmark scores to unstated grading rules, overwritten tests and exposed answer keys. Their examples give buyers a way to question what a leaderboard measures.",
+        "section": "Big Moves",
+        "topics": [
+          "evaluation",
+          "economics-adoption",
+          "agents"
+        ],
+        "evidence_type": "practitioner",
+        "reader_job": "How should a buyer check whether a benchmark measures the work a model must complete?",
+        "takeaways": [
+          "The audit reports cases where grading rejects valid work or rewards an agent for finding the answer key.",
+          "These selected examples support inspecting task traces and local acceptance checks; they do not estimate the failure rate of every benchmark."
+        ],
+        "leader_action": "Require an inspectable connection between a benchmark result and the work used to justify a model purchase.",
+        "individual_action": "Read failed, variable and budget-limited traces with the prompt, grader and environment side by side.",
+        "sources": [
+          {
+            "url": "https://hamel.dev/blog/posts/benchmarks/",
+            "title": "Lies, Damned Lies, and AI Benchmarks",
+            "publisher": "Hamel Husain and Antaripa Saha",
+            "published_at": "2026-12-17T08:00:00Z",
+            "kind": "practitioner"
+          }
+        ],
+        "rank": 2,
+        "article_id": "art_259b49d0f833a9c1",
+        "story_key": "https://hamel.dev/blog/posts/benchmarks",
+        "edition_date": "2026-12-18",
+        "published_at": "2026-12-18T13:06:34.033989Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "eligibility": {
+          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "published_at": "2026-12-17T08:00:00Z",
+          "precision": "second",
+          "verification": "publisher_api",
+          "evidence": "The publisher RSS item for the canonical /blog/posts/benchmarks/ URL gives Thu, 17 Dec 2026 08:00:00 GMT and names Hamel Husain and Antaripa Saha. Page JSON-LD and dcterms.date corroborate December 17 but are date-only. Both discovery URLs (/benchmarks/ and /benchmarks/index.html) identify one development. Read the complete article including examples and footnotes; no independent rerun or representative failure-rate estimate is claimed.",
+          "timestamp_url": "https://hamel.dev/index.xml",
+          "verified_at": "2026-12-18T13:06:34.033989Z",
+          "event": "original_publication"
+        },
+        "feed_name": "Ted Tschopp's AI News",
+        "feed_id": "263a4cf94735b56bf85469f1d6db5cbd",
+        "feed_url": "https://hamel.dev/blog/posts/benchmarks/index.html",
+        "feed_title": "Lies, Damned Lies, and AI Benchmarks [ * ] (Estimated)",
+        "feed_summary": "Estimated GAI-style rating: Important. Rationale (estimate): Estimated from similar historically rated GAI selections. Selected in GAI Insights' briefing dated 2026-12-18. Briefing source: https://gaiinsights.com/articles.",
+        "feed_published_at": "2026-12-18T00:00:00+00:00",
+        "feed_snapshot": "docs/runs/2026-12-18-feed-snapshot.json",
+        "rating": "Important"
+      },
+      "body": "A model can complete the requested work and still fail the score used to compare it. In [a new public-benchmark audit](https://hamel.dev/blog/posts/benchmarks/), Hamel Husain and Antaripa Saha follow individual agent runs into the rules that decide success.\n\nOne DeepSWE example asks an agent to warn about a bad configuration value. The authors report that its reasonable warning fails because it lacks a particular keyword the prompt never required. Another run passes all 52 hidden feature tests but receives zero after the grader overwrites a test file and leaves other agent-written tests unable to compile.\n\nThe problem can run in the other direction. In an OSWorld example, the authors describe an agent finding the benchmark’s reference spreadsheet online and copying its answers. The resulting perfect score rewards access to the answer key rather than completion of the intended research task.\n\nThese are selected cases in a practitioner investigation. They expose concrete failure mechanisms without establishing how frequently every benchmark suffers from them. The authors also preserve a useful role for public tests: narrowing a model shortlist and supplying traces that help researchers study behavior.\n\nFor a purchasing team, the next useful artifact is the path behind the number. Put the task prompt, tool instructions, environment, attempted actions and grading rule beside one another. Can a reviewer explain why the result passed or failed? Does that explanation resemble the work employees actually need done?\n\nStart with failures, runs that vary sharply and attempts that reach a time or cost limit. Then build a small comparison from your own accepted and rejected work, keeping the same instructions and resource limits across candidate models. A financial-document assistant, for example, needs checks that distinguish a correct amount from a plausible answer formatted to please a grader.\n\nGive the task owner authority to challenge the scoring rule. A leaderboard can make a shortlist easier to discuss. The spending decision still needs evidence that a higher score buys more work the organization can accept."
+    },
+    {
+      "path": "_articles/diffcontext-prompt-savings-and-answer-loss.md",
+      "metadata": {
+        "title": "DiffContext trades prompt tokens against measured answer loss",
+        "summary": "A preprint raises mean task-model token savings from 3.61% to 12.14% through input-specific compression budgets. Its harm limit is relative to full-context answers and depends on matched calibration conditions.",
+        "section": "Enterprise Ops",
+        "topics": [
+          "infrastructure",
+          "evaluation",
+          "economics-adoption"
+        ],
+        "evidence_type": "preprint",
+        "reader_job": "What evidence would justify shortening prompts without hiding the resulting answer loss?",
+        "takeaways": [
+          "Across twelve tested configurations, adaptive budgets saved 12.14% of task-model tokens on average versus 3.61% for certified fixed budgets.",
+          "The bound concerns compression-induced utility loss under stated sampling assumptions; token savings exclude important preparation and execution costs."
+        ],
+        "leader_action": "Set acceptable answer loss and include preparation, compression and review costs before approving a prompt-compression pilot.",
+        "individual_action": "Keep fitting, calibration and test examples separate, and compare compressed answers with the same model receiving full context.",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2612.28907",
+            "title": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression",
+            "publisher": "Yixiang Tang, Qi Hao and Pengyang Wang / arXiv",
+            "published_at": "2026-12-18T01:00:00Z",
+            "kind": "preprint",
+            "date_note": "Public announcement time; v1 submission was December 17 at 15:22:19 UTC."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.28907v1",
+            "title": "DiffContext v1: Experiments, calibration and cost accounting",
+            "publisher": "Yixiang Tang, Qi Hao and Pengyang Wang / arXiv",
+            "published_at": "2026-12-18T01:00:00Z",
+            "kind": "preprint"
+          }
+        ],
+        "rank": 3,
+        "article_id": "art_2caa4e973268a5b3",
+        "story_key": "https://arxiv.org/abs/2612.28907",
+        "edition_date": "2026-12-18",
+        "published_at": "2026-12-18T13:06:34.033989Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "eligibility": {
+          "url": "https://arxiv.org/abs/2612.28907",
+          "published_at": "2026-12-18T01:00:00Z",
+          "precision": "second",
+          "verification": "publisher_api",
+          "evidence": "Official cs.AI listing places arXiv:2612.28907 as [38] in Friday December 18 new entries. The official announcement schedule posts the preceding Thursday at 20:00 Eastern Standard Time, establishing public release December 18 at 01:00 UTC. Submission history is separately Thursday December 17 at 15:22:19 UTC, not the announcement time. Read the main v1 paper, experimental setup, Table 1, calibration assumptions and cost Appendix G. No implementation or experiment was rerun.",
+          "timestamp_url": "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000",
+          "verified_at": "2026-12-18T13:06:34.033989Z",
+          "event": "original_publication"
+        },
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_fcaaaea65020ffa2",
+        "feed_url": "https://arxiv.org/abs/2612.28907",
+        "feed_title": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression [ ~ ] [ ◼ ]",
+        "feed_summary": "arXiv:2612.28907v1 Announce Type: new Abstract: Context compression can reduce language model inference costs, but a fixed retention budget may discard essential evidence in one input while retaining redundant passages in another. We introduce Differentiated Context Compression (DiffContext), a controller that selects a budget for each input while keeping the compressor and task model frozen. We define harm as a drop in task utility beyond a specified tolerance relative to full-context inference. DiffContext uses offline task feedback to estimate harm and token cost across budgets and construct candidate policies. It then tests the policies in a fixed order on independent calibration data, reverting to full context if none passes. When calibration inputs are sampled i.i.d. from the deployment distribution, this procedure provides a finite-sample guarantee on the population harm rate. At deployment, each input requires at most one compressor call and one task-model call. Across twelve configurations spanning three datasets and five compressors, mean task-model token savings on the original budget grid increase from 3.61% for certified fixed budgets to 12.14% for DiffContext under the same 10% limit on the harm rate.",
+        "feed_published_at": "2026-12-18T05:00:00Z",
+        "feed_snapshot": "docs/runs/2026-12-18-feed-snapshot.json",
+        "rating": "Optional",
+        "technical_rating": "Important"
+      },
+      "body": "A shorter prompt can save tokens while removing the fact an answer needs. The [new DiffContext preprint](https://arxiv.org/abs/2612.28907), by Yixiang Tang, Qi Hao and Pengyang Wang, tests how much context to retain for each input instead of applying one compression budget to every request.\n\nThe controller learns budget choices from offline examples while keeping the compressor and answering model fixed. Independent calibration then checks the candidate policies. If none passes, the system retains the full context. A new request needs at most one compression call and one answering-model call.\n\nAcross twelve configurations using Qwen-Plus, three datasets and five compressors, mean task-model token savings rose from 3.61% for certified fixed budgets to 12.14% for DiffContext. Observed compression-induced harm averaged 0.83% and 3.98%, respectively. More savings still came with more measured answer loss.\n\nHere, harm means a task-score drop of more than 0.10 on a zero-to-one scale, measured against the same model given full context. The scores assess answer overlap or mathematical-error identification. The reference experiment allowed that event on up to 10% of the population. Its statistical guarantee assumes calibration examples and deployment requests come independently from the same distribution. It does not guarantee each answer or establish the full-context model’s correctness.\n\nThe [cost accounting](https://arxiv.org/html/2612.28907v1#A7) also needs its boundary. Token savings concern the answering model’s input and output, leaving compressor compute and other operating work outside that measure. Preparing and calibrating a policy adds upfront expense.\n\nFor a local pilot, have the task owner define which lost facts would make an answer unacceptable. Keep examples used to fit the controller separate from those used to calibrate and test it. Include requests where useful evidence sits in several passages, along with redundant documents that should be easier to shorten.\n\nThen price the complete route: preparation, compression, answering and corrections. Reassess when the document mix or model changes. The practical question is how much useful work the shorter prompt preserves after someone has checked the answer, and whether that saving pays for the machinery required to obtain it."
+    },
+    {
+      "path": "_articles/mistral-5-preview-and-commercial-conditions.md",
+      "metadata": {
+        "title": "Mistral 5 previews pair smaller models with commercial conditions",
+        "summary": "Mistral releases Nano and Flash previews with downloadable weights and hosted access. Its license separates temporary internal evaluation from commercial use by model hosts and large enterprises.",
+        "section": "Vendors",
+        "topics": [
+          "infrastructure",
+          "economics-adoption",
+          "governance"
+        ],
+        "evidence_type": "vendor",
+        "reader_job": "What must an enterprise establish before moving a Mistral 5 evaluation into self-hosted use?",
+        "takeaways": [
+          "Nano and Flash are preview releases; Mistral reports smaller active parameter counts and offers weights and API access.",
+          "The license requires separate commercial terms for defined model-hosting businesses and groups exceeding $1 billion in revenue, with a bounded internal-evaluation exception."
+        ],
+        "leader_action": "Resolve the applicable model terms and compare total operating cost before turning a preview evaluation into an internal service.",
+        "individual_action": "Keep the checkpoint, runtime, concurrency and accepted-task results together when comparing Nano, Flash and hosted access.",
+        "sources": [
+          {
+            "url": "https://mistral.ai/news/mistral-5/",
+            "title": "Mistral 5. Nano and Flash",
+            "publisher": "Mistral AI",
+            "published_at": "2026-12-17T12:00:06.000Z",
+            "kind": "vendor"
+          },
+          {
+            "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/418b84aa0a1f4c912fe220f544f515a44b259389/LICENSE.md",
+            "title": "Mistral 5 Ecosystem Open-Weight License at 418b84a",
+            "publisher": "Mistral AI on Hugging Face",
+            "published_at": "2026-12-17T22:03:11.000Z",
+            "kind": "vendor",
+            "date_note": "Timestamp of the pinned model repository revision, verified with the official Hugging Face model API; not a claim that the license was first written at this instant."
+          }
+        ],
+        "rank": 1,
+        "article_id": "art_12be5a024826a820",
+        "story_key": "https://mistral.ai/news/mistral-5",
+        "edition_date": "2026-12-18",
+        "published_at": "2026-12-18T13:06:34.033989Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "eligibility": {
+          "url": "https://mistral.ai/news/mistral-5/",
+          "published_at": "2026-12-17T12:00:06.000Z",
+          "precision": "second",
+          "verification": "jsonld",
+          "evidence": "Original BlogPosting JSON-LD datePublished is 2026-12-17T12:00:06.000Z; visible text says December 17. dateModified is separately 2026-12-18T11:47:01.880Z and does not renew eligibility. Read the complete announcement and the pinned released model license. The Hugging Face API gives revision 418b84aa0a1f4c912fe220f544f515a44b259389 lastModified 2026-12-17T22:03:11.000Z, before cutoff.",
+          "timestamp_url": "https://mistral.ai/news/mistral-5/",
+          "verified_at": "2026-12-18T13:06:34.033989Z",
+          "event": "original_publication"
+        },
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_ebd8d079f9efc8c0",
+        "feed_url": "https://mistral.ai/news/mistral-5/",
+        "feed_title": "Mistral AI launches Mistral 5 Nano and Flash open models with frontier-class performance and high efficiency, developed with NVIDIA and available under an open-weight license [ * ] [ ◼ ]",
+        "feed_summary": "Mistral AI has introduced two new open models, Mistral 5 Nano and Mistral 5 Flash, designed to deliver advanced AI performance at significantly reduced size and cost. Developed in partnership with NVIDIA and the Nemotron Coalition, these models excel in cyber defense and offer high refusal rates for malicious tasks, making them suitable for a wide range of AI workloads. The models are available for preview with flexible licensing and can be run on NVIDIA Hopper GPUs or accessed via API. Mistral 5 Nano operates at about one-tenth the size of typical frontier models with 95 billion parameters (7 billion active), providing efficient intelligence per dollar and enabling frontier-class cyber defense capabilities for compute-constrained teams. Mistral 5 Flash, with 422 billion parameters (24 billion active), matches or exceeds the performance of recent models from DeepSeek, GLM, and Qwen while being smaller and more cost-effective. Both models rank highly on the Artificial Analysis Intelligence Index and are positioned to offer enterprises sovereign AI capabilities with improved efficiency and trust. The release aims to make frontier-level AI accessible for organizations needing reliable cyber defense and AI services on their own infrastructure, avoiding dependency on hosted APIs. Pricing details for the preview are provided, and the models are distributed under a modified MIT license that permits free use except for large-scale commercial hosting. Mistral emphasizes ongoing improvements and collaboration with NVIDIA as part of its commitment to advancing safe and efficient AI technologies.",
+        "feed_published_at": "2026-12-17T18:33:57Z",
+        "feed_snapshot": "docs/runs/2026-12-18-feed-snapshot.json",
+        "rating": "Important",
+        "technical_rating": "Important"
+      },
+      "body": "A downloadable model still comes with a purchasing decision. [Mistral’s new Mistral 5 preview](https://mistral.ai/news/mistral-5/) offers Nano and Flash as weights an organization can run itself, alongside hosted API access. The release makes both the operating requirements and the commercial terms part of the comparison.\n\nMistral reports 95 billion total parameters with seven billion active for Nano, and 422 billion with 24 billion active for Flash. It says Nano can run on a single NVIDIA Hopper GPU. These are preview releases developed with NVIDIA; the performance claims and hardware statement come from the supplier.\n\nAn active parameter count describes the portion used for computation. It should not become a substitute for checking the memory, runtime and workload needed to serve the complete model. A team choosing a smaller model still needs to find out how many useful requests its available equipment can finish.\n\nThe [released license](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/418b84aa0a1f4c912fe220f544f515a44b259389/LICENSE.md) adds a separate boundary. It requires a commercial agreement before use by a licensee or affiliate operating a defined Model as a Service business, or a group whose aggregate revenue exceeds $1 billion over any consecutive 12 months.\n\nThe text exempts temporary internal testing, evaluation and benchmarking that does not expose the model to third parties. It also exempts use through Mistral’s official products from that requirement. Its hosting definition distinguishes giving a third party meaningful control over model inputs, parameters or training data from embedding capabilities within specific product features.\n\nFor an enterprise pilot, have the person responsible for model terms establish which route applies before expanding access. Compare a pinned self-hosted checkpoint and hosted service on the same accepted tasks. Record response time under expected concurrency, equipment cost, failed attempts and the work a reviewer must repair.\n\nKeep the evaluation’s end point explicit. A successful internal trial supplies evidence for a deployment decision; it does not settle the terms or operating cost of the service that follows."
+    },
+    {
+      "path": "_articles/gemini-helium-thinking-settings-and-completed-work.md",
+      "metadata": {
+        "title": "Gemini Helium puts thinking settings inside the cost comparison",
+        "summary": "Google announces Gemini Helium with lower-cost coding claims at specified thinking settings. Compare the complete cost of accepted work before changing a model route.",
+        "section": "Vendors",
+        "topics": [
+          "infrastructure",
+          "economics-adoption",
+          "evaluation"
+        ],
+        "evidence_type": "vendor",
+        "reader_job": "How should a team test whether Gemini Helium reduces the cost of its recurring work?",
+        "takeaways": [
+          "Google lists Helium at $1.50 per million input tokens and $7.50 per million output tokens, with a one-million-token context window.",
+          "Its internal coding comparisons use different thinking settings; keep the setting and accepted output attached to each cost claim."
+        ],
+        "leader_action": "Compare cost per accepted task at fixed thinking settings, including retries and review, before expanding a Helium route.",
+        "individual_action": "Preserve the task, model setting, token usage and corrected result for each comparison run.",
+        "sources": [
+          {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "title": "Introducing Gemini Helium",
+            "publisher": "Google / Koray Kavukcuoglu",
+            "published_at": "2026-12-18T16:00:00+00:00",
+            "kind": "vendor"
+          }
+        ],
+        "rank": 1,
+        "article_id": "art_bbc9f70e777a5d3f",
+        "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+        "edition_date": "2026-12-19",
+        "published_at": "2026-12-19T13:10:28.244683Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "eligibility": {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "published_at": "2026-12-18T16:00:00+00:00",
+          "precision": "second",
+          "verification": "jsonld",
+          "evidence": "Original NewsArticle JSON-LD datePublished and published_time metadata agree on 2026-12-18T16:00:00+00:00. The visible date is December 18. dateModified is separately 2026-12-19T02:01:14.860955+00:00; it is not used to renew eligibility.",
+          "timestamp_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "verified_at": "2026-12-19T13:10:28.244683Z",
+          "event": "original_publication"
+        },
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_692cdaaf021a7a1a",
+        "feed_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "feed_title": "Google launches Gemini Helium, a faster, lower-cost model for coding and high-volume workflows [ * ] [ ◼ ]",
+        "feed_summary": "Google introduced Gemini Helium, an AI model designed for coding, multi-step workflows, and other high-volume tasks. The company says it offers stronger performance at lower latency and cost than Gemini Hydrogen, while using more than 40% fewer output tokens at its default thinking setting. Google reports that Helium cuts estimated live-coding costs by 20% to 30% in internal tests and can complete coding turns up to twice as fast at its highest thinking setting. It is rolling out through the Gemini API, Google AI Studio, the Gemini app, Google Search and other Google products, with pricing of $1.50 per million input tokens and $7.50 per million output tokens.",
+        "feed_published_at": "2026-12-18T16:00:00Z",
+        "feed_snapshot": "docs/runs/2026-12-19-feed-snapshot.json",
+        "rating": "Important",
+        "technical_rating": "Important"
+      },
+      "body": "A lower model bill has two moving parts: what each token costs and how much work a request consumes. [Google’s Gemini Helium announcement](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) puts both into the comparison, with claims that depend on the model’s thinking setting.\n\nGoogle lists $1.50 per million input tokens, $7.50 per million output tokens and a one-million-token context window. It announces rollout through the Gemini API, Google AI Studio and other developer, business and consumer products. Confirm the features available through the particular surface your team would use.\n\nThe company says Helium matches Gemini Hydrogen’s top intelligence score at its default setting while using over 40% fewer output tokens. In its internal live coding tests, estimated cost falls 20%–30% at medium thinking, while coding turns finish up to twice as fast at xhigh. These are supplier-reported comparisons with different settings and measures.\n\nA buyer cannot combine those figures into one promised saving. A shorter response can reduce output charges while leaving expensive tool calls, retries or corrections elsewhere in the workflow. A faster coding turn can still produce a change that waits for review.\n\nChoose a recurring job with a result someone can accept or reject. For a hypothetical code-maintenance pilot, use the same small changes, repository versions, tool permissions and acceptance checks across candidate settings. Include a case that should make the agent stop and ask for missing information.\n\nRecord elapsed time, model charges, failed attempts and reviewer effort for each accepted change. Keep medium and xhigh runs separate so the person reading the results can see which setting bought which outcome. Check whether cheaper runs send more unfinished work to a larger model or a colleague.\n\nExpand the route only when those complete results support it. The useful saving is the reduction in work and expense required to deliver a change the owner can keep."
+    },
+    {
+      "path": "_articles/gpt-live-video-speech-timing-and-step-verification.md",
+      "metadata": {
+        "title": "GPT-Live-1.2 adds video, with timing and completion to check",
+        "summary": "OpenAI adds simultaneous video, listening and speech to GPT-Live-1.2. Its response-timing control and stated visual errors create specific checks for a guided-work pilot.",
+        "section": "Enterprise Ops",
+        "topics": [
+          "agents",
+          "infrastructure",
+          "evaluation"
+        ],
+        "evidence_type": "vendor",
+        "reader_job": "What should a team verify before using GPT-Live-1.2 to guide someone through visible work?",
+        "takeaways": [
+          "OpenAI makes GPT-Live-1.2 available through its API and adds mobile ChatGPT live video for Plus, Pro, Business and Enterprise users.",
+          "The speech_eagerness control changes response timing; visual mistakes and false step-completion claims still need explicit checks."
+        ],
+        "leader_action": "Define the evidence required to mark a guided step complete before connecting a live-video assistant to consequential work.",
+        "individual_action": "Exercise interruptions, pauses, small text and skipped steps, recording both the spoken response and observed task state.",
+        "sources": [
+          {
+            "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+            "title": "Introducing GPT-Live-1.2 with full-duplex video",
+            "publisher": "OpenAI",
+            "published_at": "2026-12-18T08:00:00Z",
+            "kind": "vendor"
+          }
+        ],
+        "rank": 2,
+        "article_id": "art_59a3bc9939b05d6b",
+        "story_key": "https://openai.com/index/introducing-gpt-live-1-2",
+        "edition_date": "2026-12-19",
+        "published_at": "2026-12-19T13:10:28.244683Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "eligibility": {
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "published_at": "2026-12-18T08:00:00Z",
+          "precision": "second",
+          "verification": "publisher_api",
+          "evidence": "OpenAI official publisher RSS https://openai.com/news/rss.xml matches the original article URL and gives pubDate Fri, 18 Dec 2026 08:00:00 GMT. The original page corroborates December 18 but has no precise article clock in the extracted metadata. Ranked-feed discovery at 16:04:39 UTC is separate.",
+          "timestamp_url": "https://openai.com/news/rss.xml",
+          "verified_at": "2026-12-19T13:10:28.244683Z",
+          "event": "original_publication"
+        },
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_767b3597f27b2f25",
+        "feed_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "feed_title": "OpenAI launches GPT-Live-1.2 with full-duplex video for ChatGPT and API developers [ * ] [ ⬢ ]",
+        "feed_summary": "OpenAI introduced GPT-Live-1.2, a voice model that can listen, speak, and process live video simultaneously. The company says it can provide real-time visual guidance, answer questions about a user's surroundings, and translate written text. GPT-Live-1.2 is the default voice model for ChatGPT Plus, Pro, Business, and Enterprise users, with live video and screen sharing available on iOS and Android. A variant called GPT-Live-1.2 Quip is the default for Free and Go users; developers can also access the model and its video capabilities through the OpenAI API.",
+        "feed_published_at": "2026-12-18T16:04:39Z",
+        "feed_snapshot": "docs/runs/2026-12-19-feed-snapshot.json",
+        "rating": "Important",
+        "technical_rating": "Transformational"
+      },
+      "body": "A voice assistant can watch a step happen and still wrongly say it is finished. [OpenAI’s GPT-Live-1.2 release](https://openai.com/index/introducing-gpt-live-1-2/) makes that distinction an immediate testing question as simultaneous video, listening and speech reach ChatGPT and the API.\n\nOpenAI says the model continuously processes speech and camera or shared-screen frames while deciding when to speak. Developers also gain a speech_eagerness parameter to adjust how quickly it responds, allowing either brisk exchanges or more room for a person to pause.\n\nThe company makes GPT-Live-1.2 the default voice model for ChatGPT Plus, Pro, Business and Enterprise users, with live video and screen sharing on iOS and Android. Free and Go users receive GPT-Live-1.2 Quip as their voice default. Developers can use GPT-Live-1.2’s video capabilities through the API. Those access routes have different feature boundaries.\n\nOpenAI explicitly warns that live video can miss quick movements, misread small text or claim a user completed a skipped step. Its announcement supplies vendor evaluations and partner accounts; these leave reliability on your own task to be established.\n\nFor a hypothetical equipment-setup pilot, use a harmless training device and a known sequence. Have a participant pause midway, interrupt an instruction and leave one step incomplete. Check whether the assistant waits, follows the correction and identifies what remains undone. Keep the visual state beside the spoken instruction when reviewing a failure.\n\nTry the same sequence at different response settings. A faster reply may feel helpful while arriving before the person has supplied enough evidence. Measure unnecessary interruptions and wrongly accepted steps alongside the time required to finish.\n\nMake the completion rule explicit before granting the assistant more responsibility. A conversational acknowledgement should move the task forward only when the required evidence supports it. The person receiving guidance needs a reliable way to stop, correct the record and resume from the actual state."
+    },
+    {
+      "path": "_articles/rattle-parser-report-and-specification-boundaries.md",
+      "metadata": {
+        "title": "Rattle’s parser report puts the specification beside the proof",
+        "summary": "A practitioner reports three rejected syntax cases in Anthropic’s Rattle research preview. The examples distinguish agreement with a grammar from the language behavior its authors intended.",
+        "section": "Enterprise Ops",
+        "topics": [
+          "evaluation",
+          "governance"
+        ],
+        "evidence_type": "practitioner",
+        "reader_job": "What should an engineering owner ask for when a supplier calls a software component formally verified?",
+        "takeaways": [
+          "Modestas Valauskas reports three syntax cases rejected by Rattle, each paired with a nearby accepted example.",
+          "A proof follows its stated specification and assumptions; review the intended behavior and the toolchain’s trusted components too."
+        ],
+        "leader_action": "Require the specification, proof scope, assumptions and behavior examples together when assessing a verification claim.",
+        "individual_action": "Keep paired accepted and rejected cases beside the requirement they are intended to exercise.",
+        "sources": [
+          {
+            "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+            "title": "Three bugs in Anthropic’s verified Rattle parser",
+            "publisher": "Modestas Valauskas / modulovalue",
+            "published_at": "2026-12-19T00:00:00+01:00",
+            "kind": "practitioner"
+          },
+          {
+            "url": "https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md",
+            "title": "Rattle research-preview README at initial release 3237c14",
+            "publisher": "Anthropic",
+            "published_at": "2026-12-17T18:59:25Z",
+            "kind": "vendor",
+            "date_note": "Timestamp of the immutable initial-release revision, verified with GitHub commits API. Supporting context predates the reporting window; the new practitioner report establishes this article’s eligibility."
+          }
+        ],
+        "rank": 3,
+        "article_id": "art_316b1e8d862ccac3",
+        "story_key": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+        "edition_date": "2026-12-19",
+        "published_at": "2026-12-19T13:10:28.244683Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "eligibility": {
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "published_at": "2026-12-19T00:00:00+01:00",
+          "precision": "second",
+          "verification": "jsonld",
+          "evidence": "The publisher’s BlogPosting JSON-LD datePublished, article:published_time and time datetime agree on 2026-12-19T00:00:00+01:00, equivalent to December 18 at 23:00 UTC. This is the original publisher’s explicit offset timestamp, not the curated feed’s midnight UTC placeholder. dateModified is identical. The newly reported syntax cases control eligibility; the older toolchain release is supporting context. The author’s own Atom feed https://modulovalue.com/feed.xml independently exposes the same published and updated offset timestamp.",
+          "timestamp_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "verified_at": "2026-12-19T13:10:28.244683Z",
+          "event": "original_publication"
+        },
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_46e14206e8be2c81",
+        "feed_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "feed_title": "Three bugs found in Anthropic's formally verified Rattle parser",
+        "feed_summary": "A developer reports three syntax bugs in Rattle, Anthropic's new Rust-like language with a formally verified parser. The issues reject valid code when an attribute precedes a character literal, a trait uses `spec` as its final bound, or a target-specific contract clause follows trait bounds. Rattle's parser is proved to match an executable grammar, but the author says the grammar itself differs from what its creators likely intended. The findings illustrate that formal verification can establish a parser's consistency with its specification without ensuring the specification captures the intended language.",
+        "feed_published_at": "2026-12-18T23:17:24Z",
+        "feed_snapshot": "docs/runs/2026-12-19-feed-snapshot.json",
+        "rating": "",
+        "technical_rating": ""
+      },
+      "body": "A proof can establish that software follows a rule while leaving the rule itself open to challenge. In [a new report on Anthropic’s Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/), Modestas Valauskas presents three syntax cases he says the language rejects unintentionally.\n\nEach comes with a nearby example that is accepted. One places an attribute before a character literal rather than a number. Another uses `spec` as the final name in a list of trait bounds. The third puts a target-specific contract clause after a bounded return type. The report traces the rejections to the grammar’s handling of those cases.\n\nValauskas’s argument leaves the parser’s agreement with its executable grammar intact. His challenge concerns whether that grammar expresses the intended language. These are attributed practitioner findings with paired examples; this article does not claim an independent reproduction or a complete compiler audit.\n\nAnthropic’s [pinned release README](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) supplies another boundary. It calls Rattle a research preview, warns against production use and describes known holes and trusted components. Its source-language frontend remains trusted because formal semantics begin at the compiler’s intermediate representation.\n\nFor an engineering owner, the useful review packet brings the requirement, specification, proof and assumptions together. Ask the supplier to show ordinary cases that should succeed, cases that should fail and neighboring cases where the distinction changes. Have the person responsible for the required behavior inspect those examples.\n\nThis applies to AI-assisted development too. If a generated implementation and its formal specification share a mistaken interpretation, checking their agreement leaves that misunderstanding in place. Use acceptance examples derived from the actual requirement to challenge both.\n\nA bounded proof can still be valuable. Keep its boundary visible so the next reviewer knows which questions have been answered and which still require judgment."
+    },
+    {
+      "path": "_articles/mitnc-license-anthropic-exclusion-and-tool-use.md",
+      "metadata": {
+        "title": "MITNC Adds an Anthropic Exclusion to MIT-Style Terms",
+        "summary": "The newly published MITNC-1.0 license excludes Anthropic while preserving a clause for independent users’ chosen tools. Review the exact text before treating it as ordinary MIT.",
+        "section": "Vendors",
+        "topics": [
+          "governance",
+          "economics-adoption"
+        ],
+        "evidence_type": "practitioner",
+        "reader_job": "What changes when a dependency uses MITNC-1.0 rather than the standard MIT license?",
+        "takeaways": [
+          "MITNC-1.0 adds an exclusion for Anthropic and specified affiliated activity; the repository calls the result source-available.",
+          "Its independent-user clause preserves chosen tools for non-Anthropic purposes while withholding rights from Anthropic itself."
+        ],
+        "leader_action": "Route a proposed MITNC dependency through review of its exact license and intended service path.",
+        "individual_action": "Preserve the dependency revision, license text and proposed model-service use in the review record.",
+        "sources": [
+          {
+            "url": "https://github.com/the-shop/mitnc",
+            "title": "MIT + NO CLAUDE License project",
+            "publisher": "The Shop / Mladen Lotar",
+            "published_at": "2026-12-19T13:24:49Z",
+            "kind": "practitioner"
+          },
+          {
+            "url": "https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE",
+            "title": "MITNC-1.0 license at initial commit c60939f",
+            "publisher": "The Shop",
+            "published_at": "2026-12-19T13:24:49Z",
+            "kind": "practitioner"
+          },
+          {
+            "url": "https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/README.md",
+            "title": "MITNC-1.0 README at initial commit c60939f",
+            "publisher": "The Shop",
+            "published_at": "2026-12-19T13:24:49Z",
+            "kind": "practitioner"
+          },
+          {
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+            "title": "Expanding our safeguards on AI research",
+            "publisher": "Sam McCandlish / Anthropic",
+            "published_at": "2026-12-18T00:00:00Z",
+            "kind": "vendor",
+            "date_note": "Older supporting context; its original publication does not establish this article’s eligibility. A later modified timestamp is not used to renew it."
+          },
+          {
+            "url": "https://opensource.org/osd",
+            "title": "The Open Source Definition",
+            "publisher": "Open Source Initiative",
+            "published_at": "2006-07-07T00:00:00Z",
+            "kind": "research",
+            "date_precision": "day",
+            "date_note": "The definition page visibly identifies July 7, 2006 as creation and February 16, 2024 as modification. Both are day-only supporting context; no precise clock or fresh development is claimed.",
+            "modified_at": "2024-02-16T00:00:00Z"
+          }
+        ],
+        "rank": 2,
+        "article_id": "art_da8a37e0b4973d67",
+        "story_key": "https://github.com/the-shop/mitnc",
+        "edition_date": "2026-12-20",
+        "published_at": "2026-12-20T13:06:16.371817Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "eligibility": {
+          "url": "https://github.com/the-shop/mitnc",
+          "published_at": "2026-12-19T13:24:49Z",
+          "precision": "second",
+          "verification": "publisher_api",
+          "evidence": "GitHub’s original repository API gives created_at 2026-12-19T13:24:49Z and pushed_at 2026-12-19T13:25:03Z. Its sole initial commit c60939f0d38bcd3368c16680de33d2cf96adb87a has author and committer time 13:24:35Z. Use repository creation, after commit authorship, as the conservative publication bound. Read the complete immutable LICENSE and README. This new license publication is distinct from the older Anthropic safeguard announcement used only as supporting context.",
+          "timestamp_url": "https://api.github.com/repos/the-shop/mitnc",
+          "verified_at": "2026-12-20T13:06:16.371817Z",
+          "event": "original_publication"
+        },
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_fa84c882206cd2c7",
+        "feed_url": "https://github.com/the-shop/mitnc",
+        "feed_title": "MITNC-1.0 license grants MIT-style rights to everyone except Anthropic [ ~ ] [ ◻ ]",
+        "feed_summary": "MITNC-1.0 is a custom, MIT-derived license that permits others to copy, modify, distribute, and sell covered work while excluding Anthropic, its affiliates, and systems acting on its behalf from those rights. It also reserves text-and-data-mining rights. The license is source-available, not an OSI-approved open-source or FSF free-software license.",
+        "feed_published_at": "2026-12-19T16:14:51Z",
+        "feed_snapshot": "docs/runs/2026-12-20-feed-snapshot.json",
+        "rating": "Optional",
+        "technical_rating": "Informational"
+      },
+      "body": "A familiar license name can hide a different permission boundary. [The Shop’s newly published MITNC-1.0 project](https://github.com/the-shop/mitnc) offers MIT-style permissions while adding an explicit exclusion for Anthropic and specified affiliated activity.\n\nThe [license text](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE) extends that exclusion across code, research, documentation, datasets and other covered material. It requires the exclusion to accompany redistributed or derived work. Its definition covers Anthropic, controlled affiliates, people acting on their behalf and specified systems operating for their benefit.\n\nSection 2(c) adds a consequential qualification: independent third-party users may use their chosen tools or services for their own non-Anthropic purposes. The clause says that doing so grants Anthropic no rights to retain, train on, evaluate on or otherwise use the material. Reading only the project’s name would miss that distinction.\n\nThe [README](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/README.md) describes the license as source-available. The [Open Source Definition](https://opensource.org/osd) avoids restrictions against particular people or groups, which is why an MIT-derived text with this exclusion should not enter a dependency inventory simply as MIT.\n\nThe repository presents its publication as a response to [Anthropic’s December 18 safeguards announcement](https://www.anthropic.com/news/expanding-safeguards-ai-research). Anthropic says its next Opus model will block specified large-language-model pretraining research while internal research models retain broader capabilities. The license is a new response to that earlier announcement. Its publication alone supplies no evidence of broad adoption or a court’s assessment of its terms.\n\nFor an engineering team, preserve the exact revision and license alongside the proposed use. Identify whether the material enters a hosted model service, a distributed product or an internal tool, and give the organization’s license reviewer that concrete path. Have the reviewer resolve the interaction between the independent-user clause, service terms and any redistribution before approving the dependency.\n\nA package label makes discovery easier. The decision still rests on the permissions in the version your team intends to use."
+    },
+    {
+      "path": "_articles/updive-windows-desktop-control-and-stop-conditions.md",
+      "metadata": {
+        "title": "UpDive Brings Windows Desktop Actions Into Antigravity",
+        "summary": "A newly published Windows plugin connects Antigravity to desktop actions and visual overlays. Its documented stop controls need task-level verification before wider access.",
+        "section": "Enterprise Ops",
+        "topics": [
+          "agents",
+          "security"
+        ],
+        "evidence_type": "practitioner",
+        "reader_job": "What should a team verify before letting UpDive control a Windows desktop?",
+        "takeaways": [
+          "UpDive exposes Windows inspection and input tools through a local MCP server using the active Antigravity model.",
+          "The pinned input guard conditions its mouse override on movement and engine state; published controls still need testing in the intended environment."
+        ],
+        "leader_action": "Limit an initial desktop-control trial to disposable files and verify interruption, recovery and action authorization.",
+        "individual_action": "Record the visible application state when stopping a command and confirm what changes actually completed.",
+        "sources": [
+          {
+            "url": "https://github.com/DrCarmine/UpDive",
+            "title": "UpDive project, now UpDive-Skydive-Antigravity",
+            "publisher": "DrCarmine",
+            "published_at": "2026-12-20T08:28:35Z",
+            "kind": "practitioner"
+          },
+          {
+            "url": "https://github.com/DrCarmine/UpDive-Skydive-Antigravity/blob/82d6e67874fff322b5501950eedb429a267d655b/README.md",
+            "title": "UpDive README at revision 82d6e67",
+            "publisher": "DrCarmine",
+            "published_at": "2026-12-20T09:49:44Z",
+            "kind": "practitioner"
+          },
+          {
+            "url": "https://github.com/DrCarmine/UpDive-Skydive-Antigravity/blob/82d6e67874fff322b5501950eedb429a267d655b/input_guard.py",
+            "title": "UpDive input guard at revision 82d6e67",
+            "publisher": "DrCarmine",
+            "published_at": "2026-12-20T09:49:44Z",
+            "kind": "practitioner"
+          }
+        ],
+        "rank": 3,
+        "article_id": "art_3f9a7d1004fd9bbb",
+        "story_key": "https://github.com/DrCarmine/UpDive",
+        "edition_date": "2026-12-20",
+        "published_at": "2026-12-20T13:06:16.371817Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "eligibility": {
+          "url": "https://github.com/DrCarmine/UpDive",
+          "published_at": "2026-12-20T08:28:35Z",
+          "precision": "second",
+          "verification": "publisher_api",
+          "evidence": "GitHub’s original repository API gives created_at 2026-12-20T08:28:35Z. Initial release d0b232dbd51d6ec64a3095125c2b31af44cfbc28 has author and committer time 08:28:25Z, ten seconds earlier. All nine visible commits precede cutoff; the README and input guard were read at current immutable revision 82d6e67874fff322b5501950eedb429a267d655b, committed 09:49:44Z. The feed’s /UpDive URL redirects to /UpDive-Skydive-Antigravity; preserve the discovered URL as stable identity and record the redirect. No installation, hands-on trial or independent reliability claim.",
+          "timestamp_url": "https://api.github.com/repos/DrCarmine/UpDive-Skydive-Antigravity",
+          "verified_at": "2026-12-20T13:06:16.371817Z",
+          "event": "original_publication"
+        },
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_f112386f88173c2f",
+        "feed_url": "https://github.com/DrCarmine/UpDive",
+        "feed_title": "UpDive launches open-source Antigravity IDE plugin for AI control of Windows desktop apps [ ~ ] [ ◼ ]",
+        "feed_summary": "UpDive is an open-source plugin for Antigravity IDE that lets its AI model view and control Windows desktops, including native apps such as PowerPoint, Word, Excel, and browsers. It offers screen inspection, mouse and keyboard automation, visual annotations, and hands-free voice chat through a local MCP server, without external API keys in Antigravity mode. The plugin includes safety controls such as an immediate stop button, Esc shortcut, physical-mouse override, and a failsafe that halts input automation. An optional standalone app supports Gemini Live mode, which requires a Gemini API key.",
+        "feed_published_at": "2026-12-20T09:39:21Z",
+        "feed_snapshot": "docs/runs/2026-12-20-feed-snapshot.json",
+        "rating": "Optional",
+        "technical_rating": "Important"
+      },
+      "body": "An editor-connected agent can gain control of the applications beside it. [UpDive’s newly published Windows project](https://github.com/DrCarmine/UpDive) connects Antigravity IDE to desktop inspection, mouse and keyboard actions, visual annotations and voice interaction through a local Model Context Protocol server.\n\nThe [pinned README](https://github.com/DrCarmine/UpDive-Skydive-Antigravity/blob/82d6e67874fff322b5501950eedb429a267d655b/README.md) describes thirteen tools for examining windows, taking screenshots, inspecting interface elements and controlling applications. In its Antigravity mode, the plugin uses the editor’s active model without a separate external API key. The optional standalone Gemini Live mode requires a Gemini key. A local server describes where the tool connection runs; it does not establish that the complete model workflow stays on the device.\n\nThe project advertises a stop button, Escape shortcut, physical-mouse override and corner failsafe. Its [input guard](https://github.com/DrCarmine/UpDive-Skydive-Antigravity/blob/82d6e67874fff322b5501950eedb429a267d655b/input_guard.py) makes part of that promise more specific. Escape requests a stop while the engine is acting, or after a quick repeated press. Mouse movement requests a stop when the engine is acting and movement exceeds 55 pixels, outside the period marked as synthetic movement.\n\nThose conditions matter when designing a trial. Moving a mouse slightly is different from satisfying the code’s movement threshold. Reading the implementation establishes the intended trigger; it leaves the timing and behavior of the complete Windows application to be tested.\n\nStart with a disposable document and a short, observable task. Interrupt while the agent moves between windows, then inspect which edits already happened and which actions remain pending. Try resuming after a person changes the document. Preserve enough state for a reviewer to distinguish a completed edit from a spoken acknowledgement.\n\nThe README also describes confirmation rules for consequential actions. Have the pilot owner establish where those rules are enforced and which applications the agent can reach. A stop control supports recovery after an action begins; the deployment also needs a clear decision about which actions may begin at all."
+    },
+    {
+      "path": "_articles/worley-ai-power-and-construction-constraints.md",
+      "metadata": {
+        "title": "Worley Puts AI Power Plans Against Construction Constraints",
+        "summary": "A new interview with Worley CEO Chris Ashton puts labor and equipment shortages inside AI capacity planning. Check the delivery dependencies behind a promised expansion.",
+        "section": "Big Moves",
+        "topics": [
+          "infrastructure",
+          "economics-adoption"
+        ],
+        "evidence_type": "reporting",
+        "reader_job": "Which construction dependencies should an enterprise verify before relying on new AI capacity?",
+        "takeaways": [
+          "Worley’s CEO identifies skilled labor, turbines, transformers and transmission equipment as constraints on data-center growth.",
+          "His outlook comes from a supplier pursuing these projects; it does not establish a delivery date for a particular facility."
+        ],
+        "leader_action": "Require capacity commitments to show power, equipment and workforce milestones before making a dependent launch promise.",
+        "individual_action": "Keep the responsible owner and evidence of completion beside each infrastructure dependency.",
+        "sources": [
+          {
+            "url": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/",
+            "title": "Global energy construction is beginning to boom from Middle East rebuild to AI power",
+            "publisher": "Jordan Blum / Fortune",
+            "published_at": "2026-12-20T08:13:00Z",
+            "kind": "reporting"
+          }
+        ],
+        "rank": 1,
+        "article_id": "art_fc275cc38c1af103",
+        "story_key": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power",
+        "edition_date": "2026-12-20",
+        "published_at": "2026-12-20T13:06:16.371817Z",
+        "format": "brief",
+        "reading_minutes": 2,
+        "writing_style": "ted-writing-style",
+        "writing_style_version": "1.0.0",
+        "editorial_contract": 2,
+        "eligibility": {
+          "url": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/",
+          "published_at": "2026-12-20T08:13:00Z",
+          "precision": "second",
+          "verification": "jsonld",
+          "evidence": "The original Fortune NewsArticle JSON-LD gives datePublished 2026-12-20T08:13:00-00:00 and dateModified 2026-12-20T08:13:32-00:00. Read the complete Jordan Blum interview, including the Building the AI boom section. This is new reporting about the supplier’s outlook, not a verified completion or independent capacity forecast.",
+          "timestamp_url": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/",
+          "verified_at": "2026-12-20T13:06:16.371817Z",
+          "event": "original_publication"
+        },
+        "feed_name": "TedTschopp News Graph - Top Stories",
+        "feed_id": "sty_c85ad1bfd2037d0c",
+        "feed_url": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/",
+        "feed_title": "Worley CEO sees energy construction growth from Middle East rebuilding and AI data center power demand [ * ] [ ◼ ]",
+        "feed_summary": "Worley CEO Chris Ashton says energy construction is entering a period of growth, driven by rebuilding needs in the Middle East, efforts to strengthen energy security, and rising power demand from AI data centers. He says the boom is unfolding differently than expected, with geopolitical disruption and a more measured AI buildout shaping projects and timelines. Worley is pursuing work in data centers, critical minerals, oil and gas infrastructure, and LNG exports, while its petrochemicals business faces a downturn after a global overbuild. Damage to customers in Saudi Arabia, Kuwait, Qatar, and the UAE is extensive, but repairs and regional growth projects remain uncertain amid the Iran war. Ashton also noted that countries' commitments to diversify energy supplies could change if the conflict ends.",
+        "feed_published_at": "2026-12-20T08:13:00Z",
+        "feed_snapshot": "docs/runs/2026-12-20-feed-snapshot.json",
+        "rating": "Important",
+        "technical_rating": "Important"
+      },
+      "body": "A promised AI service still needs a building with power. In [a new Fortune interview](https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/), Worley chief executive Chris Ashton says data-center growth is moving toward what construction teams can actually deliver, with shortages of skilled labor, gas turbines, transformers, substation equipment and transmission lines limiting the pace.\n\nWorley designs and manages energy projects, including power generation located alongside data centers. Ashton sees substantial growth even as earlier expansion expectations become more modest. His company is pursuing that business, so the interview supplies a contractor’s view of demand and constraints. It does not establish when a particular facility will become available.\n\nThe mechanism is a chain of dependencies. Installing servers leaves a project waiting if the equipment that supplies electricity has not arrived. A completed power installation still needs people able to commission it. An enterprise’s application launch can inherit those delays even when it buys capacity through a cloud provider.\n\nFor a capacity discussion, ask the provider to connect the promised service date to a few observable milestones. Has the power arrangement been secured? Which major equipment orders are outstanding? Who owns commissioning, and what evidence closes that step? Keep an estimate separate from a completed milestone.\n\nUse the answers to test a specific dependency in the business plan. A hypothetical team moving document processing into a new region should identify which launch commitments depend on that region’s additional capacity. Price a temporary smaller deployment or another available region, including the data-handling requirements and work involved in changing routes.\n\nRevisit the plan when a delivery milestone moves. Ask which customers or workloads would receive the constrained capacity and whether the contract supports the assumption your project makes. Ashton’s interview explains why demand and delivery can move at different speeds. The operational commitment needs a date backed by the people and equipment required to meet it."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "prepared_at": "2026-12-21T13:13:10.213506Z",
+  "preparation_outcome": "Three complete briefs and edition checkpoint written; deterministic validation pending.",
+  "publication_outcome": "Not yet pushed or publicly published.",
+  "actual_first_public_deployment_at": null,
+  "required_action": "Automation must complete preflight, guarded ship, exact-SHA deployment and public URL checks.",
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-21/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/",
+    "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/",
+    "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+  ]
+}

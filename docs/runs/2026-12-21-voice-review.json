@@ -1,0 +1,18 @@
+{
+  "reviewed_at": "2026-12-21T13:13:10.213506Z",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass_completed": true,
+  "checks": [
+    "Concrete opening and the specific finding appear early in each article.",
+    "Visible reasoning connects each measured result to the actual decision and who owns it.",
+    "No invented Ted experience, first-person opinion, hands-on trial, deployment or personal review.",
+    "AP title case follows latest user AGENTS and docs/title-capitalization.md, superseding older saved sentence-style instructions.",
+    "Cedar validity, behavioral accuracy, violating-case denominator and constructed benchmark stay separate.",
+    "Orchelio data destinations, expensive-model baseline, stored outcomes and future list-price basis remain explicit.",
+    "NewsLabs no-confirmed-error measure, small sample, private data and unmeasured missed errors stay explicit.",
+    "Read continuous prose and revised repetition, transitions and conclusions for distinct practical consequences.",
+    "Brief format chosen before drafting, no hero/image attempt. Existing images, authorship and AI disclosure retained."
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "verified_at": "2026-12-21T13:13:10.213506Z",
+  "cutoff": "2026-12-21T05:00:00-08:00",
+  "window_start": "2026-12-20T01:00:00Z",
+  "discovery": {
+    "checked_at": "2026-12-21T13:06:17.072446Z",
+    "counts": {
+      "curated": 248,
+      "top": 200
+    },
+    "malformed_exclusions": {
+      "curated": 0,
+      "top": 0
+    },
+    "normalized_wire": 200
+  },
+  "screened_developments": 15,
+  "selected": [
+    {
+      "key": "cedar",
+      "url": "https://arxiv.org/abs/2612.29911",
+      "decision": "selected",
+      "original_submission": "2026-12-18T02:35:37Z",
+      "first_public_announcement": "2026-12-21T01:00:00Z",
+      "listing_entry": 218,
+      "evidence_type": "preprint"
+    },
+    {
+      "key": "orchelio",
+      "url": "https://arxiv.org/abs/2612.29874",
+      "decision": "selected",
+      "original_submission": "2026-12-18T01:57:24Z",
+      "first_public_announcement": "2026-12-21T01:00:00Z",
+      "listing_entry": 195,
+      "evidence_type": "preprint"
+    },
+    {
+      "key": "newslabs",
+      "url": "https://arxiv.org/abs/2612.30496",
+      "decision": "selected",
+      "original_submission": "2026-12-18T10:50:52Z",
+      "first_public_announcement": "2026-12-21T01:00:00Z",
+      "listing_entry": 506,
+      "evidence_type": "preprint"
+    }
+  ],
+  "exclusions": [
+    {
+      "key": "gil",
+      "feed": "curated",
+      "category": "source_access_or_content",
+      "reason": "Original X retrieval returned a shell without the post body or original timestamp; no supported story inferred from discovery.",
+      "url": "https://x.com/eladgil/status/2133665154470683001",
+      "retrieval_status": 200,
+      "retrieval_error": null
+    },
+    {
+      "key": "glimmer",
+      "feed": "curated",
+      "category": "outside_window",
+      "original": "2026-12-18T00:00:00.000Z",
+      "reason": "Original BlogPosting JSON-LD and article:published_time agree on December 18. No later substantive update.",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "retrieval_status": 200,
+      "retrieval_error": null
+    },
+    {
+      "key": "perplexity",
+      "feed": "curated",
+      "category": "source_access_or_content",
+      "reason": "Original returns HTTP 403; web reader also cannot access it. No article inferred from the feed summary.",
+      "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+      "retrieval_status": null,
+      "retrieval_error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "helium",
+      "feed": "curated",
+      "category": "seven_day_duplicate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "reason": "Already covered in the complete December 19 edition as art_bbc9f70e777a5d3f; no later distinct development verified."
+    },
+    {
+      "key": "safeguards",
+      "feed": "curated",
+      "category": "outside_window",
+      "original": "2026-12-18T00:00:00.000Z",
+      "modified": "2026-12-19T16:01:24.149Z",
+      "reason": "Both original and modified clocks predate the window; no new development is established by the December 21 curated placeholder.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "retrieval_status": 200,
+      "retrieval_error": null
+    },
+    {
+      "key": "conjectures",
+      "feed": "curated",
+      "category": "outside_window",
+      "original": "2026-12-17",
+      "reason": "Original visible publication/time element gives December 17. No later substantive update verified.",
+      "url": "https://www.anthropic.com/conjectures",
+      "retrieval_status": 200,
+      "retrieval_error": null
+    },
+    {
+      "key": "ey",
+      "feed": "top",
+      "category": "outside_window",
+      "original": "2026-12-09",
+      "reason": "Visible dateline and NewsArticle dateCreated/datePublished give December 9. Conflicting firstpublishdate indexing metadata says December 21, but does not establish a new report or substantive update. Python certificate error was recovered through system curl with certificate validation intact.",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "retrieval_status": null,
+      "retrieval_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1035)>"
+    },
+    {
+      "key": "drift",
+      "feed": "top",
+      "category": "unresolved_original_time",
+      "original": "2026-12-20 (day only; timezone not evidenced)",
+      "reason": "Complete OpenAI report and official index give only First posted Dec 20. No original clock/timezone found; item is absent from official news RSS. Do not assume a UTC or Pacific day from the ranked discovery time.",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "retrieval_status": 200,
+      "retrieval_error": null
+    },
+    {
+      "key": "gemini-titles",
+      "feed": "top",
+      "category": "outside_window",
+      "original": "2026-12-19T00:00:00.000Z",
+      "reason": "Original Article JSON-LD and article:published_time predate the window, despite December 20 discovery.",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "retrieval_status": 200,
+      "retrieval_error": null
+    },
+    {
+      "key": "epic",
+      "feed": "top",
+      "category": "unresolved_original_time",
+      "reason": "Web reader recovers the preview after a direct redirect loop; January 21, 2027 is an effective date, not an evidenced original publication time. No in-window publication/substantive-update time verified.",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "retrieval_status": null,
+      "retrieval_error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+    },
+    {
+      "key": "cancel",
+      "feed": "top",
+      "category": "unresolved_original_time",
+      "original": "2026-12-20 (date only; timezone not evidenced)",
+      "reason": "TechArticle datePublished supplies a day without a timezone or original clock; discovery cannot supply the missing original evidence.",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "retrieval_status": 200,
+      "retrieval_error": null
+    },
+    {
+      "key": "duogate",
+      "feed": "top",
+      "category": "editorial_priority",
+      "reason": "Read original abstract and submission history; an additional action/context-control candidate. Three distinct supported reader jobs selected with complete source review. No claim that all remaining candidates are exhausted.",
+      "url": "https://arxiv.org/html/2612.29806v1",
+      "retrieval_status": 200,
+      "retrieval_error": null
+    }
+  ],
+  "exclusion_counts": {
+    "source_access_or_content": 2,
+    "outside_window": 5,
+    "seven_day_duplicate": 1,
+    "unresolved_original_time": 3,
+    "editorial_priority": 1
+  },
+  "article_target": "3–5",
+  "selected_count": 3,
+  "shortfall": 0,
+  "stop_reason": "Three distinct supported articles reached after further research across both feeds. Selection is by evidence and reader need; no exhaustion or quiet-news claim.",
+  "novelty": "New policy-compilation evaluation, commercial-router preprint and newsroom evaluation method; distinct developments from the prior model releases, desktop project, parser findings and benchmark audit.",
+  "timestamp_policy": "First public arXiv announcements are verified using the original new-submission listing plus official schedule; earlier submissions and research dates remain unchanged. Date-only originals without an evidenced timezone are excluded."
+}
