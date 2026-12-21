@@ -3,6 +3,9 @@
 (() => {
   const template = document.getElementById('publication-analytics');
   const firstInput = ['pointerdown', 'keydown', 'scroll', 'pagehide'];
+  // A browser can report idle between layout and the next font or image
+  // paint. Reserve the initial reading window before starting vendor SDKs.
+  const readingWindowMs = 2500;
   let started = false;
   function start() {
     if (started) return;
@@ -17,7 +20,10 @@
   for (const event of firstInput) window.addEventListener(event, start, { passive: true });
   window.addEventListener('load', () => {
     if (started) return;
-    if (window.requestIdleCallback) window.requestIdleCallback(start, { timeout: 1500 });
-    else window.setTimeout(start, 0);
+    window.setTimeout(() => {
+      if (started) return;
+      if (window.requestIdleCallback) window.requestIdleCallback(start, { timeout: 1500 });
+      else start();
+    }, readingWindowMs);
   }, { once: true });
 })();
