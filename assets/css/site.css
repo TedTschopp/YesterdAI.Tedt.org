@@ -111,10 +111,10 @@ main:focus { outline: none; }
 figcaption { font: var(--text-caption); color: var(--fg-muted); margin-top: var(--sp-2); }
 .article-body h2 { margin-top: var(--sp-8); }
 .article-body p { margin-block: 0 var(--sp-5); }
-/* Lay out distant paragraphs (and fetch their font variants) as the reader
-   approaches them. Keep headings and anchor targets in normal flow. */
+/* Delay offscreen emphasis fonts. For fragment navigation, measure the
+   whole article before scrolling so WebKit uses the final heading offsets. */
 @media screen {
-  .article-body > p {
+  .article-body:not(:has(:target)) > p:has(em, i) {
     content-visibility: auto;
     contain-intrinsic-block-size: auto 6em;
   }
