@@ -10,7 +10,8 @@ permissions:
 
 jobs:
   lab:
-    runs-on: ubuntu-latest
+    # Keep the lab on the same runner image as the browser and visual checks.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
