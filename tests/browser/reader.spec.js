@@ -133,6 +133,19 @@ test('editions keep dated coverage and provide navigation and source access',asy
   await expect(page.locator('.related-stories a')).not.toHaveCount(0);
 });
 
+test('mobile readers can jump into deferred article text and follow deep links', async ({page})=>{
+  await page.setViewportSize({width:390,height:844});
+  await page.goto(article);
+  await page.locator('.article-toc a[href="#ask-what-the-fast-number-measures"]').click();
+  await expect(page.locator('#ask-what-the-fast-number-measures')).toBeInViewport();
+  const term = page.locator('.article-body em').first();
+  await term.scrollIntoViewIfNeeded();
+  await expect(term).toBeInViewport();
+  await expect(term).toHaveCSS('font-style', 'italic');
+  await page.goto(article+'#for-practitioners');
+  await expect(page.locator('#for-practitioners')).toBeInViewport();
+});
+
 test('a verified quiet-day fixture renders without inventing a lead',async ({page})=>{
   await page.goto('http://127.0.0.1:4174/editions/2026-10-23/');
   await expect(page.locator('main')).toContainText('No distinct developments');
