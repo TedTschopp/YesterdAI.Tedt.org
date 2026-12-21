@@ -44,6 +44,12 @@ try {
         tbt_ms:lhr.audits['total-blocking-time'].numericValue,
         score:lhr.categories.performance.score,
         warnings:lhr.runWarnings,
+        // Keep the blocking tasks and CPU costs for regressions. Resource
+        // queries can carry analytics identifiers and aren't needed here.
+        long_tasks:(lhr.audits['long-tasks']?.details?.items || []).map(({url,duration,startTime}) =>
+          ({resource:String(url || '').split(/[?#]/)[0],duration,startTime})),
+        script_costs:(lhr.audits['bootup-time']?.details?.items || []).map(({url,total,scripting,scriptParseCompile}) =>
+          ({resource:String(url || '').split(/[?#]/)[0],total,scripting,scriptParseCompile})),
         lcp_diagnostics:lhr.audits['lcp-breakdown-insight']?.details,
         request_diagnostics:lhr.audits['network-dependency-tree-insight']?.details
       });
