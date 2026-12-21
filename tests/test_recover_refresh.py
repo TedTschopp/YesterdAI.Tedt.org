@@ -5,7 +5,8 @@ import unittest
 from urllib.parse import parse_qs, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from recover_refresh import recover
+from health import assess
+from recover_refresh import recover, verify_recovery
 
 
 class RecoveryTests(unittest.TestCase):
@@ -79,6 +80,45 @@ class RecoveryTests(unittest.TestCase):
             self.execute('invalid')
         with self.assertRaises(ValueError):
             recover({}, '../foreign/repository', now=self.now)
+
+
+class PublicReadbackTests(unittest.TestCase):
+    def observation(self, hour=16, edition='2026-11-02'):
+        return assess({'wire_checked_at': f'2026-11-02T{hour}:00:00Z', 'latest_edition': edition},
+                      datetime(2026, 11, 2, 20, tzinfo=timezone.utc))
+
+    def test_only_fresh_deployed_data_confirms_recovery(self):
+        stale, fresh = self.observation(), self.observation(20)
+        for reason in ('stale_feed_refresh_requested', 'refresh_already_active', 'dispatch_cooldown'):
+            with self.subTest(reason=reason):
+                observations = iter([stale, fresh])
+                pauses = []
+                recovery = {'dispatched': reason == 'stale_feed_refresh_requested', 'reason': reason}
+                result = verify_recovery(stale, recovery, observations.__next__, pauses.append)
+                self.assertTrue(result['ok'])
+                self.assertEqual(pauses, [30, 30])
+                self.assertFalse(stale['ok'])
+
+    def test_dispatch_alone_cannot_pass(self):
+        stale = self.observation()
+        pauses = []
+        result = verify_recovery(stale, {'dispatched': True}, lambda: stale, pauses.append, attempts=3)
+        self.assertFalse(result['ok'])
+        self.assertEqual(pauses, [30, 30, 30])
+
+    def test_do_not_wait_on_missing_edition_future_clock_or_missing_history(self):
+        for report, recovery in (
+            (self.observation(16, '2026-11-01'), {'dispatched': True}),
+            (self.observation(21), {'dispatched': False, 'reason': 'feed_is_not_stale'}),
+            (self.observation(), {'dispatched': False, 'reason': 'workflow_history_missing'}),
+        ):
+            self.assertFalse(verify_recovery(report, recovery, sleep=self.fail)['ok'])
+
+    def test_recheck_cannot_mask_a_new_edition_failure(self):
+        overdue = self.observation(20, '2026-11-01')
+        result = verify_recovery(self.observation(), {'dispatched': True}, lambda: overdue, lambda _: None)
+        self.assertTrue(result['edition_overdue'])
+        self.assertFalse(result['ok'])
 
 
 if __name__ == '__main__':

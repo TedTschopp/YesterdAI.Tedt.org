@@ -51,7 +51,7 @@ def transform(text, private=False):
         text = re.sub(r'\sdata-clarity-unmask(?:\s*=\s*(?:[\"\'][^\"\']*[\"\']|[^\s>]+))?', '', text, flags=re.I)
         text = re.sub(r'(<html\b)([^>]*>)', lambda m: m.group() if re.search(r'\bdata-clarity-mask=', m.group(2), re.I) else m.group(1) + ' data-clarity-mask="true"' + m.group(2), text, count=1, flags=re.I)
         text = re.sub(r'(<body\b)([^>]*>)', lambda m: m.group() if re.search(r'\bdata-clarity-mask=', m.group(2), re.I) else m.group(1) + ' data-clarity-mask="true"' + m.group(2), text, count=1, flags=re.I)
-    tag = '<script defer src="' + RUNTIME + '" data-tedt-analytics="v1" data-privacy="' + ('masked' if private else 'standard') + '"></script>'
+    tag = '<script defer fetchpriority="low" src="' + RUNTIME + '" data-tedt-analytics="v1" data-privacy="' + ('masked' if private else 'standard') + '"></script>'
     # Adjacent insertion avoids adding whitespace on every repeat pass.
     if re.search(r'</head\s*>', text, re.I): return re.sub(r'</head\s*>', lambda m: tag + m.group(), text, count=1, flags=re.I)
     return re.sub(r'(<html\b[^>]*>)', lambda m: m.group() + '<head>' + tag + '</head>', text, count=1, flags=re.I)
