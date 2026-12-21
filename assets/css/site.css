@@ -160,6 +160,13 @@ figcaption { font: var(--text-caption); color: var(--fg-muted); margin-top: var(
 .subject-select label { flex-shrink: 0; font: var(--text-small); }
 .search-empty { border-top: var(--strong-line) solid var(--border-strong); padding-block: var(--sp-5); }
 .compact-story { padding-block: var(--sp-5); border-top: var(--line) solid var(--border); max-width: var(--w-text); }
+/* The fallback archive includes every story before search initializes. */
+@media screen {
+  #search-results .compact-story:nth-child(n+6) {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 15rem;
+  }
+}
 .compact-story .meta { margin-block: 0 var(--sp-2); }
 .compact-story h2 { font-size: var(--fs-24); margin-block: 0 var(--sp-3); text-wrap: pretty; }
 .compact-story p:last-child { margin-bottom: 0; }

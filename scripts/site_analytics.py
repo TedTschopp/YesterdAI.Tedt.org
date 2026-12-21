@@ -52,6 +52,10 @@ def transform(text, private=False):
         text = re.sub(r'(<html\b)([^>]*>)', lambda m: m.group() if re.search(r'\bdata-clarity-mask=', m.group(2), re.I) else m.group(1) + ' data-clarity-mask="true"' + m.group(2), text, count=1, flags=re.I)
         text = re.sub(r'(<body\b)([^>]*>)', lambda m: m.group() if re.search(r'\bdata-clarity-mask=', m.group(2), re.I) else m.group(1) + ' data-clarity-mask="true"' + m.group(2), text, count=1, flags=re.I)
     tag = '<script defer fetchpriority="low" src="' + RUNTIME + '" data-tedt-analytics="v1" data-privacy="' + ('masked' if private else 'standard') + '"></script>'
+    # The publication starts the same runtime on input or at idle after load.
+    slot = '<template id="publication-analytics"></template>'
+    if slot in text:
+        return text.replace(slot, slot.replace('</template>', tag + '</template>'), 1)
     # Adjacent insertion avoids adding whitespace on every repeat pass.
     if re.search(r'</head\s*>', text, re.I): return re.sub(r'</head\s*>', lambda m: tag + m.group(), text, count=1, flags=re.I)
     return re.sub(r'(<html\b[^>]*>)', lambda m: m.group() + '<head>' + tag + '</head>', text, count=1, flags=re.I)
@@ -61,6 +65,11 @@ def check(text, private=False):
     matches = EMBED.findall(text)
     if len(matches) != 1: failures.append('expected exactly one shared analytics embed')
     elif 'defer' not in matches[0] or ('data-privacy="masked"' if private else 'data-privacy="standard"') not in matches[0]: failures.append('invalid embed mode or loading order')
+    if '<template id="publication-analytics">' in text:
+        if text.count('<script data-publication-analytics-loader>') != 1:
+            failures.append('missing or duplicate publication analytics loader')
+        if not matches or '<template id="publication-analytics">' + matches[0] + '</template>' not in text:
+            failures.append('analytics runtime outside the publication slot')
     if any(competitor(m.group()) for m in SCRIPT.finditer(text)): failures.append('competing collector initialization')
     if private and not re.search(r'<html\b[^>]*data-clarity-mask=[\"\']true[\"\']', text, re.I): failures.append('missing initial content mask')
     if private and re.search(r'<body\b', text, re.I) and not re.search(r'<body\b[^>]*data-clarity-mask=[\"\']true[\"\']', text, re.I): failures.append('missing initial body mask')

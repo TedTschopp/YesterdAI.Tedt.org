@@ -56,7 +56,9 @@
   {% if page.url == '/' or page.url == '/live/' or page.url == '/search/' %}
   <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
   {% endif %}
-<script defer fetchpriority="low" src="https://tedt.org/assets/analytics/v1/analytics.js" data-tedt-analytics="v1" data-privacy="standard"></script></head>
+  <template id="publication-analytics"><script defer fetchpriority="low" src="https://tedt.org/assets/analytics/v1/analytics.js" data-tedt-analytics="v1" data-privacy="standard"></script></template>
+  <script data-publication-analytics-loader>{% include analytics-init.js %}</script>
+</head>
 <body id="top" data-page-job="{{ page.collection | default: page.job | default: 'read' }}">
   <a class="skip-link" href="#main">Skip to content</a>
   {% include global-header.html %}

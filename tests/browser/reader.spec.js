@@ -184,3 +184,17 @@ test('recent published articles reflow in every supported layout and retain usef
 });
 
 test.beforeEach(async ({ page }) => { await routeHeaderAssets(page); });
+
+test('an untouched visit starts the shared analytics runtime exactly once', async ({ page }) => {
+  const url = 'https://tedt.org/assets/analytics/v1/analytics.js';
+  await page.route(url, route => route.fulfill({
+    contentType: 'text/javascript',
+    body: 'window.loadedModes = [...(window.loadedModes || []), document.currentScript.dataset.privacy];'
+  }));
+  await page.goto('/');
+  await expect.poll(() => page.evaluate(() => window.loadedModes)).toEqual(['standard']);
+  await page.keyboard.press('Tab');
+  await expect(page.locator('script[data-tedt-analytics="v1"]')).toHaveCount(1);
+  await expect(page.locator('script[data-tedt-analytics="v1"]')).toHaveAttribute('src', url);
+  await expect(page.locator('script[data-tedt-analytics="v1"]')).toHaveAttribute('defer', '');
+});
