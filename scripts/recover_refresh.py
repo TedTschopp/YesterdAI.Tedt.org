@@ -8,8 +8,10 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import time
 from urllib.parse import urlencode
 
+from health import check_public
 from publish import parse_time
 
 ACTIVE = ('queued', 'in_progress', 'waiting', 'pending', 'requested')
@@ -76,19 +78,45 @@ def recover(report, repository, api=github_api, now=None):
     return result
 
 
+def verify_recovery(report, recovery, probe=check_public, sleep=time.sleep, attempts=20):
+    """Allow deployment to finish, but only a fresh public observation can pass."""
+    pending = recovery['dispatched'] or recovery['reason'] in ('refresh_already_active', 'dispatch_cooldown')
+    if not pending:
+        return report
+    for _ in range(attempts):
+        if report['edition_overdue'] or not report['feed_stale']:
+            break
+        sleep(30)
+        report = probe()
+    return report
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--report', type=Path, required=True)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument('--report', type=Path)
+    source.add_argument('--watch-public', action='store_true',
+                        help='Verify the live publication again after any stale-feed recovery')
     parser.add_argument('--repository', default=os.environ.get('GITHUB_REPOSITORY'))
     args = parser.parse_args()
-    report = json.loads(args.report.read_text())
+    report = check_public() if args.watch_public else json.loads(args.report.read_text())
+    if args.watch_public:
+        Path('initial-health.json').write_text(json.dumps(report, indent=2) + '\n')
+        print('Initial observation', json.dumps(report), flush=True)
     result = recover(report, args.repository or '')
-    print(json.dumps(result, indent=2))
+    print(json.dumps(result, indent=2), flush=True)
+    if args.watch_public:
+        Path('recovery.json').write_text(json.dumps(result, indent=2) + '\n')
+        final = verify_recovery(report, result)
+        Path('health.json').write_text(json.dumps(final, indent=2) + '\n')
+        print('Final observation', json.dumps(final))
+        return 0 if final['ok'] else 1
+    return 0
 
 
 if __name__ == '__main__':
     try:
-        main()
+        sys.exit(main())
     except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as error:
         # Never include gh's captured stdout/stderr, which can contain headers.
         print(json.dumps({'dispatched': False, 'error': str(error)}))

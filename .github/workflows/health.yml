@@ -16,7 +16,7 @@ concurrency:
 jobs:
   health:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -24,25 +24,28 @@ jobs:
           python-version: '3.13'
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Verify the public edition and successful feed checks
-        shell: bash
-        run: python scripts/health.py --public | tee health.json
-      - name: Record timing and request bounded stale-feed recovery
-        if: always()
+      - name: Check publication and verify any feed recovery on the public site
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python scripts/recover_refresh.py --report health.json | tee recovery.json
+        run: python scripts/recover_refresh.py --watch-public
       - name: Record required action
         if: always()
         run: |
           echo '## Publication health' >> "$GITHUB_STEP_SUMMARY"
-          cat health.json >> "$GITHUB_STEP_SUMMARY"
-          cat recovery.json >> "$GITHUB_STEP_SUMMARY"
-          echo 'Daily production requires the local computer and Codex app. The hourly GitHub importer operates independently.' >> "$GITHUB_STEP_SUMMARY"
+          for report in initial-health.json recovery.json health.json; do
+            if [ -s "$report" ]; then
+              echo "### $report" >> "$GITHUB_STEP_SUMMARY"
+              echo '```json' >> "$GITHUB_STEP_SUMMARY"
+              cat "$report" >> "$GITHUB_STEP_SUMMARY"
+              echo '```' >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done
+          echo 'Daily production requires the local computer and Codex app. The twice-hourly GitHub importer operates independently.' >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: publication-health
           path: |
+            initial-health.json
             health.json
             recovery.json
