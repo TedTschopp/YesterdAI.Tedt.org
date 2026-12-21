@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-21T13:22:14.145113Z",
+  "exact_sha": "97f67c38da51d0bc9faad248713b837273394fe0",
+  "editorial_paths_only": true,
+  "worktree_clean": true,
+  "preserved_files": 213,
+  "changed_paths": [
+    "_articles/cedar-policy-compilation-and-runtime-evidence.md",
+    "_articles/newslabs-evaluation-and-unflagged-errors.md",
+    "_articles/orchelio-routing-cost-and-data-boundaries.md",
+    "_data/discovery.json",
+    "_data/wire.json",
+    "_editions/2026-12-21.md",
+    "docs/runs/2026-12-21-article-manifest.json",
+    "docs/runs/2026-12-21-baseline.json",
+    "docs/runs/2026-12-21-daily-edition.md",
+    "docs/runs/2026-12-21-feed-snapshot.json",
+    "docs/runs/2026-12-21-history-review.json",
+    "docs/runs/2026-12-21-local-verification.json",
+    "docs/runs/2026-12-21-preflight.json",
+    "docs/runs/2026-12-21-publication.json",
+    "docs/runs/2026-12-21-source-audit.json",
+    "docs/runs/2026-12-21-source-fetch.json",
+    "docs/runs/2026-12-21-toolchain.json",
+    "docs/runs/2026-12-21-voice-review.json"
+  ],
+  "pass_all": true
+}

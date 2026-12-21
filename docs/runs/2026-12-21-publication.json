@@ -1,13 +1,19 @@
 {
   "prepared_at": "2026-12-21T13:13:10.213506Z",
-  "preparation_outcome": "Three complete briefs and edition checkpoint written; deterministic validation pending.",
-  "publication_outcome": "Not yet pushed or publicly published.",
-  "actual_first_public_deployment_at": null,
-  "required_action": "Automation must complete preflight, guarded ship, exact-SHA deployment and public URL checks.",
+  "preparation_outcome": "Complete; all six deterministic stages and rendered verification pass.",
+  "publication_outcome": "Published and publicly verified.",
+  "actual_first_public_deployment_at": "2026-12-21T13:25:21Z",
+  "required_action": "None for the user. Automation ships this evidence through the same guard and verifies the final exact commit; final receipt is retained in automation memory and external checkpoints to avoid an evidence-only deployment loop.",
   "edition_url": "https://yesterdai.tedt.org/editions/2026-12-21/",
   "article_urls": [
     "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/",
     "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/",
     "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
-  ]
+  ],
+  "content_sha": "97f67c38da51d0bc9faad248713b837273394fe0",
+  "content_workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/50810002799",
+  "pages_receipt_id": 8727807168,
+  "public_verified_at": "2026-12-21T13:25:58.039938Z",
+  "public_checks": 377,
+  "public_urls": 42
 }
