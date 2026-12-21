@@ -95,6 +95,7 @@
   ],
   "preloads": {
     "Cal Sans": "/assets/fonts/cal-sans-normal-latin-cc7be70f8ec4.woff2",
+    "Fira Code": "/assets/fonts/fira-code-normal-latin-d32d5b5a7c97.woff2",
     "Inter": "/assets/fonts/inter-normal-latin-dd8a4575be98.woff2"
   }
 }
