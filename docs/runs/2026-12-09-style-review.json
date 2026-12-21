@@ -1,0 +1,78 @@
+{
+  "reviewed_at": "2026-12-09T16:31:36.403605Z",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass": {
+    "concrete_openings": true,
+    "sources_and_scope_checked": true,
+    "analogy_decision": "No decorative analogy needed; each story explains its concrete mechanism.",
+    "rhetorical_questions": "No decorative question sequence.",
+    "rhythm_and_continuous_read": true,
+    "filler_and_repeated_summaries_removed": true,
+    "consequences_distinct": "Product-specific remediation; preservation of approved artwork; device, transcript and data-handling verification.",
+    "abbreviations_clarified": true,
+    "first_person_testimony_invented": false,
+    "review_by_Ted_claimed": false,
+    "headline_style": "AP sentence style per current user instruction"
+  },
+  "articles": [
+    {
+      "path": "_articles/nemesiis-response-and-product-exposure.md",
+      "article_id": "art_ed1489c8631c87b3",
+      "title": "OpenAI’s NemesIIS response separates shared code from actual exposure",
+      "words": 309,
+      "format": "brief",
+      "hero": "omitted before drafting; focused brief",
+      "source_type": "vendor",
+      "eligibility": {
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "published_at": "2026-12-08T18:00:00Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "OpenAI’s official news RSS item for this exact URL gives Tue, 08 Dec 2026 18:00:00 GMT. The complete original article visibly dates December 8. Microsoft’s own CNA advisory was public December 8 at 16:00 UTC; its last CNA update, December 8 20:49:34.389 UTC, precedes cutoff. No post-cutoff ADP enrichment was used.",
+        "event": "original_publication",
+        "verified_at": "2026-12-09T16:29:55.558291Z"
+      },
+      "reader_job": "How should an incident team turn an AI-assisted vulnerability finding in shared software into product-specific remediation?"
+    },
+    {
+      "path": "_articles/nano-banana-3-targeted-image-edits.md",
+      "article_id": "art_7bf182a7c57873d1",
+      "title": "Nano Banana 3 puts individual image edits inside a larger workflow",
+      "words": 292,
+      "format": "brief",
+      "hero": "omitted before drafting; focused brief",
+      "source_type": "vendor",
+      "eligibility": {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "published_at": "2026-12-08T17:00:00Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "The canonical original Google NewsArticle JSON-LD datePublished and published_time metadata both give 2026-12-08T17:00:00+00:00. dateModified is 2026-12-08T18:57:28.179257+00:00, before cutoff. The discovered DeepMind URL resolves to this article. The ranked feed’s 14:20:38 discovery time does not control eligibility.",
+        "event": "original_publication",
+        "verified_at": "2026-12-09T16:29:55.558291Z"
+      },
+      "reader_job": "What should a creative team verify before adopting Nano Banana 3 for repeated changes to approved visual assets?"
+    },
+    {
+      "path": "_articles/earshot-browser-transcription-and-verification.md",
+      "article_id": "art_188e94f946b5deba",
+      "title": "Earshot brings local transcription into a browser, with limits to check",
+      "words": 308,
+      "format": "brief",
+      "hero": "omitted before drafting; focused brief",
+      "source_type": "practitioner",
+      "eligibility": {
+        "url": "https://x.com/rjwittams/status/2130394749550924055",
+        "published_at": "2026-12-08T20:11:03.000Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "The creator’s original public X announcement is id_str 2130394749550924055, user rjwittams, created_at 2026-12-08T20:11:03.000Z in X’s syndication API; original page article:published_time agrees. It links the browser demo. Willison’s original Atom published and updated times independently give 2026-12-08T22:38:00+00:00 for his later trial report. The creator blog’s date-only December 8 and midnight RSS placeholder are preserved separately and are not used as precise eligibility evidence.",
+        "event": "original_creator_announcement",
+        "verified_at": "2026-12-09T16:29:55.558291Z"
+      },
+      "reader_job": "What does Earshot’s browser demonstration establish before a team considers local transcription for work audio?"
+    }
+  ]
+}

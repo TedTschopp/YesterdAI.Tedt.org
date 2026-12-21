@@ -1,0 +1,40 @@
+{
+  "reviewed_at": "2026-12-18T13:07:02.583887Z",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass": [
+    "Concrete claim at each opening; no invented scene or personal experience.",
+    "Visible mechanisms: model terms and operating requirements; task to grader; input budget to measured loss.",
+    "Briefs need no decorative analogy or subheading.",
+    "Questions in benchmark article identify acceptance decisions and are answered by the following comparison.",
+    "Varied sentence lengths, no template summaries, practical consequences at endings.",
+    "Clarified DiffContext’s 0.10 threshold as a score drop on a zero-to-one scale and named the measured tasks.",
+    "Continuous prose read-through and proofreading completed.",
+    "AP sentence-style headlines follow current user instruction; no policy or archive edits."
+  ],
+  "diagnostic_note": "Initial optional CLI invocation supplied multiple paths to a single-path command; rerun successfully for each body. Diagnostics inform editing and are not treated as quotas.",
+  "articles": [
+    {
+      "article_id": "art_12be5a024826a820",
+      "words": 314,
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 324\nParagraphs: 7\nSentences: 18\nMean sentence length: 18.0 words\nMedian sentence length: 18 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 49 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 6.17 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "editing_pass_complete": true,
+      "source_review": "Every reported finding and qualification compared with the original source. No quotes, personal testimony, hands-on trial or Ted review invented."
+    },
+    {
+      "article_id": "art_259b49d0f833a9c1",
+      "words": 326,
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 334\nParagraphs: 7\nSentences: 21\nMean sentence length: 15.9 words\nMedian sentence length: 16 words\nQuestions: 9.52% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 45 words\nFirst person: 0.0 per 1,000 words\nSecond person: 2.99 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "editing_pass_complete": true,
+      "source_review": "Every reported finding and qualification compared with the original source. No quotes, personal testimony, hands-on trial or Ted review invented."
+    },
+    {
+      "article_id": "art_2caa4e973268a5b3",
+      "words": 339,
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 345\nParagraphs: 7\nSentences: 23\nMean sentence length: 15.0 words\nMedian sentence length: 13 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 47 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "editing_pass_complete": true,
+      "source_review": "Every reported finding and qualification compared with the original source. No quotes, personal testimony, hands-on trial or Ted review invented."
+    }
+  ]
+}

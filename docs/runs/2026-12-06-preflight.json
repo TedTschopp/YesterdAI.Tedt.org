@@ -1,0 +1,78 @@
+[
+  {
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests"
+    ],
+    "started_at": "2026-12-06T17:38:25.835823+00:00",
+    "finished_at": "2026-12-06T17:38:26.332015+00:00",
+    "exit_code": 0,
+    "stdout": "{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T12:00:00Z\"}\n{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T13:00:00Z\"}\n",
+    "stderr": "............................................\n----------------------------------------------------------------------\nRan 44 tests in 0.368s\n\nOK\n"
+  },
+  {
+    "command": [
+      ".venv/bin/python",
+      "scripts/publish.py",
+      "validate"
+    ],
+    "started_at": "2026-12-06T17:38:26.332327+00:00",
+    "finished_at": "2026-12-06T17:38:26.648893+00:00",
+    "exit_code": 0,
+    "stdout": "Validated 36 editions and 117 complete researched stories.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "bundle",
+      "exec",
+      "jekyll",
+      "build",
+      "--strict_front_matter"
+    ],
+    "started_at": "2026-12-06T17:38:26.649190+00:00",
+    "finished_at": "2026-12-06T17:38:27.860145+00:00",
+    "exit_code": 0,
+    "stdout": "Configuration file: /Users/tedtschopp/Developer/yesterdai-daily-20261206/_config.yml\n            Source: /Users/tedtschopp/Developer/yesterdai-daily-20261206\n       Destination: /Users/tedtschopp/Developer/yesterdai-daily-20261206/_site\n Incremental build: disabled. Enable with --incremental\n      Generating... \n                    done in 0.726 seconds.\n Auto-regeneration: disabled. Use --watch to enable.\n",
+    "stderr": "`/Users/tedtschopp` is not writable.\nBundler will use `/var/folders/rl/w92r_6tx4dx3m6mpp07y2tc00000gn/T/bundler20261206-82339-i26b1e82339' as your home directory temporarily.\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "index"
+    ],
+    "started_at": "2026-12-06T17:38:27.860359+00:00",
+    "finished_at": "2026-12-06T17:38:28.210688+00:00",
+    "exit_code": 0,
+    "stdout": "\n> index\n> pagefind --site _site --glob 'articles/**/index.html'\n\n\nRunning Pagefind v1.5.2 (Extended)\nRunning from: \"/Users/tedtschopp/Developer/yesterdai-daily-20261206\"\nSource:       \"_site\"\nOutput:       \"_site/pagefind\"\n\n[Walking source directory]\nFound 117 files matching articles/**/index.html\n\n[Parsing files]\nFound a data-pagefind-body element on the site.\n\u21b3 Ignoring pages without this tag.\n\n[Reading languages]\nDiscovered 1 language: en\n\n[Building search indexes]\nTotal: \n  Indexed 1 language\n  Indexed 117 pages\n  Indexed 4513 words\n  Indexed 2 filters\n  Indexed 0 sorts\n\nFinished in 0.079 seconds\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      ".venv/bin/python",
+      "scripts/check_site.py"
+    ],
+    "started_at": "2026-12-06T17:38:28.210959+00:00",
+    "finished_at": "2026-12-06T17:38:29.310642+00:00",
+    "exit_code": 0,
+    "stdout": "Checked 166 HTML pages, internal links, accessibility metadata, feeds, and sitemap; 5.2 MB.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "test:smoke"
+    ],
+    "started_at": "2026-12-06T17:38:29.310982+00:00",
+    "finished_at": "2026-12-06T17:38:29.752845+00:00",
+    "exit_code": 0,
+    "stdout": "\n> test:smoke\n> node --test tests/js/*.test.mjs && node scripts/publication-smoke.mjs\n\n\u2714 the current edition stays quiet and the prior one gets a grace period (9.61525ms)\n\u2714 the seven-am deadline follows both DST transitions (0.32175ms)\n\u2714 midnight does not warn about an edition that is not due yet (0.413ms)\n\u2714 recent successful checks stay quiet even if the content was unchanged (0.128042ms)\n\u2139 tests 4\n\u2139 suites 0\n\u2139 pass 4\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 114.260833\nStatic publication smoke passed: client syntax, stable search identities, Pagefind bundle, and pinned fonts.\nInteractive browser, accessibility, and visual checks run as the GitHub deployment gate.\n",
+    "stderr": ""
+  }
+]

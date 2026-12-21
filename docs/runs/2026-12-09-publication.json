@@ -1,0 +1,35 @@
+{
+  "recorded_at": "2026-12-09T16:38:43.429198Z",
+  "contract_version": "2.0.3",
+  "content_commit": "ab8e3ed9a9f72d6b5cc7c1ffcbb6abbc60e4d8b4",
+  "prepared_at": "2026-12-09T16:29:55.558291Z",
+  "workflow_run": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/48350638426",
+  "run_attempt": 1,
+  "pages_deployment_id": 8415997374,
+  "public_success_at": "2026-12-09T16:37:17Z",
+  "public_verification_at": "2026-12-09T16:37:54.231485Z",
+  "public_checks": 923,
+  "public_urls_checked": 43,
+  "published_urls": [
+    "https://yesterdai.tedt.org/editions/2026-12-09/",
+    "https://yesterdai.tedt.org/articles/nemesiis-response-and-product-exposure/",
+    "https://yesterdai.tedt.org/articles/nano-banana-3-targeted-image-edits/",
+    "https://yesterdai.tedt.org/articles/earshot-browser-transcription-and-verification/"
+  ],
+  "formats": {
+    "brief": 3,
+    "analysis": 0
+  },
+  "new_heroes": 0,
+  "article_shortfall": 0,
+  "source_exclusions": {
+    "selected": 3,
+    "outside_window": 3,
+    "unresolved_original_time": 2,
+    "unavailable_original": 1,
+    "prior_coverage_duplicate": 3,
+    "screened_not_selected": 2
+  },
+  "malformed_feed_exclusions": 7,
+  "required_action": "None. Final run-evidence commit still requires guarded ship and exact-SHA public verification; final receipts will remain in temporary run storage and automation memory without a recursive publication loop."
+}

@@ -1,0 +1,142 @@
+{
+  "recorded_at": "2026-12-18T13:07:59.408364Z",
+  "reader_contract": "2.0.3",
+  "cutoff": "2026-12-18T05:00:00-08:00",
+  "window_start": "2026-12-17T01:00:00Z",
+  "discovery_status": "ok",
+  "feed_counts": {
+    "curated": 261,
+    "top": 200
+  },
+  "malformed_feed_exclusions": 0,
+  "screened_developments": 13,
+  "decisions": {
+    "selected": 3,
+    "outside_window": 4,
+    "seven_day_duplicate": 2,
+    "unresolved_original_time": 2,
+    "screened_not_selected": 2
+  },
+  "article_count": 3,
+  "target_shortfall": 0,
+  "candidate_exhaustion_claimed": false,
+  "quiet_news_claimed": false,
+  "research_stopping_reason": "Reached three distinct complete supported articles from both feeds. Selected three by evidence and immediate enterprise reader need. Remaining discovery items are not all verified.",
+  "selected": [
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "decision": "selected",
+      "format": "brief",
+      "source_published_at": "2026-12-17T12:00:06.000Z",
+      "article_id": "art_12be5a024826a820",
+      "timestamp_evidence": {
+        "url": "https://mistral.ai/news/mistral-5/",
+        "published_at": "2026-12-17T12:00:06.000Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original BlogPosting JSON-LD datePublished is 2026-12-17T12:00:06.000Z; visible text says December 17. dateModified is separately 2026-12-18T11:47:01.880Z and does not renew eligibility. Read the complete announcement and the pinned released model license. The Hugging Face API gives revision 418b84aa0a1f4c912fe220f544f515a44b259389 lastModified 2026-12-17T22:03:11.000Z, before cutoff.",
+        "timestamp_url": "https://mistral.ai/news/mistral-5/",
+        "verified_at": "2026-12-18T13:06:34.033989Z",
+        "event": "original_publication"
+      }
+    },
+    {
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "decision": "selected",
+      "format": "brief",
+      "source_published_at": "2026-12-17T08:00:00Z",
+      "article_id": "art_259b49d0f833a9c1",
+      "timestamp_evidence": {
+        "url": "https://hamel.dev/blog/posts/benchmarks/",
+        "published_at": "2026-12-17T08:00:00Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "The publisher RSS item for the canonical /blog/posts/benchmarks/ URL gives Thu, 17 Dec 2026 08:00:00 GMT and names Hamel Husain and Antaripa Saha. Page JSON-LD and dcterms.date corroborate December 17 but are date-only. Both discovery URLs (/benchmarks/ and /benchmarks/index.html) identify one development. Read the complete article including examples and footnotes; no independent rerun or representative failure-rate estimate is claimed.",
+        "timestamp_url": "https://hamel.dev/index.xml",
+        "verified_at": "2026-12-18T13:06:34.033989Z",
+        "event": "original_publication"
+      }
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.28907",
+      "decision": "selected",
+      "format": "brief",
+      "source_published_at": "2026-12-18T01:00:00Z",
+      "article_id": "art_2caa4e973268a5b3",
+      "timestamp_evidence": {
+        "url": "https://arxiv.org/abs/2612.28907",
+        "published_at": "2026-12-18T01:00:00Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "Official cs.AI listing places arXiv:2612.28907 as [38] in Friday December 18 new entries. The official announcement schedule posts the preceding Thursday at 20:00 Eastern Standard Time, establishing public release December 18 at 01:00 UTC. Submission history is separately Thursday December 17 at 15:22:19 UTC, not the announcement time. Read the main v1 paper, experimental setup, Table 1, calibration assumptions and cost Appendix G. No implementation or experiment was rerun.",
+        "timestamp_url": "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000",
+        "verified_at": "2026-12-18T13:06:34.033989Z",
+        "event": "original_publication"
+      }
+    }
+  ],
+  "exclusions": [
+    {
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "decision": "outside_window",
+      "original_time": "2026-12-16T00:00:00.000Z",
+      "evidence": "Original article:published_time and BlogPosting JSON-LD agree; visible date December 16. Current feed December 18 is discovery only."
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
+      "decision": "outside_window",
+      "original_time": "2026-12-16T00:00:00Z",
+      "evidence": "Exact item in official OpenAI News RSS gives Wed, 16 Dec 2026 00:00:00 GMT. Embedded related-story times do not date this original."
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "decision": "outside_window",
+      "original_time": "2026-12-15T12:43:18-08:00",
+      "evidence": "Original article:published_time, article:modified_time and visible time agree. No later substantive update verified."
+    },
+    {
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "decision": "outside_window",
+      "original_time": "2026-12-15T06:00:00Z",
+      "evidence": "Official OpenAI News RSS exact item gives Tue, 15 Dec 2026 06:00:00 GMT; reverified this run."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "decision": "seven_day_duplicate",
+      "prior_article_id": "art_624afa75f327c5f9",
+      "evidence": "Read complete December 17 article and original eligibility record. Same model/access announcement; also older than current window. No later substantive development evidenced."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "decision": "seven_day_duplicate",
+      "prior_article_id": "art_aca19848d698d837",
+      "evidence": "Read complete December 17 article and original eligibility record. Same two-model rollout despite newer discovery date; also older than current window. No later substantive development evidenced."
+    },
+    {
+      "url": "https://www.anthropic.com/conjectures",
+      "decision": "unresolved_original_time",
+      "evidence": "Original visible time and embedded publishedOn give December 17 without timezone or exact time. Ranked discovery is not original timestamp evidence. No claim that the underlying conjectures are experimentally established."
+    },
+    {
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "decision": "unresolved_original_time",
+      "evidence": "Original TechArticle JSON-LD and visible time give December 17 without an evidenced timezone. Ranked discovery does not resolve the first-hour boundary. Release API verification was not continued after three stronger distinct stories were supported."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.29096",
+      "decision": "screened_not_selected",
+      "evidence": "Read abstract and submission metadata, cached HTML for possible continuation. No complete paper review or experiment rerun claimed. Lower immediate priority than the selected model terms, purchasing-score audit and deployment compression study."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.29341",
+      "decision": "screened_not_selected",
+      "evidence": "Read abstract and submission metadata, cached HTML for possible continuation. No complete paper review or experiment rerun claimed. Lower priority after three distinct supported reader jobs."
+    }
+  ],
+  "deduplication": "Hamel /benchmarks/ and /benchmarks/index.html are one development across both feeds. Prior calendar-week edition is December 17; seven available editions and 21 full bodies reviewed. No follow-up or update_of required.",
+  "retrieval_notes": [
+    "Both live feeds succeeded. Web reader could not open publisher XML and the pinned Hugging Face license; direct original retrieval succeeded and was cached. These are resolved tool access limitations, not unavailable-source exclusions.",
+    "Initial license path LICENSE returned 404; official model file list identified LICENSE.md, retrieved successfully at pre-cutoff immutable revision.",
+    "No pre-cutoff snapshot recovery needed: current ranked feed retained 200 items and selected originals have independently verified pre-cutoff times."
+  ]
+}

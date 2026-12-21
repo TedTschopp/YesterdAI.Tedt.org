@@ -1,0 +1,56 @@
+{
+  "recorded_at": "2026-12-20T13:06:16.371817Z",
+  "contract_version": "2.0.3",
+  "article_contract": 2,
+  "prepared_at": "2026-12-20T13:06:16.371817Z",
+  "article_target": [
+    3,
+    5
+  ],
+  "article_count": 3,
+  "shortfall": 0,
+  "lead_article_id": "art_fc275cc38c1af103",
+  "articles": [
+    {
+      "article_id": "art_fc275cc38c1af103",
+      "slug": "worley-ai-power-and-construction-constraints",
+      "title": "Worley Puts AI Power Plans Against Construction Constraints",
+      "section": "Big Moves",
+      "rank": 1,
+      "format": "brief",
+      "words": 306,
+      "reading_minutes": 2,
+      "hero": null,
+      "source_time": "2026-12-20T08:13:00Z",
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "article_id": "art_da8a37e0b4973d67",
+      "slug": "mitnc-license-anthropic-exclusion-and-tool-use",
+      "title": "MITNC Adds an Anthropic Exclusion to MIT-Style Terms",
+      "section": "Vendors",
+      "rank": 2,
+      "format": "brief",
+      "words": 300,
+      "reading_minutes": 2,
+      "hero": null,
+      "source_time": "2026-12-19T13:24:49Z",
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "article_id": "art_3f9a7d1004fd9bbb",
+      "slug": "updive-windows-desktop-control-and-stop-conditions",
+      "title": "UpDive Brings Windows Desktop Actions Into Antigravity",
+      "section": "Enterprise Ops",
+      "rank": 3,
+      "format": "brief",
+      "words": 304,
+      "reading_minutes": 2,
+      "hero": null,
+      "source_time": "2026-12-20T08:28:35Z",
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    }
+  ],
+  "format_decision": "Three focused briefs selected before drafting; each answers a distinct operational decision without analysis-length expansion.",
+  "hero_decision": "No new brief heroes, analyses or generation attempts. Preserve every existing attached hero and asset."
+}

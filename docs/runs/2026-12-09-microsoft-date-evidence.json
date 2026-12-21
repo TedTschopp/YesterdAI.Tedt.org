@@ -1,0 +1,20 @@
+{
+  "retrieved_at": "2026-12-09T16:31:36.403605Z",
+  "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142748",
+  "metadata": {
+    "cveId": "CVE-2026-142748",
+    "assignerOrgId": "f38d906d-7342-40ea-92c1-6c4a2c6478c8",
+    "state": "PUBLISHED",
+    "assignerShortName": "microsoft",
+    "dateReserved": "2026-12-03T00:06:56.970Z",
+    "datePublished": "2026-12-08T17:59:34.908Z",
+    "dateUpdated": "2026-12-09T15:31:41.662Z"
+  },
+  "microsoft_provider": {
+    "orgId": "f38d906d-7342-40ea-92c1-6c4a2c6478c8",
+    "shortName": "microsoft",
+    "dateUpdated": "2026-12-08T20:49:34.389Z"
+  },
+  "microsoft_date_public": "2026-12-08T16:00:00.000Z",
+  "cutoff_handling": "Only Microsoft CNA material updated before cutoff was used. CVE wrapper dateUpdated after cutoff reflects later ADP enrichment and is not a source for the article."
+}

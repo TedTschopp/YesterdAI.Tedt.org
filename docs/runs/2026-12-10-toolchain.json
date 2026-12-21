@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-10T15:40:50.640603Z",
+  "python": "Python 3.15.2",
+  "node": "v26.12.1",
+  "ruby": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]",
+  "dependencies": "Recreated expired ignored Python venv using project requirements; npm ci and frozen Gemfile.lock restored without tracked dependency edits.",
+  "bundle_path": "/private/tmp/yesterdai-20261210/gems",
+  "initial_failure": "Sandboxed git fetch and initial pip network requests failed DNS; authorized network retries succeeded. Copied old venv lacked its executable, so recreated locally. No required-stage failure is treated as quiet news.",
+  "lockfile_changed": false
+}

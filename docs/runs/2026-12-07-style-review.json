@@ -1,0 +1,35 @@
+{
+  "recorded_at": "2026-12-07T13:08:36.953664Z",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass": [
+    "Concrete claim at each opening; visible path from sourced change through limits to a specific reader consequence.",
+    "Read all three complete drafts against original source text. Kept vendor claims, forecasts, policy stage, original dates and hypothetical examples distinct.",
+    "Removed abstract phrasing from Nadella’s benchmark qualification and clarified that Tidal’s catalog cleanup remains ahead.",
+    "Replaced generic procurement advice in the UK brief with the BBC-reported counterargument about sales conditions, retaining a concrete access/policy planning question.",
+    "No decorative analogies, invented first-person experience, quotations, benchmark measurements, hands-on testing or Ted-review claim.",
+    "Checked rhythm, grammar and endings as continuous prose. The optional per-body diagnostic found no generic phrases; the diagnostic’s first-person token comes from en-us in a source URL, not a personal claim.",
+    "Headlines use user-requested sentence capitalization and remain under twelve words; publication byline and footer/About AI disclosure are preserved."
+  ],
+  "articles": [
+    {
+      "slug": "nadella-ai-cost-outcome-and-model-routing",
+      "body_words": 299,
+      "reading_minutes": 2,
+      "format": "brief"
+    },
+    {
+      "slug": "tidal-ai-music-removals-and-appeals",
+      "body_words": 284,
+      "reading_minutes": 2,
+      "format": "brief"
+    },
+    {
+      "slug": "reynolds-uk-ai-law-and-model-access",
+      "body_words": 311,
+      "reading_minutes": 2,
+      "format": "brief"
+    }
+  ]
+}

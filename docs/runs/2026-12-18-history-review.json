@@ -1,0 +1,260 @@
+{
+  "reviewed_at": "2026-12-18T13:04:39.931514Z",
+  "preceding_calendar_window": [
+    "2026-12-11",
+    "2026-12-17"
+  ],
+  "available_in_calendar_window": [
+    "2026-12-17"
+  ],
+  "absent_calendar_dates": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+  ],
+  "preceding_available_editions_reviewed": [
+    {
+      "path": "_editions/2026-12-04.md",
+      "edition_date": "2026-12-04",
+      "articles": [
+        {
+          "path": "_articles/gemini-mid-conversation-rules-and-authorization.md",
+          "title": "Gemini changes session rules while keeping earlier turns cached",
+          "story_key": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "original_time": "2026-12-03T18:00:00Z",
+          "body_sha256": "ed4288aa0c26d6da44f64fc8c109aacae5c997c81a72eaa002073d2a85b8389b",
+          "body_read": true
+        },
+        {
+          "path": "_articles/openai-alignment-evidence-and-deployment-frequency.md",
+          "title": "OpenAI explains what its alignment tests leave unmeasured",
+          "story_key": "https://openai.com/index/how-we-measure-alignment",
+          "source_url": "https://openai.com/index/how-we-measure-alignment",
+          "original_time": "2026-12-03T12:00:00Z",
+          "body_sha256": "77baa0dd72dc79cfef6acec6c41cb24bab61361e581c54083419d9b789d2a3df",
+          "body_read": true
+        },
+        {
+          "path": "_articles/intuit-nightfalcon-findings-and-business-rules.md",
+          "title": "Intuit’s NightFalcon report connects findings to business rules",
+          "story_key": "https://openai.com/business/customer-stories/intuit",
+          "source_url": "https://openai.com/business/customer-stories/intuit",
+          "original_time": "2026-12-03T14:00:00Z",
+          "body_sha256": "5ba3d5c1eff7b661dde2ad498ffa9f382c3aed4ae6a7135c4f5aa5a30a4fb055",
+          "body_read": true
+        }
+      ],
+      "quick_hits": []
+    },
+    {
+      "path": "_editions/2026-12-06.md",
+      "edition_date": "2026-12-06",
+      "articles": [
+        {
+          "path": "_articles/openai-anthropic-cryptography-migration-targets.md",
+          "title": "OpenAI and Anthropic advance their cryptography migration plans",
+          "story_key": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "original_time": "2026-12-05T09:00:00Z",
+          "body_sha256": "631e679b836eb9f40b5568b9d04c094c1d9d25cbf557ab75e2268d55ed0ea965",
+          "body_read": true
+        },
+        {
+          "path": "_articles/datasette-llm-tracing-and-cached-token-costs.md",
+          "title": "Datasette’s new LLM release separates tracing from prompt contents",
+          "story_key": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
+          "source_url": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
+          "original_time": "2026-12-05T23:12:52Z",
+          "body_sha256": "c62d89669d348b69f014de90090cffcf278594890c42198359bbec5f8cd63b86",
+          "body_read": true
+        },
+        {
+          "path": "_articles/engineering-ai-time-and-mentoring.md",
+          "title": "Engineering’s AI gains still need time for mentoring",
+          "story_key": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+          "source_url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+          "original_time": "2026-12-06T06:00:01Z",
+          "body_sha256": "b0488ee2229b43f8dd704ed7ba130bc50b47d17e16a373ed8d00830b3496322f",
+          "body_read": true
+        }
+      ],
+      "quick_hits": []
+    },
+    {
+      "path": "_editions/2026-12-07.md",
+      "edition_date": "2026-12-07",
+      "articles": [
+        {
+          "path": "_articles/nadella-ai-cost-outcome-and-model-routing.md",
+          "title": "Nadella puts AI’s value in the system around the model",
+          "story_key": "https://x.com/satyanadella/status/2129601701812592963",
+          "source_url": "https://x.com/satyanadella/status/2129601701812592963",
+          "original_time": "2026-12-06T15:39:46.000Z",
+          "body_sha256": "d3dcc21f69391d476470eeb4161f7e7a6148d26dc1bdfe950858f8d481e81d4e",
+          "body_read": true
+        },
+        {
+          "path": "_articles/tidal-ai-music-removals-and-appeals.md",
+          "title": "Tidal’s coming AI music removals put appeals beside detection",
+          "story_key": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+          "source_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+          "original_time": "2026-12-06T12:00:00.000Z",
+          "body_sha256": "dd31294b9ae6b7b6bc93c7205f3543d5b78baccc89fbcfb1b634962b804a9780",
+          "body_read": true
+        },
+        {
+          "path": "_articles/reynolds-uk-ai-law-and-model-access.md",
+          "title": "Reynolds links a UK AI slowdown law to model access",
+          "story_key": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+          "source_url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+          "original_time": "2026-12-06T11:14:41.339Z",
+          "body_sha256": "55447ec46354aef613b53ec7dbf1f380ebbbf8f058d52d0c55f5fb19f89256bc",
+          "body_read": true
+        }
+      ],
+      "quick_hits": []
+    },
+    {
+      "path": "_editions/2026-12-08.md",
+      "edition_date": "2026-12-08",
+      "articles": [
+        {
+          "path": "_articles/carbon-arc-pipeline-generation-and-delivery.md",
+          "title": "Carbon Arc’s faster pipeline builds leave review on the critical path",
+          "story_key": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+          "original_time": "2026-12-07T16:03:32Z",
+          "body_sha256": "a69a4d0abdf7e71da289b4b669a3f6fe44fc0ccba44bbdfb5c6f86b93bd45808",
+          "body_read": true
+        },
+        {
+          "path": "_articles/danco-ai-software-cost-and-disruption.md",
+          "title": "Danco asks whether AI software can be undercut from below",
+          "story_key": "https://x.com/Alex_Danco/status/2129957451847864729",
+          "source_url": "https://x.com/Alex_Danco/status/2129957451847864729",
+          "original_time": "2026-12-07T15:13:23.000Z",
+          "body_sha256": "d05f6ede66533743d3bcf4264a136ab9ffa076ad91f6c8aa049354b783c94e1e",
+          "body_read": true
+        },
+        {
+          "path": "_articles/distillation-formatting-and-model-judges.md",
+          "title": "A distillation study traces score gains to formatting and judges",
+          "story_key": "https://arxiv.org/abs/2612.10488",
+          "source_url": "https://arxiv.org/abs/2612.10488",
+          "original_time": "2026-12-08T01:00:00Z",
+          "body_sha256": "b1aa7b686f3cbb92a0177bf83bbb9bcff168867dc80f3bb103b7f609608c4ef9",
+          "body_read": true
+        }
+      ],
+      "quick_hits": []
+    },
+    {
+      "path": "_editions/2026-12-09.md",
+      "edition_date": "2026-12-09",
+      "articles": [
+        {
+          "path": "_articles/nemesiis-response-and-product-exposure.md",
+          "title": "OpenAI’s NemesIIS response separates shared code from actual exposure",
+          "story_key": "https://openai.com/index/vulnerability-response-with-ai",
+          "source_url": "https://openai.com/index/vulnerability-response-with-ai",
+          "original_time": "2026-12-08T18:00:00Z",
+          "body_sha256": "a334bebfbe52ed144c46e4eab4f7fd91ab59814ec96e5417bf4903f812fbc7a6",
+          "body_read": true
+        },
+        {
+          "path": "_articles/nano-banana-3-targeted-image-edits.md",
+          "title": "Nano Banana 3 puts individual image edits inside a larger workflow",
+          "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "original_time": "2026-12-08T17:00:00Z",
+          "body_sha256": "6624d19b44a139860868a6a160ef7a158b2bd49b4ea9ea1a796aedbedbfbf7ea",
+          "body_read": true
+        },
+        {
+          "path": "_articles/earshot-browser-transcription-and-verification.md",
+          "title": "Earshot brings local transcription into a browser, with limits to check",
+          "story_key": "https://x.com/rjwittams/status/2130394749550924055",
+          "source_url": "https://x.com/rjwittams/status/2130394749550924055",
+          "original_time": "2026-12-08T20:11:03.000Z",
+          "body_sha256": "cdddad32ff31c213329f23aa73c3d979b927be3b091875aabce8e9f261196586",
+          "body_read": true
+        }
+      ],
+      "quick_hits": []
+    },
+    {
+      "path": "_editions/2026-12-10.md",
+      "edition_date": "2026-12-10",
+      "articles": [
+        {
+          "path": "_articles/mazda-ai-design-local-and-whole-vehicle-results.md",
+          "title": "Mazda’s AI design trial improves a panel while worsening total drag",
+          "story_key": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "original_time": "2026-12-09T16:00:00Z",
+          "body_sha256": "9bc08ca1fc1dace55ff819735ff8bdf7b6cfcf4d7595d57abc119668a627b61c",
+          "body_read": true
+        },
+        {
+          "path": "_articles/otknow-device-facts-and-ideal-documentation.md",
+          "title": "OTKnow tests device knowledge with the right manual already supplied",
+          "story_key": "https://arxiv.org/abs/2612.15217",
+          "source_url": "https://arxiv.org/abs/2612.15217",
+          "original_time": "2026-12-10T01:00:00Z",
+          "body_sha256": "064d4d83efe0f1c834e05d182abda5639bf24401085cb99f6fedd1933a082a8d",
+          "body_read": true
+        },
+        {
+          "path": "_articles/screenshot-agent-gates-and-deceptive-popups.md",
+          "title": "A screenshot-agent gate loses its error bound on deceptive pop-ups",
+          "story_key": "https://arxiv.org/abs/2612.14401",
+          "source_url": "https://arxiv.org/abs/2612.14401",
+          "original_time": "2026-12-10T01:00:00Z",
+          "body_sha256": "eee052f4f3f23450fc498123a2869a2514e2552f70dea157ba5094b9431bc8e9",
+          "body_read": true
+        }
+      ],
+      "quick_hits": []
+    },
+    {
+      "path": "_editions/2026-12-17.md",
+      "edition_date": "2026-12-17",
+      "articles": [
+        {
+          "path": "_articles/gemini-titanium-access-and-test-scope.md",
+          "title": "Gemini Titanium adds a stricter access tier for cyber defense",
+          "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "original_time": "2026-12-16T16:00:00+00:00",
+          "body_sha256": "a55b6a596981a1222f2f147ce94f73d6d82b1dc18f83275401ae8c7114adab5d",
+          "body_read": true
+        },
+        {
+          "path": "_articles/lmcache-two-node-cache-and-throughput.md",
+          "title": "LMCache’s second cache node reduces repeated prompt work",
+          "story_key": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache",
+          "source_url": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache/",
+          "original_time": "2026-12-17T04:40:00+00:00",
+          "body_sha256": "49f449e0df1847601b55872059c7c9caad60ffdbd2011ac231be207889cd6d7d",
+          "body_read": true
+        },
+        {
+          "path": "_articles/gemini-live-duplex-and-conversation-control.md",
+          "title": "Gemini Live Duplex keeps listening while it speaks",
+          "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "original_time": "2026-12-16T20:00:00+00:00",
+          "body_sha256": "5e7d7d5b3ca56a223a8cade7619e3dd6e1e6da6578dfd778224f850b502a43a5",
+          "body_read": true
+        }
+      ],
+      "quick_hits": []
+    }
+  ],
+  "reviewed_article_count": 21,
+  "finding": "Selected Mistral release, practitioner benchmark audit and input-adaptive context compression are distinct developments. December 17 LMCache reuses computations; DiffContext removes input evidence and tests the resulting answer loss. Earlier distillation-judge reporting is outside the seven-day calendar window and concerns a different experiment. No missing edition invented."
+}

@@ -1,0 +1,43 @@
+{
+  "recorded_at": "2026-12-19T13:12:42.062606Z",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass_completed": true,
+  "sentence_style_authority": "Current explicit user instruction; earlier checked-in title-case policies and published headlines remain untouched.",
+  "reviews": [
+    {
+      "article_id": "art_bbc9f70e777a5d3f",
+      "body_words": 305,
+      "format": "brief",
+      "reviewed_headline": "Gemini Helium puts thinking settings inside the cost comparison",
+      "headline_words": 9,
+      "editorial_pass": "Concrete opening; source claims and limits checked; causal reasoning and ending consequence reviewed; continuous-prose read-through; no invented Ted experience, opinion or review.",
+      "diagnostic_exit_code": 0,
+      "diagnostic_stdout": "Ted writing-style diagnostic (guidance, not a score)\nWords: 316\nParagraphs: 7\nSentences: 18\nMean sentence length: 17.6 words\nMedian sentence length: 17 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 47 words\nFirst person: 0.0 per 1,000 words\nSecond person: 3.16 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "diagnostic_stderr": ""
+    },
+    {
+      "article_id": "art_59a3bc9939b05d6b",
+      "body_words": 306,
+      "format": "brief",
+      "reviewed_headline": "GPT-Live-1.2 adds video, with timing and completion to check",
+      "headline_words": 9,
+      "editorial_pass": "Concrete opening; source claims and limits checked; causal reasoning and ending consequence reviewed; continuous-prose read-through; no invented Ted experience, opinion or review.",
+      "diagnostic_exit_code": 0,
+      "diagnostic_stdout": "Ted writing-style diagnostic (guidance, not a score)\nWords: 315\nParagraphs: 7\nSentences: 19\nMean sentence length: 16.6 words\nMedian sentence length: 15 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 44 words\nFirst person: 0.0 per 1,000 words\nSecond person: 3.17 per 1,000 words\nSemicolons: 3.17 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "diagnostic_stderr": ""
+    },
+    {
+      "article_id": "art_316b1e8d862ccac3",
+      "body_words": 286,
+      "format": "brief",
+      "reviewed_headline": "Rattle’s parser report puts the specification beside the proof",
+      "headline_words": 9,
+      "editorial_pass": "Concrete opening; source claims and limits checked; causal reasoning and ending consequence reviewed; continuous-prose read-through; no invented Ted experience, opinion or review.",
+      "diagnostic_exit_code": 0,
+      "diagnostic_stdout": "Ted writing-style diagnostic (guidance, not a score)\nWords: 306\nParagraphs: 7\nSentences: 21\nMean sentence length: 14.6 words\nMedian sentence length: 13 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 46 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 3.27 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "diagnostic_stderr": ""
+    }
+  ]
+}

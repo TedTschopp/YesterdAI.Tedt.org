@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-10T15:40:50.640353Z",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass": [
+    "Concrete openings state each finding.",
+    "Source facts checked against original report and versioned papers.",
+    "Distinguished local pressure deficit, whole-car drag and surrogate estimates.",
+    "Separated eleven full-corpus models from supplementary probes; exact-passage condition bypasses retrieval.",
+    "Click risk denominator is all proposed actions; 47.3% is the share of correct clicks held. Synthetic static-screen scope and exchangeability limits remain explicit.",
+    "Removed repeated For-a openings and reviewed causal movement, questions, paragraph rhythm and earned consequences.",
+    "Read prose continuously; corrected wording and verified AP sentence-style headlines and article-specific summaries.",
+    "No invented firsthand testing, Ted personal opinion or review; footer/About disclosure retained."
+  ],
+  "diagnostics": [
+    {
+      "article": "mazda-ai-design-local-and-whole-vehicle-results",
+      "exit_code": 0,
+      "stdout": "Ted writing-style diagnostic (guidance, not a score)\nWords: 324\nParagraphs: 7\nSentences: 23\nMean sentence length: 14.1 words\nMedian sentence length: 12 words\nQuestions: 8.7% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 47 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "stderr": ""
+    },
+    {
+      "article": "otknow-device-facts-and-ideal-documentation",
+      "exit_code": 0,
+      "stdout": "Ted writing-style diagnostic (guidance, not a score)\nWords: 317\nParagraphs: 7\nSentences: 23\nMean sentence length: 13.8 words\nMedian sentence length: 13 words\nQuestions: 8.7% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 46 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "stderr": ""
+    },
+    {
+      "article": "screenshot-agent-gates-and-deceptive-popups",
+      "exit_code": 0,
+      "stdout": "Ted writing-style diagnostic (guidance, not a score)\nWords: 323\nParagraphs: 7\nSentences: 22\nMean sentence length: 14.7 words\nMedian sentence length: 14 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 47 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 3.1 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "stderr": ""
+    }
+  ],
+  "diagnostic_note": "Skill diagnostic tokenization differs from authoritative publication word_count. All three authoritative counts are within 200–400 and reading time is two minutes."
+}

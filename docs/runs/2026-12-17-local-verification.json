@@ -1,0 +1,1679 @@
+{
+  "verified_at": "2026-12-17T22:39:47.800109Z",
+  "mode": "local",
+  "passed": true,
+  "url_count": 41,
+  "check_count": 404,
+  "failed_checks": [],
+  "checks": [
+    {
+      "name": "HTTP /",
+      "ok": true
+    },
+    {
+      "name": "HTTP /editions/2026-12-17/",
+      "ok": true
+    },
+    {
+      "name": "HTTP /archive/",
+      "ok": true
+    },
+    {
+      "name": "HTTP /search/",
+      "ok": true
+    },
+    {
+      "name": "HTTP /about/",
+      "ok": true
+    },
+    {
+      "name": "HTTP /feed.json",
+      "ok": true
+    },
+    {
+      "name": "HTTP /feed.xml",
+      "ok": true
+    },
+    {
+      "name": "HTTP /status.json",
+      "ok": true
+    },
+    {
+      "name": "HTTP /sitemap.xml",
+      "ok": true
+    },
+    {
+      "name": "HTTP /pagefind/pagefind.js",
+      "ok": true
+    },
+    {
+      "name": "HTTP /articles/gemini-titanium-access-and-test-scope/",
+      "ok": true
+    },
+    {
+      "name": "HTTP /articles/lmcache-two-node-cache-and-throughput/",
+      "ok": true
+    },
+    {
+      "name": "HTTP /articles/gemini-live-duplex-and-conversation-control/",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/agent-harness-state.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/ai-recommendation-bias.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/ai-reporting-lines-executive-incentives.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/alphaproof-signal-binary-scope.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/authorization-agent-boundaries.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/calibrated-disposition-drift.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/catalog-field-grounding.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/citation-relevance-verification.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/context-sensitive-model-boundaries.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/cost-aware-ticket-routing.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/google-agent-guidance-enforcement.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/hidden-instructions-public-pages.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/kapitsa-local-inference-operations.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/litellm-release-authority.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/llm-proxy-visibility.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/materials-structure-ml.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/memory-needs-relevance.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/mercury-diffusion-serving.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/meta-terms-data-governance.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/minimax-flash-task-economics.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/multiagent-review-tradeoffs.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/pew-task-level-adoption.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/prompt-judge-evaluation.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/publication-share.png",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/recoverable-agent-changes.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/scope-executable-policy.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/typed-decisions.webp",
+      "ok": true
+    },
+    {
+      "name": "HTTP /assets/images/voxtral-voice-workflow.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/agent-handoffs-check-actual-state.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/agent-harness-state.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/agent-optimization-budget.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/agent-substrate-state-and-compute.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/agentic-web-access-control.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/ai-capacity-construction-workers.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/ai-recommendation-bias.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/ai-reporting-lines-executive-incentives.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/alphaproof-signal-binary-scope.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/amazon-ergo-open-weights-and-service-license.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/anthropic-amended-filing-compute-commitments.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/anthropic-s1-board-control.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/anthropic-training-delay-and-roadmap.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/asic-ai-cold-calls-sales-oversight.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/asterism-multi-image-reasoning-shortcuts.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/authorization-agent-boundaries.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/autorefine-code-judge-workflow-outcomes.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/aws-quick-source-linked-document-edits.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/calibrated-disposition-drift.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/carag-required-clause-evidence.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/carbon-arc-pipeline-generation-and-delivery.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/catalog-field-grounding.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/cellgemma-cell-context-and-lab-validation.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/china-ai-overseas-compute-constraint.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/ciso-survey-security-deployment.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/citation-relevance-verification.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/claude-batch-review-evidence.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/claude-fable-5-2-copilot-approval.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/claude-meetings-google-meet-beta.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/claude-shared-workspaces-data-access.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/claude-watermark-rollout-detection-limits.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/cloudflare-cache-isolation-tests.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/coding-agents-first-correct-patch.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/confidence-gates-automation-distribution-shift.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/confidential-containers-gpu-attestation.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/context-sensitive-model-boundaries.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/coordination-agent-economics.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/copied-reports-ai-evidence.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/copilot-fusion-model-policy.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/cost-aware-ticket-routing.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/cursor-extension-persistence-recovery.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/danco-ai-software-cost-and-disruption.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/databricks-genie-ontology-business-definitions.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/datasette-llm-tracing-and-cached-token-costs.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/distillation-formatting-and-model-judges.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/doctorow-ai-control-at-work.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/earshot-browser-transcription-and-verification.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/engineering-ai-time-and-mentoring.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/enterprise-agents-role-specific-correctness.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/fowler-writing-and-understanding.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/fractile-series-c-inference-chips.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/gemini-4-hydrogen-model-routing.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/gemini-carbon-restricted-rollout.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/gemini-decisions-api-bounded-choices.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/gemini-mid-conversation-rules-and-authorization.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/gemini-omni-1-2-video-workflow.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/genie-4-preview-simulation.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/google-agent-guidance-enforcement.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/google-school-search-ai-access-controls.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/google-search-history-training-control.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/gpt-6-1-terra-computer-use-trials.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/gpt-6-cyber-scope-and-access.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/hidden-instructions-public-pages.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/intuit-nightfalcon-findings-and-business-rules.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/kapitsa-local-inference-operations.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/legospec-draft-acceptance-and-serving-speed.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/litellm-release-authority.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/llm-proxy-visibility.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/materials-structure-ml.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/mazda-ai-design-local-and-whole-vehicle-results.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/memory-needs-relevance.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/memorydojo-cross-session-poisoning.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/menlo-enterprise-ai-spending-run-rate.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/mercor-series-d-enterprise-evaluations.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/mercury-diffusion-serving.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/meta-terms-data-governance.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/microsoft-buyouts-ai-staffing.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/minimax-flash-task-economics.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/mistral-keyrings-textorca-model-and-length.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/mistral-large-4-weights-license.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/model-price-cuts-cache-accounting.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/modern-web-guidance-coding-agents.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/multiagent-review-tradeoffs.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/multilingual-safety-template-evidence.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/muse-ember-long-prompt-pricing.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/nadella-ai-cost-outcome-and-model-routing.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/nano-banana-3-targeted-image-edits.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/nebius-capacity-financing-delivery.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/nemesiis-response-and-product-exposure.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/new-york-raise-act-registration.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/notion-fireworks-ai-chat-exposure.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/nvidia-kress-interim-ceo.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/openai-alignment-evidence-and-deployment-frequency.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/openai-anthropic-cryptography-migration-targets.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/openai-aws-cyber-access-and-credits.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/openai-frontier-demand-and-completed-work.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/openai-funding-target-continuity.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/openai-grid-protectors-demand-flexibility.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/openai-linux-patch-validation.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/openai-physical-engineering-manufacturing-review.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/openai-pierre-code-review-acquisition.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/openmeter-local-ai-meter-queries.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/otknow-device-facts-and-ideal-documentation.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/partial-routing-cost-and-waiting.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/pew-task-level-adoption.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/php-old-flaws-operating-pressure.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/prompt-judge-evaluation.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/proton-engineering-workflow-bottlenecks.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/qant-photonic-energy-hardware.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/rao-ai-adoption-unserved-work.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/rba-ai-shared-operational-dependencies.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/recoverable-agent-changes.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/reynolds-uk-ai-law-and-model-access.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/ryanair-ai-productivity-cost-review.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/scarlet-video-review-workflow.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/scope-executable-policy.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/screenshot-agent-gates-and-deceptive-popups.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/skillsbench-gating-and-test-noise.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/stripe-agent-shopping-denominator.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/suse-workforce-reduction-ai-rationale.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/synthcorp-tests-data-agents-business-rules.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/tidal-ai-music-removals-and-appeals.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/turbotap-confirmed-phone-actions.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/typed-decisions.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/u-mobile-agentcore-routing-review.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/united-ai-agent-booking-restrictions.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/volta-infostealer-victim-profiling.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/voxtral-voice-workflow.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _articles/xai-pollution-lawsuit-dismissal-denied.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-18.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-19.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-20.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-21.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-22.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-23.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-24.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-25.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-26.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-27.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-28.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-29.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-30.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-10-31.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-01.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-02.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-03.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-04.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-05.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-06.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-09.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-10.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-11.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-12.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-13.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-14.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-26.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-27.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-28.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-29.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-11-30.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-12-01.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-12-02.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-12-03.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-12-04.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-12-06.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-12-07.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-12-08.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-12-09.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes _editions/2026-12-10.md",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/agent-harness-state.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/agent-harness-state.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/ai-recommendation-bias.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/ai-recommendation-bias.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/ai-reporting-lines-executive-incentives.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/ai-reporting-lines-executive-incentives.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/alphaproof-signal-binary-scope.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/alphaproof-signal-binary-scope.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/authorization-agent-boundaries.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/authorization-agent-boundaries.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/calibrated-disposition-drift.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/calibrated-disposition-drift.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/catalog-field-grounding.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/catalog-field-grounding.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/citation-relevance-verification.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/citation-relevance-verification.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/context-sensitive-model-boundaries.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/context-sensitive-model-boundaries.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/cost-aware-ticket-routing.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/cost-aware-ticket-routing.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/google-agent-guidance-enforcement.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/google-agent-guidance-enforcement.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/hidden-instructions-public-pages.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/hidden-instructions-public-pages.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/kapitsa-local-inference-operations.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/kapitsa-local-inference-operations.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/litellm-release-authority.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/litellm-release-authority.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/llm-proxy-visibility.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/llm-proxy-visibility.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/materials-structure-ml.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/materials-structure-ml.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/memory-needs-relevance.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/memory-needs-relevance.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/mercury-diffusion-serving.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/mercury-diffusion-serving.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/meta-terms-data-governance.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/meta-terms-data-governance.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/minimax-flash-task-economics.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/minimax-flash-task-economics.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/multiagent-review-tradeoffs.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/multiagent-review-tradeoffs.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/pew-task-level-adoption.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/pew-task-level-adoption.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/prompt-judge-evaluation.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/prompt-judge-evaluation.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/publication-share.png",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/publication-share.png",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/recoverable-agent-changes.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/recoverable-agent-changes.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/scope-executable-policy.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/scope-executable-policy.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/typed-decisions.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/typed-decisions.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved source bytes assets/images/voxtral-voice-workflow.webp",
+      "ok": true
+    },
+    {
+      "name": "Preserved public image assets/images/voxtral-voice-workflow.webp",
+      "ok": true
+    },
+    {
+      "name": "Complete rendered main /",
+      "ok": true
+    },
+    {
+      "name": "AI footer disclosure /",
+      "ok": true
+    },
+    {
+      "name": "Canonical URL /",
+      "ok": true
+    },
+    {
+      "name": "Matching title /",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=description] /",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:title\"] /",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:description\"] /",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:image\"] /",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:title\"] /",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:description\"] /",
+      "ok": true
+    },
+    {
+      "name": "Complete rendered main /editions/2026-12-17/",
+      "ok": true
+    },
+    {
+      "name": "AI footer disclosure /editions/2026-12-17/",
+      "ok": true
+    },
+    {
+      "name": "Canonical URL /editions/2026-12-17/",
+      "ok": true
+    },
+    {
+      "name": "Matching title /editions/2026-12-17/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=description] /editions/2026-12-17/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:title\"] /editions/2026-12-17/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:description\"] /editions/2026-12-17/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:image\"] /editions/2026-12-17/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:title\"] /editions/2026-12-17/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:description\"] /editions/2026-12-17/",
+      "ok": true
+    },
+    {
+      "name": "Complete rendered main /archive/",
+      "ok": true
+    },
+    {
+      "name": "AI footer disclosure /archive/",
+      "ok": true
+    },
+    {
+      "name": "Canonical URL /archive/",
+      "ok": true
+    },
+    {
+      "name": "Matching title /archive/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=description] /archive/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:title\"] /archive/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:description\"] /archive/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:image\"] /archive/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:title\"] /archive/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:description\"] /archive/",
+      "ok": true
+    },
+    {
+      "name": "Complete rendered main /search/",
+      "ok": true
+    },
+    {
+      "name": "AI footer disclosure /search/",
+      "ok": true
+    },
+    {
+      "name": "Canonical URL /search/",
+      "ok": true
+    },
+    {
+      "name": "Matching title /search/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=description] /search/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:title\"] /search/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:description\"] /search/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:image\"] /search/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:title\"] /search/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:description\"] /search/",
+      "ok": true
+    },
+    {
+      "name": "Complete rendered main /about/",
+      "ok": true
+    },
+    {
+      "name": "AI footer disclosure /about/",
+      "ok": true
+    },
+    {
+      "name": "Canonical URL /about/",
+      "ok": true
+    },
+    {
+      "name": "Matching title /about/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=description] /about/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:title\"] /about/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:description\"] /about/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:image\"] /about/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:title\"] /about/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:description\"] /about/",
+      "ok": true
+    },
+    {
+      "name": "Complete rendered main /articles/gemini-titanium-access-and-test-scope/",
+      "ok": true
+    },
+    {
+      "name": "AI footer disclosure /articles/gemini-titanium-access-and-test-scope/",
+      "ok": true
+    },
+    {
+      "name": "Canonical URL /articles/gemini-titanium-access-and-test-scope/",
+      "ok": true
+    },
+    {
+      "name": "Matching title /articles/gemini-titanium-access-and-test-scope/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=description] /articles/gemini-titanium-access-and-test-scope/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:title\"] /articles/gemini-titanium-access-and-test-scope/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:description\"] /articles/gemini-titanium-access-and-test-scope/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:image\"] /articles/gemini-titanium-access-and-test-scope/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:title\"] /articles/gemini-titanium-access-and-test-scope/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:description\"] /articles/gemini-titanium-access-and-test-scope/",
+      "ok": true
+    },
+    {
+      "name": "Complete rendered main /articles/lmcache-two-node-cache-and-throughput/",
+      "ok": true
+    },
+    {
+      "name": "AI footer disclosure /articles/lmcache-two-node-cache-and-throughput/",
+      "ok": true
+    },
+    {
+      "name": "Canonical URL /articles/lmcache-two-node-cache-and-throughput/",
+      "ok": true
+    },
+    {
+      "name": "Matching title /articles/lmcache-two-node-cache-and-throughput/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=description] /articles/lmcache-two-node-cache-and-throughput/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:title\"] /articles/lmcache-two-node-cache-and-throughput/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:description\"] /articles/lmcache-two-node-cache-and-throughput/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:image\"] /articles/lmcache-two-node-cache-and-throughput/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:title\"] /articles/lmcache-two-node-cache-and-throughput/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:description\"] /articles/lmcache-two-node-cache-and-throughput/",
+      "ok": true
+    },
+    {
+      "name": "Complete rendered main /articles/gemini-live-duplex-and-conversation-control/",
+      "ok": true
+    },
+    {
+      "name": "AI footer disclosure /articles/gemini-live-duplex-and-conversation-control/",
+      "ok": true
+    },
+    {
+      "name": "Canonical URL /articles/gemini-live-duplex-and-conversation-control/",
+      "ok": true
+    },
+    {
+      "name": "Matching title /articles/gemini-live-duplex-and-conversation-control/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=description] /articles/gemini-live-duplex-and-conversation-control/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:title\"] /articles/gemini-live-duplex-and-conversation-control/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:description\"] /articles/gemini-live-duplex-and-conversation-control/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[property=\"og:image\"] /articles/gemini-live-duplex-and-conversation-control/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:title\"] /articles/gemini-live-duplex-and-conversation-control/",
+      "ok": true
+    },
+    {
+      "name": "Matching meta[name=\"twitter:description\"] /articles/gemini-live-duplex-and-conversation-control/",
+      "ok": true
+    },
+    {
+      "name": "Explicit editorial lead",
+      "ok": true
+    },
+    {
+      "name": "Homepage word ceiling",
+      "ok": true
+    },
+    {
+      "name": "Article-linked TLDR",
+      "ok": true
+    },
+    {
+      "name": "Fixed edition section order",
+      "ok": true
+    },
+    {
+      "name": "No public production sections /",
+      "ok": true
+    },
+    {
+      "name": "No public production sections /editions/2026-12-17/",
+      "ok": true
+    },
+    {
+      "name": "Stable article ID art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "Reviewed headline art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "Publication byline art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "Truthful article time art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "Source links art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "Brief hero decision art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "Complete article prose art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "Stable article ID art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "Reviewed headline art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "Publication byline art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "Truthful article time art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "Source links art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "Brief hero decision art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "Complete article prose art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "Stable article ID art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "Reviewed headline art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "Publication byline art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "Truthful article time art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "Source links art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "Brief hero decision art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "Complete article prose art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "JSON feed identity art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "JSON feed title and summary art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "JSON feed original publication art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "JSON feed publication author art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "JSON feed full prose art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "RSS stable identity art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "RSS headline art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "Sitemap contains art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "Search fallback contains art_624afa75f327c5f9",
+      "ok": true
+    },
+    {
+      "name": "JSON feed identity art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "JSON feed title and summary art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "JSON feed original publication art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "JSON feed publication author art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "JSON feed full prose art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "RSS stable identity art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "RSS headline art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "Sitemap contains art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "Search fallback contains art_3546459e5362e6dc",
+      "ok": true
+    },
+    {
+      "name": "JSON feed identity art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "JSON feed title and summary art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "JSON feed original publication art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "JSON feed publication author art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "JSON feed full prose art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "RSS stable identity art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "RSS headline art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "Sitemap contains art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "Search fallback contains art_aca19848d698d837",
+      "ok": true
+    },
+    {
+      "name": "Archive edition link",
+      "ok": true
+    },
+    {
+      "name": "Pagefind bundle available",
+      "ok": true
+    },
+    {
+      "name": "About disclosure names assistance",
+      "ok": true
+    },
+    {
+      "name": "Independent publication health",
+      "ok": true
+    }
+  ],
+  "health": {
+    "ok": true,
+    "expected_edition": "2026-12-17",
+    "latest_edition": "2026-12-17",
+    "observed_at": "2026-12-17T22:39:47.799855Z",
+    "wire_checked_at": "2026-12-17T22:31:52.373440Z",
+    "wire_changed_at": "2026-12-17T22:31:52.373440Z",
+    "errors": []
+  },
+  "homepage_words": 372,
+  "urls": [
+    "https://yesterdai.tedt.org/",
+    "https://yesterdai.tedt.org/editions/2026-12-17/",
+    "https://yesterdai.tedt.org/archive/",
+    "https://yesterdai.tedt.org/search/",
+    "https://yesterdai.tedt.org/about/",
+    "https://yesterdai.tedt.org/feed.json",
+    "https://yesterdai.tedt.org/feed.xml",
+    "https://yesterdai.tedt.org/status.json",
+    "https://yesterdai.tedt.org/sitemap.xml",
+    "https://yesterdai.tedt.org/pagefind/pagefind.js",
+    "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/",
+    "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/",
+    "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/",
+    "https://yesterdai.tedt.org/assets/images/agent-harness-state.webp",
+    "https://yesterdai.tedt.org/assets/images/ai-recommendation-bias.webp",
+    "https://yesterdai.tedt.org/assets/images/ai-reporting-lines-executive-incentives.webp",
+    "https://yesterdai.tedt.org/assets/images/alphaproof-signal-binary-scope.webp",
+    "https://yesterdai.tedt.org/assets/images/authorization-agent-boundaries.webp",
+    "https://yesterdai.tedt.org/assets/images/calibrated-disposition-drift.webp",
+    "https://yesterdai.tedt.org/assets/images/catalog-field-grounding.webp",
+    "https://yesterdai.tedt.org/assets/images/citation-relevance-verification.webp",
+    "https://yesterdai.tedt.org/assets/images/context-sensitive-model-boundaries.webp",
+    "https://yesterdai.tedt.org/assets/images/cost-aware-ticket-routing.webp",
+    "https://yesterdai.tedt.org/assets/images/google-agent-guidance-enforcement.webp",
+    "https://yesterdai.tedt.org/assets/images/hidden-instructions-public-pages.webp",
+    "https://yesterdai.tedt.org/assets/images/kapitsa-local-inference-operations.webp",
+    "https://yesterdai.tedt.org/assets/images/litellm-release-authority.webp",
+    "https://yesterdai.tedt.org/assets/images/llm-proxy-visibility.webp",
+    "https://yesterdai.tedt.org/assets/images/materials-structure-ml.webp",
+    "https://yesterdai.tedt.org/assets/images/memory-needs-relevance.webp",
+    "https://yesterdai.tedt.org/assets/images/mercury-diffusion-serving.webp",
+    "https://yesterdai.tedt.org/assets/images/meta-terms-data-governance.webp",
+    "https://yesterdai.tedt.org/assets/images/minimax-flash-task-economics.webp",
+    "https://yesterdai.tedt.org/assets/images/multiagent-review-tradeoffs.webp",
+    "https://yesterdai.tedt.org/assets/images/pew-task-level-adoption.webp",
+    "https://yesterdai.tedt.org/assets/images/prompt-judge-evaluation.webp",
+    "https://yesterdai.tedt.org/assets/images/publication-share.png",
+    "https://yesterdai.tedt.org/assets/images/recoverable-agent-changes.webp",
+    "https://yesterdai.tedt.org/assets/images/scope-executable-policy.webp",
+    "https://yesterdai.tedt.org/assets/images/typed-decisions.webp",
+    "https://yesterdai.tedt.org/assets/images/voxtral-voice-workflow.webp"
+  ]
+}

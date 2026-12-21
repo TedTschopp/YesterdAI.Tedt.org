@@ -1,0 +1,39 @@
+{
+  "recorded_at": "2026-12-20T13:14:41.507011+00:00",
+  "contract_version": "2.0.3",
+  "article_contract": 2,
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-20/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/",
+    "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/",
+    "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+  ],
+  "prepared_at": "2026-12-20T13:06:16.371817Z",
+  "first_public_deployment_at": "2026-12-20T13:13:43Z",
+  "published_content_sha": "e0e3c55e80a483fd496807627d6bbdb97bc9ed95",
+  "workflow_run_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/50629498090",
+  "pages_deployment_id": 8705033104,
+  "source_decisions": {
+    "selected": 3,
+    "outside_window": 8,
+    "seven_day_duplicate": 2,
+    "editorial_priority": 3,
+    "source_access_failure": 1,
+    "unverified_original_time": 1,
+    "unverified_original_development": 1
+  },
+  "article_count": 3,
+  "shortfall": 0,
+  "formats": {
+    "brief": 3,
+    "analysis": 0
+  },
+  "new_heroes": 0,
+  "preserved_images": 28,
+  "public_checks": {
+    "passed": true,
+    "count": 373,
+    "urls": 42
+  },
+  "required_action": "None. Automation ships these evidence records through the same guarded command and verifies the final exact commit; final receipts stay in automation memory and temporary checkpoints to avoid another evidence-only deployment loop."
+}

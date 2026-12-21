@@ -1,0 +1,13 @@
+{
+  "recorded_at": "2026-12-17T22:39:48.218985Z",
+  "versions": {
+    "python": "Python 3.15.2",
+    "node": "v26.12.1",
+    "ruby": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]",
+    "bundler": "Bundler version 2.7.2"
+  },
+  "locked_gems": "Frozen bundle restored into /private/tmp/yesterdai-20261217/gems",
+  "python_requirements": "Installed from declared requirements into fresh ignored .venv",
+  "node_dependencies": "npm ci --ignore-scripts; no lock changes",
+  "scope": "No application, fixture, approved screenshot, policy, workflow, DNS, schedule or model change"
+}

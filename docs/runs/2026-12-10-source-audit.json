@@ -1,0 +1,263 @@
+{
+  "edition_date": "2026-12-10",
+  "recorded_at": "2026-12-10T15:40:50.639603Z",
+  "reader_contract": "2.0.3",
+  "article_contract": 2,
+  "writing_style": "ted-writing-style",
+  "writing_style_version": "1.0.0",
+  "mode": "technology/strategy",
+  "cutoff": "2026-12-10T05:00:00-08:00",
+  "window_start": "2026-12-09T01:00:00+00:00",
+  "prepared_at": "2026-12-10T15:38:58.058952Z",
+  "feeds": {
+    "curated": {
+      "count": 256,
+      "excluded_items": []
+    },
+    "top": {
+      "count": 80,
+      "excluded_items": []
+    }
+  },
+  "feed_checked_at": "2026-12-10T15:34:18.750962Z",
+  "candidate_count": 18,
+  "candidates": [
+    {
+      "name": "Mazda’s AI design trial improves a panel while worsening total drag",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "status": "selected",
+      "reason": "Distinct new development with complete source, verified original/public-release time and specific reader job.",
+      "article_id": "art_8e6b1c07d0ac437b",
+      "eligibility": {
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+        "published_at": "2026-12-09T16:00:00Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "OpenAI’s official news RSS gives Wed, 09 Dec 2026 16:00:00 GMT for this exact article URL; the complete original visibly dates December 9. Curated December 10 midnight is a date-only discovery placeholder. Related-story dates in page time elements do not date this article.",
+        "event": "original_publication",
+        "verified_at": "2026-12-10T15:38:58.058952Z"
+      }
+    },
+    {
+      "name": "OTKnow tests device knowledge with the right manual already supplied",
+      "url": "https://arxiv.org/abs/2612.15217",
+      "status": "selected",
+      "reason": "Distinct new development with complete source, verified original/public-release time and specific reader job.",
+      "article_id": "art_d49ffb7040ccc920",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.15217",
+        "published_at": "2026-12-10T01:00:00Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "Official cs.LG new listing for Thursday, December 10 identifies this paper as new submission [105]. The official announcement schedule places that mailing at Wednesday December 9 20:00 Eastern, December 10 01:00 UTC. Original v1 submission history separately gives December 9 16:05:04 UTC; submission is not public release. Full version 1 paper read.",
+        "event": "first_public_arxiv_release",
+        "submitted_at": "2026-12-09T16:05:04Z",
+        "verified_at": "2026-12-10T15:38:58.058952Z"
+      }
+    },
+    {
+      "name": "A screenshot-agent gate loses its error bound on deceptive pop-ups",
+      "url": "https://arxiv.org/abs/2612.14401",
+      "status": "selected",
+      "reason": "Distinct new development with complete source, verified original/public-release time and specific reader job.",
+      "article_id": "art_c1d2f417a56096a1",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.14401",
+        "published_at": "2026-12-10T01:00:00Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "Official cs.LG new listing for Thursday, December 10 identifies this paper as new submission [50]. The official announcement schedule places that mailing at Wednesday December 9 20:00 Eastern, December 10 01:00 UTC. Original v1 submission history separately gives December 9 06:02:10 UTC. Submission, public release and ranked-feed discovery are distinct. Version 1 paper, methods, results, scope and appendices read; no independent reproduction performed.",
+        "event": "first_public_arxiv_release",
+        "submitted_at": "2026-12-09T06:02:10Z",
+        "verified_at": "2026-12-10T15:38:58.058952Z"
+      }
+    },
+    {
+      "name": "CBA agentic data lineage",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+      "status": "outside_window",
+      "reason": "Original article:published_time and visible time give December 7 08:45:13-08:00; modified time is identical. A December 9 curated date does not renew the original.",
+      "original_published_at": "2026-12-07T16:45:13Z"
+    },
+    {
+      "name": "LangChain ticketing systems",
+      "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+      "status": "outside_window",
+      "reason": "Original Article JSON-LD datePublished is December 6 22:21 UTC, modified 18 seconds later. No later substantive update verified.",
+      "original_published_at": "2026-12-06T22:21:00Z"
+    },
+    {
+      "name": "Muse Ember 1.1",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "status": "outside_window",
+      "reason": "Original BlogPosting JSON-LD and article metadata give December 8 00:00 UTC; visible date is December 8. No later substantive update verified.",
+      "original_published_at": "2026-12-08T00:00:00Z"
+    },
+    {
+      "name": "Cohere Transcribe 2",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "status": "outside_window",
+      "reason": "Original BlogPosting datePublished gives December 7 14:00:59.654 UTC. This release also precedes yesterday’s Earshot report and cannot be made new by the curated December 9 placeholder.",
+      "original_published_at": "2026-12-07T14:00:59.654Z"
+    },
+    {
+      "name": "Theta weight-space model",
+      "url": "https://weightspacelabs.ai/theta/",
+      "status": "unresolved_original_time",
+      "reason": "Original release label and citation metadata date December 8, without exact time or an evidenced timezone. The entire original day cannot be placed within this window. Ranked December 9 discovery does not control eligibility.",
+      "original_date": "2026-12-08"
+    },
+    {
+      "name": "Unhobbling agent harnesses",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "status": "unresolved_original_time",
+      "reason": "Original BlogPosting datePublished and article metadata supply December 8 date only. No exact original time or later substantive update verified; cannot establish whole-day eligibility.",
+      "original_date": "2026-12-08"
+    },
+    {
+      "name": "ICONIQ product velocity",
+      "url": "https://www.iconiq.com/growth/insights/product-velocity-is-the-new-pipeline",
+      "status": "unresolved_original_time",
+      "reason": "Readable original essay supplies no verified original publication timestamp in metadata, JSON-LD or visible time. The curated December 10 midnight is a discovery placeholder."
+    },
+    {
+      "name": "OpenRouter State of AI",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "status": "unresolved_original_time",
+      "reason": "Original report identifies December 2026 without a precise publication time. No original clock verified; curated discovery date is insufficient."
+    },
+    {
+      "name": "Neocognition continual learning",
+      "url": "https://neocognition.io/blog/continual-learning-is-world-modeling",
+      "status": "incomplete_original",
+      "reason": "Direct original returns title/description metadata but an empty readable body. Complete content and original date were not verified. Not treated as quiet news."
+    },
+    {
+      "name": "Forgetting evaluation audit",
+      "url": "https://arxiv.org/abs/2612.14433",
+      "status": "screened_not_selected",
+      "reason": "Read abstract and v1 submission history (December 9 06:33:31 UTC). Full-paper review and release-date verification were not completed for this candidate; three other distinct reader jobs were supported. No exhaustion claim."
+    },
+    {
+      "name": "FINCH 2.0",
+      "url": "https://arxiv.org/abs/2612.14463",
+      "status": "screened_not_selected",
+      "reason": "Read abstract and v1 submission history (December 9 07:02:43 UTC). Full-paper review and release-date verification were not completed for this candidate; three other distinct reader jobs were supported."
+    },
+    {
+      "name": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "status": "prior_coverage_duplicate",
+      "reason": "Complete prior article read; current feed supplies no later substantive development.",
+      "prior_article_id": "art_7bf182a7c57873d1"
+    },
+    {
+      "name": "Danco software economics",
+      "url": "https://x.com/Alex_Danco/status/2129957451847864729",
+      "status": "prior_coverage_duplicate",
+      "reason": "Complete prior article read; current feed supplies no later substantive development.",
+      "prior_article_id": "art_99190fc08c515a78"
+    },
+    {
+      "name": "Carbon Arc pipeline generation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+      "status": "prior_coverage_duplicate",
+      "reason": "Complete prior article read; current feed supplies no later substantive development.",
+      "prior_article_id": "art_970eb7cfb3aeecff"
+    },
+    {
+      "name": "Distillation and formatting",
+      "url": "https://arxiv.org/abs/2612.10488",
+      "status": "prior_coverage_duplicate",
+      "reason": "Complete prior article read; current feed supplies no later substantive development.",
+      "prior_article_id": "art_e8fe3514b24d4b29"
+    }
+  ],
+  "candidate_counts": {
+    "selected": 3,
+    "outside_window": 4,
+    "unresolved_original_time": 4,
+    "incomplete_original": 1,
+    "screened_not_selected": 2,
+    "prior_coverage_duplicate": 4
+  },
+  "selection": {
+    "article_count": 3,
+    "target": [
+      3,
+      5
+    ],
+    "shortfall": 0,
+    "stop_reason": "Three distinct fully supported reader jobs found after continuing beyond old and unresolved originals in both feeds. No candidate-exhaustion or quiet-news claim.",
+    "lead_article_id": "art_8e6b1c07d0ac437b",
+    "articles": [
+      {
+        "path": "_articles/mazda-ai-design-local-and-whole-vehicle-results.md",
+        "article_id": "art_8e6b1c07d0ac437b",
+        "title": "Mazda’s AI design trial improves a panel while worsening total drag",
+        "words": 311,
+        "format": "brief",
+        "hero": "omitted before drafting; focused brief",
+        "source_type": "vendor",
+        "eligibility": {
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "published_at": "2026-12-09T16:00:00Z",
+          "precision": "second",
+          "verification": "publisher_api",
+          "evidence": "OpenAI’s official news RSS gives Wed, 09 Dec 2026 16:00:00 GMT for this exact article URL; the complete original visibly dates December 9. Curated December 10 midnight is a date-only discovery placeholder. Related-story dates in page time elements do not date this article.",
+          "event": "original_publication",
+          "verified_at": "2026-12-10T15:38:58.058952Z"
+        },
+        "reader_job": "What should an engineering leader verify when an AI optimization improves one component’s score?"
+      },
+      {
+        "path": "_articles/otknow-device-facts-and-ideal-documentation.md",
+        "article_id": "art_d49ffb7040ccc920",
+        "title": "OTKnow tests device knowledge with the right manual already supplied",
+        "words": 307,
+        "format": "brief",
+        "hero": "omitted before drafting; focused brief",
+        "source_type": "preprint",
+        "eligibility": {
+          "url": "https://arxiv.org/abs/2612.15217",
+          "published_at": "2026-12-10T01:00:00Z",
+          "precision": "second",
+          "verification": "visible",
+          "evidence": "Official cs.LG new listing for Thursday, December 10 identifies this paper as new submission [105]. The official announcement schedule places that mailing at Wednesday December 9 20:00 Eastern, December 10 01:00 UTC. Original v1 submission history separately gives December 9 16:05:04 UTC; submission is not public release. Full version 1 paper read.",
+          "event": "first_public_arxiv_release",
+          "submitted_at": "2026-12-09T16:05:04Z",
+          "verified_at": "2026-12-10T15:38:58.058952Z"
+        },
+        "reader_job": "What does a device-knowledge benchmark establish before an organization pilots a local AI assistant for operational technology?"
+      },
+      {
+        "path": "_articles/screenshot-agent-gates-and-deceptive-popups.md",
+        "article_id": "art_c1d2f417a56096a1",
+        "title": "A screenshot-agent gate loses its error bound on deceptive pop-ups",
+        "words": 314,
+        "format": "brief",
+        "hero": "omitted before drafting; focused brief",
+        "source_type": "preprint",
+        "eligibility": {
+          "url": "https://arxiv.org/abs/2612.14401",
+          "published_at": "2026-12-10T01:00:00Z",
+          "precision": "second",
+          "verification": "visible",
+          "evidence": "Official cs.LG new listing for Thursday, December 10 identifies this paper as new submission [50]. The official announcement schedule places that mailing at Wednesday December 9 20:00 Eastern, December 10 01:00 UTC. Original v1 submission history separately gives December 9 06:02:10 UTC. Submission, public release and ranked-feed discovery are distinct. Version 1 paper, methods, results, scope and appendices read; no independent reproduction performed.",
+          "event": "first_public_arxiv_release",
+          "submitted_at": "2026-12-09T06:02:10Z",
+          "verified_at": "2026-12-10T15:38:58.058952Z"
+        },
+        "reader_job": "What should a computer-agent owner measure when a click guardrail appears to meet its error target?"
+      }
+    ],
+    "analyses": 0,
+    "quick_hits": 0,
+    "new_heroes": 0,
+    "hero_generation_attempts": 0,
+    "hero_decision": "Three focused briefs chosen before drafting; all attached existing heroes preserved."
+  },
+  "headline_policy": "Current explicit user AP sentence-style instruction governs new copy; older checked-in title-case policy and archives remain unchanged.",
+  "authorship": "Publication byline and existing truthful AI footer/About disclosure preserved. No invented Ted experience, opinion or personal review.",
+  "novelty": "Mazda is a new December 9 automotive collaboration report, distinct from the October physical-engineering announcement and December 6 mentoring interviews. OTKnow evaluates device facts and ideal context; the click-gate study tests visual execution. Neither repeats prior read-only enterprise-role or alignment-program coverage."
+}

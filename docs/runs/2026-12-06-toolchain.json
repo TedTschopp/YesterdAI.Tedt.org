@@ -1,0 +1,10 @@
+{
+  "recorded_at": "2026-12-06T17:40:48.107627Z",
+  "versions": {
+    "python": "Python 3.14.10",
+    "node": "v26.12.1",
+    "ruby": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]"
+  },
+  "dependencies": "Ignored dependencies cloned copy-on-write from the completed December 4 worktree; existing locked Ruby gems reused. No dependency or application changes.",
+  "gem_path": "/tmp/yesterdai-20261203/gems:/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0"
+}

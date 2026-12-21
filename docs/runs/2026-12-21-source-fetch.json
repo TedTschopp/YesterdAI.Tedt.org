@@ -1,0 +1,570 @@
+{
+  "recorded_at": "2026-12-21T13:13:10.213506Z",
+  "fetches": [
+    {
+      "key": "arxiv-schedule",
+      "url": "https://info.arxiv.org/help/availability.html",
+      "fetched_at": "2026-12-21T13:08:29.920871+00:00",
+      "status": 200,
+      "final_url": "https://info.arxiv.org/help/availability.html",
+      "sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990",
+      "title": "Availability of submissions - arXiv info",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/arxiv-schedule.json"
+    },
+    {
+      "key": "cancel",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "fetched_at": "2026-12-21T13:08:29.920908+00:00",
+      "status": 200,
+      "final_url": "https://verne.sh/goodbye-anthropic/",
+      "sha256": "6329240696950230a43e650592d9addba0ffc98110370295330aa051fc75cf2e",
+      "title": "Goodbye, Anthropic — verne.sh",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-20"
+        }
+      ],
+      "jsonld": [
+        "{\"@context\": \"https://schema.org\", \"@type\": \"TechArticle\", \"headline\": \"Goodbye, Anthropic\", \"description\": \"Since March of 2024 I've spent $5,945.90 and hundreds of hours with Claude. Today I'm canceling all of my subscriptions, exporting my data, and deleting the app.\", \"datePublished\": \"2026-12-20\", \"image\": \"https://verne.sh/goodbye-anthropic/og.png\", \"url\": \"https://verne.sh/goodbye-anthropic/\", \"author\": {\"@type\": \"Person\", \"name\": \"verne\", \"url\": \"https://verne.sh\"}}"
+      ],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/cancel.json"
+    },
+    {
+      "key": "cedar-abs",
+      "url": "https://arxiv.org/abs/2612.29911",
+      "fetched_at": "2026-12-21T13:08:29.920776+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.29911",
+      "sha256": "ab4862fac7f15736f3fe4cbb8d3dde10e648ddceb816f866acb60381395444dc",
+      "title": "[2612.29911] Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
+      "metadata": [
+        {
+          "property": "og:description",
+          "content": "AI agentic autonomy must remain within organizational, safety, privacy, and operational constraints while in production. As policy decisions may depend on various surfaces of the agent environment, e.g., tool arguments, user attributes, session state, and semantic signals derived from agent inputs or outputs, natural-language instructions or direct policy-to-code translation alone are inadequate for reliable governance enforcement. We present an environment-aware framework that first constructs policy-relevant agent environments and generates natural-language governance policies over them. Given a policy and its environment, our compiler then builds the information needed for enforcement and translates the policy into executable Cedar, a formal authorization language to write policies. Across 20 domains and 12k policies, our framework achieves 98.9\\% schema-valid compilation and 92.6\\% closed-loop authorization accuracy and shows that reliable agent governance depends on grounding policies in the runtime environment in which they are enforced."
+        },
+        {
+          "name": "citation_author",
+          "content": "Shahriar, Sadat"
+        },
+        {
+          "name": "citation_author",
+          "content": "Shang, Chao"
+        },
+        {
+          "name": "citation_author",
+          "content": "Du, Wanyu"
+        },
+        {
+          "name": "citation_author",
+          "content": "Dong, Rui"
+        },
+        {
+          "name": "citation_author",
+          "content": "Bai, Min"
+        },
+        {
+          "name": "citation_author",
+          "content": "Swamy, Sandesh"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/18"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/18"
+        },
+        {
+          "name": "citation_abstract",
+          "content": "AI agentic autonomy must remain within organizational, safety, privacy, and operational constraints while in production. As policy decisions may depend on various surfaces of the agent environment, e.g., tool arguments, user attributes, session state, and semantic signals derived from agent inputs or outputs, natural-language instructions or direct policy-to-code translation alone are inadequate for reliable governance enforcement. We present an environment-aware framework that first constructs policy-relevant agent environments and generates natural-language governance policies over them. Given a policy and its environment, our compiler then builds the information needed for enforcement and translates the policy into executable Cedar, a formal authorization language to write policies. Across 20 domains and 12k policies, our framework achieves 98.9\\% schema-valid compilation and 92.6\\% closed-loop authorization accuracy and shows that reliable agent governance depends on grounding policies in the runtime environment in which they are enforced."
+        }
+      ],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/cedar-abs.json"
+    },
+    {
+      "key": "cedar",
+      "url": "https://arxiv.org/html/2612.29911v1",
+      "fetched_at": "2026-12-21T13:08:29.920811+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.29911v1",
+      "sha256": "9ec62db82885a1e25c56f8f56b6c064e447eea902f92139d4c4b26ba3e9eb01c",
+      "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/cedar.json"
+    },
+    {
+      "key": "conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "fetched_at": "2026-12-21T13:07:29.376865+00:00",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/conjectures",
+      "sha256": "c1270ce3b768544b4f06306d07a8226d7a062f3c9673fb7efa94ccdbe939dcec",
+      "title": "Introducing Claude Conjectures \\ Anthropic",
+      "metadata": [],
+      "jsonld": [],
+      "times": [
+        {
+          "attributes": {
+            "datetime": "2026-12-17"
+          },
+          "text": "Dec 17, 2026"
+        }
+      ],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/conjectures.json"
+    },
+    {
+      "key": "cs-list",
+      "url": "https://arxiv.org/list/cs/new",
+      "fetched_at": "2026-12-21T13:08:29.920842+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/list/cs/new",
+      "sha256": "1282b376d83056d699624a00bc0e646235b883644e5eb8dd7b712d39e1224b20",
+      "title": "Computer Science",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/cs-list.json"
+    },
+    {
+      "key": "drift",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "fetched_at": "2026-12-21T13:07:29.376614+00:00",
+      "status": 200,
+      "final_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "sha256": "e90d2669b23f26e5c3a086095d8721b14c2e80d56326742d9be1998040d29fcd",
+      "title": "Unexpected goal drift during use of an internal model outside its approved safety case | OpenAI",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/drift.json"
+    },
+    {
+      "key": "duogate-abs",
+      "url": "https://arxiv.org/abs/2612.29806",
+      "fetched_at": "2026-12-21T13:09:36.008847+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.29806",
+      "sha256": "eeb07063968b0fd715b3bfbd5c18c59e683aacb3a8529306317fb0d18f4b8416",
+      "title": "[2612.29806] DuoGate: Action and Context Control for Reliable Language Agents",
+      "metadata": [
+        {
+          "property": "og:description",
+          "content": "LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when an interaction warrants learning and which lessons to retain. We introduce DuoGate, a framework that connects action control with selective context adaptation through execution feedback. Its action branch checks selected proposals against available evidence, directs recovery toward detected gaps, and preserves correction feedback for learning. Its context branch uses outcomes and execution signals to select learning updates. For these updates, a reflection and curation workflow derives candidate guidance from the interaction and correction reasons. Separate admission checks screen this guidance before it enters a playbook for later prompts, so an intervention need not become a retained lesson. We evaluate DuoGate on AppWorld, $τ^2$-Bench, and Terminal-Bench 2, finding higher mean completion than the adaptive context baseline across all three benchmarks. With MiniMax M2.7, DuoGate raises AppWorld task completion from the baseline's 60.7% to 69.2% and scenario completion from 41.7% to 54.2%. These results demonstrate the complementary benefits of action control and context adaptation, highlighting correction feedback as an effective signal for learning from execution."
+        },
+        {
+          "name": "twitter:description",
+          "content": "LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome...."
+        },
+        {
+          "name": "citation_author",
+          "content": "Guo, Han"
+        },
+        {
+          "name": "citation_author",
+          "content": "Chen, Mingshi"
+        },
+        {
+          "name": "citation_author",
+          "content": "Xie, Pengtao"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/18"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/18"
+        },
+        {
+          "name": "citation_abstract",
+          "content": "LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when an interaction warrants learning and which lessons to retain. We introduce DuoGate, a framework that connects action control with selective context adaptation through execution feedback. Its action branch checks selected proposals against available evidence, directs recovery toward detected gaps, and preserves correction feedback for learning. Its context branch uses outcomes and execution signals to select learning updates. For these updates, a reflection and curation workflow derives candidate guidance from the interaction and correction reasons. Separate admission checks screen this guidance before it enters a playbook for later prompts, so an intervention need not become a retained lesson. We evaluate DuoGate on AppWorld, $\\tau^2$-Bench, and Terminal-Bench 2, finding higher mean completion than the adaptive context baseline across all three benchmarks. With MiniMax M2.7, DuoGate raises AppWorld task completion from the baseline's 60.7% to 69.2% and scenario completion from 41.7% to 54.2%. These results demonstrate the complementary benefits of action control and context adaptation, highlighting correction feedback as an effective signal for learning from execution."
+        }
+      ],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/duogate-abs.json"
+    },
+    {
+      "key": "duogate",
+      "url": "https://arxiv.org/html/2612.29806v1",
+      "fetched_at": "2026-12-21T13:09:36.008883+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.29806v1",
+      "sha256": "56ec1299aa5c1a50da645c7060a0a52dd2f5ebd4ea78fc15e31f7e8ebc685db0",
+      "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/duogate.json"
+    },
+    {
+      "key": "epic",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "fetched_at": "2026-12-21T13:07:29.377067+00:00",
+      "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/epic.json"
+    },
+    {
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "retrieved_via": "system curl with certificate verification",
+      "sha256": "893a87a80b641e9b3bc9169f5660c1187e598f3478e21b5e4dbd3b3fac2c8d46",
+      "metadata": [
+        {
+          "class": [
+            "elastic"
+          ],
+          "name": "firstpublishdate",
+          "content": "2026-12-21"
+        },
+        {
+          "class": [
+            "elastic"
+          ],
+          "name": "dateuser",
+          "content": "2026-12-09T00:00:00Z"
+        },
+        {
+          "class": [
+            "elastic"
+          ],
+          "name": "aemPublishPageURL",
+          "content": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+        }
+      ],
+      "jsonld": [
+        "\n          {\"dateline\":\"9 Dec 2026 | London,GBR\",\"mainEntityOfPage\":\"/content/ey-sites/ey-com/en_gl/home/newsroom\",\"keywords\":\"Sustainability,Automotive\",\"headline\":\"<p>EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned</p>\\r\\n\",\"image\":\"/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg\",\"dateModified\":\"2026-12-08\",\"dateCreated\":\"2026-12-09\",\"datePublished\":\"2026-12-09\",\"thumbnailUrl\":\"/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg\",\"inLanguage\":\"en\",\"publisher\":{\"name\":\"EY\",\"logo\":{\"url\":\"http://www.ey.com/ecimages/EY.gif\",\"@context\":\"http://schema.org\",\"@type\":\"ImageObject\"},\"@context\":\"http://schema.org\",\"@type\":\"Organization\"},\"author\":[{\"name\":\"Laura Furness\",\"url\":\"https://www.ey.com/en_gl/people/laura-furness\",\"image\":\"/content/dam/content-fragments/ey-unified-site/ey-com/people/global/en/images/l/ey-laura-furness-meta.jpg\",\"@context\":\"http://schema.org\",\"@type\":\"Person\"}],\"@context\":\"http://schema.org\",\"@type\":\"NewsArticle\",\"@id\":\"NewsArticle\"}\n        ",
+        "\n          {\"@context\":\"http://schema.org\",\"@type\":\"WebPage\",\"name\":\"EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned\",\"description\":\"LONDON, 9 DECEMBER 2026. The EY 2026 Work Reimagined Survey, a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well.\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"EY\"}}\n        "
+      ],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/ey-recovered.json"
+    },
+    {
+      "key": "ey",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "fetched_at": "2026-12-21T13:07:29.375987+00:00",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1035)>",
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/ey.json"
+    },
+    {
+      "key": "gemini-titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "fetched_at": "2026-12-21T13:07:29.377128+00:00",
+      "status": 200,
+      "final_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "sha256": "82e7256ccc9ddb03735a9e6cf8bee5b6cf386df23a8bcdfffc5af0cc39b34983",
+      "title": "How I Got a Live Feed of Everyone’s Gemini Chat Titles | Paul Koeck",
+      "metadata": [
+        {
+          "name": "description",
+          "content": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account."
+        },
+        {
+          "name": "author",
+          "content": "Paul Koeck"
+        },
+        {
+          "property": "og:description",
+          "content": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-19T00:00:00.000Z"
+        },
+        {
+          "name": "twitter:description",
+          "content": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account."
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":\"https://schema.org\",\"@graph\":[{\"url\":\"https://paul.koeck.dev/writeups/gemini-chat-titles\",\"description\":\"If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\",\"inLanguage\":\"en\",\"isPartOf\":{\"@id\":\"https://paul.koeck.dev/#website\"},\"@type\":\"Article\",\"headline\":\"How I Got a Live Feed of Everyone’s Gemini Chat Titles\",\"datePublished\":\"2026-12-19T00:00:00.000Z\",\"keywords\":[\"Access Control\",\"Information Disclosure\",\"Google VRP\"],\"mainEntityOfPage\":\"https://paul.koeck.dev/writeups/gemini-chat-titles\",\"publisher\":{\"@id\":\"https://paul.koeck.dev/about#paul\"},\"image\":\"https://paul.koeck.dev/og/gemini-chat-titles.png\",\"author\":{\"@type\":\"Person\",\"@id\":\"https://paul.koeck.dev/about#paul\",\"url\":\"https://paul.koeck.dev/about\",\"name\":\"Paul Koeck\",\"alternateName\":[\"Paul Köck\",\"poeck\"],\"givenName\":\"Paul\",\"familyName\":\"Köck\",\"jobTitle\":\"Security researcher and full-stack developer\",\"homeLocation\":{\"@type\":\"City\",\"name\":\"Vienna\",\"containedInPlace\":{\"@type\":\"Country\",\"name\":\"Austria\"}},\"sameAs\":[\"https://github.com/poeck\",\"https://hackerone.com/poeck?type=user\",\"https://bugcrowd.com/h/poeck\",\"https://bughunters.google.com/profile/f9f0566d-7a1a-4d9e-b230-4b96fb02737d\",\"https://www.linkedin.com/in/paul-koeck/\",\"https://x.com/pauxels\",\"https://matrix.to/#/@paul:koeck.dev\"]}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://paul.koeck.dev/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Writeups\",\"item\":\"https://paul.koeck.dev/writeups\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How I Got a Live Feed of Everyone’s Gemini Chat Titles\",\"item\":\"https://paul.koeck.dev/writeups/gemini-chat-titles\"}]}]}"
+      ],
+      "times": [
+        {
+          "attributes": {
+            "datetime": "2026-12-19T00:00:00.000Z",
+            "data-astro-cid-rylpljjm": ""
+          },
+          "text": "Dec 19, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "micro"
+            ],
+            "datetime": "2026-09-07",
+            "data-astro-cid-3xih677i": ""
+          },
+          "text": "Sep 7, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "micro"
+            ],
+            "datetime": "2026-09-10",
+            "data-astro-cid-3xih677i": ""
+          },
+          "text": "Sep 10, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "micro"
+            ],
+            "datetime": "2026-11-19",
+            "data-astro-cid-3xih677i": ""
+          },
+          "text": "Nov 19, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "micro"
+            ],
+            "datetime": "2026-11-28",
+            "data-astro-cid-3xih677i": ""
+          },
+          "text": "Nov 28, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "micro"
+            ],
+            "datetime": "2026-12-03",
+            "data-astro-cid-3xih677i": ""
+          },
+          "text": "Dec 3, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "micro"
+            ],
+            "datetime": "2026-12-12",
+            "data-astro-cid-3xih677i": ""
+          },
+          "text": "Dec 12, 2026"
+        }
+      ],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/gemini-titles.json"
+    },
+    {
+      "key": "gil",
+      "url": "https://x.com/eladgil/status/2133665154470683001",
+      "fetched_at": "2026-12-21T13:07:29.376917+00:00",
+      "status": 200,
+      "final_url": "https://x.com/eladgil/status/2133665154470683001",
+      "sha256": "fd2dc94dcf1c5d80ef53960059b17ba2b1d45421453f18947f787574759bc9aa",
+      "title": "X",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/gil.json"
+    },
+    {
+      "key": "glimmer",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "fetched_at": "2026-12-21T13:07:29.376704+00:00",
+      "status": 200,
+      "final_url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "sha256": "c30577b9b3a54ae7608acc4cb7f6bdedbfdb19381e0c16ed4f59b8013e699359",
+      "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Meta Superintelligence Labs"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "property": "article:author",
+          "content": "Meta Superintelligence Labs"
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"@id\":\"https://research.meta.ai/blog/muse-glimmer-1-5#article\",\"url\":\"https://research.meta.ai/blog/muse-glimmer-1-5\",\"mainEntityOfPage\":\"https://research.meta.ai/blog/muse-glimmer-1-5\",\"headline\":\"Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models\",\"description\":\"Muse Glimmer 1.5 is a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU.\",\"inLanguage\":\"en-US\",\"datePublished\":\"2026-12-18T00:00:00.000Z\",\"dateModified\":\"2026-12-18T00:00:00.000Z\",\"author\":[{\"@type\":\"Organization\",\"name\":\"Meta Superintelligence Labs\"}],\"publisher\":{\"@type\":\"Organization\",\"name\":\"Meta AI\",\"url\":\"https://ai.meta.com/\"},\"isPartOf\":{\"@type\":\"Blog\",\"name\":\"Meta AI Research\",\"url\":\"https://research.meta.ai/blog\"},\"about\":[{\"@type\":\"Thing\",\"name\":\"AI systems\"},{\"@type\":\"Thing\",\"name\":\"Language models\"},{\"@type\":\"Thing\",\"name\":\"Efficient AI\"},{\"@type\":\"Thing\",\"name\":\"Evaluation\"},{\"@type\":\"Thing\",\"name\":\"Multimodal AI\"}],\"keywords\":\"AI systems, Language models, Efficient AI, Evaluation, Multimodal AI\",\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://research.meta.ai/articles/muse-glimmer-1-5/hero/blog-header-light-v2.webp\",\"width\":2560,\"height\":1440,\"caption\":\"Fine blue lines form a spiral around a central square, with scattered points of light.\"},\"copyrightHolder\":{\"@type\":\"Organization\",\"name\":\"Meta Platforms, Inc.\",\"url\":\"https://about.meta.com/\"}}"
+      ],
+      "times": [
+        {
+          "attributes": {
+            "datetime": "2026-12-18"
+          },
+          "text": "December 18, 2026"
+        }
+      ],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/glimmer.json"
+    },
+    {
+      "key": "newslabs-abs",
+      "url": "https://arxiv.org/abs/2612.30496",
+      "fetched_at": "2026-12-21T13:09:36.008277+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.30496",
+      "sha256": "f426f091b8c1c529cfbf0a7f63f1a20c6761e08b7bf8c282a6c874fd0a85c1d3",
+      "title": "[2612.30496] The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists",
+      "metadata": [
+        {
+          "property": "og:description",
+          "content": "A newsroom that puts a language model behind a writing tool needs to know how often that model's stories can be published without correction, how long an editor waits for them and what they cost. General benchmarks answer none of these questions, and audits of consumer assistants show that a problem exists without saying which model to use. We describe the method behind the NewsLabs Leaderboard, which measures models on the work itself. The test instances are requests that editors made in the NewsLabs product, captured as the product sent them and replayed unchanged to every model. Each request carries its own definition of a correct answer (its sources, the structure and length of the story and the newsroom's house style), which we turn into checks in six areas: facts, quotes, links, structure, length and style. Checking has three stages. A program decides everything that can be counted or parsed; a model-based judge answers narrow questions about short passages, citing the source sentences that support each claim; and a person confirms or dismisses every flagged error. A story counts as correct only when no confirmed error remains, and every result is reported with the time to the first words, the time to the full story and the cost at list prices. Transcription is tested separately on parliamentary debate against hand-corrected references, with the word error rate reported overall and per speaker. A snapshot of December 2026, with ten model setups from six makers, illustrates what a release reports and how far its numbers can be trusted at the present sample size. Such results change with every model release; the method is what this paper is about, and we give its definitions, statistical treatment and limits in full."
+        },
+        {
+          "name": "twitter:description",
+          "content": "A newsroom that puts a language model behind a writing tool needs to know how often that model's stories can be published without correction, how long an editor waits for them and what they cost...."
+        },
+        {
+          "name": "citation_author",
+          "content": "Nad, Bruno"
+        },
+        {
+          "name": "citation_author",
+          "content": "Sankovic, Paulo"
+        },
+        {
+          "name": "citation_author",
+          "content": "Muzic, Ivan"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/18"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/18"
+        },
+        {
+          "name": "citation_abstract",
+          "content": "A newsroom that puts a language model behind a writing tool needs to know how often that model's stories can be published without correction, how long an editor waits for them and what they cost. General benchmarks answer none of these questions, and audits of consumer assistants show that a problem exists without saying which model to use. We describe the method behind the NewsLabs Leaderboard, which measures models on the work itself. The test instances are requests that editors made in the NewsLabs product, captured as the product sent them and replayed unchanged to every model. Each request carries its own definition of a correct answer (its sources, the structure and length of the story and the newsroom's house style), which we turn into checks in six areas: facts, quotes, links, structure, length and style. Checking has three stages. A program decides everything that can be counted or parsed; a model-based judge answers narrow questions about short passages, citing the source sentences that support each claim; and a person confirms or dismisses every flagged error. A story counts as correct only when no confirmed error remains, and every result is reported with the time to the first words, the time to the full story and the cost at list prices. Transcription is tested separately on parliamentary debate against hand-corrected references, with the word error rate reported overall and per speaker. A snapshot of December 2026, with ten model setups from six makers, illustrates what a release reports and how far its numbers can be trusted at the present sample size. Such results change with every model release; the method is what this paper is about, and we give its definitions, statistical treatment and limits in full."
+        }
+      ],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/newslabs-abs.json"
+    },
+    {
+      "key": "newslabs",
+      "url": "https://arxiv.org/html/2612.30496v1",
+      "fetched_at": "2026-12-21T13:09:36.008782+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.30496v1",
+      "sha256": "4fe5a8c72edbe1797069614e14d166196dbfd2970ae013c3e9239b3eb39e1294",
+      "title": "1 Introduction",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/newslabs.json"
+    },
+    {
+      "key": "openai-rss",
+      "url": "https://openai.com/news/rss.xml",
+      "fetched_at": "2026-12-21T13:08:29.920352+00:00",
+      "status": 200,
+      "final_url": "https://openai.com/news/rss.xml",
+      "sha256": "eddf7b0275159988c1096481d0a592938a4b837ac151c7fe8c299b7598cf69db",
+      "title": "<![CDATA[OpenAI News]]>",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/openai-rss.json"
+    },
+    {
+      "key": "orchelio-abs",
+      "url": "https://arxiv.org/abs/2612.29874",
+      "fetched_at": "2026-12-21T13:08:29.920669+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.29874",
+      "sha256": "7d1df826535cd92dea7e89ed69cbe7dc3ba28b0d818caa6cd005ef487380b625",
+      "title": "[2612.29874] Orchelio: Priority-Aware, Prompt-Blind Routing across Local and Commercial LLMs",
+      "metadata": [
+        {
+          "property": "og:description",
+          "content": "Large language models (LLMs) vary widely in capability, cost, and latency, spanning local open-weight models and commercial APIs whose prices differ by two orders of magnitude. Frontier models earn their price on hard requests, but not every request is hard, so routing each request to a suitable model saves cost and time at little loss of accuracy. But existing routers optimise one trade-off, go stale as models change, split local from commercial models, or read the prompt. We present Orchelio, a router that matches each request to a model or combination of models across local and commercial LLMs under a user-set priority over quality, cost, and speed. Software on the user's machine classifies each request into a small set of categories and sends only a short feature record to a cloud service, which holds a centrally measured performance table and returns an execution plan to run locally with the user's own keys. Prompts and responses never reach the cloud. We test 30 open-weight and 10 commercial models on four benchmark families. Against always calling the most expensive commercial model, a balanced priority retains 95-98% of the accuracy at 2-20% of the cost on all four families, a saving of 80-98%; a priority on quality retains 99-102% of the accuracy at 71-83% of the cost on three of the four; and a priority on speed cuts response time to 42-56% on three families at 98-101% of the accuracy. On a 24 GB GPU, the balanced priority over the open-weight pool cut the measured GPU energy by 68% and the time by half against the best single model, at 87-97% of its accuracy. Such a coarse category loses little routing accuracy, and routing decisions hold across languages. Models change fast: two table rebuilds in a month each changed the best open-weight model in every category. Orchelio absorbs this by updating the table, not by retraining a router."
+        },
+        {
+          "name": "citation_author",
+          "content": "Kan, Fumiaki"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/18"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/18"
+        },
+        {
+          "name": "citation_abstract",
+          "content": "Large language models (LLMs) vary widely in capability, cost, and latency, spanning local open-weight models and commercial APIs whose prices differ by two orders of magnitude. Frontier models earn their price on hard requests, but not every request is hard, so routing each request to a suitable model saves cost and time at little loss of accuracy. But existing routers optimise one trade-off, go stale as models change, split local from commercial models, or read the prompt. We present Orchelio, a router that matches each request to a model or combination of models across local and commercial LLMs under a user-set priority over quality, cost, and speed. Software on the user's machine classifies each request into a small set of categories and sends only a short feature record to a cloud service, which holds a centrally measured performance table and returns an execution plan to run locally with the user's own keys. Prompts and responses never reach the cloud. We test 30 open-weight and 10 commercial models on four benchmark families. Against always calling the most expensive commercial model, a balanced priority retains 95-98% of the accuracy at 2-20% of the cost on all four families, a saving of 80-98%; a priority on quality retains 99-102% of the accuracy at 71-83% of the cost on three of the four; and a priority on speed cuts response time to 42-56% on three families at 98-101% of the accuracy. On a 24 GB GPU, the balanced priority over the open-weight pool cut the measured GPU energy by 68% and the time by half against the best single model, at 87-97% of its accuracy. Such a coarse category loses little routing accuracy, and routing decisions hold across languages. Models change fast: two table rebuilds in a month each changed the best open-weight model in every category. Orchelio absorbs this by updating the table, not by retraining a router."
+        }
+      ],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/orchelio-abs.json"
+    },
+    {
+      "key": "orchelio",
+      "url": "https://arxiv.org/html/2612.29874v1",
+      "fetched_at": "2026-12-21T13:08:29.920733+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.29874v1",
+      "sha256": "f9e6bdae71e12c23d193c8814b77ee702f93f04f2ea9c8bebb05de34b1984238",
+      "title": "Orchelio: Priority-Aware, Prompt-Blind Routing across Local and Commercial LLMs Not every request deserves a frontier model",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/orchelio.json"
+    },
+    {
+      "key": "perplexity",
+      "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+      "fetched_at": "2026-12-21T13:07:29.376778+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/perplexity.json"
+    },
+    {
+      "key": "safeguards",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "fetched_at": "2026-12-21T13:07:29.376992+00:00",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "sha256": "8301b32c863ba059634296e3d16c0732a656fc05aa887b1b025a5aff79a53f81",
+      "title": "Expanding our safeguards on AI research \\ Anthropic",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-19T16:01:24.149Z"
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"headline\":\"Expanding our safeguards on AI research\",\"description\":\"Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\",\"datePublished\":\"2026-12-18T00:00:00.000Z\",\"dateModified\":\"2026-12-19T16:01:24.149Z\",\"author\":{\"@type\":\"Organization\",\"name\":\"Anthropic\",\"url\":\"https://www.anthropic.com\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Anthropic\",\"url\":\"https://www.anthropic.com\"},\"mainEntityOfPage\":\"https://www.anthropic.com/news/expanding-safeguards-ai-research\",\"url\":\"https://www.anthropic.com/news/expanding-safeguards-ai-research\"}"
+      ],
+      "times": [
+        {
+          "attributes": {
+            "datetime": "2026-12-18"
+          },
+          "text": "Dec 18, 2026"
+        }
+      ],
+      "checkpoint_file": "/private/tmp/yesterdai-20261221/sources/safeguards.json"
+    }
+  ]
+}

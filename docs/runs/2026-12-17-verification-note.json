@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-17T22:46:56.102380Z",
+  "initial_public_readback": {
+    "at": "2026-12-17T22:44:42.684262Z",
+    "checks": 404,
+    "failures": [
+      {
+        "name": "Complete rendered main /search/",
+        "reason": "Verifier assumed an ordering among articles with the same edition date."
+      }
+    ]
+  },
+  "diagnosis": "All 132 complete search-result HTML fragments match by stable article ID. Surrounding main text matches exactly. The checked-in template sorts only by edition_date, so equal-date order differs between local and hosted Jekyll enumeration.",
+  "resolution": "Readback now compares all full HTML results by stable ID, checks all 132 unique results, verifies descending edition dates and compares surrounding main text. No application, fixture, content or approved screenshot was changed.",
+  "final_public_readback": "2026-12-17-public-verification.json",
+  "deployment_retries": 0
+}

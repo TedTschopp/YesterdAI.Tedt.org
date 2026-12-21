@@ -1,0 +1,52 @@
+{
+  "prepared_at": "2026-12-17T22:36:41.209432Z",
+  "contract_version": "2.0.3",
+  "article_contract": 2,
+  "article_target": [
+    3,
+    5
+  ],
+  "article_count": 3,
+  "shortfall": 0,
+  "format_decision": "Three focused briefs chosen for bounded reported findings and distinct reader jobs before drafting. No analysis relabeling.",
+  "heroes": {
+    "new_required": 0,
+    "new_generated": 0,
+    "attempts": 0,
+    "decision": "New briefs omit heroes; preserve all attached historical heroes."
+  },
+  "articles": [
+    {
+      "id": "art_624afa75f327c5f9",
+      "slug": "gemini-titanium-access-and-test-scope",
+      "title": "Gemini Titanium adds a stricter access tier for cyber defense",
+      "format": "brief",
+      "word_count": 300,
+      "reading_minutes": 2,
+      "source_time": "2026-12-16T16:00:00+00:00",
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "id": "art_3546459e5362e6dc",
+      "slug": "lmcache-two-node-cache-and-throughput",
+      "title": "LMCache’s second cache node reduces repeated prompt work",
+      "format": "brief",
+      "word_count": 346,
+      "reading_minutes": 2,
+      "source_time": "2026-12-17T04:40:00+00:00",
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "id": "art_aca19848d698d837",
+      "slug": "gemini-live-duplex-and-conversation-control",
+      "title": "Gemini Live Duplex keeps listening while it speaks",
+      "format": "brief",
+      "word_count": 335,
+      "reading_minutes": 2,
+      "source_time": "2026-12-16T20:00:00+00:00",
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    }
+  ],
+  "lead_article_id": "art_624afa75f327c5f9",
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-17/"
+}

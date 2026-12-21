@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-02T13:08:58.569043+00:00",
+  "initial_failure": "Strict Jekyll: Psych::SyntaxError control characters are not allowed in _data/discovery.json. Upstream Economist summary contains mojibake with literal U+0080/U+0099.",
+  "resolution": "Escaped only literal control characters as JSON Unicode escapes in editorial data. Parsed JSON equality asserted before/after; original summaries, titles, order, ratings and identities preserved. No source fabrication, exclusions or application changes.",
+  "files": [
+    {
+      "path": "_data/discovery.json",
+      "escaped_count": 4,
+      "decoded_data_identical": true
+    },
+    {
+      "path": "_data/wire.json",
+      "escaped_count": 4,
+      "decoded_data_identical": true
+    }
+  ]
+}

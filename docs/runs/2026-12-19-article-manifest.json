@@ -1,0 +1,53 @@
+{
+  "recorded_at": "2026-12-19T13:10:28.251286Z",
+  "prepared_at": "2026-12-19T13:10:28.244683Z",
+  "contract_version": "2.0.3",
+  "article_contract": 2,
+  "article_target": [
+    3,
+    5
+  ],
+  "article_count": 3,
+  "shortfall": 0,
+  "lead_article_id": "art_bbc9f70e777a5d3f",
+  "articles": [
+    {
+      "id": "art_bbc9f70e777a5d3f",
+      "slug": "gemini-helium-thinking-settings-and-completed-work",
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/",
+      "title": "Gemini Helium puts thinking settings inside the cost comparison",
+      "section": "Vendors",
+      "rank": 1,
+      "format": "brief",
+      "words": 305,
+      "hero": null,
+      "source_time": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "id": "art_59a3bc9939b05d6b",
+      "slug": "gpt-live-video-speech-timing-and-step-verification",
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/",
+      "title": "GPT-Live-1.2 adds video, with timing and completion to check",
+      "section": "Enterprise Ops",
+      "rank": 2,
+      "format": "brief",
+      "words": 306,
+      "hero": null,
+      "source_time": "2026-12-18T08:00:00Z"
+    },
+    {
+      "id": "art_316b1e8d862ccac3",
+      "slug": "rattle-parser-report-and-specification-boundaries",
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/",
+      "title": "Rattle’s parser report puts the specification beside the proof",
+      "section": "Enterprise Ops",
+      "rank": 3,
+      "format": "brief",
+      "words": 286,
+      "hero": null,
+      "source_time": "2026-12-19T00:00:00+01:00"
+    }
+  ],
+  "format_decision": "Three focused briefs selected before drafting; evidence and reader jobs do not require analysis length.",
+  "hero_decision": "No new brief heroes; no analyses, no image-generation attempts; retain every existing asset."
+}

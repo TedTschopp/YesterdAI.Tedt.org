@@ -1,0 +1,76 @@
+{
+  "retrieved_at": "2026-12-09T16:26:05.881667Z",
+  "openai_rss": [
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "guid": "https://openai.com/index/vulnerability-response-with-ai",
+      "category": "Security",
+      "pubDate": "Tue, 08 Dec 2026 18:00:00 GMT"
+    }
+  ],
+  "robert": {
+    "times": [
+      "<time datetime=\"2026-12-08\">8 December 2026</time>"
+    ],
+    "feeds": [
+      "<link href=\"/rss.xml\" rel=\"alternate\" title=\"Robert Wittams\" type=\"application/rss+xml\"/>"
+    ],
+    "metadata": [
+      "<meta charset=\"utf-8\"/>",
+      "<meta content=\"width=device-width, initial-scale=1, viewport-fit=cover\" name=\"viewport\"/>",
+      "<meta content=\"Cohere Transcribe 2 running in the browser on WebGPU, with word timings, speaker labels and live transcription. Nothing is uploaded.\" name=\"description\"/>"
+    ],
+    "links": [
+      [
+        "Robert Wittams",
+        "/"
+      ],
+      [
+        "Writing",
+        "/"
+      ],
+      [
+        "GitHub",
+        "https://github.com/rjwittams"
+      ],
+      [
+        "Feed",
+        "/rss.xml"
+      ],
+      [
+        "Simon’s post",
+        "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+      ],
+      [
+        "Cohere Transcribe 2",
+        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+      ],
+      [
+        "Try it!",
+        "https://huggingface.co/spaces/rjwittams/earshot"
+      ],
+      [
+        "the repo",
+        "https://github.com/rjwittams/earshot"
+      ],
+      [
+        "WeSpeaker",
+        "https://github.com/wenet-e2e/wespeaker"
+      ],
+      [
+        "Pretext",
+        "https://github.com/chenglou/pretext"
+      ],
+      [
+        "← All writing",
+        "/"
+      ],
+      [
+        "github.com/rjwittams/rjwittams.github.io",
+        "https://github.com/rjwittams/rjwittams.github.io"
+      ]
+    ]
+  }
+}

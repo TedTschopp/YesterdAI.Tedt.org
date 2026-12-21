@@ -1,0 +1,4010 @@
+{
+  "checked_at": "2026-12-09T16:33:07.715137Z",
+  "mode": "local",
+  "commit": "d3598255a5620d61f4e7983f88ae3d30f7cc1a8c",
+  "ok": true,
+  "check_count": 923,
+  "url_count": 43,
+  "paths": [
+    "/",
+    "/editions/2026-12-09/",
+    "/archive/",
+    "/about/",
+    "/feed.json",
+    "/feed.xml",
+    "/search-index.json",
+    "/sitemap.xml",
+    "/status.json",
+    "/live/",
+    "/search/",
+    "/pagefind/pagefind.js",
+    "/articles/nemesiis-response-and-product-exposure/",
+    "/articles/nano-banana-3-targeted-image-edits/",
+    "/articles/earshot-browser-transcription-and-verification/",
+    "/assets/images/voxtral-voice-workflow.webp",
+    "/assets/images/calibrated-disposition-drift.webp",
+    "/assets/images/kapitsa-local-inference-operations.webp",
+    "/assets/images/prompt-judge-evaluation.webp",
+    "/assets/images/alphaproof-signal-binary-scope.webp",
+    "/assets/images/scope-executable-policy.webp",
+    "/assets/images/typed-decisions.webp",
+    "/assets/images/materials-structure-ml.webp",
+    "/assets/images/publication-share.png",
+    "/assets/images/memory-needs-relevance.webp",
+    "/assets/images/cost-aware-ticket-routing.webp",
+    "/assets/images/pew-task-level-adoption.webp",
+    "/assets/images/minimax-flash-task-economics.webp",
+    "/assets/images/multiagent-review-tradeoffs.webp",
+    "/assets/images/authorization-agent-boundaries.webp",
+    "/assets/images/hidden-instructions-public-pages.webp",
+    "/assets/images/ai-recommendation-bias.webp",
+    "/assets/images/llm-proxy-visibility.webp",
+    "/assets/images/context-sensitive-model-boundaries.webp",
+    "/assets/images/citation-relevance-verification.webp",
+    "/assets/images/ai-reporting-lines-executive-incentives.webp",
+    "/assets/images/agent-harness-state.webp",
+    "/assets/images/catalog-field-grounding.webp",
+    "/assets/images/meta-terms-data-governance.webp",
+    "/assets/images/litellm-release-authority.webp",
+    "/assets/images/google-agent-guidance-enforcement.webp",
+    "/assets/images/mercury-diffusion-serving.webp",
+    "/assets/images/recoverable-agent-changes.webp"
+  ],
+  "checks": [
+    {
+      "check": "reachable /",
+      "ok": true
+    },
+    {
+      "check": "reachable /editions/2026-12-09/",
+      "ok": true
+    },
+    {
+      "check": "reachable /archive/",
+      "ok": true
+    },
+    {
+      "check": "reachable /about/",
+      "ok": true
+    },
+    {
+      "check": "reachable /feed.json",
+      "ok": true
+    },
+    {
+      "check": "reachable /feed.xml",
+      "ok": true
+    },
+    {
+      "check": "reachable /search-index.json",
+      "ok": true
+    },
+    {
+      "check": "reachable /sitemap.xml",
+      "ok": true
+    },
+    {
+      "check": "reachable /status.json",
+      "ok": true
+    },
+    {
+      "check": "reachable /live/",
+      "ok": true
+    },
+    {
+      "check": "reachable /search/",
+      "ok": true
+    },
+    {
+      "check": "reachable /pagefind/pagefind.js",
+      "ok": true
+    },
+    {
+      "check": "reachable /articles/nemesiis-response-and-product-exposure/",
+      "ok": true
+    },
+    {
+      "check": "reachable /articles/nano-banana-3-targeted-image-edits/",
+      "ok": true
+    },
+    {
+      "check": "reachable /articles/earshot-browser-transcription-and-verification/",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/voxtral-voice-workflow.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/calibrated-disposition-drift.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/kapitsa-local-inference-operations.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/prompt-judge-evaluation.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/alphaproof-signal-binary-scope.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/scope-executable-policy.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/typed-decisions.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/materials-structure-ml.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/publication-share.png",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/memory-needs-relevance.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/cost-aware-ticket-routing.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/pew-task-level-adoption.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/minimax-flash-task-economics.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/multiagent-review-tradeoffs.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/authorization-agent-boundaries.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/hidden-instructions-public-pages.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/ai-recommendation-bias.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/llm-proxy-visibility.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/context-sensitive-model-boundaries.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/citation-relevance-verification.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/ai-reporting-lines-executive-incentives.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/agent-harness-state.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/catalog-field-grounding.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/meta-terms-data-governance.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/litellm-release-authority.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/google-agent-guidance-enforcement.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/mercury-diffusion-serving.webp",
+      "ok": true
+    },
+    {
+      "check": "reachable /assets/images/recoverable-agent-changes.webp",
+      "ok": true
+    },
+    {
+      "check": "homepage publication title",
+      "ok": true
+    },
+    {
+      "check": "homepage publication description",
+      "ok": true
+    },
+    {
+      "check": "homepage explicit editorial lead",
+      "ok": true
+    },
+    {
+      "check": "homepage complete selected membership",
+      "ok": true
+    },
+    {
+      "check": "edition fixed section order and omitted empty sections",
+      "ok": true
+    },
+    {
+      "check": "edition complete membership",
+      "ok": true
+    },
+    {
+      "check": "homepage TLDR links art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "homepage TLDR links art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "homepage TLDR links art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "homepage excludes production prose",
+      "ok": true
+    },
+    {
+      "check": "edition TLDR links art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "edition TLDR links art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "edition TLDR links art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "edition excludes production prose",
+      "ok": true
+    },
+    {
+      "check": "publication footer AI disclosure",
+      "ok": true
+    },
+    {
+      "check": "About AI assistance disclosure",
+      "ok": true
+    },
+    {
+      "check": "search identity art_2e598992e77a1b9f",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_2e598992e77a1b9f",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_2e598992e77a1b9f",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_2e598992e77a1b9f",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_2e598992e77a1b9f",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_2e598992e77a1b9f",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_2e598992e77a1b9f",
+      "ok": true
+    },
+    {
+      "check": "search identity art_25493a43cba550c7",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_25493a43cba550c7",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_25493a43cba550c7",
+      "ok": true
+    },
+    {
+      "check": "search identity art_b8eac1ac6e149cce",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_b8eac1ac6e149cce",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_b8eac1ac6e149cce",
+      "ok": true
+    },
+    {
+      "check": "search identity art_970eb7cfb3aeecff",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_970eb7cfb3aeecff",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_970eb7cfb3aeecff",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_970eb7cfb3aeecff",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_970eb7cfb3aeecff",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_970eb7cfb3aeecff",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_970eb7cfb3aeecff",
+      "ok": true
+    },
+    {
+      "check": "search identity art_1be4fdd8e6ca80f0",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_1be4fdd8e6ca80f0",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_1be4fdd8e6ca80f0",
+      "ok": true
+    },
+    {
+      "check": "search identity art_2790d5e5427b4862",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_2790d5e5427b4862",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_2790d5e5427b4862",
+      "ok": true
+    },
+    {
+      "check": "search identity art_a98392022b9f23fb",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_a98392022b9f23fb",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_a98392022b9f23fb",
+      "ok": true
+    },
+    {
+      "check": "search identity art_83d7690781e8e88d",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_83d7690781e8e88d",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_83d7690781e8e88d",
+      "ok": true
+    },
+    {
+      "check": "search identity art_0adba4022caf53f2",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_0adba4022caf53f2",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_0adba4022caf53f2",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_0adba4022caf53f2",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_0adba4022caf53f2",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_0adba4022caf53f2",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_0adba4022caf53f2",
+      "ok": true
+    },
+    {
+      "check": "search identity art_03951bb4964bcf36",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_03951bb4964bcf36",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_03951bb4964bcf36",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_03951bb4964bcf36",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_03951bb4964bcf36",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_03951bb4964bcf36",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_03951bb4964bcf36",
+      "ok": true
+    },
+    {
+      "check": "search identity art_43a5a6eafd6c005a",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_43a5a6eafd6c005a",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_43a5a6eafd6c005a",
+      "ok": true
+    },
+    {
+      "check": "search identity art_8b957f41f9e04790",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_8b957f41f9e04790",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_8b957f41f9e04790",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_8b957f41f9e04790",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_8b957f41f9e04790",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_8b957f41f9e04790",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_8b957f41f9e04790",
+      "ok": true
+    },
+    {
+      "check": "search identity art_959885d0838b29a8",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_959885d0838b29a8",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_959885d0838b29a8",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_959885d0838b29a8",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_959885d0838b29a8",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_959885d0838b29a8",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_959885d0838b29a8",
+      "ok": true
+    },
+    {
+      "check": "search identity art_9692486eeb77934b",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_9692486eeb77934b",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_9692486eeb77934b",
+      "ok": true
+    },
+    {
+      "check": "search identity art_825130cf8cb2d52f",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_825130cf8cb2d52f",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_825130cf8cb2d52f",
+      "ok": true
+    },
+    {
+      "check": "search identity art_7ef52e0b08b2b23c",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_7ef52e0b08b2b23c",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_7ef52e0b08b2b23c",
+      "ok": true
+    },
+    {
+      "check": "search identity art_5a25565ab71a8d06",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_5a25565ab71a8d06",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_5a25565ab71a8d06",
+      "ok": true
+    },
+    {
+      "check": "search identity art_2a3e85161b6aae3f",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_2a3e85161b6aae3f",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_2a3e85161b6aae3f",
+      "ok": true
+    },
+    {
+      "check": "search identity art_25fbc9537ce488a6",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_25fbc9537ce488a6",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_25fbc9537ce488a6",
+      "ok": true
+    },
+    {
+      "check": "search identity art_c44ac57feedcf64a",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_c44ac57feedcf64a",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_c44ac57feedcf64a",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_c44ac57feedcf64a",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_c44ac57feedcf64a",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_c44ac57feedcf64a",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_c44ac57feedcf64a",
+      "ok": true
+    },
+    {
+      "check": "search identity art_1353be402f8662ba",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_1353be402f8662ba",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_1353be402f8662ba",
+      "ok": true
+    },
+    {
+      "check": "search identity art_815e9f76383a9012",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_815e9f76383a9012",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_815e9f76383a9012",
+      "ok": true
+    },
+    {
+      "check": "search identity art_f5160be78c9a6a70",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_f5160be78c9a6a70",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_f5160be78c9a6a70",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_f5160be78c9a6a70",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_f5160be78c9a6a70",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_f5160be78c9a6a70",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_f5160be78c9a6a70",
+      "ok": true
+    },
+    {
+      "check": "search identity art_aefb1c9234289f7f",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_aefb1c9234289f7f",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_aefb1c9234289f7f",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_aefb1c9234289f7f",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_aefb1c9234289f7f",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_aefb1c9234289f7f",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_aefb1c9234289f7f",
+      "ok": true
+    },
+    {
+      "check": "search identity art_af8e72e013cbe8cf",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_af8e72e013cbe8cf",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_af8e72e013cbe8cf",
+      "ok": true
+    },
+    {
+      "check": "search identity art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "search identity art_240888442444abd5",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_240888442444abd5",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_240888442444abd5",
+      "ok": true
+    },
+    {
+      "check": "search identity art_631a29fba65f0551",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_631a29fba65f0551",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_631a29fba65f0551",
+      "ok": true
+    },
+    {
+      "check": "search identity art_77b97ec96375532d",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_77b97ec96375532d",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_77b97ec96375532d",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_77b97ec96375532d",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_77b97ec96375532d",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_77b97ec96375532d",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_77b97ec96375532d",
+      "ok": true
+    },
+    {
+      "check": "search identity art_fc116d0cc59c1c4e",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_fc116d0cc59c1c4e",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_fc116d0cc59c1c4e",
+      "ok": true
+    },
+    {
+      "check": "search identity art_990f9380e605fd05",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_990f9380e605fd05",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_990f9380e605fd05",
+      "ok": true
+    },
+    {
+      "check": "search identity art_c0588a787514ce74",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_c0588a787514ce74",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_c0588a787514ce74",
+      "ok": true
+    },
+    {
+      "check": "search identity art_5d33ed0c66ace544",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_5d33ed0c66ace544",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_5d33ed0c66ace544",
+      "ok": true
+    },
+    {
+      "check": "search identity art_3615c38e010c6fac",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_3615c38e010c6fac",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_3615c38e010c6fac",
+      "ok": true
+    },
+    {
+      "check": "search identity art_16a37ac64b6c8a2a",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_16a37ac64b6c8a2a",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_16a37ac64b6c8a2a",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_16a37ac64b6c8a2a",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_16a37ac64b6c8a2a",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_16a37ac64b6c8a2a",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_16a37ac64b6c8a2a",
+      "ok": true
+    },
+    {
+      "check": "search identity art_0578a492dd719d53",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_0578a492dd719d53",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_0578a492dd719d53",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_0578a492dd719d53",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_0578a492dd719d53",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_0578a492dd719d53",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_0578a492dd719d53",
+      "ok": true
+    },
+    {
+      "check": "search identity art_552b4e59bc6342ea",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_552b4e59bc6342ea",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_552b4e59bc6342ea",
+      "ok": true
+    },
+    {
+      "check": "search identity art_ab9f51c8b2c31abd",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_ab9f51c8b2c31abd",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_ab9f51c8b2c31abd",
+      "ok": true
+    },
+    {
+      "check": "search identity art_a2efeeb2a86a06e1",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_a2efeeb2a86a06e1",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_a2efeeb2a86a06e1",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_a2efeeb2a86a06e1",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_a2efeeb2a86a06e1",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_a2efeeb2a86a06e1",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_a2efeeb2a86a06e1",
+      "ok": true
+    },
+    {
+      "check": "search identity art_9119d7a196c48299",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_9119d7a196c48299",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_9119d7a196c48299",
+      "ok": true
+    },
+    {
+      "check": "search identity art_5eb559e50fd7886d",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_5eb559e50fd7886d",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_5eb559e50fd7886d",
+      "ok": true
+    },
+    {
+      "check": "search identity art_38ce8d74651308c9",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_38ce8d74651308c9",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_38ce8d74651308c9",
+      "ok": true
+    },
+    {
+      "check": "search identity art_614a0336a7737e51",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_614a0336a7737e51",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_614a0336a7737e51",
+      "ok": true
+    },
+    {
+      "check": "search identity art_272019dad641131e",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_272019dad641131e",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_272019dad641131e",
+      "ok": true
+    },
+    {
+      "check": "search identity art_80b14f6a6fd391a6",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_80b14f6a6fd391a6",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_80b14f6a6fd391a6",
+      "ok": true
+    },
+    {
+      "check": "search identity art_313154ba192d9eb5",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_313154ba192d9eb5",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_313154ba192d9eb5",
+      "ok": true
+    },
+    {
+      "check": "search identity art_7aa60ae025d525c4",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_7aa60ae025d525c4",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_7aa60ae025d525c4",
+      "ok": true
+    },
+    {
+      "check": "search identity art_666d65fb5c8d82e4",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_666d65fb5c8d82e4",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_666d65fb5c8d82e4",
+      "ok": true
+    },
+    {
+      "check": "search identity art_0cc8ad6c16bce674",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_0cc8ad6c16bce674",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_0cc8ad6c16bce674",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_0cc8ad6c16bce674",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_0cc8ad6c16bce674",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_0cc8ad6c16bce674",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_0cc8ad6c16bce674",
+      "ok": true
+    },
+    {
+      "check": "search identity art_4346a676d698d15a",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_4346a676d698d15a",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_4346a676d698d15a",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_4346a676d698d15a",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_4346a676d698d15a",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_4346a676d698d15a",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_4346a676d698d15a",
+      "ok": true
+    },
+    {
+      "check": "search identity art_9fae4a69c581cd5b",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_9fae4a69c581cd5b",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_9fae4a69c581cd5b",
+      "ok": true
+    },
+    {
+      "check": "search identity art_55c3c0be518a12ff",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_55c3c0be518a12ff",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_55c3c0be518a12ff",
+      "ok": true
+    },
+    {
+      "check": "search identity art_e7d80beac93a70b9",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_e7d80beac93a70b9",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_e7d80beac93a70b9",
+      "ok": true
+    },
+    {
+      "check": "search identity art_e0b4dc8399b8debf",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_e0b4dc8399b8debf",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_e0b4dc8399b8debf",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_e0b4dc8399b8debf",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_e0b4dc8399b8debf",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_e0b4dc8399b8debf",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_e0b4dc8399b8debf",
+      "ok": true
+    },
+    {
+      "check": "search identity art_51ebab1d094c7d60",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_51ebab1d094c7d60",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_51ebab1d094c7d60",
+      "ok": true
+    },
+    {
+      "check": "search identity art_645cbaa528bc8dcd",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_645cbaa528bc8dcd",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_645cbaa528bc8dcd",
+      "ok": true
+    },
+    {
+      "check": "search identity art_f428fd236726746d",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_f428fd236726746d",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_f428fd236726746d",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_f428fd236726746d",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_f428fd236726746d",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_f428fd236726746d",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_f428fd236726746d",
+      "ok": true
+    },
+    {
+      "check": "search identity art_f3acd91c9b1ccd5f",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_f3acd91c9b1ccd5f",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_f3acd91c9b1ccd5f",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_f3acd91c9b1ccd5f",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_f3acd91c9b1ccd5f",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_f3acd91c9b1ccd5f",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_f3acd91c9b1ccd5f",
+      "ok": true
+    },
+    {
+      "check": "search identity art_ea813f828db1bd3b",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_ea813f828db1bd3b",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_ea813f828db1bd3b",
+      "ok": true
+    },
+    {
+      "check": "search identity art_86708699833d3a97",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_86708699833d3a97",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_86708699833d3a97",
+      "ok": true
+    },
+    {
+      "check": "search identity art_d26f3b9150349619",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_d26f3b9150349619",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_d26f3b9150349619",
+      "ok": true
+    },
+    {
+      "check": "search identity art_51c071c2515ec8fe",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_51c071c2515ec8fe",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_51c071c2515ec8fe",
+      "ok": true
+    },
+    {
+      "check": "search identity art_3e32bae570ff21ee",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_3e32bae570ff21ee",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_3e32bae570ff21ee",
+      "ok": true
+    },
+    {
+      "check": "search identity art_890cc8a3d504814b",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_890cc8a3d504814b",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_890cc8a3d504814b",
+      "ok": true
+    },
+    {
+      "check": "search identity art_8c027ed035af9125",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_8c027ed035af9125",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_8c027ed035af9125",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_8c027ed035af9125",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_8c027ed035af9125",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_8c027ed035af9125",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_8c027ed035af9125",
+      "ok": true
+    },
+    {
+      "check": "search identity art_9fcef969c25d985d",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_9fcef969c25d985d",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_9fcef969c25d985d",
+      "ok": true
+    },
+    {
+      "check": "search identity art_a9a5887ca8150cae",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_a9a5887ca8150cae",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_a9a5887ca8150cae",
+      "ok": true
+    },
+    {
+      "check": "search identity art_35e334c198740f74",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_35e334c198740f74",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_35e334c198740f74",
+      "ok": true
+    },
+    {
+      "check": "search identity art_14e90e72d3401ddf",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_14e90e72d3401ddf",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_14e90e72d3401ddf",
+      "ok": true
+    },
+    {
+      "check": "search identity art_26ec0c2b091305ef",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_26ec0c2b091305ef",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_26ec0c2b091305ef",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_26ec0c2b091305ef",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_26ec0c2b091305ef",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_26ec0c2b091305ef",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_26ec0c2b091305ef",
+      "ok": true
+    },
+    {
+      "check": "search identity art_1edb80b635d46123",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_1edb80b635d46123",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_1edb80b635d46123",
+      "ok": true
+    },
+    {
+      "check": "search identity art_485654c1f98a7cdc",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_485654c1f98a7cdc",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_485654c1f98a7cdc",
+      "ok": true
+    },
+    {
+      "check": "search identity art_d7c21c501eb23f12",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_d7c21c501eb23f12",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_d7c21c501eb23f12",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_d7c21c501eb23f12",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_d7c21c501eb23f12",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_d7c21c501eb23f12",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_d7c21c501eb23f12",
+      "ok": true
+    },
+    {
+      "check": "search identity art_779abe288b1c01da",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_779abe288b1c01da",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_779abe288b1c01da",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_779abe288b1c01da",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_779abe288b1c01da",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_779abe288b1c01da",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_779abe288b1c01da",
+      "ok": true
+    },
+    {
+      "check": "search identity art_4c6292fc5ecba5f2",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_4c6292fc5ecba5f2",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_4c6292fc5ecba5f2",
+      "ok": true
+    },
+    {
+      "check": "search identity art_909c4a46811dca1c",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_909c4a46811dca1c",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_909c4a46811dca1c",
+      "ok": true
+    },
+    {
+      "check": "search identity art_ed2cb3fed68f07d6",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_ed2cb3fed68f07d6",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_ed2cb3fed68f07d6",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_ed2cb3fed68f07d6",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_ed2cb3fed68f07d6",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_ed2cb3fed68f07d6",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_ed2cb3fed68f07d6",
+      "ok": true
+    },
+    {
+      "check": "search identity art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "search identity art_67c9e709c0576805",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_67c9e709c0576805",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_67c9e709c0576805",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_67c9e709c0576805",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_67c9e709c0576805",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_67c9e709c0576805",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_67c9e709c0576805",
+      "ok": true
+    },
+    {
+      "check": "search identity art_ff49d7bf35b170fb",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_ff49d7bf35b170fb",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_ff49d7bf35b170fb",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_ff49d7bf35b170fb",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_ff49d7bf35b170fb",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_ff49d7bf35b170fb",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_ff49d7bf35b170fb",
+      "ok": true
+    },
+    {
+      "check": "search identity art_89893d5f73c77515",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_89893d5f73c77515",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_89893d5f73c77515",
+      "ok": true
+    },
+    {
+      "check": "search identity art_a4978faa7e166cdb",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_a4978faa7e166cdb",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_a4978faa7e166cdb",
+      "ok": true
+    },
+    {
+      "check": "search identity art_945434b71ed25cba",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_945434b71ed25cba",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_945434b71ed25cba",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_945434b71ed25cba",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_945434b71ed25cba",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_945434b71ed25cba",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_945434b71ed25cba",
+      "ok": true
+    },
+    {
+      "check": "search identity art_b7505ce4183649e7",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_b7505ce4183649e7",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_b7505ce4183649e7",
+      "ok": true
+    },
+    {
+      "check": "search identity art_f2497d2da3243c28",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_f2497d2da3243c28",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_f2497d2da3243c28",
+      "ok": true
+    },
+    {
+      "check": "search identity art_02bfed5e7aa817ea",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_02bfed5e7aa817ea",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_02bfed5e7aa817ea",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_02bfed5e7aa817ea",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_02bfed5e7aa817ea",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_02bfed5e7aa817ea",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_02bfed5e7aa817ea",
+      "ok": true
+    },
+    {
+      "check": "search identity art_cd1f1a3b900c4624",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_cd1f1a3b900c4624",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_cd1f1a3b900c4624",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_cd1f1a3b900c4624",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_cd1f1a3b900c4624",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_cd1f1a3b900c4624",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_cd1f1a3b900c4624",
+      "ok": true
+    },
+    {
+      "check": "search identity art_6e7f3043173d1a0e",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_6e7f3043173d1a0e",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_6e7f3043173d1a0e",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_6e7f3043173d1a0e",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_6e7f3043173d1a0e",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_6e7f3043173d1a0e",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_6e7f3043173d1a0e",
+      "ok": true
+    },
+    {
+      "check": "search identity art_c3a6927a59480677",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_c3a6927a59480677",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_c3a6927a59480677",
+      "ok": true
+    },
+    {
+      "check": "search identity art_0e9fb0eb84f13acf",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_0e9fb0eb84f13acf",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_0e9fb0eb84f13acf",
+      "ok": true
+    },
+    {
+      "check": "search identity art_e3dd661c300d4bce",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_e3dd661c300d4bce",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_e3dd661c300d4bce",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_e3dd661c300d4bce",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_e3dd661c300d4bce",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_e3dd661c300d4bce",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_e3dd661c300d4bce",
+      "ok": true
+    },
+    {
+      "check": "search identity art_9dc3ec5984b24a79",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_9dc3ec5984b24a79",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_9dc3ec5984b24a79",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_9dc3ec5984b24a79",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_9dc3ec5984b24a79",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_9dc3ec5984b24a79",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_9dc3ec5984b24a79",
+      "ok": true
+    },
+    {
+      "check": "search identity art_99190fc08c515a78",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_99190fc08c515a78",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_99190fc08c515a78",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_99190fc08c515a78",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_99190fc08c515a78",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_99190fc08c515a78",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_99190fc08c515a78",
+      "ok": true
+    },
+    {
+      "check": "search identity art_0bb7c26a63fa0d9d",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_0bb7c26a63fa0d9d",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_0bb7c26a63fa0d9d",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_0bb7c26a63fa0d9d",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_0bb7c26a63fa0d9d",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_0bb7c26a63fa0d9d",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_0bb7c26a63fa0d9d",
+      "ok": true
+    },
+    {
+      "check": "search identity art_9e5328de36564d89",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_9e5328de36564d89",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_9e5328de36564d89",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_9e5328de36564d89",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_9e5328de36564d89",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_9e5328de36564d89",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_9e5328de36564d89",
+      "ok": true
+    },
+    {
+      "check": "search identity art_25187c8352bb32f8",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_25187c8352bb32f8",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_25187c8352bb32f8",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_25187c8352bb32f8",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_25187c8352bb32f8",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_25187c8352bb32f8",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_25187c8352bb32f8",
+      "ok": true
+    },
+    {
+      "check": "search identity art_b57691e750415c60",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_b57691e750415c60",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_b57691e750415c60",
+      "ok": true
+    },
+    {
+      "check": "search identity art_b11cb5d74cc4c058",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_b11cb5d74cc4c058",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_b11cb5d74cc4c058",
+      "ok": true
+    },
+    {
+      "check": "search identity art_e8fe3514b24d4b29",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_e8fe3514b24d4b29",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_e8fe3514b24d4b29",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_e8fe3514b24d4b29",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_e8fe3514b24d4b29",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_e8fe3514b24d4b29",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_e8fe3514b24d4b29",
+      "ok": true
+    },
+    {
+      "check": "search identity art_fbaa86a829ad59fd",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_fbaa86a829ad59fd",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_fbaa86a829ad59fd",
+      "ok": true
+    },
+    {
+      "check": "search identity art_a3523f73e3129004",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_a3523f73e3129004",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_a3523f73e3129004",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_a3523f73e3129004",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_a3523f73e3129004",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_a3523f73e3129004",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_a3523f73e3129004",
+      "ok": true
+    },
+    {
+      "check": "search identity art_acf94d966a173a22",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_acf94d966a173a22",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_acf94d966a173a22",
+      "ok": true
+    },
+    {
+      "check": "search identity art_a989f1582084d0cf",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_a989f1582084d0cf",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_a989f1582084d0cf",
+      "ok": true
+    },
+    {
+      "check": "search identity art_4cd07d5108f2806d",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_4cd07d5108f2806d",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_4cd07d5108f2806d",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_4cd07d5108f2806d",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_4cd07d5108f2806d",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_4cd07d5108f2806d",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_4cd07d5108f2806d",
+      "ok": true
+    },
+    {
+      "check": "search identity art_b636afd106784676",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_b636afd106784676",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_b636afd106784676",
+      "ok": true
+    },
+    {
+      "check": "search identity art_8a7bedc20d3b6ed3",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_8a7bedc20d3b6ed3",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_8a7bedc20d3b6ed3",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_8a7bedc20d3b6ed3",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_8a7bedc20d3b6ed3",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_8a7bedc20d3b6ed3",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_8a7bedc20d3b6ed3",
+      "ok": true
+    },
+    {
+      "check": "search identity art_11f803bdf2d21098",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_11f803bdf2d21098",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_11f803bdf2d21098",
+      "ok": true
+    },
+    {
+      "check": "search identity art_b29cd02dde08de01",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_b29cd02dde08de01",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_b29cd02dde08de01",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_b29cd02dde08de01",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_b29cd02dde08de01",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_b29cd02dde08de01",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_b29cd02dde08de01",
+      "ok": true
+    },
+    {
+      "check": "search identity art_57b63e3d5097ec1c",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_57b63e3d5097ec1c",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_57b63e3d5097ec1c",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_57b63e3d5097ec1c",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_57b63e3d5097ec1c",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_57b63e3d5097ec1c",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_57b63e3d5097ec1c",
+      "ok": true
+    },
+    {
+      "check": "search identity art_b984a5c544e63137",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_b984a5c544e63137",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_b984a5c544e63137",
+      "ok": true
+    },
+    {
+      "check": "search identity art_178c37e603121edb",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_178c37e603121edb",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_178c37e603121edb",
+      "ok": true
+    },
+    {
+      "check": "search identity art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "search identity art_26bdab7224d77ff2",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_26bdab7224d77ff2",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_26bdab7224d77ff2",
+      "ok": true
+    },
+    {
+      "check": "search identity art_4714611be4537b33",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_4714611be4537b33",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_4714611be4537b33",
+      "ok": true
+    },
+    {
+      "check": "search identity art_26f7664759312f88",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_26f7664759312f88",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_26f7664759312f88",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_26f7664759312f88",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_26f7664759312f88",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_26f7664759312f88",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_26f7664759312f88",
+      "ok": true
+    },
+    {
+      "check": "search identity art_1e78d032024c7e61",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_1e78d032024c7e61",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_1e78d032024c7e61",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_1e78d032024c7e61",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_1e78d032024c7e61",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_1e78d032024c7e61",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_1e78d032024c7e61",
+      "ok": true
+    },
+    {
+      "check": "search identity art_fb361bac5ee689fe",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_fb361bac5ee689fe",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_fb361bac5ee689fe",
+      "ok": true
+    },
+    {
+      "check": "search identity art_39358eeccb703a66",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_39358eeccb703a66",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_39358eeccb703a66",
+      "ok": true
+    },
+    {
+      "check": "search identity art_1df6a00742e99b5a",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_1df6a00742e99b5a",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_1df6a00742e99b5a",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_1df6a00742e99b5a",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_1df6a00742e99b5a",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_1df6a00742e99b5a",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_1df6a00742e99b5a",
+      "ok": true
+    },
+    {
+      "check": "search identity art_07faf2fc1a583cf3",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_07faf2fc1a583cf3",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_07faf2fc1a583cf3",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_07faf2fc1a583cf3",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_07faf2fc1a583cf3",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_07faf2fc1a583cf3",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_07faf2fc1a583cf3",
+      "ok": true
+    },
+    {
+      "check": "search identity art_4cb875fa8c036c79",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_4cb875fa8c036c79",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_4cb875fa8c036c79",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_4cb875fa8c036c79",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_4cb875fa8c036c79",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_4cb875fa8c036c79",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_4cb875fa8c036c79",
+      "ok": true
+    },
+    {
+      "check": "search identity art_b8acd5d605b0c189",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_b8acd5d605b0c189",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_b8acd5d605b0c189",
+      "ok": true
+    },
+    {
+      "check": "search identity art_4f74d0be62886077",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_4f74d0be62886077",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_4f74d0be62886077",
+      "ok": true
+    },
+    {
+      "check": "JSON feed stable URL and title art_4f74d0be62886077",
+      "ok": true
+    },
+    {
+      "check": "JSON feed original publication art_4f74d0be62886077",
+      "ok": true
+    },
+    {
+      "check": "RSS title art_4f74d0be62886077",
+      "ok": true
+    },
+    {
+      "check": "RSS original publication art_4f74d0be62886077",
+      "ok": true
+    },
+    {
+      "check": "search identity art_84921d866b5ebf2f",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_84921d866b5ebf2f",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_84921d866b5ebf2f",
+      "ok": true
+    },
+    {
+      "check": "search identity art_e960e8891f7d7ad8",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_e960e8891f7d7ad8",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_e960e8891f7d7ad8",
+      "ok": true
+    },
+    {
+      "check": "search identity art_648d3adba52ea716",
+      "ok": true
+    },
+    {
+      "check": "search metadata art_648d3adba52ea716",
+      "ok": true
+    },
+    {
+      "check": "search original edition art_648d3adba52ea716",
+      "ok": true
+    },
+    {
+      "check": "full article body art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "article rendered markup art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "article headline art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "article description art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "social title art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "social description art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "twitter title art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "twitter description art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "article canonical art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "publication byline art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "article truthful publication art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "article stable ID art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "decision takeaways art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "all source links art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "article footer disclosure art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "new article in both feeds art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "JSON feed full body art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "RSS full body art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "archive current edition art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "sitemap article art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "preserved attributed discovery input art_ed1489c8631c87b3",
+      "ok": true
+    },
+    {
+      "check": "full article body art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "article rendered markup art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "article headline art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "article description art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "social title art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "social description art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "twitter title art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "twitter description art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "article canonical art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "publication byline art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "article truthful publication art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "article stable ID art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "decision takeaways art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "all source links art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "article footer disclosure art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "new article in both feeds art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "JSON feed full body art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "RSS full body art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "archive current edition art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "sitemap article art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "preserved attributed discovery input art_7bf182a7c57873d1",
+      "ok": true
+    },
+    {
+      "check": "full article body art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "article rendered markup art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "article headline art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "article description art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "social title art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "social description art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "twitter title art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "twitter description art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "article canonical art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "publication byline art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "article truthful publication art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "article stable ID art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "decision takeaways art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "all source links art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "article footer disclosure art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "new article in both feeds art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "JSON feed full body art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "RSS full body art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "archive current edition art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "sitemap article art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "preserved attributed discovery input art_188e94f946b5deba",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/google-search-history-training-control.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/openai-physical-engineering-manufacturing-review.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/anthropic-s1-board-control.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/carbon-arc-pipeline-generation-and-delivery.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/openai-pierre-code-review-acquisition.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/calibrated-disposition-drift.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/mercor-series-d-enterprise-evaluations.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/u-mobile-agentcore-routing-review.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/engineering-ai-time-and-mentoring.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/ai-capacity-construction-workers.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/context-sensitive-model-boundaries.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/carag-required-clause-evidence.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/enterprise-agents-role-specific-correctness.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/materials-structure-ml.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/recoverable-agent-changes.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/proton-engineering-workflow-bottlenecks.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/mistral-large-4-weights-license.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/pew-task-level-adoption.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/ciso-survey-security-deployment.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/agent-handoffs-check-actual-state.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/citation-relevance-verification.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/fowler-writing-and-understanding.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/skillsbench-gating-and-test-noise.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/cellgemma-cell-context-and-lab-validation.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/copilot-fusion-model-policy.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/model-price-cuts-cache-accounting.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/copied-reports-ai-evidence.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/confidence-gates-automation-distribution-shift.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/catalog-field-grounding.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/openmeter-local-ai-meter-queries.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/volta-infostealer-victim-profiling.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/openai-grid-protectors-demand-flexibility.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/agentic-web-access-control.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/ai-reporting-lines-executive-incentives.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/openai-aws-cyber-access-and-credits.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/litellm-release-authority.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/suse-workforce-reduction-ai-rationale.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/datasette-llm-tracing-and-cached-token-costs.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/coordination-agent-economics.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/meta-terms-data-governance.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/ai-recommendation-bias.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/mercury-diffusion-serving.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/databricks-genie-ontology-business-definitions.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/multiagent-review-tradeoffs.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/llm-proxy-visibility.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/menlo-enterprise-ai-spending-run-rate.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/confidential-containers-gpu-attestation.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/amazon-ergo-open-weights-and-service-license.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/gemini-mid-conversation-rules-and-authorization.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/ryanair-ai-productivity-cost-review.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/hidden-instructions-public-pages.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/anthropic-amended-filing-compute-commitments.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/anthropic-training-delay-and-roadmap.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/authorization-agent-boundaries.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/claude-batch-review-evidence.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/mistral-keyrings-textorca-model-and-length.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/turbotap-confirmed-phone-actions.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/autorefine-code-judge-workflow-outcomes.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/muse-ember-long-prompt-pricing.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/google-agent-guidance-enforcement.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/kapitsa-local-inference-operations.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/gemini-carbon-restricted-rollout.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/fractile-series-c-inference-chips.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/nvidia-kress-interim-ceo.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/openai-funding-target-continuity.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/agent-optimization-budget.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/gpt-6-1-terra-computer-use-trials.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/gpt-6-cyber-scope-and-access.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/legospec-draft-acceptance-and-serving-speed.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/php-old-flaws-operating-pressure.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/gemini-omni-1-2-video-workflow.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/gemini-4-hydrogen-model-routing.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/claude-meetings-google-meet-beta.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/voxtral-voice-workflow.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/claude-watermark-rollout-detection-limits.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/reynolds-uk-ai-law-and-model-access.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/partial-routing-cost-and-waiting.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/scarlet-video-review-workflow.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/cloudflare-cache-isolation-tests.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/modern-web-guidance-coding-agents.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/openai-alignment-evidence-and-deployment-frequency.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/agent-harness-state.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/google-school-search-ai-access-controls.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/gemini-decisions-api-bounded-choices.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/synthcorp-tests-data-agents-business-rules.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/doctorow-ai-control-at-work.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/multilingual-safety-template-evidence.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/alphaproof-signal-binary-scope.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/stripe-agent-shopping-denominator.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/rba-ai-shared-operational-dependencies.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/danco-ai-software-cost-and-disruption.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/aws-quick-source-linked-document-edits.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/coding-agents-first-correct-patch.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/tidal-ai-music-removals-and-appeals.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/xai-pollution-lawsuit-dismissal-denied.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/cursor-extension-persistence-recovery.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/distillation-formatting-and-model-judges.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/openai-linux-patch-validation.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/notion-fireworks-ai-chat-exposure.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/cost-aware-ticket-routing.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/claude-fable-5-2-copilot-approval.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/china-ai-overseas-compute-constraint.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/microsoft-buyouts-ai-staffing.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/qant-photonic-energy-hardware.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/rao-ai-adoption-unserved-work.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/openai-frontier-demand-and-completed-work.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/asic-ai-cold-calls-sales-oversight.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/minimax-flash-task-economics.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/typed-decisions.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/scope-executable-policy.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/prompt-judge-evaluation.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/nebius-capacity-financing-delivery.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/nadella-ai-cost-outcome-and-model-routing.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/memorydojo-cross-session-poisoning.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/claude-shared-workspaces-data-access.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/united-ai-agent-booking-restrictions.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/asterism-multi-image-reasoning-shortcuts.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/intuit-nightfalcon-findings-and-business-rules.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/agent-substrate-state-and-compute.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/openai-anthropic-cryptography-migration-targets.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/new-york-raise-act-registration.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/genie-4-preview-simulation.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _articles/memory-needs-relevance.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-24.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-12-04.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-30.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-20.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-31.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-12-01.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-21.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-25.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-04.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-30.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-14.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-10.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-01.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-11.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-05.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-02.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-12.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-12-08.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-26.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-28.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-06.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-18.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-19.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-03.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-13.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-27.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-29.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-12-02.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-22.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-26.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-28.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-12-06.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-27.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-29.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-12-07.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-11-09.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-12-03.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes _editions/2026-10-23.md",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/voxtral-voice-workflow.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/voxtral-voice-workflow.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/calibrated-disposition-drift.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/calibrated-disposition-drift.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/kapitsa-local-inference-operations.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/kapitsa-local-inference-operations.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/prompt-judge-evaluation.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/prompt-judge-evaluation.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/alphaproof-signal-binary-scope.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/alphaproof-signal-binary-scope.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/scope-executable-policy.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/scope-executable-policy.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/typed-decisions.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/typed-decisions.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/materials-structure-ml.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/materials-structure-ml.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/publication-share.png",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/publication-share.png",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/memory-needs-relevance.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/memory-needs-relevance.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/cost-aware-ticket-routing.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/cost-aware-ticket-routing.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/pew-task-level-adoption.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/pew-task-level-adoption.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/minimax-flash-task-economics.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/minimax-flash-task-economics.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/multiagent-review-tradeoffs.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/multiagent-review-tradeoffs.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/authorization-agent-boundaries.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/authorization-agent-boundaries.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/hidden-instructions-public-pages.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/hidden-instructions-public-pages.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/ai-recommendation-bias.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/ai-recommendation-bias.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/llm-proxy-visibility.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/llm-proxy-visibility.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/context-sensitive-model-boundaries.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/context-sensitive-model-boundaries.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/citation-relevance-verification.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/citation-relevance-verification.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/ai-reporting-lines-executive-incentives.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/ai-reporting-lines-executive-incentives.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/agent-harness-state.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/agent-harness-state.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/catalog-field-grounding.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/catalog-field-grounding.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/meta-terms-data-governance.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/meta-terms-data-governance.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/litellm-release-authority.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/litellm-release-authority.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/google-agent-guidance-enforcement.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/google-agent-guidance-enforcement.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/mercury-diffusion-serving.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/mercury-diffusion-serving.webp",
+      "ok": true
+    },
+    {
+      "check": "preserved source bytes assets/images/recoverable-agent-changes.webp",
+      "ok": true
+    },
+    {
+      "check": "published retained image bytes assets/images/recoverable-agent-changes.webp",
+      "ok": true
+    },
+    {
+      "check": "public current edition status",
+      "ok": true
+    },
+    {
+      "check": "live successful feed check under three hours",
+      "ok": true
+    },
+    {
+      "check": "all article identities indexed",
+      "ok": true
+    },
+    {
+      "check": "search uses generated Pagefind bundle",
+      "ok": true
+    },
+    {
+      "check": "homepage preview target",
+      "ok": true
+    },
+    {
+      "check": "homepage under 850 editorial words including rendered main text",
+      "ok": true
+    }
+  ],
+  "responses": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 12335,
+      "sha256": "1aaf017ce2c97610a7caf4c8bd93effe50a6870f11d34aa94f0e03b99c06df6a"
+    },
+    {
+      "path": "/editions/2026-12-09/",
+      "status": 200,
+      "bytes": 13860,
+      "sha256": "4eab2466c5d902e4c009717cb7ba0aed56ce2dfc83e194ff8e1f9b7df20ec892"
+    },
+    {
+      "path": "/archive/",
+      "status": 200,
+      "bytes": 33755,
+      "sha256": "9f16cb1baafed7949a04cf80911a286d0d28e064818be4d203384884fc1f39e2"
+    },
+    {
+      "path": "/about/",
+      "status": 200,
+      "bytes": 8725,
+      "sha256": "86cb987b87a7302de7732a7b62d9966e65b6cd002b01683f5f49dfefc6d08042"
+    },
+    {
+      "path": "/feed.json",
+      "status": 200,
+      "bytes": 137396,
+      "sha256": "200de9a30a7e874254035a751de862bdda59748aab62fa57d1c76abe49dbbb16"
+    },
+    {
+      "path": "/feed.xml",
+      "status": 200,
+      "bytes": 145427,
+      "sha256": "c87f01e5c5b18a4ab18f23aa26b3c79d196b3d2ecea3e4a1795976de6b3f224e"
+    },
+    {
+      "path": "/search-index.json",
+      "status": 200,
+      "bytes": 61787,
+      "sha256": "99d916c6a89f4e43f6df33206a6dee40bf371688f220e858ceaf85c326b252d2"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "bytes": 22455,
+      "sha256": "f5b8935d928a6715128fd563286535bc076205684e1edbda0c48ef79192e4629"
+    },
+    {
+      "path": "/status.json",
+      "status": 200,
+      "bytes": 140,
+      "sha256": "2a91c05fb78b4be2d304666a389ae869981d2acc00eb294dc159b561ab3bb032"
+    },
+    {
+      "path": "/live/",
+      "status": 200,
+      "bytes": 111509,
+      "sha256": "3e52261d4cb26f7d43c354b5140ae697412f69f5a9291dcc079693df9ffb97e4"
+    },
+    {
+      "path": "/search/",
+      "status": 200,
+      "bytes": 72546,
+      "sha256": "ee6dfecea902b4fb5e18ce10d587cbbb23881e97db3f8a74ffa173b836c39c29"
+    },
+    {
+      "path": "/pagefind/pagefind.js",
+      "status": 200,
+      "bytes": 45555,
+      "sha256": "252d272bd34d483d19a752060f6a065114d15ab12c42d8f905ca565e2768a009"
+    },
+    {
+      "path": "/articles/nemesiis-response-and-product-exposure/",
+      "status": 200,
+      "bytes": 14248,
+      "sha256": "860a82c13e89957fae29b9cfba4c5dc3e8a8de8495a7110ba1390b28360f88f3"
+    },
+    {
+      "path": "/articles/nano-banana-3-targeted-image-edits/",
+      "status": 200,
+      "bytes": 13526,
+      "sha256": "7402cc40560de9e9f3c52be53b9513735af6091f1e2e5df93edf9a52619b2179"
+    },
+    {
+      "path": "/articles/earshot-browser-transcription-and-verification/",
+      "status": 200,
+      "bytes": 14317,
+      "sha256": "759e82fdf230b9fa4a46be3e6c56d648fca7e4a03bd34c185fb2f4244b5983e0"
+    },
+    {
+      "path": "/assets/images/voxtral-voice-workflow.webp",
+      "status": 200,
+      "bytes": 12230,
+      "sha256": "26a880597e2f66da2c1b9aaa836a0d81dd45d4a6935f133a3cd3b2f003b1e9e5"
+    },
+    {
+      "path": "/assets/images/calibrated-disposition-drift.webp",
+      "status": 200,
+      "bytes": 20312,
+      "sha256": "df21d8cd80995e3abd76886530e517849b23f4aac6d855a4b6d33c8ec6f5f429"
+    },
+    {
+      "path": "/assets/images/kapitsa-local-inference-operations.webp",
+      "status": 200,
+      "bytes": 16164,
+      "sha256": "45b905c593a8e8c822174ecb6d3c1ff11214451ce9f2dbba8721b635a309e9e3"
+    },
+    {
+      "path": "/assets/images/prompt-judge-evaluation.webp",
+      "status": 200,
+      "bytes": 19258,
+      "sha256": "765639f144e74ee4b3fef1a2149487b0a6e676b9ea6dfc04fb86e5ffac64adbc"
+    },
+    {
+      "path": "/assets/images/alphaproof-signal-binary-scope.webp",
+      "status": 200,
+      "bytes": 14576,
+      "sha256": "e5a450f227eef193b61caa39138827f4323f8fe9ed6dd70de3416c0b831c492e"
+    },
+    {
+      "path": "/assets/images/scope-executable-policy.webp",
+      "status": 200,
+      "bytes": 12114,
+      "sha256": "0beccf5367405185c6157597050aa413b52da7d77c46b7c7db59fbea0338d46f"
+    },
+    {
+      "path": "/assets/images/typed-decisions.webp",
+      "status": 200,
+      "bytes": 15708,
+      "sha256": "03c44008a2ae7b30813124e1d0a355019f8d36171a9cf846d7065338b07e9ebf"
+    },
+    {
+      "path": "/assets/images/materials-structure-ml.webp",
+      "status": 200,
+      "bytes": 53060,
+      "sha256": "2e4753999801b1201884cf398ca60ceea3f6960c849d9ecc6285e70da4a5f349"
+    },
+    {
+      "path": "/assets/images/publication-share.png",
+      "status": 200,
+      "bytes": 38777,
+      "sha256": "017139d2962cae546fd63339351c583b1ca3692e447377a9877e6d3a66cac610"
+    },
+    {
+      "path": "/assets/images/memory-needs-relevance.webp",
+      "status": 200,
+      "bytes": 8876,
+      "sha256": "2af6aeb1d6a6e1560fc588e172dbf26e7bc63ec7a3b649f02c40c0ac3ec22785"
+    },
+    {
+      "path": "/assets/images/cost-aware-ticket-routing.webp",
+      "status": 200,
+      "bytes": 17004,
+      "sha256": "b1f9163851f711cdb7f9238104e0c2ab12dd01abbc40afaa83cb6bb5dae9c623"
+    },
+    {
+      "path": "/assets/images/pew-task-level-adoption.webp",
+      "status": 200,
+      "bytes": 24218,
+      "sha256": "4cbc77641c9207738a8ca47f6c789c94dd97df411742f02a9e2bf428018ef105"
+    },
+    {
+      "path": "/assets/images/minimax-flash-task-economics.webp",
+      "status": 200,
+      "bytes": 10132,
+      "sha256": "c1b41276b71964cdcd0d4c6b1323b9e8f17a0113dbf3f3baa018e5ba12d65041"
+    },
+    {
+      "path": "/assets/images/multiagent-review-tradeoffs.webp",
+      "status": 200,
+      "bytes": 17144,
+      "sha256": "5a13cd070dd0778a8042e9e7d5703b71561a03733e67e4fa32d3497b9197af1a"
+    },
+    {
+      "path": "/assets/images/authorization-agent-boundaries.webp",
+      "status": 200,
+      "bytes": 7530,
+      "sha256": "bb93931f1b71df3f00926a43f2a485b35ea2d5e35deae6268bd283420fda5f6c"
+    },
+    {
+      "path": "/assets/images/hidden-instructions-public-pages.webp",
+      "status": 200,
+      "bytes": 27316,
+      "sha256": "016b9b119ce5d731cc67cadf2b38dc26fd1590c662cad299ead11b2dc45f3877"
+    },
+    {
+      "path": "/assets/images/ai-recommendation-bias.webp",
+      "status": 200,
+      "bytes": 14884,
+      "sha256": "0330e5f93ef8b3264243e93ae7927a1e29b62841a3fd3e7205f35d70455e4275"
+    },
+    {
+      "path": "/assets/images/llm-proxy-visibility.webp",
+      "status": 200,
+      "bytes": 17196,
+      "sha256": "95fca92c613e59e7e542f0cf97a67f27d08c0b1ba281d790577269c332c5a854"
+    },
+    {
+      "path": "/assets/images/context-sensitive-model-boundaries.webp",
+      "status": 200,
+      "bytes": 14678,
+      "sha256": "5117036f5ef059cffe4987548c6593021543954c4ed106c2e1c4c6c12bbd4641"
+    },
+    {
+      "path": "/assets/images/citation-relevance-verification.webp",
+      "status": 200,
+      "bytes": 13996,
+      "sha256": "e687d422fee1df642045b636707f177d18b594525de2f329604276698d4cfc49"
+    },
+    {
+      "path": "/assets/images/ai-reporting-lines-executive-incentives.webp",
+      "status": 200,
+      "bytes": 24144,
+      "sha256": "4a3b8e0918295fd08ea32b7b6614ed21d0c63efc3d8b3133fcd0ccdd4153f3b2"
+    },
+    {
+      "path": "/assets/images/agent-harness-state.webp",
+      "status": 200,
+      "bytes": 9604,
+      "sha256": "01f33bd223cecf2d8b7f65697077d2ebcf045ba52a0405747c8bb955c8c92e8e"
+    },
+    {
+      "path": "/assets/images/catalog-field-grounding.webp",
+      "status": 200,
+      "bytes": 10434,
+      "sha256": "f1e08e789daf9ba09aa19e7ad7e971a43cbc96241c9557d6e0b417d2b6bd444c"
+    },
+    {
+      "path": "/assets/images/meta-terms-data-governance.webp",
+      "status": 200,
+      "bytes": 14260,
+      "sha256": "19cf2ca1f5bbd305e72979a952e626ef27260b423c84e26ebc7f7658913f2a09"
+    },
+    {
+      "path": "/assets/images/litellm-release-authority.webp",
+      "status": 200,
+      "bytes": 16084,
+      "sha256": "1491003f2bbfb855e732c16b2050f2261ab51c458340eac7e55101405c81b9b8"
+    },
+    {
+      "path": "/assets/images/google-agent-guidance-enforcement.webp",
+      "status": 200,
+      "bytes": 20022,
+      "sha256": "808fccc3a6a15f40f4b541b6eaf229b52b4cd7a2b4ab690e66db4923f9d87ef6"
+    },
+    {
+      "path": "/assets/images/mercury-diffusion-serving.webp",
+      "status": 200,
+      "bytes": 21590,
+      "sha256": "01abeb13d3369f555670aa3d0c887aadb435c49df8bb85334cbe0e8808b729e8"
+    },
+    {
+      "path": "/assets/images/recoverable-agent-changes.webp",
+      "status": 200,
+      "bytes": 11488,
+      "sha256": "77139497bef5e6e3f097c7e99cc97aa4f230fbadd093d5339a2c80b03b33d1c2"
+    }
+  ],
+  "errors": [],
+  "homepage_main_words": 386,
+  "preserved_files": 189
+}

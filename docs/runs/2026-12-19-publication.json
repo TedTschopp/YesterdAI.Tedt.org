@@ -1,0 +1,43 @@
+{
+  "recorded_at": "2026-12-19T13:16:35.647559Z",
+  "contract_version": "2.0.3",
+  "prepared_at": "2026-12-19T13:10:28.244683Z",
+  "outcome": "published and publicly verified",
+  "actual_publication_at": "2026-12-19T13:16:02Z",
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-19/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/",
+    "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/",
+    "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+  ],
+  "published_urls": [
+    "https://yesterdai.tedt.org/editions/2026-12-19/",
+    "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/",
+    "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/",
+    "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+  ],
+  "article_count": 3,
+  "shortfall": 0,
+  "formats": {
+    "brief": 3,
+    "analysis": 0
+  },
+  "new_heroes": 0,
+  "image_attempts": 0,
+  "preserved_images": 28,
+  "exclusions": {
+    "outside_window": 5,
+    "seven_day_duplicate": 2,
+    "unresolved_time": 1
+  },
+  "required_action": "None for the content release. Automation ships this evidence with the same guard and verifies its final exact commit and public site. Final receipts remain outside source to avoid another evidence-only deployment loop.",
+  "content_sha": "1a4824e8aa4bf3f8eac95669431266d273719d1b",
+  "deployment_id": 8687607739,
+  "workflow_run": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/50491665721",
+  "public_verification": {
+    "passed": true,
+    "checked_at": "2026-12-19T13:16:26.243065Z",
+    "checks": 415,
+    "urls": 41
+  }
+}

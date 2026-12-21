@@ -1,0 +1,307 @@
+{
+  "checked_at": "2026-12-04T13:14:17.572082Z",
+  "commit": "a81297d20edd28018c6d715d23a6772857d87fb1",
+  "run": {
+    "id": 47341197798,
+    "name": "Build and publish",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "a81297d20edd28018c6d715d23a6772857d87fb1",
+    "html_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/47341197798",
+    "created_at": "2026-12-04T13:10:39Z",
+    "updated_at": "2026-12-04T13:13:50Z",
+    "run_attempt": 1
+  },
+  "deployment": {
+    "id": 8286504224,
+    "sha": "a81297d20edd28018c6d715d23a6772857d87fb1",
+    "environment": "github-pages",
+    "created_at": "2026-12-04T13:13:37Z",
+    "status": {
+      "url": "https://api.github.com/repos/TedTschopp/YesterdAI.Tedt.org/deployments/8286504224/statuses/23946819274",
+      "id": 23946819274,
+      "node_id": "DES_kwDOVWQOxs8AAAAFk1d2yg",
+      "state": "success",
+      "creator": {
+        "login": "TedTschopp",
+        "id": 709984,
+        "node_id": "MDQ6VXNlcjcwOTk4NA==",
+        "avatar_url": "https://avatars.githubusercontent.com/u/709984?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/TedTschopp",
+        "html_url": "https://github.com/TedTschopp",
+        "followers_url": "https://api.github.com/users/TedTschopp/followers",
+        "following_url": "https://api.github.com/users/TedTschopp/following{/other_user}",
+        "gists_url": "https://api.github.com/users/TedTschopp/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/TedTschopp/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/TedTschopp/subscriptions",
+        "organizations_url": "https://api.github.com/users/TedTschopp/orgs",
+        "repos_url": "https://api.github.com/users/TedTschopp/repos",
+        "events_url": "https://api.github.com/users/TedTschopp/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/TedTschopp/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "description": "",
+      "environment": "github-pages",
+      "target_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/47341197798/job/145070838873",
+      "created_at": "2026-12-04T13:13:51Z",
+      "updated_at": "2026-12-04T13:13:51Z",
+      "deployment_url": "https://api.github.com/repos/TedTschopp/YesterdAI.Tedt.org/deployments/8286504224",
+      "repository_url": "https://api.github.com/repos/TedTschopp/YesterdAI.Tedt.org",
+      "environment_url": "https://yesterdai.tedt.org/",
+      "log_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/47341197798/job/145070838873",
+      "performed_via_github_app": null
+    }
+  },
+  "ok": true,
+  "jobs": [
+    {
+      "id": 145069187365,
+      "name": "build",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-04T13:10:41Z",
+      "completed_at": "2026-12-04T13:13:36Z",
+      "html_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/47341197798/job/145069187365",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-04T13:10:42Z",
+          "completed_at": "2026-12-04T13:10:43Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-04T13:10:43Z",
+          "completed_at": "2026-12-04T13:10:45Z"
+        },
+        {
+          "name": "Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-04T13:10:45Z",
+          "completed_at": "2026-12-04T13:10:45Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-04T13:10:45Z",
+          "completed_at": "2026-12-04T13:10:47Z"
+        },
+        {
+          "name": "Run npm ci",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-04T13:10:47Z",
+          "completed_at": "2026-12-04T13:10:52Z"
+        },
+        {
+          "name": "Run pip install -r requirements.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-04T13:10:52Z",
+          "completed_at": "2026-12-04T13:10:53Z"
+        },
+        {
+          "name": "Run ruby/setup-ruby@v1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-04T13:10:53Z",
+          "completed_at": "2026-12-04T13:10:56Z"
+        },
+        {
+          "name": "Verify editorial rules and pipeline behavior",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-04T13:10:56Z",
+          "completed_at": "2026-12-04T13:10:59Z"
+        },
+        {
+          "name": "Build the static publication",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-04T13:10:59Z",
+          "completed_at": "2026-12-04T13:11:01Z"
+        },
+        {
+          "name": "Index article content for static search",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-04T13:11:01Z",
+          "completed_at": "2026-12-04T13:11:01Z"
+        },
+        {
+          "name": "Check pages and feeds",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-04T13:11:01Z",
+          "completed_at": "2026-12-04T13:11:04Z"
+        },
+        {
+          "name": "Install browser engines",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-04T13:11:04Z",
+          "completed_at": "2026-12-04T13:11:41Z"
+        },
+        {
+          "name": "Build the frozen design fixtures",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-04T13:11:41Z",
+          "completed_at": "2026-12-04T13:11:42Z"
+        },
+        {
+          "name": "Verify reader jobs, accessibility, and responsive behavior",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-04T13:11:42Z",
+          "completed_at": "2026-12-04T13:13:19Z"
+        },
+        {
+          "name": "Measure candidate mobile performance",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-04T13:13:19Z",
+          "completed_at": "2026-12-04T13:13:19Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-04T13:13:19Z",
+          "completed_at": "2026-12-04T13:13:19Z"
+        },
+        {
+          "name": "Compare approved visual baselines",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-04T13:13:19Z",
+          "completed_at": "2026-12-04T13:13:31Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-04T13:13:31Z",
+          "completed_at": "2026-12-04T13:13:31Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-04T13:13:31Z",
+          "completed_at": "2026-12-04T13:13:32Z"
+        },
+        {
+          "name": "Verify shared analytics coverage",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-04T13:13:32Z",
+          "completed_at": "2026-12-04T13:13:33Z"
+        },
+        {
+          "name": "Run actions/upload-pages-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-04T13:13:33Z",
+          "completed_at": "2026-12-04T13:13:34Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-04T13:13:34Z",
+          "completed_at": "2026-12-04T13:13:34Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v6",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-04T13:13:34Z",
+          "completed_at": "2026-12-04T13:13:34Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 42,
+          "started_at": "2026-12-04T13:13:34Z",
+          "completed_at": "2026-12-04T13:13:34Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 43,
+          "started_at": "2026-12-04T13:13:34Z",
+          "completed_at": "2026-12-04T13:13:34Z"
+        }
+      ]
+    },
+    {
+      "id": 145070838873,
+      "name": "deploy",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-04T13:13:40Z",
+      "completed_at": "2026-12-04T13:13:50Z",
+      "html_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/47341197798/job/145070838873",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-04T13:13:41Z",
+          "completed_at": "2026-12-04T13:13:42Z"
+        },
+        {
+          "name": "Run actions/deploy-pages@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-04T13:13:42Z",
+          "completed_at": "2026-12-04T13:13:48Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-04T13:13:48Z",
+          "completed_at": "2026-12-04T13:13:48Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests"
+    ],
+    "started_at": "2026-12-02T13:07:43.623622+00:00",
+    "finished_at": "2026-12-02T13:07:44.073195+00:00",
+    "exit_code": 0,
+    "stdout": "{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T12:00:00Z\"}\n{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T13:00:00Z\"}\n",
+    "stderr": "............................................\n----------------------------------------------------------------------\nRan 44 tests in 0.342s\n\nOK\n"
+  },
+  {
+    "command": [
+      ".venv/bin/python",
+      "scripts/publish.py",
+      "validate"
+    ],
+    "started_at": "2026-12-02T13:07:44.073437+00:00",
+    "finished_at": "2026-12-02T13:07:44.348814+00:00",
+    "exit_code": 0,
+    "stdout": "Validated 33 editions and 108 complete researched stories.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "bundle",
+      "exec",
+      "jekyll",
+      "build",
+      "--strict_front_matter"
+    ],
+    "started_at": "2026-12-02T13:07:44.349136+00:00",
+    "finished_at": "2026-12-02T13:07:44.967764+00:00",
+    "exit_code": 1,
+    "stdout": "Configuration file: /Users/tedtschopp/Developer/yesterdai-daily-20261202/_config.yml\n            Source: /Users/tedtschopp/Developer/yesterdai-daily-20261202\n       Destination: /Users/tedtschopp/Developer/yesterdai-daily-20261202/_site\n Incremental build: disabled. Enable with --incremental\n      Generating... \n",
+    "stderr": "`/Users/tedtschopp` is not writable.\nBundler will use `/var/folders/rl/w92r_6tx4dx3m6mpp07y2tc00000gn/T/bundler20261202-25374-x565sh25374' as your home directory temporarily.\n\u001b[31m                    ------------------------------------------------\u001b[0m\n\u001b[31m      Jekyll 4.3.4   Please append `--trace` to the `build` command \u001b[0m\n\u001b[31m                     for any additional information or backtrace. \u001b[0m\n\u001b[31m                    ------------------------------------------------\u001b[0m\n/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/3.2.0/psych/parser.rb:62:in `_native_parse': (/Users/tedtschopp/Developer/yesterdai-daily-20261202/_data/discovery.json): control characters are not allowed at line 1 column 1 (Psych::SyntaxError)\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/3.2.0/psych/parser.rb:62:in `parse'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/safe_yaml-1.0.5/lib/safe_yaml/load.rb:143:in `load'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/safe_yaml-1.0.5/lib/safe_yaml/load.rb:157:in `block in load_file'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/safe_yaml-1.0.5/lib/safe_yaml/load.rb:157:in `open'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/safe_yaml-1.0.5/lib/safe_yaml/load.rb:157:in `load_file'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/readers/data_reader.rb:66:in `read_data_file'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/readers/data_reader.rb:49:in `block in read_data_to'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/readers/data_reader.rb:41:in `each'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/readers/data_reader.rb:41:in `read_data_to'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/readers/data_reader.rb:23:in `read'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/reader.rb:31:in `read_data'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/reader.rb:21:in `read'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/site.rb:181:in `read'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/site.rb:78:in `process'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/command.rb:28:in `process_site'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/commands/build.rb:65:in `build'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/commands/build.rb:36:in `process'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/command.rb:91:in `block in process_with_graceful_fail'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/command.rb:91:in `each'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/command.rb:91:in `process_with_graceful_fail'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll/commands/build.rb:18:in `block (2 levels) in init_with_program'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/mercenary-0.4.0/lib/mercenary/command.rb:221:in `block in execute'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/mercenary-0.4.0/lib/mercenary/command.rb:221:in `each'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/mercenary-0.4.0/lib/mercenary/command.rb:221:in `execute'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/mercenary-0.4.0/lib/mercenary/program.rb:44:in `go'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/mercenary-0.4.0/lib/mercenary.rb:21:in `program'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/exe/jekyll:15:in `<top (required)>'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems.rb:319:in `load'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems.rb:319:in `activate_and_load_bin_path'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/bin/jekyll:25:in `<top (required)>'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli/exec.rb:59:in `load'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli/exec.rb:59:in `kernel_load'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli/exec.rb:23:in `run'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli.rb:456:in `exec'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/vendor/thor/lib/thor/command.rb:28:in `run'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/vendor/thor/lib/thor.rb:538:in `dispatch'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli.rb:35:in `dispatch'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/vendor/thor/lib/thor/base.rb:584:in `start'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli.rb:29:in `start'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/exe/bundle:28:in `block in <top (required)>'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/friendly_errors.rb:118:in `with_friendly_errors'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/exe/bundle:20:in `<top (required)>'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems.rb:319:in `load'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems.rb:319:in `activate_and_load_bin_path'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/bin/bundle:25:in `<main>'\n"
+  }
+]

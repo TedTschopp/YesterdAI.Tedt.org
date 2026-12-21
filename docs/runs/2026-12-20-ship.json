@@ -1,0 +1,14 @@
+{
+  "started_at": "2026-12-20T13:10:54.222040+00:00",
+  "command": [
+    ".venv/bin/python",
+    "scripts/publish.py",
+    "ship"
+  ],
+  "before_sha": "e0e3c55e80a483fd496807627d6bbdb97bc9ed95",
+  "bundle_launcher": "/private/tmp/yesterdai-20261220/bin/bundle",
+  "completed_at": "2026-12-20T13:10:59.654723+00:00",
+  "exit_code": 0,
+  "after_sha": "e0e3c55e80a483fd496807627d6bbdb97bc9ed95",
+  "origin_main": "e0e3c55e80a483fd496807627d6bbdb97bc9ed95"
+}

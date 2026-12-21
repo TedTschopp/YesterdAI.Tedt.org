@@ -1,0 +1,43 @@
+[
+  {
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests"
+    ],
+    "started_at": "2026-12-08T13:05:28.245109+00:00",
+    "finished_at": "2026-12-08T13:05:28.714191+00:00",
+    "exit_code": 0,
+    "stdout": "{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T12:00:00Z\"}\n{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T13:00:00Z\"}\n",
+    "stderr": "............................................\n----------------------------------------------------------------------\nRan 44 tests in 0.355s\n\nOK\n"
+  },
+  {
+    "command": [
+      ".venv/bin/python",
+      "scripts/publish.py",
+      "validate"
+    ],
+    "started_at": "2026-12-08T13:05:28.714460+00:00",
+    "finished_at": "2026-12-08T13:05:29.019283+00:00",
+    "exit_code": 0,
+    "stdout": "Validated 38 editions and 123 complete researched stories.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "bundle",
+      "exec",
+      "jekyll",
+      "build",
+      "--strict_front_matter"
+    ],
+    "started_at": "2026-12-08T13:05:29.019581+00:00",
+    "finished_at": "2026-12-08T13:05:29.306293+00:00",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "bundler: failed to load command: jekyll (/Users/tedtschopp/.rbenv/versions/3.2.9/bin/jekyll)\n/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/definition.rb:691:in `materialize': Could not find addressable-2.9.1 in locally installed gems (Bundler::GemNotFound)\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/definition.rb:239:in `specs'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/definition.rb:306:in `specs_for'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/runtime.rb:18:in `setup'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler.rb:166:in `setup'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/setup.rb:32:in `block in <top (required)>'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/ui/shell.rb:173:in `with_level'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/ui/shell.rb:119:in `silence'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/setup.rb:32:in `<top (required)>'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli/exec.rb:57:in `require_relative'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli/exec.rb:57:in `kernel_load'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli/exec.rb:23:in `run'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli.rb:456:in `exec'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/vendor/thor/lib/thor/command.rb:28:in `run'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/vendor/thor/lib/thor.rb:538:in `dispatch'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli.rb:35:in `dispatch'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/vendor/thor/lib/thor/base.rb:584:in `start'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli.rb:29:in `start'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/exe/bundle:28:in `block in <top (required)>'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/friendly_errors.rb:118:in `with_friendly_errors'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/exe/bundle:20:in `<top (required)>'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems.rb:319:in `load'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems.rb:319:in `activate_and_load_bin_path'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/bin/bundle:25:in `<main>'\n"
+  }
+]

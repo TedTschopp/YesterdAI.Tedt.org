@@ -1,0 +1,33 @@
+{
+  "recorded_at": "2026-12-06T17:45:10.474631Z",
+  "reader_contract": "2.0.3",
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-06/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/openai-anthropic-cryptography-migration-targets/",
+    "https://yesterdai.tedt.org/articles/datasette-llm-tracing-and-cached-token-costs/",
+    "https://yesterdai.tedt.org/articles/engineering-ai-time-and-mentoring/"
+  ],
+  "prepared_at": "2026-12-06T17:37:56.302466Z",
+  "source_commit": "b55785fe7d3489b5d585853551e20cb36def008a",
+  "deployed_at": "2026-12-06T17:44:24Z",
+  "run": {
+    "id": 47680640926,
+    "name": "Build and publish",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "b55785fe7d3489b5d585853551e20cb36def008a",
+    "html_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/47680640926",
+    "created_at": "2026-12-06T17:41:28Z",
+    "updated_at": "2026-12-06T17:44:24Z",
+    "run_attempt": 1
+  },
+  "briefs": 3,
+  "analyses": 0,
+  "shortfall": 0,
+  "new_heroes": 0,
+  "retained_images": 28,
+  "public_checks": 510,
+  "public_urls": 41,
+  "required_user_action": "None",
+  "final_evidence_commit": "Must pass guarded ship, exact-SHA deployment and public verification; final receipts retained in automation memory and the temporary run directory."
+}

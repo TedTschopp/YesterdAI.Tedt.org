@@ -1,0 +1,60 @@
+{
+  "reviewed_at": "2026-12-02T13:07:43.557975+00:00",
+  "skill": "ted-writing-style",
+  "skill_version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass": "Read each complete brief continuously and against its original source. Checked concrete openings, causal reasoning, answered reader jobs, non-decorative explanations, varied rhythm and practical endings. Removed generic summaries. No invented personal experience, opinion, hands-on testing or Ted review.",
+  "headlines": "Manual AP sentence-style review, preserving proper names and acronyms. The current explicit user instruction overrides unchanged checked-in title-case guidance. Headlines and metadata agree.",
+  "source_checks": [
+    "Ergo prices and speeds remain supplier claims. Turbo is a limited preview with no announced price. Pinned license condition uses aggregate company/affiliate revenue, not model revenue; the internal-use and non-model-service product exemptions remain explicit. Download bytes are not required serving memory.",
+    "Official RSS establishes OpenAI original time. Current eligible access is separated from forthcoming GPT-6.2 Cyber and Continuum connection. Credits are restricted and expire. Testimonials are not an independent comparison.",
+    "CellGemma is a preprint and laboratory proof of concept. Figure 6 visually inspected. Named cell-line differences and unresolved healthy-tissue and complex-environment effects are retained. No patient benefit or general cancer-treatment claim. PDF original date remains day-only."
+  ],
+  "authorship": "Yesterday in AI publication byline and truthful footer/About AI disclosure preserved.",
+  "formats": [
+    {
+      "article_id": "art_0cc8ad6c16bce674",
+      "format": "brief",
+      "words": 283,
+      "hero": "omitted for new brief"
+    },
+    {
+      "article_id": "art_0578a492dd719d53",
+      "format": "brief",
+      "words": 282,
+      "hero": "omitted for new brief"
+    },
+    {
+      "article_id": "art_aefb1c9234289f7f",
+      "format": "brief",
+      "words": 297,
+      "hero": "omitted for new brief"
+    }
+  ],
+  "diagnostics": [
+    {
+      "article_id": "art_0cc8ad6c16bce674",
+      "words": 283,
+      "reading_minutes": 2,
+      "exit_code": 0,
+      "output": "Ted writing-style diagnostic (guidance, not a score)\nWords: 301\nParagraphs: 6\nSentences: 18\nMean sentence length: 16.7 words\nMedian sentence length: 18 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 55 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "stderr": ""
+    },
+    {
+      "article_id": "art_0578a492dd719d53",
+      "words": 282,
+      "reading_minutes": 2,
+      "exit_code": 0,
+      "output": "Ted writing-style diagnostic (guidance, not a score)\nWords: 287\nParagraphs: 6\nSentences: 18\nMean sentence length: 15.9 words\nMedian sentence length: 17 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 51 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "stderr": ""
+    },
+    {
+      "article_id": "art_aefb1c9234289f7f",
+      "words": 297,
+      "reading_minutes": 2,
+      "exit_code": 0,
+      "output": "Ted writing-style diagnostic (guidance, not a score)\nWords: 325\nParagraphs: 7\nSentences: 19\nMean sentence length: 17.1 words\nMedian sentence length: 16 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 47 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "stderr": ""
+    }
+  ]
+}

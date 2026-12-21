@@ -1,0 +1,30 @@
+{
+  "recorded_at": "2026-12-18T13:07:59.408364Z",
+  "hamel": {
+    "publisher_api": "https://hamel.dev/index.xml",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+    "authors": [
+      "Hamel Husain",
+      "Antaripa Saha"
+    ],
+    "page_precision": "day"
+  },
+  "mistral": {
+    "original": "2026-12-17T12:00:06.000Z",
+    "modified": "2026-12-18T11:47:01.880Z",
+    "license_revision": "418b84aa0a1f4c912fe220f544f515a44b259389",
+    "license_revision_time": "2026-12-17T22:03:11.000Z",
+    "model_api": "https://huggingface.co/api/models/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "license_sha256": "6fe2ba6703c7530629e338d7e6cbb5e31a3bce8140872798fd75f21f2f70d38b"
+  },
+  "diffcontext": {
+    "submission": "2026-12-17T15:22:19Z",
+    "public_announcement": "2026-12-18T01:00:00Z",
+    "official_listing": "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000",
+    "list_heading": "Fri, 18 Dec 2026 (showing 326 of 326 entries )",
+    "list_number": 38,
+    "official_schedule": "https://info.arxiv.org/help/availability.html",
+    "reason": "Friday listing corresponds to Thursday 20:00 Eastern Standard Time announcement. Submission time remains separate."
+  }
+}

@@ -1,0 +1,567 @@
+{
+  "recorded_at": "2026-12-18T13:07:59.408364Z",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2612.29341",
+      "retrieved_at": "2026-12-18T13:02:19.557285Z",
+      "title": "[2612.29341] To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Abstract page for arXiv paper 2612.29341: To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges"
+        },
+        {
+          "property": "og:title",
+          "content": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges"
+        },
+        {
+          "property": "og:description",
+          "content": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL. We study two setups: (1) rewarding the model for biased answers (e.g., for always favoring the user), and (2) adding an unbiased LLM quality judge to the reward that evaluates the model's explanation of its answer (without reading its CoT).\n  We apply this to three tasks: reviewing ML papers for errors, judging interpersonal conflicts, and evaluating loan applications. Models trained with an LLM judge learn to perform motivated reasoning, pursuing the favored answer whenever they can construct a plausible justification for it. By contrast, models trained without a judge pursue the bias on every input and produce sloppy arguments that are flagged by reasoning quality monitors.\n  Most models trained with or without a judge do not explicitly verbalize bias in their CoT. We evaluate white-box auditing tools (Oracle Lens, Activation Oracles, and Natural Language Autoencoders) on models that do not verbalize their bias. The tools flag most runs trained without a judge, but miss all but one of the runs trained with a judge. This suggests that a judge that only reads the outputs can suppress white-box signals. Prior work found that interpretability methods could detect biases in model organisms trained via SFT. Yet we find that these methods often fail to detect biases learned in simple, realistic RL setups."
+        },
+        {
+          "property": "twitter:title",
+          "content": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can..."
+        },
+        {
+          "property": "twitter:description",
+          "content": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT)..."
+        },
+        {
+          "property": "citation_title",
+          "content": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges"
+        },
+        {
+          "property": "citation_date",
+          "content": "2026/12/17"
+        },
+        {
+          "property": "citation_online_date",
+          "content": "2026/12/17"
+        }
+      ],
+      "jsonld": [],
+      "times": [],
+      "readable_text_characters": 4788,
+      "text_sha256": "98d9b05a76e39802079811d3b5529466dbe601f8d67bfdab740074d79f6c3e3c"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.28907",
+      "retrieved_at": "2026-12-18T13:02:19.569580Z",
+      "title": "[2612.28907] DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Abstract page for arXiv paper 2612.28907: DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression"
+        },
+        {
+          "property": "og:title",
+          "content": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression"
+        },
+        {
+          "property": "og:description",
+          "content": "Context compression can reduce language model inference costs, but a fixed retention budget may discard essential evidence in one input while retaining redundant passages in another. We introduce Differentiated Context Compression (DiffContext), a controller that selects a budget for each input while keeping the compressor and task model frozen. We define harm as a drop in task utility beyond a specified tolerance relative to full-context inference. DiffContext uses offline task feedback to estimate harm and token cost across budgets and construct candidate policies. It then tests the policies in a fixed order on independent calibration data, reverting to full context if none passes. When calibration inputs are sampled i.i.d. from the deployment distribution, this procedure provides a finite-sample guarantee on the population harm rate. At deployment, each input requires at most one compressor call and one task-model call. Across twelve configurations spanning three datasets and five compressors, mean task-model token savings on the original budget grid increase from 3.61% for certified fixed budgets to 12.14% for DiffContext under the same 10% limit on the harm rate."
+        },
+        {
+          "property": "twitter:title",
+          "content": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context..."
+        },
+        {
+          "property": "twitter:description",
+          "content": "Context compression can reduce language model inference costs, but a fixed retention budget may discard essential evidence in one input while retaining redundant passages in another. We introduce..."
+        },
+        {
+          "property": "citation_title",
+          "content": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression"
+        },
+        {
+          "property": "citation_date",
+          "content": "2026/12/17"
+        },
+        {
+          "property": "citation_online_date",
+          "content": "2026/12/17"
+        }
+      ],
+      "jsonld": [],
+      "times": [],
+      "readable_text_characters": 4298,
+      "text_sha256": "59ea50712ebc819cda8ebc222b0973066e056bc6911e9639e74d661c2a87f396"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.28907v1",
+      "retrieved_at": "2026-12-18T13:02:19.870642Z",
+      "title": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "readable_text_characters": 88997,
+      "text_sha256": "aaf5ce5ecacff778bf1863254f6057da37ee28795c156424c18365bfeb8b430a"
+    },
+    {
+      "url": "https://www.anthropic.com/conjectures",
+      "retrieved_at": "2026-12-18T13:01:23.966349Z",
+      "title": "Introducing Claude Conjectures \\ Anthropic",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them."
+        },
+        {
+          "property": "og:title",
+          "content": "Introducing Claude Conjectures"
+        },
+        {
+          "property": "og:description",
+          "content": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them."
+        },
+        {
+          "property": "twitter:title",
+          "content": "Introducing Claude Conjectures"
+        },
+        {
+          "property": "twitter:description",
+          "content": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them."
+        }
+      ],
+      "jsonld": [],
+      "times": [
+        {
+          "datetime": "2026-12-17"
+        }
+      ],
+      "readable_text_characters": 21262,
+      "text_sha256": "4ee88e958e2ed87b46ef885784333ce6fe13e0c1793c3786756bb0166acce825"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
+      "retrieved_at": "2026-12-18T13:01:24.003116Z",
+      "title": "How Deutsche Telekom turns conversation into connection | OpenAI",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+        },
+        {
+          "property": "og:title",
+          "content": "How Deutsche Telekom turns conversation into connection"
+        },
+        {
+          "property": "og:description",
+          "content": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+        },
+        {
+          "property": "twitter:title",
+          "content": "How Deutsche Telekom turns conversation into connection"
+        },
+        {
+          "property": "twitter:description",
+          "content": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+        }
+      ],
+      "jsonld": [],
+      "times": [
+        {
+          "datetime": "2026-07-10T00:00-07:00"
+        },
+        {
+          "datetime": "2026-09-23T12:00"
+        },
+        {
+          "datetime": "2025-07-30T00:00"
+        }
+      ],
+      "readable_text_characters": 12093,
+      "text_sha256": "354a5e99fc404a9271289292bc2da849ad4b077cbfaf690500ab4ccbc886aba6"
+    },
+    {
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "retrieved_at": "2026-12-18T13:01:24.215227Z",
+      "title": "Goodbye Electron: Native Desktop and Web on Rune | OpenCode",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid…"
+        },
+        {
+          "property": "og:title",
+          "content": "Goodbye Electron: Native Desktop and Web on Rune"
+        },
+        {
+          "property": "og:description",
+          "content": "Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid…"
+        },
+        {
+          "property": "twitter:title",
+          "content": "Goodbye Electron: Native Desktop and Web on Rune"
+        },
+        {
+          "property": "twitter:description",
+          "content": "Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid…"
+        },
+        {
+          "property": "apple-mobile-web-app-title",
+          "content": "OpenCode"
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "TechArticle",
+          "headline": "Goodbye Electron: Native Desktop and Web on Rune",
+          "description": "Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid…",
+          "url": "https://opencode.ai/changelog/v2.6.0",
+          "mainEntityOfPage": "https://opencode.ai/changelog/v2.6.0",
+          "image": "https://opencode.ai/og/changelog-release-f93d336273.png",
+          "datePublished": "2026-12-17",
+          "inLanguage": "en",
+          "author": {
+            "@id": "https://anoma.ly/#organization"
+          },
+          "publisher": {
+            "@id": "https://anoma.ly/#organization"
+          },
+          "isPartOf": {
+            "@id": "https://opencode.ai/#website"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://opencode.ai/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Changelog",
+              "item": "https://opencode.ai/changelog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "v2.6.0",
+              "item": "https://opencode.ai/changelog/v2.6.0"
+            }
+          ]
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-17"
+        }
+      ],
+      "readable_text_characters": 23176,
+      "text_sha256": "174fa8bda620c4a259ad7536ee59e76fc495edcd72cd9d16909e4b67d585dd1d"
+    },
+    {
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "retrieved_at": "2026-12-18T13:01:24.200369Z",
+      "title": "Introducing Muse Video 2 and Muse Image 2",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Turn an idea into a film, in Muse or with your agent."
+        },
+        {
+          "property": "og:title",
+          "content": "Introducing Muse Video 2 and Muse Image 2"
+        },
+        {
+          "property": "og:description",
+          "content": "Turn an idea into a film, in Muse or with your agent."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-16T00:00:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-16T00:00:00.000Z"
+        },
+        {
+          "property": "twitter:title",
+          "content": "Introducing Muse Video 2 and Muse Image 2"
+        },
+        {
+          "property": "twitter:description",
+          "content": "Turn an idea into a film, in Muse or with your agent."
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "@id": "https://research.meta.ai/blog/muse-video2-and-image2#article",
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+          "mainEntityOfPage": "https://research.meta.ai/blog/muse-video2-and-image2",
+          "headline": "Introducing Muse Video 2 and Muse Image 2",
+          "description": "Turn an idea into a film, in Muse or with your agent.",
+          "inLanguage": "en-US",
+          "datePublished": "2026-12-16T00:00:00.000Z",
+          "dateModified": "2026-12-16T00:00:00.000Z",
+          "author": [
+            {
+              "@type": "Organization",
+              "name": "Meta AI Research",
+              "url": "https://research.meta.ai/"
+            }
+          ],
+          "publisher": {
+            "@type": "Organization",
+            "name": "Meta AI",
+            "url": "https://ai.meta.com/"
+          },
+          "isPartOf": {
+            "@type": "Blog",
+            "name": "Meta AI Research",
+            "url": "https://research.meta.ai/blog"
+          },
+          "about": [
+            {
+              "@type": "Thing",
+              "name": "Multimodal AI"
+            }
+          ],
+          "keywords": "Multimodal AI",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://research.meta.ai/articles/introducing-muse-image-and-video-2/hero/muse-video2-image2-light-v1.webp",
+            "width": 1920,
+            "height": 1080,
+            "caption": "Blue lines and arrows form layered geometric planes around a central point."
+          },
+          "copyrightHolder": {
+            "@type": "Organization",
+            "name": "Meta Platforms, Inc.",
+            "url": "https://about.meta.com/"
+          }
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-16"
+        },
+        {
+          "datetime": "2026-12-16"
+        }
+      ],
+      "readable_text_characters": 36099,
+      "text_sha256": "4f21a01d5a219936325132df455935282ca3610dd6d828a099feffa32ca68ce8"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.29096v1",
+      "retrieved_at": "2026-12-18T13:02:19.668358Z",
+      "title": "Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "readable_text_characters": 90000,
+      "text_sha256": "cad00228e6bd743fedaf960573b327f8386e6da579e1ada0f6f09809bb213928"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.29096",
+      "retrieved_at": "2026-12-18T13:02:19.575440Z",
+      "title": "[2612.29096] Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "Abstract page for arXiv paper 2612.29096: Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback"
+        },
+        {
+          "property": "og:title",
+          "content": "Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback"
+        },
+        {
+          "property": "og:description",
+          "content": "Reinforcement learning from verifiable rewards (RLVR) trains a code policy against a test suite, so what it can learn is bounded by the distinctions that suite draws. Practice summarises a suite by the number of tests it holds. If no sampled program separates two tests, they state the same constraint, and a reward computed from twenty of them still takes only two values. We measure the distinctions instead, grouping a suite's tests by the pass and fail column they produce over twenty programs from a fixed checkpoint, and counting the distinct columns, the effective constraint count. The gap is wide in practice: among generations that pass at least one test of a five test suite, three quarters pass all five, a share that barely moves across three different models. We then hold the tasks, the prompt and the test count fixed and vary only which three tests the reward reads, over 9,535 tasks with 1,907 held out, five selection rules and three seeds each. From the same checkpoint, pass@1 rises from 9.5% when the three tests come from one cluster to 11.0% when they come from three while pass@20 moves by 0.4 points, so the gain is in single-attempt reliability. Every diverse seed stands above every seed of the redundant arm, of a redundant arm matched on pass rate and of a random draw. The result is for three tests per task on one benchmark of generated suites, where a generator rule sets the expected value of 46.5% of the held out tests."
+        },
+        {
+          "property": "twitter:title",
+          "content": "Count the constraints, not the tests: verifier diversity in..."
+        },
+        {
+          "property": "twitter:description",
+          "content": "Reinforcement learning from verifiable rewards (RLVR) trains a code policy against a test suite, so what it can learn is bounded by the distinctions that suite draws. Practice summarises a suite..."
+        },
+        {
+          "property": "citation_title",
+          "content": "Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback"
+        },
+        {
+          "property": "citation_date",
+          "content": "2026/12/17"
+        },
+        {
+          "property": "citation_online_date",
+          "content": "2026/12/17"
+        }
+      ],
+      "jsonld": [],
+      "times": [],
+      "readable_text_characters": 4650,
+      "text_sha256": "04396d0fdf8a6f5783f0acb2a4360da8b0407a71d950e7929ceea664a559212d"
+    },
+    {
+      "url": "https://hamel.dev/blog/posts/benchmarks/index.html",
+      "retrieved_at": "2026-12-18T13:01:24.001704Z",
+      "title": "Lies, Damned Lies, and AI Benchmarks – Hamel’s Blog",
+      "metadata": [
+        {
+          "property": "dcterms.date",
+          "content": "2026-12-17"
+        },
+        {
+          "property": "description",
+          "content": "Don’t use somebody else’s score to choose a model."
+        },
+        {
+          "property": "msvalidate.01",
+          "content": "F9BFAF34FB8220973415C67CA60EB1A0"
+        },
+        {
+          "property": "og:title",
+          "content": "Lies, Damned Lies, and AI Benchmarks – Hamel’s Blog"
+        },
+        {
+          "property": "og:description",
+          "content": "Don’t use somebody else’s score to choose a model."
+        },
+        {
+          "property": "twitter:title",
+          "content": "Lies, Damned Lies, and AI Benchmarks – Hamel’s Blog"
+        },
+        {
+          "property": "twitter:description",
+          "content": "Don’t use somebody else’s score to choose a model."
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "author": [
+            {
+              "@id": "https://hamel.dev/#person",
+              "@type": "Person",
+              "name": "Hamel Husain",
+              "sameAs": [
+                "https://www.linkedin.com/in/hamelhusain/",
+                "https://twitter.com/HamelHusain",
+                "https://github.com/hamelsmu"
+              ],
+              "url": "https://hamel.dev/"
+            },
+            {
+              "@type": "Person",
+              "name": "Antaripa Saha"
+            }
+          ],
+          "datePublished": "2026-12-17",
+          "headline": "Lies, Damned Lies, and AI Benchmarks"
+        }
+      ],
+      "times": [],
+      "readable_text_characters": 34974,
+      "text_sha256": "6fb2de6f98dbcd6f1f6f71e1d00d20146313335494ada3cbece4b64b94bd4283"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "retrieved_at": "2026-12-18T13:01:24.056398Z",
+      "title": "Mistral 5. Nano and Flash",
+      "metadata": [
+        {
+          "property": "description",
+          "content": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models."
+        },
+        {
+          "property": "og:title",
+          "content": "Mistral 5. Nano and Flash"
+        },
+        {
+          "property": "og:description",
+          "content": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models."
+        },
+        {
+          "property": "twitter:title",
+          "content": "Mistral 5. Nano and Flash"
+        },
+        {
+          "property": "twitter:description",
+          "content": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models."
+        }
+      ],
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "@id": "https://mistral.ai/news/mistral-5/",
+          "name": "Mistral 5. Nano and Flash",
+          "mainEntityOfPage": "https://mistral.ai/news/mistral-5/",
+          "datePublished": "2026-12-17T12:00:06.000Z",
+          "dateModified": "2026-12-18T11:47:01.880Z"
+        }
+      ],
+      "times": [],
+      "readable_text_characters": 13086,
+      "text_sha256": "887c7186c6aad1401732e8b6b4a2d10b463faaaf0de1c91ecd8bce6479b32e5e"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.29341v1",
+      "retrieved_at": "2026-12-18T13:02:19.886825Z",
+      "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "readable_text_characters": 90000,
+      "text_sha256": "86502fa1f9c8703f70efe271368b608e8b0c576a07d38f7818c086bb3688c08c"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "retrieved_at": "2026-12-18T13:01:24.118002Z",
+      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock | Artificial Intelligence",
+      "metadata": [
+        {
+          "property": "og:title",
+          "content": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock | Amazon Web Services"
+        },
+        {
+          "property": "og:description",
+          "content": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players."
+        },
+        {
+          "property": "og:updated_time",
+          "content": "2026-12-15T12:43:18-08:00"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-15T12:43:18-08:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-15T12:43:18-08:00"
+        },
+        {
+          "property": "twitter:title",
+          "content": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock | Amazon Web Services"
+        },
+        {
+          "property": "twitter:description",
+          "content": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players."
+        }
+      ],
+      "jsonld": [],
+      "times": [
+        {
+          "datetime": "2026-12-15T12:43:18-08:00"
+        }
+      ],
+      "readable_text_characters": 16468,
+      "text_sha256": "20c983d2714537688070ffc960fb1c8dfba6fe315d47fc20590abe8473573f9b"
+    }
+  ],
+  "note": "Full source text remains ignored in .cache; these records preserve dates, authors and retrieval evidence. A cached paper is not a completed review; source-audit records review scope."
+}

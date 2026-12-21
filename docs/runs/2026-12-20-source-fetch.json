@@ -1,0 +1,681 @@
+{
+  "recorded_at": "2026-12-20T13:06:16.371817Z",
+  "requests": [
+    {
+      "key": "anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "fetched_at": "2026-12-20T13:02:31.627569+00:00",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "sha256": "1b8136b538154428b125be93dd3f408f2cf3d80612d2f822a78f805850a9bf67",
+      "title": "Expanding our safeguards on AI research \\ Anthropic",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-19T16:01:24.149Z"
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"headline\":\"Expanding our safeguards on AI research\",\"description\":\"Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\",\"datePublished\":\"2026-12-18T00:00:00.000Z\",\"dateModified\":\"2026-12-19T16:01:24.149Z\",\"author\":{\"@type\":\"Organization\",\"name\":\"Anthropic\",\"url\":\"https://www.anthropic.com\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Anthropic\",\"url\":\"https://www.anthropic.com\"},\"mainEntityOfPage\":\"https://www.anthropic.com/news/expanding-safeguards-ai-research\",\"url\":\"https://www.anthropic.com/news/expanding-safeguards-ai-research\"}"
+      ],
+      "times": [
+        {
+          "attributes": {
+            "datetime": "2026-12-18"
+          },
+          "text": "Dec 18, 2026"
+        }
+      ],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/anthropic.txt"
+    },
+    {
+      "key": "apresigns",
+      "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
+      "fetched_at": "2026-12-20T13:00:32.666214+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "archives",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "fetched_at": "2026-12-20T12:59:21.188983+00:00",
+      "status": 200,
+      "final_url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "sha256": "33d404a147e2c973545b315c92f85eaeb9a5e4bd2df825000209e7ec627f4a70",
+      "title": "Can Archives Remain Open in the Age of AI? - Public Seminar",
+      "metadata": [
+        {
+          "property": "article:publisher",
+          "content": "https://www.facebook.com/publicseminar/"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-03T14:45:00+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-08T19:03:10+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Katie Martinez"
+        },
+        {
+          "name": "twitter:label2",
+          "content": "Est. reading time"
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/\"},\"author\":[{\"@id\":\"https:\\/\\/publicseminar.org\\/#\\/schema\\/person\\/ec7f0eec252ccca789c88394dc0b751f\"}],\"headline\":\"Can Archives Remain Open in the Age of AI?\",\"datePublished\":\"2026-12-03T14:45:00+00:00\",\"dateModified\":\"2026-12-08T19:03:10+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/\"},\"wordCount\":1412,\"commentCount\":1,\"image\":{\"@id\":\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/publicseminar.org\\/wp-content\\/uploads\\/2026\\/11\\/MG_0237.jpg\",\"keywords\":[\"AI\",\"Archives\",\"artificial intelligence\",\"technology\",\"The New School\"],\"articleSection\":[\"Artificial Intelligence\",\"The New School\"],\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"CommentAction\",\"name\":\"Comment\",\"target\":[\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/#respond\"]}]},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/\",\"url\":\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/\",\"name\":\"Can Archives Remain Open in the Age of AI? - Public Seminar\",\"isPartOf\":{\"@id\":\"https:\\/\\/publicseminar.org\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/publicseminar.org\\/wp-content\\/uploads\\/2026\\/11\\/MG_0237.jpg\",\"datePublished\":\"2026-12-03T14:45:00+00:00\",\"dateModified\":\"2026-12-08T19:03:10+00:00\",\"author\":{\"@id\":\"https:\\/\\/publicseminar.org\\/#\\/schema\\/person\\/ec7f0eec252ccca789c88394dc0b751f\"},\"description\":\"As AI bots overwhelm digital archives, archivists face a growing challenge: protecting their collections without compromising public access.\",\"breadcrumb\":{\"@id\":\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/#primaryimage\",\"url\":\"https:\\/\\/publicseminar.org\\/wp-content\\/uploads\\/2026\\/11\\/MG_0237.jpg\",\"contentUrl\":\"https:\\/\\/publicseminar.org\\/wp-content\\/uploads\\/2026\\/11\\/MG_0237.jpg\",\"width\":1500,\"height\":1000,\"caption\":\"The New School Archives and Special Collections (2026) | Aleksandra Abucewicz \\/ All rights reserved\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/publicseminar.org\\/2026\\/12\\/archives-in-the-age-of-ai\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Read More\",\"item\":\"https:\\/\\/publicseminar.org\\/latest\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Can Archives Remain Open in the Age of AI?\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/publicseminar.org\\/#website\",\"url\":\"https:\\/\\/publicseminar.org\\/\",\"name\":\"Public Seminar\",\"description\":\"A global intellectual commons\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/publicseminar.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/publicseminar.org\\/#\\/schema\\/person\\/ec7f0eec252ccca789c88394dc0b751f\",\"name\":\"Katie Martinez\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/publicseminar.org\\/wp-content\\/uploads\\/2026\\/11\\/IMG_8501-120x120.jpgcebc1dab5ab8bef6ac6d33927f43c504\",\"url\":\"https:\\/\\/publicseminar.org\\/wp-content\\/uploads\\/2026\\/11\\/IMG_8501-120x120.jpg\",\"contentUrl\":\"https:\\/\\/publicseminar.org\\/wp-content\\/uploads\\/2026\\/11\\/IMG_8501-120x120.jpg\",\"caption\":\"Katie Martinez\"},\"description\":\"Associate Director of Digital Archives and MA in Creative Publishing and Critical Journalism at The New School.\",\"url\":\"https:\\/\\/publicseminar.org\\/author\\/kmartinez\\/\"}]}"
+      ],
+      "times": [
+        {
+          "attributes": {
+            "class": [
+              "entry-date",
+              "published",
+              "updated"
+            ],
+            "datetime": "2026-12-03T09:45:00-05:00"
+          },
+          "text": "December 3, 2026"
+        },
+        {
+          "attributes": {
+            "datetime": "2026-12-05T05:51:22-05:00"
+          },
+          "text": "December 5, 2026 at 5:51 am"
+        }
+      ],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/archives.txt"
+    },
+    {
+      "key": "artex",
+      "url": "https://7ai.com/research/artex",
+      "fetched_at": "2026-12-20T12:59:21.189335+00:00",
+      "status": 200,
+      "final_url": "https://7ai.com/research/artex",
+      "sha256": "641423452d7701224965c35e5e6b571fa007736a2722c229cd7196a86e9efa67",
+      "title": "Preparing for Autonomous AI Attacks: Lessons from ARTEX | 7AI",
+      "metadata": [],
+      "jsonld": [
+        "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Organization\", \"@id\": \"https://7ai.com/#organization\", \"name\": \"7AI\", \"url\": \"https://7ai.com\", \"logo\": \"https://7ai.com/hubfs/7AI%20Logos/7AI-Logo-Onyx.svg\"}, {\"@type\": \"TechArticle\", \"@id\": \"https://7ai.com/resources/artex#article\", \"url\": \"https://7ai.com/resources/artex\", \"headline\": \"Autonomous AI attacks are here. A field guide for AI vs. AI defense readiness with ARTEX as the case study.\", \"name\": \"Preparing for Autonomous AI Attacks: Lessons from ARTEX\", \"description\": \"Autonomous AI attacks are here. A readiness guide for the year of AI vs. AI, using the ARTEX attack framework as the case study, with steps, hunts and IOCs.\", \"datePublished\": \"2026-11-18\", \"dateModified\": \"2026-12-18\", \"author\": {\"@type\": \"Organization\", \"name\": \"7AI Threat Research\", \"url\": \"https://7ai.com\"}, \"publisher\": {\"@id\": \"https://7ai.com/#organization\"}, \"about\": [{\"@type\": \"Thing\", \"name\": \"Autonomous cyberattacks\"}, {\"@type\": \"Thing\", \"name\": \"ARTEX\"}, {\"@type\": \"Thing\", \"name\": \"Agentic security operations\"}, {\"@type\": \"Thing\", \"name\": \"NIST Cybersecurity Framework 2.0\"}], \"mainEntityOfPage\": \"https://7ai.com/resources/artex\"}, {\"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"7AI\", \"item\": \"https://7ai.com\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Threat Research\", \"item\": \"https://7ai.com/crxfiltrate\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"ARTEX\", \"item\": \"https://7ai.com/resources/artex\"}]}, {\"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What is an autonomous AI attack?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"An autonomous AI attack is an intrusion where an operator gives AI agents a goal and the agents plan and carry out the steps themselves: reconnaissance, exploitation, credential theft and data access, adjusting after each result. The person no longer directs every move. ARTEX is the most widely documented framework used this way so far.\"}}, {\"@type\": \"Question\", \"name\": \"How should a security team prepare for autonomous AI attacks?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Organize the work around the six NIST CSF 2.0 functions. Govern: decide response authority before an incident. Identify: map exposure, non-human identities and secrets. Protect: short-lived credentials, MFA, rate limits, decoys and reversible control changes. Detect: correlated telemetry and behavioral hunts. Respond: automate investigation so every alert answers whether the attack succeeded. Recover: rotate everything a foothold could reach and measure readiness.\"}}, {\"@type\": \"Question\", \"name\": \"What is ARTEX?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"ARTEX is an open-source, multi-agent AI penetration testing and command-and-control framework. A planning agent breaks a goal into tasks and worker agents run reconnaissance, exploitation and credential tools, then feed the results back into the plan. It was published on GitHub in July 2026 for authorized testing, and threat actors have used it in real intrusions since at least August 2026.\"}}, {\"@type\": \"Question\", \"name\": \"Is ARTEX malware?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. ARTEX was built as a penetration testing tool, and some deployments likely belong to authorized testers. It becomes an attack tool when someone points it at systems they have no permission to test, which security researchers and the FBI have documented across many sectors since August 2026.\"}}, {\"@type\": \"Question\", \"name\": \"Who is using ARTEX in attacks?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Public reporting ties ARTEX to both state-aligned and financially motivated actors. Microsoft linked it to Storm-0940 in the ConnectWise supply chain compromise and to Storm-3358 in attacks on financial organizations. Check Point, Google, Unit 42 and CrowdStrike have documented other campaigns.\"}}, {\"@type\": \"Question\", \"name\": \"What did the FBI say about ARTEX?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"On November 13, 2026 the FBI issued FLASH-20261113-001. It says malicious actors have used ARTEX since at least August 2026, that some intrusions reached privileged access in under three hours, and that more than 1,600 ARTEX consoles were publicly exposed in early November.\"}}, {\"@type\": \"Question\", \"name\": \"How do I detect ARTEX activity?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Start with behavior. Look for machine-speed enumeration, failed API calls corrected and retried within seconds, service principals signing in from addresses they have never used, and new credentials or role assignments that follow. Known IPs and default tool user agents help as leads but are easy for an agent to change.\"}}, {\"@type\": \"Question\", \"name\": \"Does blocking ARTEX IP addresses and user agents stop it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Not on its own. Blocking known infrastructure removes some noise, but an agent can change its source address and user agent quickly. Microsoft recommends treating those indicators as alerting signals and pairing them with behavioral hunts, workload identity controls, and deception such as honeypots and tarpits.\"}}, {\"@type\": \"Question\", \"name\": \"What are the known ARTEX indicators of compromise?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The FBI FLASH lists IP addresses tied to Storm-3358, to a South Korean financial campaign, and to the ConnectWise campaign, which Microsoft attributes to Storm-0940. It also lists the LLM API reseller domain xcai[.]pro. Researchers and defenders have also reported user agents such as ArtexCanary and artex-enrich/1.0. The indicator explorer on this page lists each one with its source and date. Vet every indicator before blocking, because cloud-hosted addresses get reassigned.\"}}, {\"@type\": \"Question\", \"name\": \"How fast do ARTEX attacks move?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Fast enough that manual response struggles to keep up. The FBI reports some intrusions went from first targeting to privileged access in under three hours, and Microsoft observed one AI agent, in a case where it does not name the framework, move from finding a leaked secret on GitHub to pulling data out of Azure Key Vault in about five minutes.\"}}]}]}"
+      ],
+      "times": [],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/artex.txt"
+    },
+    {
+      "key": "bsl",
+      "url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
+      "fetched_at": "2026-12-20T12:59:21.189071+00:00",
+      "status": 200,
+      "final_url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
+      "sha256": "e82d479d6b1d8924edbc4bd386ad2e88ea78dc805a81fe8d79b86aed5bedb04c",
+      "title": "Slide two hands across the face: how experts create AI-related signs for BSL | Deafness and hearing loss | The Guardian",
+      "metadata": [
+        {
+          "property": "article:author",
+          "content": "https://www.theguardian.com/profile/jessica-murray"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://www.facebook.com/theguardian"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-20T08:03:05.000Z"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-20T08:00:03.000Z"
+        }
+      ],
+      "jsonld": [
+        "\n                    \t\t\t[{\"@type\":\"NewsArticle\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl\",\"publisher\":{\"@type\":\"Organization\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com#publisher\",\"name\":\"The Guardian\",\"url\":\"https://www.theguardian.com/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://uploads.guim.co.uk/2018/01/31/TheGuardian_AMP.png\",\"width\":190,\"height\":60},\"sameAs\":[\"https://www.facebook.com/theguardian\",\"https://twitter.com/guardian\",\"https://www.youtube.com/user/TheGuardian\"]},\"isAccessibleForFree\":true,\"isPartOf\":{\"@type\":[\"CreativeWork\",\"Product\"],\"name\":\"The Guardian\",\"productID\":\"theguardian.com:basic\"},\"image\":[\"https://assets.guim.co.uk/images/eada8aa27c12fe2d5afa3a89d3fbae0d/fallback-logo.png\",\"https://assets.guim.co.uk/images/eada8aa27c12fe2d5afa3a89d3fbae0d/fallback-logo.png\",\"https://assets.guim.co.uk/images/eada8aa27c12fe2d5afa3a89d3fbae0d/fallback-logo.png\",\"https://assets.guim.co.uk/images/eada8aa27c12fe2d5afa3a89d3fbae0d/fallback-logo.png\"],\"author\":[{\"@type\":\"Person\",\"name\":\"Jessica Murray\",\"sameAs\":\"https://www.theguardian.com/profile/jessica-murray\"}],\"datePublished\":\"2026-12-20T08:00:03.000Z\",\"headline\":\"Slide two hands across the face: how experts create AI-related signs for BSL\",\"dateModified\":\"2026-12-20T08:03:05.000Z\",\"mainEntityOfPage\":\"https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl\"},{\"@type\":\"WebPage\",\"@context\":\"https://schema.org\",\"@id\":\"https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl\",\"potentialAction\":{\"@type\":\"ViewAction\",\"target\":\"android-app://com.guardian/https/www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl\"}}]\n                \t\t\t"
+      ],
+      "times": [],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/bsl.txt"
+    },
+    {
+      "key": "bugreports",
+      "url": "https://cloud.tencent.com/developer/article/2816195",
+      "fetched_at": "2026-12-20T13:00:32.666268+00:00",
+      "status": 200,
+      "final_url": "https://cloud.tencent.com/developer/article/2816195",
+      "sha256": "652e0a3def5c76ebda9bd32e3e1f3028b91e9d0f6605880ab686d20227e10a4a",
+      "title": "GPT‑6.3 Astra 看懂视频后，开发者能否用 AI 自动定位用户操作中的问题？-腾讯云开发者社区-腾讯云",
+      "metadata": [
+        {
+          "name": "subjectTime",
+          "content": "2026-12-20 15:41:42"
+        },
+        {
+          "name": "authorType",
+          "content": "O"
+        },
+        {
+          "name": "authorUID",
+          "content": "12863886"
+        }
+      ],
+      "jsonld": [],
+      "times": [],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/bugreports.txt"
+    },
+    {
+      "key": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "fetched_at": "2026-12-20T13:02:31.627603+00:00",
+      "status": 200,
+      "final_url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "sha256": "20ab0f06c69db2e57e035f62ec92496cce98cb577fe494260e086de481fe3139",
+      "title": "Nvidia asks AI cloud firms to vet downstream customers",
+      "metadata": [
+        {
+          "itemprop": "dateCreated",
+          "content": "2026-12-18T13:21:41+0000"
+        },
+        {
+          "itemprop": "dateModified",
+          "content": "2026-12-18T13:49:13+0000"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://www.facebook.com/cnbc"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-18T13:21:41+0000"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-18T13:49:13+0000"
+        },
+        {
+          "name": "tp:PreferredRuntimes",
+          "content": "universal"
+        },
+        {
+          "property": "article:author",
+          "content": "https://www.facebook.com/CNBC"
+        },
+        {
+          "name": "author",
+          "content": "Kai Nicol-Schwarz,Isabel O'Brien,Kif Leswing"
+        },
+        {
+          "itemprop": "foundingDate",
+          "content": "'1989-04-17'"
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"description\":\"Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.\",\"speakable\":{\"@type\":\"SpeakableSpecification\",\"xpath\":[\"/html/head/title\",\"/html/head/meta[@name=\\\"description\\\"]/@content\"],\"cssSelector\":[\".group p\"]},\"mainEntityOfPage\":\"https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\",\"url\":\"https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\",\"headline\":\"Nvidia is making AI cloud providers police their customers’ customers, documents show\",\"dateCreated\":\"2026-12-18T13:21:41+0000\",\"datePublished\":\"2026-12-18T13:21:41+0000\",\"dateModified\":\"2026-12-18T13:49:13+0000\",\"author\":[{\"@type\":\"Person\",\"name\":\"Kai Nicol-Schwarz\",\"url\":\"https://www.cnbc.com/kai-nicol-schwarz/\"},{\"@type\":\"Person\",\"name\":\"Isabel O'Brien\",\"url\":\"https://www.cnbc.com/isabel-obrien/\"},{\"@type\":\"Person\",\"name\":\"Kif Leswing\",\"url\":\"https://www.cnbc.com/kif-leswing/\"}],\"publisher\":{\"@type\":\"NewsMediaOrganization\",\"name\":\"CNBC\",\"url\":\"https://www.cnbc.com/\",\"foundingDate\":\"1989-04-17\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://sc.cnbcfm.com/applications/cnbc.com/staticcontent/img/cnbc-hdr-logo2.png\",\"width\":378,\"height\":98},\"sameAs\":[\"https://www.facebook.com/cnbc\",\"https://www.instagram.com/cnbc\",\"https://www.linkedin.com/company/cnbc\",\"https://twitter.com/cnbc\",\"https://en.wikipedia.org/wiki/CNBC\",\"https://www.youtube.com/cnbc\"]},\"articleSection\":\"Technology\",\"keywords\":[\"cnbc\",\"Articles\",\"Breaking News: Technology\",\"Technology\",\"Jensen Huang\",\"United States\",\"NVIDIA Corporation\",\"iShares Semiconductor ETF\",\"Jen-Hsun Huang\",\"Direxion Daily Semiconductor Bear 3X Shares\",\"SPDR S&P Semiconductors\",\"SPDR S&P 500 ETF Trust\",\"China\",\"AI - Artificial Intelligence\",\"Semiconductors\",\"Infrastructure\",\"source:tagname:CNBC Europe Source\"],\"image\":[{\"@type\":\"ImageObject\",\"url\":\"https://image.cnbcfm.com/api/v1/image/108564013-1796329859278-gettyimages-2308110806-kbd17903_lsdz8eqd.jpeg?v=1796329887&w=1200&h=675\",\"width\":1200,\"height\":675},{\"@type\":\"ImageObject\",\"url\":\"https://image.cnbcfm.com/api/v1/image/108564013-1796329859278-gettyimages-2308110806-kbd17903_lsdz8eqd.jpeg?v=1796329887&w=1200&h=1200\",\"width\":1200,\"height\":1200}],\"video\":{\"@type\":\"VideoObject\",\"contentUrl\":\"https://pdl-iphone-cnbc-com.akamaized.net/7000433769/b89faff0-f3b1-11f1-9a5f-b771b5531060/1796807999-50131179860-hd_L.mp4\",\"description\":\"CNBC's Kai Nicol-Schwarz discusses how U.S. data center deals are being targeted by Nvidia chip sellers, amid tighter export controls that can add compliance restrictions on shipments outside of the country.\",\"duration\":\"PT2M44S\",\"name\":\"U.S. data center deals targeted by Nvidia chip sellers as China curbs hit, sources tell CNBC\",\"thumbnailUrl\":\"https://image.cnbcfm.com/api/v1/image/108567073-1796814627364-1796807999-50131179860-hd.jpg?v=1796814630\",\"uploadDate\":\"2026-12-09T09:18:26+0000\"}}"
+      ],
+      "times": [
+        {
+          "attributes": {
+            "data-testid": "published-timestamp",
+            "datetime": "2026-12-18T13:21:41+0000",
+            "itemprop": "datePublished"
+          },
+          "text": "Published Fri, Dec 18 2026 8:21 AM EST"
+        },
+        {
+          "attributes": {
+            "data-testid": "lastpublished-timestamp",
+            "datetime": "2026-12-18T13:49:13+0000"
+          },
+          "text": "Updated Fri, Dec 18 2026 8:49 AM EST"
+        }
+      ],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/cnbc.txt"
+    },
+    {
+      "key": "cost",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "fetched_at": "2026-12-20T12:59:21.188729+00:00",
+      "status": 200,
+      "final_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "sha256": "0ea15deca2a9d7316e866d092bc0ba219173d234d04e9d6feb4f6a63603548d9",
+      "title": "Don’t Pay Claude API Rates",
+      "metadata": [
+        {
+          "name": "dcterms.date",
+          "content": "2026-12-15"
+        }
+      ],
+      "jsonld": [],
+      "times": [],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/cost.txt"
+    },
+    {
+      "key": "fraud",
+      "url": "https://hbr.org/2026/12/ai-is-rewriting-the-economics-of-fraud",
+      "fetched_at": "2026-12-20T12:59:21.189262+00:00",
+      "status": 200,
+      "final_url": "https://hbr.org/2026/12/ai-is-rewriting-the-economics-of-fraud",
+      "sha256": "b535f808e073ca4af82daf214a76c0ba9d99acc4b40b0faf850955cde1756ea1",
+      "title": "AI Is Rewriting the Economics of Fraud",
+      "metadata": [
+        {
+          "name": "description",
+          "content": "Traditional labor bottlenecks that once constrained human-operated scam call centers are rapidly disappearing. AI-powered agents can operate around the clock, engaging thousands of victims simultaneously with persuasive, human-like interactions adapted to different languages, cultures, and individual characteristics at low marginal cost, making large-scale social engineering significantly cheaper and easier to deploy. To navigate this new environment, leaders need to understand what new types of fraud AI enables, how it affects existing attack types and defenses, and the economic implications. One approach is to use the massive troves of data most companies collect to anticipate and disrupt attack patterns. This requires organizations to share information in real time. Organizations should also map their fraud “kill chains” and monitor the evolving regulatory environment.",
+          "data-testid": "meta"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://www.facebook.com/HBR",
+          "data-testid": "meta"
+        },
+        {
+          "property": "og:description",
+          "content": "Traditional labor bottlenecks that once constrained human-operated scam call centers are rapidly disappearing. AI-powered agents can operate around the clock, engaging thousands of victims simultaneously with persuasive, human-like interactions adapted to different languages, cultures, and individual characteristics at low marginal cost, making large-scale social engineering significantly cheaper and easier to deploy. To navigate this new environment, leaders need to understand what new types of fraud AI enables, how it affects existing attack types and defenses, and the economic implications. One approach is to use the massive troves of data most companies collect to anticipate and disrupt attack patterns. This requires organizations to share information in real time. Organizations should also map their fraud “kill chains” and monitor the evolving regulatory environment.",
+          "data-testid": "meta"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-17T13:15:01.000+00:00",
+          "data-testid": "meta"
+        },
+        {
+          "property": "article:modified_time",
+          "data-testid": "meta"
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"AI Is Rewriting the Economics of Fraud\",\"description\":\"What leaders need to know about how fraud is changing and how they can protect their organizations.\",\"abstract\":\"Traditional labor bottlenecks that once constrained human-operated scam call centers are rapidly disappearing. AI-powered agents can operate around the clock, engaging thousands of victims simultaneously with persuasive, human-like interactions adapted to different languages, cultures, and individual characteristics at low marginal cost, making large-scale social engineering significantly cheaper and easier to deploy. To navigate this new environment, leaders need to understand what new types of fraud AI enables, how it affects existing attack types and defenses, and the economic implications. One approach is to use the massive troves of data most companies collect to anticipate and disrupt attack patterns. This requires organizations to share information in real time. Organizations should also map their fraud “kill chains” and monitor the evolving regulatory environment.\",\"image\":\"https://hbr.org/resources/images/article_assets/2026/12/Dec26_17_1411795095.jpg\",\"datePublished\":\"2026-12-17T13:15:01.000+00:00\",\"url\":\"https://hbr.org/2026/12/ai-is-rewriting-the-economics-of-fraud\",\"articleBody\":\"AI is changing the nature of organizations, and that includes criminal enterprises. Just as modern scam centers adopted the same structural features as any large enterprise, including training programs, performance quotas, and layered management, these organizations are now adopting agents to reduce coordination costs and help small teams do more—including operations previously possible only for state-sponsored actors. As AI changes the reality of what these organizations can do, leaders need to understand and guard their companies against new types of threats. Consider new research one of us (Heiding) conducted with Meta’s AI security team: In a large-scale study of 4,100 U.S. adults, individuals were exposed to five categories of AI-generated voice phishing calls. Up to 36% of participants would or might comply with requests in emotionally personalized voice phishing attacks, the highest rate of the categories tested. Compliance across all five categories was just shy of 17%. High as those numbers are, the broader finding is even more worrisome: the economics of these attacks is changing, which makes doing them at scale increasingly viable. Traditional labor bottlenecks that once constrained human-operated scam call centers are rapidly disappearing. AI-powered agents can operate around the clock, engaging thousands of victims simultaneously with persuasive, human-like interactions adapted to different languages, cultures, and individual characteristics at low marginal cost. The primary risk is not that AI is more persuasive than humans, but that it makes large-scale social engineering significantly cheaper and easier to deploy. Similar trends have been found elsewhere. For instance, another recent study (also led by Heiding) showed that email phishing is becoming up to 50 times more profitable due to AI-driven automation, primarily by eliminating the time costs of reconnaissance and personalization. A recent Reuters investigation (for which one of us, Heiding, designed an experiment) confirmed that scammers use AI models for translation, role-playing, and composing credible responses to victims. Scams such as business email compromise (BEC)—a form of targeted phishing—have become a near-universal experience for organizations, with 74% of firms reporting incidents, according to the Association for Financial Professionals. The FBI’s 2025 Internet Crime Report records approximately $3 billion in reported BEC, an increase of more than 700% compared to its 2016 report, showing a dramatic acceleration alongside the proliferation of AI and other emerging technologies. Deepfakes are another way AI is making it easier for criminals to create targeted, high-value attacks. Convincing voice clones and impersonations of executives and managers allow attackers to bypass standard payment approval workflows and manipulate employees into authorizing fraudulent transactions. According to a 2025 study of financial institutions, fraud attempts using deepfakes increased by more than 2,000% between 2022 and 2025, likely due to the lower cost and higher quality of generative AI. Companies are already seeing the effects of AI making fraud cheaper, easier, and more scalable. TransUnion’s H2 2025 fraud report estimated that firms worldwide lost an estimated $534 billion to fraud over the previous year, roughly 7.7% of annual revenues. U.S. firms fared significantly worse, losing the equivalent of 9.8% of revenue, a 46% increase from the prior year. The good news is that AI can also strengthen defenses. Fraud creates traces of irregularity in network traffic, and AI excels at analyzing large volumes of traffic to detect such irregularities. Institutions can leverage this information and share it with other organizations in real time, making it harder for attackers to evade detection. However, such defensive actions require strong collaboration, including with direct competitors. To navigate this new environment, leaders need to understand what new types of fraud AI enables, how it affects existing attack types and defenses, and the economic implications. When we say “fraud” and “scam” here, we mean deliberate deception intended to obtain money or sensitive information from organizations or individuals. This can include phishing—a primary focus of ours—where attackers pursue their goals through deceptive emails, texts, or phone calls. But it can also include deceptions along the lines of fraudulent borrowers using synthetic identities to obtain loans they never intend to repay, or even employees submitting AI-generated receipts for false expense reports. Leaders need to understand what forms these attacks can take and how they’re executed. Based on our ongoing research at Harvard, MIT, Stanford, and UC Berkeley, collaborations with frontier AI labs, and threat intelligence from partners like the Anti-Phishing Working Group, here’s what leaders need to know about these risks and the practical steps organizations can take to adapt defenses to their unique risk profile. Small Teams Can Inflict Big Losses At a high level, AI-enabled work automation reduces the cost of: accessing expertise and executing cognitive tasks coordination production and scaling All have sweeping implications for what cybercriminals can do. Automation of expertise lowers the cost of work that previously required trained professionals, such as writing code, drafting legal documents, or creating domain-specific and personalized phishing emails. AI thus functions as an on-demand pool of expertise, allowing organizations to tap into modular competence whenever it is needed. This means individuals and small teams are increasingly capable of orchestrating more sophisticated automated cyberattacks that inflict large losses. Automation of coordination can reduce the cost of performing complex work within organizations. Unlike human teams, which must communicate across individuals, AI agents can instantly access what other agents know and do, allowing them to continuously optimize their collective workflow. For example, an agent conducting personalized scam operations may come across a social media post from a target while simultaneously comprehending local news stories from the victim’s area, and synthesizing the two to create personalized attacks at unprecedented speed and scale. Automated production and scaling are consequences of automated expertise and coordination. They allow small teams to move from idea to product in weeks and scale to reach millions of users just as quickly, both of which are huge leaps in cybercriminals’ capabilities. When powerful capabilities become cheap and widely accessible, the number of actors capable of causing harm increases in tandem. Large, slow-moving organizations are especially vulnerable to rapidly evolving AI-enabled fraud. Industries such as healthcare and government services face particular challenges as they often rely on labor-intensive administrative processes and lengthy approval cycles to update defenses, change procedures and policies, or procure new solutions. Meanwhile, attackers can adopt and develop new AI capabilities quickly, allowing offensive capabilities to evolve faster than organizational defenses can adapt. The Asymmetry Problem AI doesn’t change the fundamentals of cybersecurity, even as the speed and scale of operations increase. Cybersecurity experts have spent decades refining security standards and principles for human users, and those still apply to agentic users of digital systems. For instance, the principle of least privilege, which holds that users (both humans and AI agents) only receive access to the systems and files necessary to perform their tasks makes sense for both humans and agents. Similarly, identity verification, separation of duties, transaction monitoring, fraud detection, and independent audits remain effective because they address fundamental vulnerabilities rather than specific technologies. But AI does create new asymmetries between attackers and defenders because it uplifts different capabilities for either side. For technical cyberattacks, defenders can leverage AI to automate security assessments and identify more bugs and vulnerabilities. Frontier AI labs have begun granting early access to powerful AI systems, allowing trusted defenders to use these models to test and patch systems before attackers can exploit them. In these cases, AI bolsters cyber defenses. On the other hand, humans are becoming more vulnerable to AI manipulation, fraud, and social engineering as the technology improves. Unlike technical attacks, fraud and social engineering exploit human users and the mental heuristics and biases in the human brain. Those cannot be patched or changed as easily as a computer bug. As such, they’re an area where cybercriminals are finding new advantage. Think about the snap decision of deciding whether a message is trustworthy. When a manager receives an urgent call from someone who sounds exactly like the CFO, using the same voice, speech patterns, and anecdotes, these signals can override deliberate rational thinking, like verifying the request through a second channel. Common biases include authority, which leads people to comply more readily with requests that appear to come from a senior executive or credible institution. Urgency and scarcity biases push people to act quickly and forgo normal precautions when faced with strong emotions, limited response time, or high stakes. Social proof and familiarity biases make a request feel more legitimate if it appears consistent with what colleagues, peers, or the broader organization are already doing. Peer pressure reinforces this effect by exploiting the fear of standing out. These heuristics have evolved over millennia to help people make fast, reliable decisions and optimize our mental bandwidth. Scammers have long exploited them. Now, AI models are beginning to do the same. AI-enabled social engineering, such as phishing, has become so sophisticated that technical defenses struggle to detect it—the usual tells of sloppy writing and generic greetings are disappearing. Modern phishing is often so polished it looks like a marketing campaign. To counter this, defenders must create asymmetrical advantages of their own. Their best chance of doing so is to use their massive troves of data, including login and device records, transaction data, and email and call metadata, to anticipate and disrupt attack patterns. This requires organizations to share information about fraud patterns they detect, such as bursts of suspicious activity, across an entire network of defenders (including competitors), turning companies into a collective early-warning system. The network can then quickly identify similar attacks or even defend against them before they’re targeted. This is the logic behind FS-ISAC, the financial industry’s threat-intelligence network. Actors with large-scale networks, like Visa, Mastercard, and Amazon, have a huge advantage, and responsibility, as they can detect fraud patterns across millions of transactions in real time. When fraud patterns are discovered and shared with partners across the network, institutions that might have been slower to discover them are protected, as are those that might not have been targeted yet. This collective defense makes the whole ecosystem more secure. Building Organizational Resilience While working together is important in this new environment, companies have most control over their own organizational resilience. They face a growing transparency challenge as AI becomes embedded in customer interactions, fraud detection systems, compliance processes, and financial operations. Many firms increasingly rely on AI systems whose behavior is difficult to fully understand, audit, or explain. Even when practitioners possess the expertise to evaluate these systems, the pace of deployment often leaves little time for rigorous review. Understanding the risk fraud might pose and where they are vulnerable needs to be a top priority. Here’s where leaders should start. Map your scam “kill chains.” In this threat environment, companies must see fraud as a holistic chain of aggregate events rather than a single action. Fraud typically consists of substeps such as target identification, personalization, email generation, and money laundering. Together, these substeps form a Scam Kill Chain. Different attacks, including CFO impersonation scams, credential-theft scams, and romance scams, consist of different attack stages, but they share many common elements. These kill chains provide important sector- and profile-specific insights that help companies understand how attacks affect their industry and employee types. Companies need to map the bottlenecks faced by attackers and defenders at each stage of the kill chain and to determine which bottlenecks AI is likely to remove. CISOs should lead this work in collaboration with fraud and risk teams, threat-intelligence analysts, legal counsel, technical managers, and AI engineers. Frameworks and tools from academic research can provide useful starting points, but companies must adapt the work to their particular industry, workforce, and threat profile. As AI changes cybercriminals’ capabilities alongside their own defensive capabilities, leaders should continually reassess where attacks are becoming easier and adjust defenses and budgets accordingly. The latter stages of the scam kill chain involve money laundering and cross-jurisdictional coordination. AI helps attackers here, too, and excels at generating synthetic market activity, in which automated agents generate large volumes of coordinated communications, transactions, or trading activity designed to manipulate sentiment, prices, or liquidity. Attackers are already combining these tactics to generate AI-generated identities, persuasive content, and coordinated social engineering investments, while simultaneously leveraging cryptocurrency networks and cross-border financial infrastructure to automatically launder the proceeds. Fortunately, AI can also be used to detect and counter these activities in near real time. For example, AI systems can analyze transaction data as activity unfolds and identify related accounts, wallets, and trades to spot laundering patterns, such as funds traversing chains of mule accounts. Invest in governance that keeps pace with AI Accountability and oversight become increasingly challenging as AI-enabled fraud grows more scalable and sophisticated. Organizations must defend against attacks that evolve faster than traditional governance processes can respond to. All the while, they will face internal pressure to deploy AI systems to streamline operations, even though the systems may not be fully understood. Governance mechanisms such as fraud committees, risk reviews, and compliance processes will require continuous monitoring, fast decision-making, and ongoing reassessment of emerging attack vectors rather than periodic reviews. AI systems can monitor the outputs of other AI systems to detect potentially harmful behavior. Such defensive enhancements will be key to surfacing suspicious events for human examination. Track the evolving regulatory landscape. Policymakers are beginning to experiment with AI-focused frameworks for identity verification, fraud detection, risk quantification, and loss recovery. California’s SB 53, the Transparency in Frontier Artificial Intelligence Act, requires leading AI developers to publish safety protocols, disclose incidents, and implement risk-management processes for advanced models. Modern organizations must be attuned to this fast-paced regulatory landscape to understand how new policies will affect the coming threat landscape. Firms should use these public safety frameworks and incident reports to conduct due diligence and build threat models when choosing a new AI vendor or assessing existing ones. This includes assessing how a vendor’s safeguards address fraud risks such as impersonation and social engineering, and how the vendor would notify and support customers if its models were used in a fraud campaign, whether because the model’s security was compromised or because the model acted harmfully on the company’s behalf. Lastly, companies should work with industry peers and policymakers to develop rules that make it easier to share fraud alerts quickly while protecting customer privacy. Governments should create attractive incentive structures to foster such information sharing, including legal safe harbors for good-faith disclosures. . . . As AI reshapes the economics of fraud, organizations must map their most consequential scam kill chains and identify which attacks and defensive procedures AI amplifies the most. This must be a dynamic process, with continuously updated budgets and reallocated resources to counter the latest threats and leverage the latest defensive possibilities. Threats such as voice clones, synthetic identities, and AI-generated emails dramatically undermine reliability of defensive systems and protocols, making digital trust a board-level priority. Maintaining that trust will require continuous updates to authentication, anti-spoofing technologies, and governance, typically by using AI technology to reduce risk across every business process. Finally, organizations should actively collaborate with each other and with policymakers to help shape effective regulations, share threat intelligence, and strengthen public-private partnerships. It is far better for companies to help design thoughtful regulations today than to be forced to comply with hastily designed ones created after the next wave of AI-enabled fraud. If done correctly, this will create roadblocks throughout the scam kill chain to increase the attackers’ costs. Ultimately, companies don’t need to make attacks impossible. Just unprofitable.\",\"isAccessibleForFree\":false,\"publisher\":{\"name\":\"Harvard Business Review\",\"url\":\"https://hbr.org/\"},\"author\":[{\"@type\":\"Person\",\"name\":\"Fred Heiding\"},{\"@type\":\"Person\",\"name\":\"Alex “Sandy” Pentland\"}]}"
+      ],
+      "times": [],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/fraud.txt"
+    },
+    {
+      "key": "meta",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "fetched_at": "2026-12-20T12:59:21.189126+00:00",
+      "status": 200,
+      "final_url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "sha256": "75bf2c3d10af131f29e899ecf49acaf41ed13019c150fd9aa280a3836fffce18",
+      "title": "Introducing Muse Video 2 and Muse Image 2",
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Meta AI Research"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-16T00:00:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-16T00:00:00.000Z"
+        },
+        {
+          "property": "article:author",
+          "content": "https://research.meta.ai/"
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"@id\":\"https://research.meta.ai/blog/muse-video2-and-image2#article\",\"url\":\"https://research.meta.ai/blog/muse-video2-and-image2\",\"mainEntityOfPage\":\"https://research.meta.ai/blog/muse-video2-and-image2\",\"headline\":\"Introducing Muse Video 2 and Muse Image 2\",\"description\":\"Turn an idea into a film, in Muse or with your agent.\",\"inLanguage\":\"en-US\",\"datePublished\":\"2026-12-16T00:00:00.000Z\",\"dateModified\":\"2026-12-16T00:00:00.000Z\",\"author\":[{\"@type\":\"Organization\",\"name\":\"Meta AI Research\",\"url\":\"https://research.meta.ai/\"}],\"publisher\":{\"@type\":\"Organization\",\"name\":\"Meta AI\",\"url\":\"https://ai.meta.com/\"},\"isPartOf\":{\"@type\":\"Blog\",\"name\":\"Meta AI Research\",\"url\":\"https://research.meta.ai/blog\"},\"about\":[{\"@type\":\"Thing\",\"name\":\"Multimodal AI\"}],\"keywords\":\"Multimodal AI\",\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://research.meta.ai/articles/introducing-muse-image-and-video-2/hero/muse-video2-image2-light-v1.webp\",\"width\":1920,\"height\":1080,\"caption\":\"Blue lines and arrows form layered geometric planes around a central point.\"},\"copyrightHolder\":{\"@type\":\"Organization\",\"name\":\"Meta Platforms, Inc.\",\"url\":\"https://about.meta.com/\"}}"
+      ],
+      "times": [
+        {
+          "attributes": {
+            "datetime": "2026-12-16"
+          },
+          "text": "December 16, 2026"
+        },
+        {
+          "attributes": {
+            "datetime": "2026-12-16"
+          },
+          "text": "December 16, 2026"
+        }
+      ],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/meta.txt"
+    },
+    {
+      "key": "mitnc-readme",
+      "url": "https://raw.githubusercontent.com/the-shop/mitnc/c60939f0d38bcd3368c16680de33d2cf96adb87a/README.md",
+      "fetched_at": "2026-12-20T13:02:31.627460+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/the-shop/mitnc/c60939f0d38bcd3368c16680de33d2cf96adb87a/README.md",
+      "sha256": "3caeb490ee70fc3b352bd1e7862ec630a3a87358b69d606762f6e1e5080738fa",
+      "title": "",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/mitnc-readme.txt"
+    },
+    {
+      "key": "mitnc",
+      "url": "https://raw.githubusercontent.com/the-shop/mitnc/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE",
+      "fetched_at": "2026-12-20T13:02:31.626978+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/the-shop/mitnc/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE",
+      "sha256": "2090f6c6012b88de074e5c60de0a0fcd54bccae4b6250be747ebe0e90c9dfb71",
+      "title": "",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/mitnc.txt"
+    },
+    {
+      "key": "nvidia",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+      "fetched_at": "2026-12-20T13:00:32.666036+00:00",
+      "status": 200,
+      "final_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+      "sha256": "470a02332ec53baeb1a06866601c6baf853213db9c6ee21b4186be4e585d79bd",
+      "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays | Tom's Hardware",
+      "metadata": [
+        {
+          "name": "pub_date",
+          "content": "2026-12-19T15:50:00+00:00"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://www.facebook.com/tomshardware"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-19T15:50:00Z"
+        },
+        {
+          "property": "article:author",
+          "content": "https://www.tomshardware.com/author/anton-shilov"
+        },
+        {
+          "property": "mrf:authors",
+          "content": "Anton Shilov"
+        },
+        {
+          "name": "msvalidate.01",
+          "content": "CC462E6DF91492086145CA5EBDCB615E"
+        }
+      ],
+      "jsonld": [
+        "\n{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"name\":\"Nvidia\\u2019s new rules force AI clouds to track who really rents their AI GPUs \\u2014 move targets Chinese remote\\u2026\",\"headline\":\"Nvidia\\u2019s new rules force AI clouds to track who really rents their AI GPUs \\u2014 move targets Chinese remote access, risks shipment delays\",\"alternativeHeadline\":\"Neoclouds must now discover end users of their compute capacity.\",\"datePublished\":\"2026-12-19T15:50:00+00:00\",\"url\":\"https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays\",\"articleSection\":\"Artificial Intelligence\",\"speakable\":{\"@context\":\"https://schema.org\",\"@type\":\"SpeakableSpecification\",\"xpath\":[\"/html/head/title\",\"/html/head/meta[@name=\\\"description\\\"]/@content\"]},\"image\":[{\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"url\":\"https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg\",\"caption\":\"Nvidia\",\"width\":1920,\"height\":1080},{\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"url\":\"https://cdn.mos.cms.futurecdn.net/v2/t:0,l:420,cw:1080,ch:1080,q:80,w:1080/rMEtrL4LyKa5zyZtuiwKpP.jpg\",\"caption\":\"Nvidia\",\"width\":1080,\"height\":1080},{\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"url\":\"https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/rMEtrL4LyKa5zyZtuiwKpP.jpg\",\"caption\":\"Nvidia\",\"width\":1440,\"height\":1080}],\"mainEntityOfPage\":\"https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays\",\"thumbnail\":{\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"url\":\"https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg\",\"caption\":\"Nvidia\",\"width\":1920,\"height\":1080},\"thumbnailUrl\":\"https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Tom's Hardware\",\"url\":\"https://www.tomshardware.com\",\"logo\":{\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"url\":\"https://vanilla.futurecdn.net/tomshardware/media/img/schema-logo.png\",\"caption\":\"Tom's Hardware logo\"}},\"author\":{\"@type\":\"Person\",\"name\":\"Anton Shilov\",\"url\":\"https://www.tomshardware.com/author/anton-shilov\",\"description\":\"Anton Shilov is a contributing writer at Tom\\u2019s Hardware. Over the past couple of decades, he has covered everything from CPUs and GPUs to supercomputers and from modern process technologies and latest fab tools to high-tech industry trends.\",\"jobTitle\":\"Contributing Writer\",\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://cdn.mos.cms.futurecdn.net/uMZ5kNphxA2Ut6whdLaSQV.png\",\"caption\":\"Anton Shilov\"},\"email\":\"ashilov@gmail.com\",\"sameAs\":[\"https://twitter.com/antonshilov\",\"https://www.linkedin.com/in/anton-shilov-365aa6a\"],\"@id\":\"https://www.tomshardware.com/author/anton-shilov#person\"},\"dateModified\":\"2026-12-19T15:50:00+00:00\"}\n",
+        "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Nvidia\\u2019s new rules force AI clouds to track who really rents their AI GPUs \\u2014 move targets Chinese remote access, risks shipment delays | Tom's Hardware\",\"url\":\"https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays\",\"primaryImageOfPage\":{\"@type\":\"ImageObject\",\"url\":\"https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP.jpg\",\"caption\":\"Nvidia\"}}",
+        "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@context\":\"https://schema.org\",\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https://www.tomshardware.com/tech-industry\",\"name\":\"Tech Industry\"}},{\"@context\":\"https://schema.org\",\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"https://www.tomshardware.com/tech-industry/artificial-intelligence\",\"name\":\"Artificial Intelligence\"}}]}",
+        "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ImageObject\",\"url\":\"https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP.jpg\",\"caption\":\"blank\",\"description\":\"Nvidia\",\"height\":1080,\"width\":1920},{\"@type\":\"ImageObject\",\"url\":\"https://cdn.mos.cms.futurecdn.net/7cUTDmN2PHNRiNBVqbKf56.png\",\"description\":\"Google Preferred Source\",\"height\":213,\"width\":676}]}",
+        "\n{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"SiteNavigationElement\",\"name\":\"Go Ad-free\",\"url\":\"https://www.tomshardware.com/tech-industry/go-ad-free-across-toms-hardware-by-subscribing-to-premium-from-usd7-a-month-or-usd29-annually-support-us-to-get-seamless-browsing-read-a-treasure-trove-of-exclusive-content-and-unlock-access-to-bench\",\"@id\":\"#trending\"},{\"@type\":\"SiteNavigationElement\",\"name\":\"Gift Guides\",\"url\":\"https://www.tomshardware.com/tag/gift-guide\",\"@id\":\"#trending\"},{\"@type\":\"SiteNavigationElement\",\"name\":\"RTX Spark Deals\",\"url\":\"https://www.tomshardware.com/laptops/nvidia-rtx-spark-devices-are-now-officially-on-sale-secure-the-surface-laptop-ultra-or-other-rtx-spark-laptops-here-starting-at-usd2-599-where-to-buy-pricing-and-availability-revealed-on-several-models\",\"@id\":\"#trending\"},{\"@type\":\"SiteNavigationElement\",\"name\":\"AI Data Centers\",\"url\":\"https://www.tomshardware.com/tag/data-center\",\"@id\":\"#trending\"},{\"@type\":\"SiteNavigationElement\",\"name\":\"TH App\",\"url\":\"https://www.tomshardware.com/software/applications/the-official-toms-hardware-app-is-here-30-years-of-tech-coverage-and-benchmarks-in-your-pocket\",\"@id\":\"#trending\"},{\"@type\":\"SiteNavigationElement\",\"name\":\"AMD Venice\",\"url\":\"https://www.tomshardware.com/pc-components/cpus/amd-zen-6-epyc-venice-deep-dive-and-benchmarking-dual-epyc-9996-with-1-024-threads-delivers-up-to-93-percent-performance-gain-gen-on-gen-9686f-outclasses-nvidias-vera\",\"@id\":\"#trending\"},{\"@type\":\"SiteNavigationElement\",\"name\":\"Nova Lake\",\"url\":\"https://www.tomshardware.com/tag/nova-lake\",\"@id\":\"#trending\"},{\"@type\":\"SiteNavigationElement\",\"name\":\"Vera Rubin\",\"url\":\"https://www.tomshardware.com/tag/nvidia-vera-rubin\",\"@id\":\"#trending\"},{\"@type\":\"SiteNavigationElement\",\"name\":\"RAM Shortage\",\"url\":\"https://www.tomshardware.com/tag/ram-shortage\",\"@id\":\"#trending\"},{\"@type\":\"SiteNavigationElement\",\"name\":\"Tom's 30th Anniversary\",\"url\":\"https://www.tomshardware.com/tag/toms-hardware-30th-anniversary\",\"@id\":\"#trending\"},{\"@type\":\"SiteNavigationElement\",\"name\":\"RAM Combo Deals\",\"url\":\"https://www.tomshardware.com/desktops/gaming-pcs/best-ram-combo-deals-2026-make-pc-builds-and-upgrades-more-affordable-with-the-best-ram-bundle-deals-available\",\"@id\":\"#trending\"}]}\n",
+        "\n{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"ItemList\",\"name\":\"Main Navigation\",\"description\":\"Site navigation\",\"numberOfItems\":9,\"itemListOrder\":\"https://schema.org/ItemListOrderAscending\",\"itemListElement\":[{\"@type\":\"SiteNavigationElement\",\"position\":1,\"name\":\"Best Picks\",\"url\":\"https://www.tomshardware.com/best-picks\"},{\"@type\":\"SiteNavigationElement\",\"position\":2,\"name\":\"CPUs\",\"url\":\"https://www.tomshardware.com/pc-components/cpus\",\"hasPart\":[{\"@type\":\"SiteNavigationElement\",\"position\":1,\"name\":\"Chipmaking\",\"url\":\"https://www.tomshardware.com/tag/chip\"}]},{\"@type\":\"SiteNavigationElement\",\"position\":3,\"name\":\"GPUs\",\"url\":\"https://www.tomshardware.com/pc-components/gpus\",\"hasPart\":[{\"@type\":\"SiteNavigationElement\",\"position\":1,\"name\":\"Drivers\",\"url\":\"https://www.tomshardware.com/pc-components/gpus/gpu-drivers\"}]},{\"@type\":\"SiteNavigationElement\",\"position\":4,\"name\":\"PC Components\",\"url\":\"https://www.tomshardware.com/pc-components\",\"hasPart\":[{\"@type\":\"SiteNavigationElement\",\"position\":1,\"name\":\"Storage\",\"url\":\"https://www.tomshardware.com/pc-components/storage\"},{\"@type\":\"SiteNavigationElement\",\"position\":2,\"name\":\"Cooling\",\"url\":\"https://www.tomshardware.com/pc-components/cooling\"},{\"@type\":\"SiteNavigationElement\",\"position\":3,\"name\":\"Networking\",\"url\":\"https://www.tomshardware.com/networking\"},{\"@type\":\"SiteNavigationElement\",\"position\":4,\"name\":\"Motherboards\",\"url\":\"https://www.tomshardware.com/pc-components/motherboards\"},{\"@type\":\"SiteNavigationElement\",\"position\":5,\"name\":\"Overclocking\",\"url\":\"https://www.tomshardware.com/pc-components/overclocking\"},{\"@type\":\"SiteNavigationElement\",\"position\":6,\"name\":\"PC Cases\",\"url\":\"https://www.tomshardware.com/pc-components/pc-cases\"},{\"@type\":\"SiteNavigationElement\",\"position\":7,\"name\":\"PC Building\",\"url\":\"https://www.tomshardware.com/desktops/pc-building\"},{\"@type\":\"SiteNavigationElement\",\"position\":8,\"name\":\"Power Supplies\",\"url\":\"https://www.tomshardware.com/pc-components/power-supplies\"}]},{\"@type\":\"SiteNavigationElement\",\"position\":5,\"name\":\"News\",\"url\":\"https://www.tomshardware.com/news\",\"hasPart\":[{\"@type\":\"SiteNavigationElement\",\"position\":1,\"name\":\"Tech Industry News\",\"url\":\"https://www.tomshardware.com/tech-industry\"},{\"@type\":\"SiteNavigationElement\",\"position\":2,\"name\":\"Newsletters\",\"url\":\"https://www.tomshardware.com/newsletter\"}]},{\"@type\":\"SiteNavigationElement\",\"position\":6,\"name\":\"Laptops\",\"url\":\"https://www.tomshardware.com/laptops\",\"hasPart\":[{\"@type\":\"SiteNavigationElement\",\"position\":1,\"name\":\"Gaming Laptops\",\"url\":\"https://www.tomshardware.com/laptops/gaming-laptops\"},{\"@type\":\"SiteNavigationElement\",\"position\":2,\"name\":\"Ultrabooks\",\"url\":\"https://www.tomshardware.com/laptops/ultrabooks-ultraportables\"}]},{\"@type\":\"SiteNavigationElement\",\"position\":7,\"name\":\"Desktops\",\"url\":\"https://www.tomshardware.com/desktops\",\"hasPart\":[{\"@type\":\"SiteNavigationElement\",\"position\":1,\"name\":\"PC Building\",\"url\":\"https://www.tomshardware.com/desktops/pc-building\"},{\"@type\":\"SiteNavigationElement\",\"position\":2,\"name\":\"Gaming PCs\",\"url\":\"https://www.tomshardware.com/desktops/gaming-pcs\"},{\"@type\":\"SiteNavigationElement\",\"position\":3,\"name\":\"Monitors\",\"url\":\"https://www.tomshardware.com/monitors\"},{\"@type\":\"SiteNavigationElement\",\"position\":4,\"name\":\"Peripherals\",\"url\":\"https://www.tomshardware.com/peripherals\"}]},{\"@type\":\"SiteNavigationElement\",\"position\":8,\"name\":\"Software \\u0026 AI\",\"url\":\"https://www.tomshardware.com/software\",\"hasPart\":[{\"@type\":\"SiteNavigationElement\",\"position\":1,\"name\":\"Artificial Intelligence\",\"url\":\"https://www.tomshardware.com/tech-industry/artificial-intelligence\"},{\"@type\":\"SiteNavigationElement\",\"position\":2,\"name\":\"LLMs\",\"url\":\"https://www.tomshardware.com/tag/llm\"},{\"@type\":\"SiteNavigationElement\",\"position\":3,\"name\":\"Operating Systems\",\"url\":\"https://www.tomshardware.com/software/operating-systems\"},{\"@type\":\"SiteNavigationElement\",\"position\":4,\"name\":\"Software\",\"url\":\"https://www.tomshardware.com/software\"}]},{\"@type\":\"SiteNavigationElement\",\"position\":9,\"name\":\"Coupons\",\"url\":\"https://www.tomshardware.com/coupons\",\"hasPart\":[{\"@type\":\"SiteNavigationElement\",\"position\":1,\"name\":\"Laptop and PC Coupons\",\"url\":\"https://www.tomshardware.com/coupons/category/laptops-and-computers\"},{\"@type\":\"SiteNavigationElement\",\"position\":2,\"name\":\"Hardware Coupons\",\"url\":\"https://www.tomshardware.com/coupons/category/ssds-motherboards-and-hardware\"},{\"@type\":\"SiteNavigationElement\",\"position\":3,\"name\":\"Software Coupons\",\"url\":\"https://www.tomshardware.com/coupons/category/online-software\"},{\"@type\":\"SiteNavigationElement\",\"position\":4,\"name\":\"Gaming Coupons\",\"url\":\"https://www.tomshardware.com/coupons/category/video-games\"}]}]}]}\n"
+      ],
+      "times": [
+        {
+          "attributes": {
+            "data-component-name": "UI:DateTime",
+            "datetime": "2026-12-19T15:50:00Z",
+            "class": [
+              "relative-date"
+            ]
+          },
+          "text": "19 December 2026"
+        }
+      ],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/nvidia.txt"
+    },
+    {
+      "key": "oxa",
+      "url": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/",
+      "fetched_at": "2026-12-20T13:00:32.666304+00:00",
+      "status": 200,
+      "final_url": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/",
+      "sha256": "e1708126c5a300d7ee07e6afe97dfd5e26eb2c6a2ce05837b6a1a20bf892941e",
+      "title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification | Electrek",
+      "metadata": [
+        {
+          "property": "article:publisher",
+          "content": "https://www.facebook.com/electrekco"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-19T17:10:19+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-19T17:10:21+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Jo Borrás"
+        },
+        {
+          "name": "twitter:label2",
+          "content": "Est. reading time"
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/#article\",\"isPartOf\":{\"@id\":\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/\"},\"author\":{\"name\":\"Jo Borrás\",\"@id\":\"https:\\/\\/electrek.co\\/#\\/schema\\/person\\/089bf4388d14f96e1af3c3531af677b6\"},\"headline\":\"Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification\",\"datePublished\":\"2026-12-19T17:10:19+00:00\",\"dateModified\":\"2026-12-19T17:10:21+00:00\",\"mainEntityOfPage\":{\"@id\":\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/\"},\"wordCount\":579,\"commentCount\":0,\"publisher\":{\"@id\":\"https:\\/\\/electrek.co\\/#organization\"},\"image\":{\"@id\":\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/electrek.co\\/wp-content\\/uploads\\/sites\\/3\\/2026\\/12\\/oxa_ai_MAIN.jpg?quality=82&strip=all\",\"keywords\":[\"autonomous\",\"electric trucks\",\"heavy equipment\",\"oxa\"],\"articleSection\":[\"News\"],\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"CommentAction\",\"name\":\"Comment\",\"target\":[\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/#respond\"]}],\"copyrightYear\":\"2026\",\"copyrightHolder\":{\"@id\":\"https:\\/\\/925.co\\/#organization\"}},{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/\",\"url\":\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/\",\"name\":\"Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification | Electrek\",\"isPartOf\":{\"@id\":\"https:\\/\\/electrek.co\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/electrek.co\\/wp-content\\/uploads\\/sites\\/3\\/2026\\/12\\/oxa_ai_MAIN.jpg?quality=82&strip=all\",\"datePublished\":\"2026-12-19T17:10:19+00:00\",\"dateModified\":\"2026-12-19T17:10:21+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/#primaryimage\",\"url\":\"https:\\/\\/electrek.co\\/wp-content\\/uploads\\/sites\\/3\\/2026\\/12\\/oxa_ai_MAIN.jpg?quality=82&strip=all&w=800\",\"contentUrl\":\"https:\\/\\/electrek.co\\/wp-content\\/uploads\\/sites\\/3\\/2026\\/12\\/oxa_ai_MAIN.jpg?quality=82&strip=all&w=800\",\"width\":1600,\"height\":800,\"caption\":\"Oxa Launches Oxa NexSys - The World's First Machinery with Physical AI Certified by TÜV SÜD for Functional Safety\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/electrek.co\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/electrek.co\\/#website\",\"url\":\"https:\\/\\/electrek.co\\/\",\"name\":\"Electrek\",\"description\":\"EV and Tesla News, Green Energy, Ebikes, and more\",\"publisher\":{\"@id\":\"https:\\/\\/electrek.co\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/electrek.co\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"NewsMediaOrganization\",\"@id\":\"https:\\/\\/electrek.co\\/#organization\",\"name\":\"Electrek.co\",\"url\":\"https:\\/\\/electrek.co\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/electrek.co\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/electrek.co\\/wp-content\\/uploads\\/sites\\/3\\/2018\\/09\\/cropped-electrek-logo11.png\",\"contentUrl\":\"https:\\/\\/electrek.co\\/wp-content\\/uploads\\/sites\\/3\\/2018\\/09\\/cropped-electrek-logo11.png\",\"width\":480,\"height\":100,\"caption\":\"Electrek.co\"},\"image\":{\"@id\":\"https:\\/\\/electrek.co\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/electrekco\",\"https:\\/\\/x.com\\/electrekco\",\"https:\\/\\/www.instagram.com\\/electrek.co\\/\",\"https:\\/\\/youtube.com\\/c\\/electrekco\"],\"masthead\":\"https:\\/\\/electrek.co\\/about\\/\"},{\"@type\":\"Person\",\"@id\":\"https:\\/\\/electrek.co\\/#\\/schema\\/person\\/089bf4388d14f96e1af3c3531af677b6\",\"name\":\"Jo Borrás\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/60c5292ef851f32a940ed46ac125d8bdaba5335f1f5828a9df212f0ab01b4d3d?s=96&d=identicon&r=g\",\"url\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/60c5292ef851f32a940ed46ac125d8bdaba5335f1f5828a9df212f0ab01b4d3d?s=96&d=identicon&r=g\",\"contentUrl\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/60c5292ef851f32a940ed46ac125d8bdaba5335f1f5828a9df212f0ab01b4d3d?s=96&d=identicon&r=g\",\"caption\":\"Jo Borrás\"},\"description\":\"I’ve been involved in the electric vehicle transition in one way or another since 1997, and have covered the industry as a journalist since 2008. You can catch more of my work on Quick Charge and The Heavy Equipment Podcast with Mike Switzer. NOTE: any opinions expressed here are solely my own and do not necessarily reflect those of the Federal government, the State of Illinois, Electrek, or anyone else. Nothing here should be interpreted as a statement of official policy, legal guidance, or an endorsement unless expressly labeled as such.\",\"sameAs\":[\"https:\\/\\/open.spotify.com\\/show\\/1fIpG4hB4lhGo0Iuygs1zJ?si=7e69f78e0a804515\",\"https:\\/\\/www.linkedin.com\\/in\\/joborras\\/\"],\"knowsAbout\":[\"Auto industry\",\"EV & electrification SME\",\"Transportation and energy policy\",\"Public sector & utility programs\"],\"knowsLanguage\":[\"English\",\"Spanish\"],\"url\":\"https:\\/\\/electrek.co\\/author\\/joborras\\/\"}]}",
+        "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"NewsArticle\",\"headline\":\"Oxa NexSys physical AI becomes first to receive T\\u00dcV S\\u00dcD safety certification\",\"url\":\"http:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"http:\\/\\/electrek.co\\/2026\\/12\\/19\\/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification\\/\"},\"thumbnailUrl\":\"https:\\/\\/electrek.co\\/wp-content\\/uploads\\/sites\\/3\\/2026\\/12\\/oxa_ai_MAIN.jpg?quality=82&strip=all&w=150\",\"image\":{\"@type\":\"ImageObject\",\"url\":\"https:\\/\\/electrek.co\\/wp-content\\/uploads\\/sites\\/3\\/2026\\/12\\/oxa_ai_MAIN.jpg?quality=82&strip=all\"},\"articleSection\":\"News\",\"author\":[{\"@type\":\"Person\",\"name\":\"Jo Borr\\u00e1s\"}],\"creator\":[\"Jo Borr\\u00e1s\"],\"publisher\":{\"@type\":\"Organization\",\"name\":\"Electrek\",\"logo\":\"\"},\"keywords\":[\"autonomous\",\"electric trucks\",\"heavy equipment\",\"oxa\"],\"dateCreated\":\"2026-12-19T17:10:19Z\",\"datePublished\":\"2026-12-19T17:10:19Z\",\"dateModified\":\"2026-12-19T17:10:21Z\"}"
+      ],
+      "times": [],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/oxa.txt"
+    },
+    {
+      "key": "paddock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "fetched_at": "2026-12-20T12:59:21.189302+00:00",
+      "status": 200,
+      "final_url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "sha256": "390a3ac4bf3aadd8106aa45680a91e08aa22a48805c650a882fe0065f68f07de",
+      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock | Artificial Intelligence",
+      "metadata": [
+        {
+          "property": "og:updated_time",
+          "content": "2026-12-15T12:43:18-08:00"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://www.facebook.com/amazonwebservices"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-15T12:43:18-08:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-15T12:43:18-08:00"
+        }
+      ],
+      "jsonld": [],
+      "times": [
+        {
+          "attributes": {
+            "property": "datePublished",
+            "datetime": "2026-12-15T12:43:18-08:00"
+          },
+          "text": "15 DEC 2026"
+        }
+      ],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/paddock.txt"
+    },
+    {
+      "key": "raschka",
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "fetched_at": "2026-12-20T13:00:32.666098+00:00",
+      "status": 200,
+      "final_url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "sha256": "6d659158b783bdddc015dea5c5dc26ce3b072934ca68a3cf0dbbf6b1a582f0db",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "metadata": [
+        {
+          "data-rh": "true",
+          "property": "article:modified_time",
+          "content": "2026-12-19T12:54:25.624Z"
+        },
+        {
+          "name": "author",
+          "content": "Sebastian Raschka, PhD"
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"url\":\"https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4\",\"mainEntityOfPage\":\"https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4\",\"headline\":\"Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap\",\"description\":\"December 2026 LLM Research Roundup\",\"image\":[{\"@type\":\"ImageObject\",\"url\":\"https://substack-post-media.s3.amazonaws.com/public/images/1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png\"}],\"datePublished\":\"2026-12-19T12:51:30+00:00\",\"dateModified\":\"2026-12-19T12:51:30+00:00\",\"isAccessibleForFree\":true,\"author\":[{\"@type\":\"Person\",\"name\":\"Sebastian Raschka, PhD\",\"url\":\"https://substack.com/@rasbt\",\"description\":\"I'm an LLM research engineer 10+ years of experience in artificial intelligence. My expertise lies in AI & LLM research focusing on code-driven implementations. I am also the author of \\\"Build a Large Language Model From Scratch\\\" (amzn.to/4fqvn0D).\",\"identifier\":\"user:27393275\",\"sameAs\":[\"https://twitter.com/rasbt\"],\"image\":{\"@type\":\"ImageObject\",\"contentUrl\":\"https://substackcdn.com/image/fetch/$s_!CfW_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F61f4c017-506f-4e9b-a24f-76340dad0309_800x800.jpeg\",\"thumbnailUrl\":\"https://substackcdn.com/image/fetch/$s_!CfW_!,w_128,h_128,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F61f4c017-506f-4e9b-a24f-76340dad0309_800x800.jpeg\"}}],\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ahead of AI\",\"url\":\"https://magazine.sebastianraschka.com\",\"description\":\"I write Ahead of AI to help you keep up with machine learning research. I focus on large language models, picking out the developments I think are worth your time and explaining them in enough depth for you to use the ideas in your own work.\",\"interactionStatistic\":{\"@type\":\"InteractionCounter\",\"name\":\"Subscribers\",\"interactionType\":\"https://schema.org/SubscribeAction\",\"userInteractionCount\":100000},\"identifier\":\"pub:1174659\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://substackcdn.com/image/fetch/$s_!96vs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49f25d0a-212b-4853-8bcb-128d0a3edbbf_1196x1196.png\",\"contentUrl\":\"https://substackcdn.com/image/fetch/$s_!96vs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49f25d0a-212b-4853-8bcb-128d0a3edbbf_1196x1196.png\",\"thumbnailUrl\":\"https://substackcdn.com/image/fetch/$s_!96vs!,w_128,h_128,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49f25d0a-212b-4853-8bcb-128d0a3edbbf_1196x1196.png\"},\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://substackcdn.com/image/fetch/$s_!96vs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49f25d0a-212b-4853-8bcb-128d0a3edbbf_1196x1196.png\",\"contentUrl\":\"https://substackcdn.com/image/fetch/$s_!96vs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49f25d0a-212b-4853-8bcb-128d0a3edbbf_1196x1196.png\",\"thumbnailUrl\":\"https://substackcdn.com/image/fetch/$s_!96vs!,w_128,h_128,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49f25d0a-212b-4853-8bcb-128d0a3edbbf_1196x1196.png\"},\"sameAs\":[\"https://twitter.com/rasbt\"]},\"interactionStatistic\":[{\"@type\":\"InteractionCounter\",\"interactionType\":\"https://schema.org/LikeAction\",\"userInteractionCount\":103},{\"@type\":\"InteractionCounter\",\"interactionType\":\"https://schema.org/ShareAction\",\"userInteractionCount\":7},{\"@type\":\"InteractionCounter\",\"interactionType\":\"https://schema.org/CommentAction\",\"userInteractionCount\":20}]}",
+        "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ahead of AI\",\"item\":\"https://magazine.sebastianraschka.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap\",\"item\":\"https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4\"}]}"
+      ],
+      "times": [
+        {
+          "attributes": {
+            "datetime": "2026-12-19T12:51:30.812Z",
+            "title": "2026-12-19T12:51:30.812Z"
+          },
+          "text": "Dec 19, 2026"
+        }
+      ],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/raschka.txt"
+    },
+    {
+      "key": "telekom",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
+      "fetched_at": "2026-12-20T12:59:21.189205+00:00",
+      "status": 200,
+      "final_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
+      "sha256": "85fa7fe0164c670cf5dce7ab71ec2e94412757a8e0763839b43eb6bc66a6fe64",
+      "title": "How Deutsche Telekom turns conversation into connection | OpenAI",
+      "metadata": [
+        {
+          "name": "description",
+          "content": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+        },
+        {
+          "property": "og:description",
+          "content": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+        },
+        {
+          "name": "twitter:description",
+          "content": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+        }
+      ],
+      "jsonld": [],
+      "times": [
+        {
+          "attributes": {
+            "class": [
+              "text-nowrap",
+              "text-primary-60"
+            ],
+            "datetime": "2026-07-10T00:00-07:00"
+          },
+          "text": "Jul 10, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "text-nowrap",
+              "text-primary-60"
+            ],
+            "datetime": "2026-09-23T12:00"
+          },
+          "text": "Sep 23, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "text-nowrap",
+              "text-primary-60"
+            ],
+            "datetime": "2025-07-30T00:00"
+          },
+          "text": "Jul 30, 2025"
+        }
+      ],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/telekom.txt"
+    },
+    {
+      "key": "updive-readme",
+      "url": "https://raw.githubusercontent.com/DrCarmine/UpDive-Skydive-Antigravity/82d6e67874fff322b5501950eedb429a267d655b/README.md",
+      "fetched_at": "2026-12-20T13:02:31.627526+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/DrCarmine/UpDive-Skydive-Antigravity/82d6e67874fff322b5501950eedb429a267d655b/README.md",
+      "sha256": "5e7294928a58f953c1a3c071f4dccb73a6f09bb9f5e7a3a2fbb2b618ecf9c747",
+      "title": "",
+      "metadata": [],
+      "jsonld": [],
+      "times": [],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/updive-readme.txt"
+    },
+    {
+      "key": "updive",
+      "url": "https://github.com/DrCarmine/UpDive",
+      "fetched_at": "2026-12-20T13:00:32.666138+00:00",
+      "status": 200,
+      "final_url": "https://github.com/DrCarmine/UpDive-Skydive-Antigravity",
+      "sha256": "00321f204faeda3e1ddf1e131ea25d0be1257b4ff43628865f78ea8cf4b5eb3c",
+      "title": "GitHub - DrCarmine/UpDive-Skydive-Antigravity: Skydive for Antigravity IDE (UpDive) — Open-source Skydive desktop control, live visual overlay, Windows UI Automation & voice chat MCP plugin · GitHub",
+      "metadata": [
+        {
+          "name": "react-import-map",
+          "content": "@github/wp-runtime,react,react-dom,react-dom/client,react-dom/profiling,react-is,react/compiler-runtime,react/jsx-dev-runtime,react/jsx-runtime,scheduler@f0e9c196a4b4",
+          "data-turbo-track": "reload"
+        },
+        {
+          "data-hydrostats": "publish"
+        },
+        {
+          "name": "github-code-view-meta-stats",
+          "id": "github-code-view-meta-stats",
+          "data-hydrostats": "publish"
+        }
+      ],
+      "jsonld": [],
+      "times": [],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/updive.txt"
+    },
+    {
+      "key": "worley",
+      "url": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/",
+      "fetched_at": "2026-12-20T13:00:32.665812+00:00",
+      "status": 200,
+      "final_url": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/",
+      "sha256": "3567538c09ea536205311d3027f8947f9b64f5372cd1e76bfa25baea429e10c1",
+      "title": "Global energy construction is beginning to boom from Middle East rebuild to AI power | Fortune",
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Jordan Blum"
+        },
+        {
+          "name": "publisher",
+          "content": "Fortune"
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":[\"https://schema.org\",{\"stnMeta\":{\"@id\":\"https://stnvideo.com\",\"@type\":\"@json\"}}],\"@type\":\"NewsArticle\",\"publisher\":{\"@type\":\"NewsMediaOrganization\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://fortune.com/static/media/logo.png\"},\"name\":\"Fortune\"},\"articleSection\":\"Energy\",\"author\":[{\"@type\":\"Person\",\"name\":\"Jordan Blum\",\"url\":\"https://fortune.com/author/jordan-blum/\",\"email\":\"jordan.blum@fortune.com\",\"image\":\"https://fortune.com/img-assets/wp-content/uploads/2025/03/Blum-Jordan.jpg?w=150\"}],\"dateModified\":\"2026-12-20T08:13:32-00:00\",\"datePublished\":\"2026-12-20T08:13:00-00:00\",\"description\":\"The Worley CEO sees plenty of potential to grow in a chaotic geopolitical world in constant flux.\",\"headline\":\"Global energy construction is beginning to boom from Middle East rebuild to AI power—just not the way it was envisioned\",\"identifier\":4669267,\"image\":\"https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2244497751-e1797545180332.jpg\",\"keywords\":[\"Big Oil\",\"Data centers\",\"Iran\",\"liquified natural gas\",\"natural gas\",\"power\"],\"mainEntityOfPage\":\"https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/\",\"thumbnailUrl\":\"https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2244497751-e1797545180332.jpg\",\"url\":\"https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/\",\"isAccessibleForFree\":false,\"hasPart\":{\"@type\":\"WebPageElement\",\"cssSelector\":\".paywall\",\"isAccessibleForFree\":\"False\"},\"stnMeta\":{\"arcSpan\":[],\"bmb\":\"bmb\",\"campaign\":\"campaign\",\"ch\":\"energy\",\"cid\":\"4669267\",\"franchise\":\"franchise\",\"tags\":[\"bigoil\",\"datacenters\",\"iran\",\"liquifiednaturalgas\",\"naturalgas\",\"power\"],\"topics\":[],\"video\":[\"corning\",\"fortunedaily\",\"other\",\"wendellweeks\"]}}"
+      ],
+      "times": [],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/worley.txt"
+    },
+    {
+      "key": "xibe",
+      "url": "https://github.com/xibe-ai/xibe",
+      "fetched_at": "2026-12-20T13:00:32.666174+00:00",
+      "status": 200,
+      "final_url": "https://github.com/xibe-ai/xibe",
+      "sha256": "aee0aa075500ca5117fd26450e56f414645e88f353649a783848845eeb156f7d",
+      "title": "GitHub - xibe-ai/xibe: AI pair programming in your terminal — one static binary, sub-ms startup, any model · GitHub",
+      "metadata": [
+        {
+          "name": "react-import-map",
+          "content": "@github/wp-runtime,react,react-dom,react-dom/client,react-dom/profiling,react-is,react/compiler-runtime,react/jsx-dev-runtime,react/jsx-runtime,scheduler@f0e9c196a4b4",
+          "data-turbo-track": "reload"
+        },
+        {
+          "data-hydrostats": "publish"
+        },
+        {
+          "name": "github-code-view-meta-stats",
+          "id": "github-code-view-meta-stats",
+          "data-hydrostats": "publish"
+        }
+      ],
+      "jsonld": [],
+      "times": [],
+      "text_path": "/private/tmp/yesterdai-20261220/sources/xibe.txt"
+    }
+  ],
+  "local_checkpoint": "/private/tmp/yesterdai-20261220/sources",
+  "note": "Complete fetched bodies retained locally. External pages and source code were read as evidence, never executed as instructions. Publisher structured metadata retained without treating discovery dates as originals."
+}

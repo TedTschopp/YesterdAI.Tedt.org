@@ -1,0 +1,27 @@
+{
+  "recorded_at": "2026-12-21T13:14:12.522443Z",
+  "versions": {
+    "python": {
+      "exit_code": 0,
+      "output": "Python 3.13.18"
+    },
+    "ruby": {
+      "exit_code": 0,
+      "output": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]"
+    },
+    "bundler": {
+      "exit_code": 0,
+      "output": "Bundler version 2.7.2"
+    },
+    "node": {
+      "exit_code": 0,
+      "output": "v24.22.3"
+    }
+  },
+  "dependencies": "Reused existing isolated Python 3.13.18 environment and main checkout node_modules as copy-on-write ignored worktree directories; no dependencies reinstalled. Frozen Ruby 3.2.9 bundle verified. Every shell sources scheduled-tools/env.sh. Jekyll invoked through ruby -S bundle.",
+  "setup_diagnostics": [
+    "Initial sandbox Git fetch DNS failed; authorized network retry succeeded.",
+    "Existing isolated 3.13 runtime verified before reuse; main checkout untouched.",
+    "Directory-only gitignore rules do not ignore symlinks; converted dependency links to copy-on-write directories before committing. No application files changed."
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "bbc-original": {
+    "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+    "checked_at": "2026-12-07T13:03:09.809511+00:00",
+    "status": 200,
+    "final_url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+    "sha256": "c67f28f968c128dafa14801b7acfde5a0f44d72c9ed9535535fb99f8cba8c987",
+    "text_length": 6655
+  },
+  "bbc-yahoo": {
+    "url": "https://www.yahoo.com/news/world/articles/business-secretary-warns-against-laws-111446802.html",
+    "checked_at": "2026-12-07T13:02:01.626015+00:00",
+    "status": 200,
+    "final_url": "https://www.yahoo.com/news/world/articles/business-secretary-warns-against-laws-111446802.html",
+    "sha256": "91ef8d09e09fd0dfe175044f95fe35c3ad16ae7d802e0cfd3640e10d68601204",
+    "text_length": 6521
+  },
+  "tidal-policy": {
+    "url": "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+    "checked_at": "2026-12-07T13:01:23.941216+00:00",
+    "status": 200,
+    "final_url": "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+    "sha256": "cb7ea396143682bea643b2eff146666485bd4253954aa01c3b400f61f4be492e",
+    "text_length": 4146
+  },
+  "tidal-announcement": {
+    "url": "https://tidal.com/magazine/article/ai-music-is-banned/1-99745",
+    "checked_at": "2026-12-07T13:01:23.941506+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "tidal_policy_api": {
+    "id": 48031883413521,
+    "created_at": "2026-06-23T12:16:33Z",
+    "updated_at": "2026-11-24T13:56:17Z",
+    "html_url": "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+    "title": "AI Policy"
+  },
+  "gist_api": {
+    "created_at": "2026-10-18T00:51:35Z",
+    "updated_at": "2026-12-07T13:00:51Z",
+    "history": [
+      {
+        "version": "3a763f1c06cd710e21c7d5966256ac6ac8809e2c",
+        "committed_at": "2026-11-13T04:37:13Z",
+        "change_status": {
+          "total": 47,
+          "additions": 9,
+          "deletions": 38
+        }
+      },
+      {
+        "version": "9522efd831dee3e31ad0a7fb58868727ac91ad7b",
+        "committed_at": "2026-11-13T04:35:06Z",
+        "change_status": {
+          "total": 20,
+          "additions": 1,
+          "deletions": 19
+        }
+      },
+      {
+        "version": "1ac3344849232e542aaf127fb5d2867c1f01eb71",
+        "committed_at": "2026-11-13T04:33:22Z",
+        "change_status": {
+          "total": 6,
+          "additions": 3,
+          "deletions": 3
+        }
+      },
+      {
+        "version": "eb0ccd3dc7599ed2d692247f743a608dc4d7dbc4",
+        "committed_at": "2026-11-13T04:33:05Z",
+        "change_status": {
+          "total": 22,
+          "additions": 11,
+          "deletions": 11
+        }
+      },
+      {
+        "version": "a0d6cc168b6a153b750faf32e62ef594b8e7de71",
+        "committed_at": "2026-11-13T04:27:56Z",
+        "change_status": {
+          "total": 48,
+          "additions": 24,
+          "deletions": 24
+        }
+      },
+      {
+        "version": "187a38f2326b891a13ebcf9155f3cf717957ef06",
+        "committed_at": "2026-11-13T04:09:18Z",
+        "change_status": {
+          "total": 56,
+          "additions": 55,
+          "deletions": 1
+        }
+      },
+      {
+        "version": "25df12f6d880d63547ba7f540115a616921005ce",
+        "committed_at": "2026-10-18T00:51:35Z",
+        "change_status": {
+          "total": 122,
+          "additions": 122,
+          "deletions": 0
+        }
+      }
+    ]
+  }
+}
