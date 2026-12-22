@@ -1,0 +1,52 @@
+{
+  "prepared_at": "2026-12-22T13:10:39.250396Z",
+  "articles": [
+    {
+      "article_id": "art_9935b53850acd722",
+      "slug": "voyager-partner-access-and-total-engineering-work",
+      "title": "OpenAI Voyager Links Partner Access to Specific Engineering Work",
+      "section": "Big Moves",
+      "words": 331,
+      "format": "brief",
+      "hero": null,
+      "source_url": "https://openai.com/index/voyager/",
+      "source_published_at": "2026-12-21T14:00:00Z",
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "article_id": "art_96f349ad0804e67b",
+      "slug": "claude-5-6-trials-and-tool-access",
+      "title": "Claude 5.6 Trials Expose the Tools Behind the Output",
+      "section": "Vendors",
+      "words": 329,
+      "format": "brief",
+      "hero": null,
+      "source_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source_published_at": "2026-12-21T23:47:39Z",
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "article_id": "art_40d29be0e1bafae6",
+      "slug": "manufacturing-ontology-and-output-formatting",
+      "title": "A Manufacturing Study Separates Domain Knowledge From Output Formatting",
+      "section": "Enterprise Ops",
+      "words": 331,
+      "format": "brief",
+      "hero": null,
+      "source_url": "https://arxiv.org/abs/2612.34915",
+      "source_published_at": "2026-12-22T01:00:00Z",
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    }
+  ],
+  "article_target": [
+    3,
+    5
+  ],
+  "shortfall": 0,
+  "analyses": 0,
+  "briefs": 3,
+  "quick_hits": 0,
+  "new_heroes": 0,
+  "image_attempts": 0,
+  "format_reason": "Three distinct focused reader jobs each fit a brief, chosen before drafting. No analyses were downgraded and no image generation was attempted. Existing heroes remain byte-identical."
+}

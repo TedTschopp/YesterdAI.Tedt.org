@@ -1,0 +1,27 @@
+{
+  "recorded_at": "2026-12-22T13:12:13.557124Z",
+  "versions": {
+    "python": {
+      "exit_code": 0,
+      "output": "Python 3.13.18"
+    },
+    "ruby": {
+      "exit_code": 0,
+      "output": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]"
+    },
+    "bundler": {
+      "exit_code": 0,
+      "output": "Bundler version 2.7.2"
+    },
+    "node": {
+      "exit_code": 0,
+      "output": "v24.22.3"
+    }
+  },
+  "dependencies": "Reused existing isolated Python 3.13.18 environment and main checkout node_modules through ignored copy-on-write directories; no dependencies reinstalled. Frozen Ruby 3.2.9 bundle verified. Every shell sources scheduled-tools/env.sh. Jekyll invoked through ruby -S bundle.",
+  "setup_diagnostics": [
+    "Initial sandbox Git fetch DNS failed; authorized network retry succeeded.",
+    "Existing isolated 3.13 runtime verified before reuse; main checkout untouched.",
+    "Initial preflight unit and editorial checks passed; Jekyll stopped on missing locked addressable 2.10.0 and public_suffix 7.1.0. Installed only those missing locked gems in external temporary gems directory, added it to GEM_PATH and reran all stages. No Gemfile or lockfile change."
+  ]
+}

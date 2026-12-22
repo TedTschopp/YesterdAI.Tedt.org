@@ -1,0 +1,692 @@
+{
+  "recorded_at": "2026-12-22T13:10:39.250396Z",
+  "reader_contract": "2.0.3",
+  "decisions": [
+    {
+      "development": "voyager-partner-access-and-total-engineering-work",
+      "decision": "selected",
+      "url": "https://openai.com/index/voyager/",
+      "verified_original_publication": "2026-12-21T14:00:00Z",
+      "reason": "The original OpenAI News RSS item for https://openai.com/index/voyager gives Mon, 21 Dec 2026 14:00:00 GMT. The complete original page was read. This is an exact original publication time inside the 36-hour window, not the curated feed’s December 22 midnight placeholder."
+    },
+    {
+      "development": "claude-5-6-trials-and-tool-access",
+      "decision": "selected",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "verified_original_publication": "2026-12-21T23:47:39Z",
+      "reason": "Willison’s original Atom entry for the canonical /2026/Dec/21/claude-5-6/ URL gives published and updated 2026-12-21T23:47:39+00:00. The page also visibly says December 21 at 11:47 pm. Eligibility is this original practitioner report, not an invented precise time for Anthropic’s date-only announcement. The official announcement corroborates the release and is dated December 21; that original calendar date is retained separately in the source audit without assuming its timezone."
+    },
+    {
+      "development": "manufacturing-ontology-and-output-formatting",
+      "decision": "selected",
+      "url": "https://arxiv.org/abs/2612.34915",
+      "verified_original_publication": "2026-12-22T01:00:00Z",
+      "reason": "The original Computer Science new-submission listing headed Tuesday, 22 December 2026 contains this v1 as entry [1673]. The official availability schedule announces the Friday 14:00–Monday 14:00 Eastern batch on Monday at 20:00 Eastern, December 22 at 01:00 UTC. Its abstract preserves original submission December 21 at 14:41:35 UTC, before Monday’s deadline. First public announcement controls eligibility; submission and study dates remain separate."
+    },
+    {
+      "development": "Inkling Interaction",
+      "decision": "outside_window",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "original": "2026-12-17T00:00:00+00:00",
+      "modified": "2026-12-21T20:03:16-05:00",
+      "reason": "Visible December 17 and original datePublished metadata. A later dateModified alone does not verify a substantive update."
+    },
+    {
+      "development": "Google Model Specializer",
+      "decision": "outside_window",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "original_date": "2026-12-18",
+      "reason": "Original visible dateline December 18; December 22 curated discovery is not a new publication date."
+    },
+    {
+      "development": "Persistent-agent patterns",
+      "decision": "outside_window",
+      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "original": "2026-12-19T16:00:00.000Z",
+      "modified": "2026-12-21T17:50:40.173Z",
+      "reason": "Original Article JSON-LD outside the window; no verified substantive update supports the later modified clock."
+    },
+    {
+      "development": "BMW agent governance",
+      "decision": "outside_window",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/",
+      "original": "2026-11-19T14:20:23-08:00",
+      "reason": "Original visible time and article:published_time are November 19; unchanged modified time."
+    },
+    {
+      "development": "LeaderboardCoup",
+      "decision": "outside_window",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "original": "2026-12-21T00:00:00Z",
+      "reason": "Both original linked RSS feeds give Mon, 21 Dec 2026 00:00:00 GMT, one hour before the start. The December 22 update lacks an exact evidenced clock; do not import possible post-cutoff changes. Vercel’s bulletin supplies only December 21 without an evidenced original timezone. No recovery or compromise claim is published."
+    },
+    {
+      "development": "DeepSeek price and regulatory-capture essay",
+      "decision": "outside_window",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "original_date": "2026-12-20",
+      "reason": "Original visible December 20 predates the eligible day range; its whole day cannot be inside this window. Speculative causal claim supplies no independent evidence of regulatory motive."
+    },
+    {
+      "development": "Kimi K3.2 Flash",
+      "decision": "unresolved_original_time",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "original_date": "2026-12-22",
+      "reason": "Original Article JSON-LD is date-only on the cutoff day; no evidenced timezone and entire-day containment. Ranked discovery time is not original publication evidence."
+    },
+    {
+      "development": "Commontraces",
+      "decision": "unresolved_original_time",
+      "url": "https://commontraces.org/",
+      "reason": "Read landing page; no original publication timestamp. Recent upload ages do not establish launch time. No trace was uploaded or downloaded."
+    },
+    {
+      "development": "GPT-Live-1.2",
+      "decision": "duplicate",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "original": "2026-12-18T08:00:00Z",
+      "reason": "Official RSS verifies December 18 original. The December 22 curated item repeats the December 19 edition’s already-covered release; no later substantive development established."
+    }
+  ],
+  "counts": {
+    "selected": 3,
+    "outside_window": 6,
+    "unresolved_original_time": 2,
+    "duplicate": 1
+  },
+  "screening_total": 12,
+  "ingestion_counts": {
+    "curated": {
+      "usable": 248,
+      "excluded": 0
+    },
+    "top": {
+      "usable": 200,
+      "excluded": 0
+    }
+  },
+  "normalized_ranked_urls": 200,
+  "research_stop": "Three distinct supported reader jobs reached after reading additional candidates from both feeds; not an exhaustion or quiet-news claim.",
+  "shortfall": 0,
+  "claude_corroboration": {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "original_date": "2026-12-21",
+    "precision": "day",
+    "timezone": null,
+    "note": "Read original launch page to corroborate release, names, prices and free-tier availability. Never convert its date-only field to an invented precise publication time. The selected original practitioner report independently has an exact eligible Atom timestamp. Official and practitioner coverage represent one development; no separate article on earlier safeguards or MITNC."
+  },
+  "auxiliary_timestamp_failures": [
+    {
+      "url": "https://www.anthropic.com/news/rss.xml",
+      "status": 404
+    },
+    {
+      "url": "https://research.jfrog.com/feed.xml",
+      "status": 404,
+      "note": "Recovered the actual publisher-linked rss.xml and post/rss.xml; both originals are outside the window."
+    }
+  ],
+  "source_records": [
+    {
+      "key": "arxiv-schedule",
+      "url": "https://info.arxiv.org/help/availability.html",
+      "fetched_at": "2026-12-22T13:05:43.899866+00:00",
+      "status": 200,
+      "final_url": "https://info.arxiv.org/help/availability.html",
+      "sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990",
+      "title": "Availability of submissions - arXiv info",
+      "metadata": [],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "bmw",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/",
+      "fetched_at": "2026-12-22T13:05:03.082323+00:00",
+      "status": 200,
+      "final_url": "https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/",
+      "sha256": "029b4d2dd7fababcec56148ed97397c36342b64cc305ae096b1c2bcb10a22ce7",
+      "title": "How the BMW Group governs hundreds of agents across thousands of developers | Artificial Intelligence",
+      "metadata": [
+        {
+          "property": "og:updated_time",
+          "content": "2026-11-19T14:20:23-08:00"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://www.facebook.com/amazonwebservices"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-11-19T14:20:23-08:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-11-19T14:20:23-08:00"
+        }
+      ],
+      "jsonld": [],
+      "times": [
+        {
+          "attributes": {
+            "property": "datePublished",
+            "datetime": "2026-11-19T14:20:23-08:00"
+          },
+          "text": "19 NOV 2026"
+        }
+      ]
+    },
+    {
+      "key": "claude-news-slug",
+      "url": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6",
+      "fetched_at": "2026-12-22T13:05:43.791941+00:00",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "sha256": "4bd57b37538885ba2a22972774bc6fa626c68127112bb81cb3d91539e621a96f",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic",
+      "metadata": [],
+      "jsonld": [],
+      "times": [
+        {
+          "attributes": {
+            "datetime": "2026-12-21"
+          },
+          "text": "Dec 21, 2026"
+        }
+      ]
+    },
+    {
+      "key": "claude-news",
+      "url": "https://www.anthropic.com/news",
+      "fetched_at": "2026-12-22T13:05:43.791025+00:00",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/news",
+      "sha256": "2a25be8e39987562aa45115a9c9cb815b13c49df3b2abff2a1990596baa90e3b",
+      "title": "Newsroom \\ Anthropic",
+      "metadata": [],
+      "jsonld": [],
+      "times": [
+        {
+          "attributes": {},
+          "text": "Dec 21, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 17, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 5, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 21, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 21, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "_5NNTzG_carousel-info-date"
+            ]
+          },
+          "text": "Sep 21, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "_5NNTzG_carousel-info-date"
+            ]
+          },
+          "text": "Sep 9, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "_5NNTzG_carousel-info-date"
+            ]
+          },
+          "text": "Feb 23, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "_5NNTzG_carousel-info-date"
+            ]
+          },
+          "text": "Apr 21, 2026"
+        },
+        {
+          "attributes": {
+            "class": [
+              "_5NNTzG_carousel-info-date"
+            ]
+          },
+          "text": "Jan 24, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 21, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 21, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 21, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 18, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 17, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 16, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 15, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 15, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 10, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 5, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Dec 2, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Nov 20, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Nov 18, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Nov 10, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Nov 9, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Oct 28, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Oct 27, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Oct 26, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Oct 22, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Oct 22, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Oct 21, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Oct 18, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Oct 15, 2026"
+        },
+        {
+          "attributes": {},
+          "text": "Oct 14, 2026"
+        }
+      ]
+    },
+    {
+      "key": "claude-rss",
+      "url": "https://www.anthropic.com/news/rss.xml",
+      "fetched_at": "2026-12-22T13:05:43.792255+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "key": "claude-willison",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "fetched_at": "2026-12-22T13:05:03.082108+00:00",
+      "status": 200,
+      "final_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "sha256": "bcc013cc5c583136c5b1d70eb2a89800445c9daa8e07e2f363048f42e67bbab1",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Simon Willison"
+        },
+        {
+          "property": "og:updated_time",
+          "content": "1797896859"
+        }
+      ],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "claude",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "fetched_at": "2026-12-22T13:05:03.082020+00:00",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "sha256": "24fda5c085b87002b53975d1840a1105c822fe16cee7e5d7eb11fe4d81d1665a",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic",
+      "metadata": [],
+      "jsonld": [],
+      "times": [
+        {
+          "attributes": {
+            "datetime": "2026-12-21"
+          },
+          "text": "Dec 21, 2026"
+        }
+      ]
+    },
+    {
+      "key": "commontraces",
+      "url": "https://commontraces.org/",
+      "fetched_at": "2026-12-22T13:05:03.214351+00:00",
+      "status": 200,
+      "final_url": "https://commontraces.org/",
+      "sha256": "493f508d8fd94e840e33e174f66f15c27ec528a9738cd988b823416fb6c4ecc2",
+      "title": "commontraces: real coding-agent traces in the public domain",
+      "metadata": [],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "cs-list",
+      "url": "https://arxiv.org/list/cs/new",
+      "fetched_at": "2026-12-22T13:05:43.792992+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/list/cs/new",
+      "sha256": "553958bec83e364dc11bfeee20a86f68519ba2d46400a41e12b19622dd384cda",
+      "title": "Computer Science",
+      "metadata": [],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "deepseek-essay",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "fetched_at": "2026-12-22T13:05:03.264092+00:00",
+      "status": 200,
+      "final_url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "sha256": "28ba61647e6601391aac5b2abca5d561e23179a2d52458539dd9931442781df6",
+      "title": "AI open model economics cause Anthropic to capture market — mutable.cc",
+      "metadata": [],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "inkling",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "fetched_at": "2026-12-22T13:05:03.082150+00:00",
+      "status": 200,
+      "final_url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "sha256": "6f4bf21a6feccec3fc1872583b8b3c4d1f6cff830ea171abb882011bad65e14a",
+      "title": "Introducing Inkling Interaction - Thinking Machines Lab",
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Thinking Machines Lab"
+        },
+        {
+          "name": "description",
+          "content": "Inkling Interaction is a full-duplex model for real-time voice, video, and screen."
+        },
+        {
+          "itemprop": "description",
+          "content": "Inkling Interaction is a full-duplex model for real-time voice, video, and screen."
+        },
+        {
+          "itemprop": "datePublished",
+          "content": "2026-12-17T00:00:00+00:00"
+        },
+        {
+          "itemprop": "dateModified",
+          "content": "2026-12-21T20:03:16-05:00"
+        },
+        {
+          "property": "og:description",
+          "content": "Inkling Interaction is a full-duplex model for real-time voice, video, and screen."
+        },
+        {
+          "name": "twitter:description",
+          "content": "Inkling Interaction is a full-duplex model for real-time voice, video, and screen."
+        }
+      ],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "jfrog-feed",
+      "url": "https://research.jfrog.com/feed.xml",
+      "fetched_at": "2026-12-22T13:05:43.792509+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "key": "jfrog-post-rss",
+      "url": "https://research.jfrog.com/post/rss.xml",
+      "fetched_at": "2026-12-22T13:06:18.041064+00:00",
+      "status": 200,
+      "final_url": "https://research.jfrog.com/post/rss.xml",
+      "sha256": "54c16acac7cc327999f12a0baa519b3e540a46b99706573cb01905cd470db04f",
+      "title": "JFrog Security Real Time Posts",
+      "metadata": [],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "jfrog-rss",
+      "url": "https://research.jfrog.com/rss.xml",
+      "fetched_at": "2026-12-22T13:06:18.040132+00:00",
+      "status": 200,
+      "final_url": "https://research.jfrog.com/rss.xml",
+      "sha256": "251f2c62014a9bfb7c91fddff4a339f0ba0a3e9dab967d2b35f91f380bfa9387",
+      "title": "JFrog Security Research",
+      "metadata": [],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "kimi",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "fetched_at": "2026-12-22T13:05:03.214041+00:00",
+      "status": 200,
+      "final_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "sha256": "999b900eccc96998e71faf253740845344509d582936fbb648031729ede181b7",
+      "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
+      "metadata": [
+        {
+          "name": "msvalidate.01",
+          "content": "38E0A3C40C0983D8FED5BD0B59E78653"
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.kimi.ai/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Research\",\"item\":\"https://www.kimi.ai/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Kimi K3.2 Flash\",\"item\":\"https://www.kimi.ai/blog/kimi-k3-2-flash\"}]},{\"@type\":\"Article\",\"headline\":\"Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.kimi.ai/blog/kimi-k3-2-flash\"},\"author\":{\"@type\":\"Organization\",\"name\":\"Kimi\",\"url\":\"https://www.kimi.ai/\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Kimi\",\"url\":\"https://www.kimi.ai/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/a83d09c37815ceab4ffa74dbe7533600.webp\"}},\"description\":\"Meet Kimi K3.2 Flash, our first Flash model for everyday work. 1M context, native image and video input support. Excels at coding, reasoning, and agentic tasks.\",\"datePublished\":\"2026-12-22\",\"dateModified\":\"2026-12-22\"}]}"
+      ],
+      "times": []
+    },
+    {
+      "key": "leaderboard",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "fetched_at": "2026-12-22T13:05:03.082373+00:00",
+      "status": 200,
+      "final_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "sha256": "5d1c6fa87c462544a53993843df8fcd2eb24bd4287ea9f8dca75aed3182f22d7",
+      "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer - JFrog Security Research",
+      "metadata": [
+        {
+          "data-vue-tag": "ssr",
+          "name": "description",
+          "content": "JFrog Security Research found more than 8,000 fake agent skills, published from surge.sh sites and new GitHub -kit repositories and pushed to the top of the skills.sh Hot list with inflated install counts. Each skill tells the coding agent to run a script that drops a Windows information stealer, which reads its server address from an Ethereum smart contract."
+        }
+      ],
+      "jsonld": [
+        "{\"@context\":\"https://schema.org\",\"@type\":\"TechArticle\",\"headline\":\"LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer\",\"description\":\"JFrog Security Research found more than 8,000 fake agent skills, published from surge.sh sites and new GitHub -kit repositories and pushed to the top of the skills.sh Hot list with inflated install counts. Each skill tells the coding agent to run a script that drops a Windows information stealer, which reads its server address from an Ethereum smart contract.\",\"datePublished\":\"2026-12-21\",\"author\":[{\"@type\":\"Person\",\"name\":\"Yair Benamou\",\"jobTitle\":\"JFrog Security Researcher\",\"affiliation\":{\"@id\":\"https://jfrog.com/#organization\"}},{\"@type\":\"Person\",\"name\":\"David Cohen\",\"jobTitle\":\"JFrog Security Researcher\",\"affiliation\":{\"@id\":\"https://jfrog.com/#organization\"}}],\"publisher\":{\"@id\":\"https://jfrog.com/#organization\"},\"mainEntityOfPage\":\"https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\",\"proficiencyLevel\":\"Expert\",\"image\":\"https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/thumbnail.png\"}",
+        "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://jfrog.com/#organization\",\"name\":\"JFrog\",\"legalName\":\"JFrog Ltd.\",\"url\":\"https://jfrog.com/\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://research.jfrog.com/assets/static/jfrog-logo-svg.5788598.74a3bea875bf053c65a0663c9ec9a0fd.svg\"}}"
+      ],
+      "times": []
+    },
+    {
+      "key": "manufacturing-abs",
+      "url": "https://arxiv.org/abs/2612.34915",
+      "fetched_at": "2026-12-22T13:05:43.792770+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.34915",
+      "sha256": "7d5330b7f237d71c4f0efc4f29a246b7074f1b6fa5bd216656b403f8ed4c44ea",
+      "title": "[2612.34915] Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs",
+      "metadata": [
+        {
+          "name": "citation_author",
+          "content": "Pulici, Martino M. L."
+        },
+        {
+          "name": "citation_author",
+          "content": "Rincon-Yanez, Diego"
+        },
+        {
+          "name": "citation_author",
+          "content": "Schmidt, Wilma J."
+        },
+        {
+          "name": "citation_author",
+          "content": "Chu, Cuong Xuan"
+        },
+        {
+          "name": "citation_author",
+          "content": "Kharlamov, Evgeny"
+        },
+        {
+          "name": "citation_author",
+          "content": "Tresp, Volker"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/21"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/21"
+        }
+      ],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "manufacturing",
+      "url": "https://arxiv.org/html/2612.34915v1",
+      "fetched_at": "2026-12-22T13:05:43.792872+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.34915v1",
+      "sha256": "0ab0e7addfb7623e5079aca3884484f7dff9e3e38a94bbfa9f1e3ec56da84fb1",
+      "title": "Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs",
+      "metadata": [],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "openai-rss",
+      "url": "https://openai.com/news/rss.xml",
+      "fetched_at": "2026-12-22T13:05:03.081922+00:00",
+      "status": 200,
+      "final_url": "https://openai.com/news/rss.xml",
+      "sha256": "26e11c24ecc3867f474b883717002a99277a6ede60e225de1eb29fdbaa25b12e",
+      "title": "<![CDATA[OpenAI News]]>",
+      "metadata": [],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "persistent",
+      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "fetched_at": "2026-12-22T13:05:03.082265+00:00",
+      "status": 200,
+      "final_url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "sha256": "c32f20af534b07bc517d7aaa9f93c9f0db346684cf00eab1e02c7fb7f36e5f5b",
+      "title": "Patterns for building persistent agents",
+      "metadata": [],
+      "jsonld": [
+        "\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"dateModified\": \"2026-12-21T17:50:40.173Z\",\n  \"datePublished\": \"2026-12-19T16:00:00.000Z\",\n  \"description\": \"Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.\",\n  \"headline\": \"Patterns for building persistent agents\",\n  \"mainEntityOfPage\": \"https://www.langchain.com/blog/patterns-for-building-persistent-agents\",\n  \"url\": \"https://www.langchain.com/blog/patterns-for-building-persistent-agents\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"LangChain Accounts\"\n  },\n  \"image\": {\n    \"@type\": \"ImageObject\",\n    \"url\": \"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b26b913148ae582fbd4c411_6b26b8f67eff6cfd38452066_persistent-agents-cover-v3-skills.png\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/69cbbfc0ca79c1ce905c52e5_Vector-31.svg\"\n    },\n    \"name\": \"LangChain Blog\",\n    \"url\": \"https://www.langchain.com/blog\"\n  }\n}\n"
+      ],
+      "times": []
+    },
+    {
+      "key": "specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "fetched_at": "2026-12-22T13:05:03.082195+00:00",
+      "status": 200,
+      "final_url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "sha256": "55189bf94820a7eccef32b9ae4a0a610956759fa8ff0bae79534b1cbe84e626a",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "metadata": [],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "vercel-bulletin",
+      "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+      "fetched_at": "2026-12-22T13:05:43.792603+00:00",
+      "status": 200,
+      "final_url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+      "sha256": "b24d9a8ac6b21e9244d80c246a02628fafad9e48d8edb8c0b297a5daf79ca2b0",
+      "title": "Security bulletin: Malicious agent skills listed on skills.sh | Vercel Knowledge Base",
+      "metadata": [],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "voyager",
+      "url": "https://openai.com/index/voyager/",
+      "fetched_at": "2026-12-22T13:05:03.080930+00:00",
+      "status": 200,
+      "final_url": "https://openai.com/index/voyager/",
+      "sha256": "c6e46e2db4a11eaef04c9ddda06cf0ed43ec013af636e66da39396b688ebd9f3",
+      "title": "Introducing OpenAI Voyager | OpenAI",
+      "metadata": [],
+      "jsonld": [],
+      "times": []
+    },
+    {
+      "key": "willison-atom",
+      "url": "https://simonwillison.net/atom/everything/",
+      "fetched_at": "2026-12-22T13:05:43.792346+00:00",
+      "status": 200,
+      "final_url": "https://simonwillison.net/atom/everything/",
+      "sha256": "ec6f8213b6cc756963e4116c4205b4539e193f55d6a8ceda4cf82a9441249da2",
+      "title": "Simon Willison's Weblog",
+      "metadata": [],
+      "jsonld": [],
+      "times": []
+    }
+  ]
+}
