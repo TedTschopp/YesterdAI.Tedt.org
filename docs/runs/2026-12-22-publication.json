@@ -9,8 +9,8 @@
   "cutoff": "2026-12-22T05:00:00-08:00",
   "window_start": "2026-12-21T01:00:00Z",
   "prepared_at": "2026-12-22T13:10:39.250396Z",
-  "publication_outcome": "Not yet pushed; deterministic checks, guarded ship and exact-SHA deployment/public verification pending.",
-  "actual_first_public_deployment_at": null,
+  "publication_outcome": "Published and publicly verified.",
+  "actual_first_public_deployment_at": "2026-12-22T13:16:59Z",
   "base_sha": "f498a644b5e63c2892a804ef10f28f567bdcd5e7",
   "tracked_scope": [
     "_articles/",
@@ -24,9 +24,15 @@
   "shortfall": 0,
   "new_heroes": 0,
   "image_attempts": 0,
-  "required_action": "Automation completes preflight, guarded ship, hosted gates and exact-commit/public verification. Preserve last successful public site on required-stage failure.",
-  "preparation_outcome": "Complete: all six deterministic stages and 381 rendered checks across 42 URLs pass.",
+  "required_action": "None for the user. Automation ships this evidence through the same guard and verifies the final exact commit; final receipt is retained in automation memory and external checkpoints to avoid an evidence-only deployment loop.",
+  "preparation_outcome": "Complete; all six deterministic stages and rendered verification pass.",
   "preflight_completed_at": "2026-12-22T13:12:18.357118Z",
   "rendered_verification_at": "2026-12-22T13:12:25.614870Z",
-  "setup_recovery": "Initial Jekyll stage stopped on missing locked addressable 2.10.0 and public_suffix 7.1.0. Installed only those gems externally, added GEM_PATH, then reran all six stages successfully. No repository dependencies, policies or application code changed."
+  "setup_recovery": "Initial Jekyll stage stopped on missing locked addressable 2.10.0 and public_suffix 7.1.0. Installed only those gems externally, added GEM_PATH, then reran all six stages successfully. No repository dependencies, policies or application code changed.",
+  "content_sha": "af9615ea26b8076f864654497ba641084e065be5",
+  "content_workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/51066399592",
+  "pages_receipt_id": 8759163330,
+  "public_verified_at": "2026-12-22T13:17:26.672311Z",
+  "public_checks": 381,
+  "public_urls": 42
 }

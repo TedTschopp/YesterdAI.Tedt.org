@@ -1,0 +1,24 @@
+{
+  "sha": "af9615ea26b8076f864654497ba641084e065be5",
+  "base_sha": "f498a644b5e63c2892a804ef10f28f567bdcd5e7",
+  "paths": [
+    "_articles/claude-5-6-trials-and-tool-access.md",
+    "_articles/manufacturing-ontology-and-output-formatting.md",
+    "_articles/voyager-partner-access-and-total-engineering-work.md",
+    "_data/wire.json",
+    "_editions/2026-12-22.md",
+    "docs/runs/2026-12-22-article-manifest.json",
+    "docs/runs/2026-12-22-baseline.json",
+    "docs/runs/2026-12-22-daily-edition.md",
+    "docs/runs/2026-12-22-editing-pass.json",
+    "docs/runs/2026-12-22-feed-snapshot.json",
+    "docs/runs/2026-12-22-preflight.json",
+    "docs/runs/2026-12-22-publication.json",
+    "docs/runs/2026-12-22-rendered-verification.json",
+    "docs/runs/2026-12-22-source-audit.json",
+    "docs/runs/2026-12-22-toolchain.json"
+  ],
+  "editorial_only": true,
+  "preserved_source_files": 217,
+  "main_checkout": ""
+}

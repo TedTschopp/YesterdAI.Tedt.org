@@ -30,10 +30,10 @@ The clean isolated worktree starts from freshly fetched **f498a644b5e63c2892a804
 
 Tracked changes stay within editorial paths. Application code, design fixtures, approved screenshots, policies, DNS, workflows, schedule and model are unchanged.
 
-**Publication outcome:** Not yet pushed. The completed checkpoint is ready for the guarded ship command, hosted gates and exact-commit/public-URL verification. **Required action:** Automation continues those stages; preserve the last successful public site on any required-stage failure.
+**Publication outcome:** Published and publicly verified. Guarded ship reran every deterministic stage and pushed **af9615ea26b8076f864654497ba641084e065be5** with a normal fast-forward, no concurrent rebase and no force push. [Build and publish](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/51066399592) passed hosted reader, accessibility, responsive, approved-visual and analytics gates and deployed that exact commit at **2026-12-22T13:16:59Z**. Pages receipt **8759163330** matches the content SHA. The optional pull-request mobile-performance step was skipped by workflow condition. Public readback at **2026-12-22T13:17:26.672311Z** passed **381 checks across 42 URLs**, including complete article bodies and metadata, dates/authorship, linked TL;DR, feeds, archive/search/sitemap, disclosure, health and all 28 retained image bytes. **Required action:** None. Automation publishes this evidence with the same guard and verifies the final exact commit. Final receipts remain in automation memory and external checkpoints, avoiding another evidence-only deployment loop.
 
 ## Scheduled
 
-December 22 prepared: three briefs, zero shortfall, contract 2.0.3, no new heroes. Twelve developments screened: six old originals, two unresolved clocks and one duplicate excluded. All deterministic stages and 381 rendered checks pass. Guarded publication and exact-SHA/public verification remain pending within this run.
+December 22 published and publicly verified: three briefs, zero shortfall, contract 2.0.3, no new heroes. Twelve developments screened: six old originals, two unresolved clocks and one duplicate excluded. All deterministic and hosted gates pass, plus 381 public checks across 42 URLs. No user action required. Evidence-commit verification remains within this automation run.
 
 Edition: https://yesterdai.tedt.org/editions/2026-12-22/
