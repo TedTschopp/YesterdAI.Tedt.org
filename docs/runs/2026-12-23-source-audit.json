@@ -1,0 +1,511 @@
+{
+  "recorded_at": "2026-12-23T13:05:38.572911Z",
+  "reader_contract": "2.0.3",
+  "article_contract": 2,
+  "writing_skill": "ted-writing-style",
+  "writing_skill_version": "1.0.0",
+  "mode": "technology/strategy",
+  "cutoff": "2026-12-23T05:00:00-08:00",
+  "window_start": "2026-12-22T01:00:00Z",
+  "feeds_checked_at": "2026-12-23T13:00:54.808876Z",
+  "both_feeds_ok": true,
+  "counts": {
+    "curated": 248,
+    "top": 200,
+    "normalized": 200,
+    "ingestion_exclusions": 0,
+    "source_assessments": 9,
+    "additional_previews": 2,
+    "screened_total": 11,
+    "selected": 3,
+    "outside_window": 5,
+    "unresolved_original_time": 1,
+    "lower_priority_previews": 2,
+    "selected_shortfall": 0
+  },
+  "selection_rule": "Both feeds refreshed after cutoff and considered; research continued until three distinct supported reader jobs were reached. Three selected on evidence and enterprise decisions. Viable alternatives were not exhausted. No quiet-news claim.",
+  "sources": [
+    {
+      "source_key": "deepmind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "status": 200,
+      "sha256": "7d186ce995b360a0afd1b7636c987b3fc161f82a4265ac377342a859f50851b5",
+      "metadata": [
+        {
+          "content": "Pushmeet Kohli and Raluca Ada Popa",
+          "name": "author"
+        },
+        {
+          "content": "Pushmeet Kohli and Raluca Ada Popa",
+          "property": "article:author"
+        },
+        {
+          "content": "2026-12-21T14:00:00+00:00",
+          "property": "article:published_time"
+        },
+        {
+          "content": "2026-12-22T14:02:46.436808+00:00",
+          "property": "article:modified_time"
+        }
+      ],
+      "times": [
+        {
+          "attrs": {
+            "datetime": "June 2026"
+          },
+          "text": "June 2026"
+        },
+        {
+          "attrs": {
+            "datetime": "May 2025"
+          },
+          "text": "May 2025"
+        }
+      ],
+      "jsonld": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Bringing real-time security oversight to AI agents",
+          "datePublished": "2026-12-21T14:00:00+00:00",
+          "dateModified": "2026-12-22T14:02:46.436808+00:00",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Pushmeet Kohli"
+            },
+            {
+              "@type": "Person",
+              "name": "Raluca Ada Popa"
+            }
+          ],
+          "mainEntityOfPage": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "name": "Real-time security oversight for autonomous AI agents — Google DeepMind",
+            "description": "Google DeepMind shares an early assessment of its built-in security oversight agent—combining AI reasoning, code-based rules, and Google security tools.",
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "Google DeepMind",
+              "url": "https://deepmind.google/",
+              "publisher": {
+                "@id": "https://deepmind.google/about/"
+              }
+            },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Google DeepMind",
+                  "item": "https://deepmind.google/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "News",
+                  "item": "https://deepmind.google/blog/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Bringing real-time security oversight to AI agents",
+                  "item": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+                }
+              ]
+            },
+            "publisher": {
+              "@id": "https://deepmind.google/about/"
+            },
+            "image": [
+              "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w2000-h2000-n-nu",
+              "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w2000-h1500-n-nu",
+              "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1920-h1080-n-nu"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "openrouter",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "status": 200,
+      "sha256": "2489f95faeaffd9a2a1635a9e3f20d2ed5f24558dcee41bb35c551471f227233",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-21T00:00:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-21T00:00:00.000Z"
+        },
+        {
+          "property": "article:author",
+          "content": "Abhinav Pola"
+        }
+      ],
+      "times": [
+        {
+          "attrs": {
+            "datetime": "2026-12-21T00:00:00.000Z"
+          },
+          "text": "12/21/2026"
+        },
+        {
+          "attrs": {
+            "datetime": "2026-12-21T00:00:00.000Z"
+          },
+          "text": "Dec 21, 2026"
+        },
+        {
+          "attrs": {
+            "datetime": "2026-12-21T00:00:00.000Z"
+          },
+          "text": "Dec 21, 2026"
+        },
+        {
+          "attrs": {
+            "datetime": "2026-12-21T00:00:00.000Z"
+          },
+          "text": "Dec 21, 2026"
+        }
+      ],
+      "jsonld": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Introducing Verified ZDR",
+          "datePublished": "2026-12-21T00:00:00.000Z",
+          "dateModified": "2026-12-21T00:00:00.000Z",
+          "author": {
+            "@type": "Person",
+            "name": "Abhinav Pola"
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://openrouter.ai/blog/announcements/verified-zdr/"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "posttraining",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "status": 200,
+      "sha256": "b19d545e96a74b99a6af9a6feadbfc6190a9d31ff515485b838e9fcf47f8d8bb",
+      "metadata": [
+        {
+          "name": "article-author",
+          "content": "News from Google Team"
+        },
+        {
+          "property": "og:image",
+          "content": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://www.facebook.com/Google/"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-22"
+        },
+        {
+          "name": "twitter:image:src",
+          "content": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg"
+        },
+        {
+          "name": "published_time",
+          "content": "2026-12-22T19:20:00+00:00"
+        },
+        {
+          "name": "authors",
+          "content": "News from Google Team"
+        }
+      ],
+      "times": [],
+      "jsonld": [
+        {
+          "@type": "NewsArticle",
+          "headline": "How we got Gemini back to the frontier",
+          "datePublished": "2026-12-22T19:20:00+00:00",
+          "dateModified": "2026-12-22T19:25:04.510337+00:00",
+          "author": {
+            "@type": "Person",
+            "name": "News from Google Team"
+          },
+          "mainEntityOfPage": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+        }
+      ]
+    },
+    {
+      "source_key": "anthropic-research",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "status": 200,
+      "sha256": "4183627e1063636351e4b77be29f2014a3d5a675e19e7b768c4b2c15053200e5",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-21T00:00:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-22T16:46:53.780Z"
+        }
+      ],
+      "times": [
+        {
+          "attrs": {
+            "datetime": "2026-12-21"
+          },
+          "text": "Dec 21, 2026"
+        }
+      ],
+      "jsonld": [
+        {
+          "@type": "Article",
+          "headline": "How AI is changing AI research",
+          "datePublished": "2026-12-21T00:00:00.000Z",
+          "dateModified": "2026-12-22T16:46:53.780Z",
+          "author": {
+            "@type": "Organization",
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com"
+          },
+          "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "mainEntityOfPage": "https://www.anthropic.com/research/ai-changing-ai-research"
+        }
+      ]
+    },
+    {
+      "source_key": "mollick",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "status": 200,
+      "sha256": "62be0253370279d914ea84ab1e0dbe76090747e7f0d77e3e4b43b4ec1e4355e3",
+      "metadata": [
+        {
+          "data-rh": "true",
+          "property": "article:modified_time",
+          "content": "2026-12-22T02:50:38.643Z"
+        },
+        {
+          "name": "author",
+          "content": "Ethan Mollick"
+        }
+      ],
+      "times": [
+        {
+          "attrs": {
+            "datetime": "2026-12-21T19:38:51.444Z",
+            "title": "2026-12-21T19:38:51.444Z"
+          },
+          "text": "Dec 21, 2026"
+        }
+      ],
+      "jsonld": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Machines I Built in My Sleep",
+          "datePublished": "2026-12-21T19:38:51+00:00",
+          "dateModified": "2026-12-21T19:38:51+00:00",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Ethan Mollick",
+              "url": "https://substack.com/@oneusefulthing",
+              "description": "I am a professor at the Wharton School of the University of Pennsylvania. I study entrepreneurship & innovation and AI. I am trying to understand what our new AI-haunted era means for work and education.",
+              "identifier": "user:846835",
+              "sameAs": [
+                "https://twitter.com/emollick"
+              ],
+              "image": {
+                "@type": "ImageObject",
+                "contentUrl": "https://substackcdn.com/image/fetch/$s_!l3g8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7c05cdbc-40fd-459b-915d-f8bc8ac8bf01_3509x5263.jpeg",
+                "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!l3g8!,w_128,h_128,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7c05cdbc-40fd-459b-915d-f8bc8ac8bf01_3509x5263.jpeg"
+              }
+            }
+          ],
+          "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+          "mainEntityOfPage": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+        }
+      ]
+    },
+    {
+      "source_key": "metr",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "status": 200,
+      "sha256": "5b5267e76f000b43833bbc2cffc3914bbcb34a683346e55b4cd7b443fef88e32",
+      "metadata": [
+        {
+          "name": "citation_date",
+          "content": "2026/12/22"
+        }
+      ],
+      "times": [],
+      "jsonld": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "datePublished": "2026-12-22T00:00:00-08:00",
+          "author": "METR",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        }
+      ]
+    },
+    {
+      "source_key": "boris",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "status": 200,
+      "sha256": "f8bb1fc4b8e494c271fd37b4351231380ef0da3dd345ecb53605b0d757a04b86",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-21T00:00:00+00:00"
+        }
+      ],
+      "times": [],
+      "jsonld": [
+        {
+          "@type": "BlogPosting",
+          "headline": "We are entering the software singularity",
+          "datePublished": "2026-12-21T00:00:00+00:00",
+          "dateModified": "2026-12-21T00:00:00+00:00",
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "kimi",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "status": 200,
+      "sha256": "f0c4e5d9efae92493de978b892cfa7a8fc658cb3068c34b0085a510a38425de8",
+      "metadata": [
+        {
+          "name": "msvalidate.01",
+          "content": "38E0A3C40C0983D8FED5BD0B59E78653"
+        }
+      ],
+      "times": [],
+      "jsonld": [
+        {
+          "@type": "Article",
+          "headline": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
+          "datePublished": "2026-12-22",
+          "dateModified": "2026-12-22",
+          "author": {
+            "@type": "Organization",
+            "name": "Kimi",
+            "url": "https://www.kimi.ai/"
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "discovery",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "status": 200,
+      "sha256": "0d1a122747b4c58c187c642973d563647c52af9c17135031d3081b12edfc939b",
+      "metadata": [],
+      "times": [],
+      "jsonld": [
+        {
+          "@type": "BlogPosting",
+          "name": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "datePublished": "2026-12-22T12:00:42.000Z",
+          "dateModified": "2026-12-22T21:09:42.058Z",
+          "mainEntityOfPage": "https://mistral.ai/news/mistral-discovery/"
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "key": "metr",
+      "decision": "selected",
+      "reason": "Publisher JSON-LD explicitly gives -08:00 offset; entire December 22 publisher day fits. Independent assessment and constructed-test boundaries retained."
+    },
+    {
+      "key": "posttraining",
+      "decision": "selected",
+      "reason": "Original December 22 19:20 UTC publication. New operational disclosure follows the older launch; update_of and substantive_update identify that relationship without recycling price or capability coverage."
+    },
+    {
+      "key": "discovery",
+      "decision": "selected",
+      "reason": "Original December 22 12:00:42 UTC publication. New research-program launch, not another account of the December 17 model preview."
+    },
+    {
+      "key": "deepmind",
+      "decision": "outside_window",
+      "reason": "Original December 21 14:00 UTC predates window. December 22 14:02:46 modification alone does not evidence a substantive update. Partial body extraction is not used for factual reporting."
+    },
+    {
+      "key": "openrouter",
+      "decision": "outside_window",
+      "reason": "Original metadata and visible date give December 21; dateModified is also December 21. Later ranked discovery is not original publication."
+    },
+    {
+      "key": "anthropic-research",
+      "decision": "outside_window",
+      "reason": "Original visible date/JSON-LD is December 21. December 22 modification has no verified substantive-update evidence and does not renew eligibility."
+    },
+    {
+      "key": "mollick",
+      "decision": "outside_window",
+      "reason": "Original NewsArticle JSON-LD gives December 21 19:38:51 UTC, corroborated by time datetime. Later article:modified_time does not establish a new substantive development."
+    },
+    {
+      "key": "boris",
+      "decision": "outside_window",
+      "reason": "Original BlogPosting JSON-LD, metadata and URL identify December 21; later curated indexing is not an original date."
+    },
+    {
+      "key": "kimi",
+      "decision": "unresolved_original_time",
+      "reason": "Original Article JSON-LD supplies only December 22 without an evidenced original timezone. Cannot establish whole-day containment in a window starting December 22 01:00 UTC; no clock is invented."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37607",
+      "decision": "lower_priority_preview",
+      "reason": "Abstract and full-text snapshot acquired as an alternative; not fully researched or date-qualified after three higher-priority supported jobs were found. No exhaustion or eligibility claim."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.36912",
+      "decision": "lower_priority_preview",
+      "reason": "Abstract previewed as an alternative. Not fully researched or date-qualified once three supported jobs were reached; no exhaustion or eligibility claim."
+    }
+  ],
+  "deduplication": {
+    "complete_prior_editions_read": 7,
+    "complete_prior_article_bodies_read": 21,
+    "quick_hits": 0,
+    "earliest_extra_edition": "2026-12-10",
+    "calendar_window": "2026-12-16 through 2026-12-22",
+    "available_in_calendar_window": 6,
+    "missing_day": "2026-12-16",
+    "updates": [
+      {
+        "article_id": "art_c05100c725de54f9",
+        "update_of": "art_bbc9f70e777a5d3f",
+        "reason": "Later December 22 disclosure of evaluation/training operations; earlier model prices, speed and token figures are not recycled."
+      }
+    ],
+    "mistral_distinction": "New public research-team program and artifact plans, not the earlier model preview or its benchmarks."
+  },
+  "source_limits": {
+    "metr": "Constructed trajectory injection; assessment-era systems; no malicious-intent conclusion, full autonomous sequence or complete other-control audit. Current remediation not established.",
+    "google": "Supplier interview; engineer adoption count is separate from daily-test participation or productivity; no independent replication asserted.",
+    "mistral": "Supplier program announcement; ambitions and work in progress are distinct from available artifacts and validated industrial results."
+  },
+  "temporary_evidence": "/private/tmp/yesterdai-20261223/sources",
+  "source_acquisition_failures": 0
+}

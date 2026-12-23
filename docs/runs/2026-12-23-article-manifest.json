@@ -1,0 +1,52 @@
+{
+  "prepared_at": "2026-12-23T13:03:57.367935Z",
+  "articles": [
+    {
+      "article_id": "art_e60c249c3f8a0ed8",
+      "slug": "metr-agent-monitoring-and-human-intervention",
+      "title": "METR Finds Gaps Between Agent Monitoring and Human Intervention",
+      "section": "Security",
+      "words": 225,
+      "format": "brief",
+      "hero": null,
+      "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source_published_at": "2026-12-22T00:00:00-08:00",
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "article_id": "art_c05100c725de54f9",
+      "slug": "google-daily-agent-feedback-and-training-tasks",
+      "title": "Google Turns Daily Agent Failures Into Training Tasks",
+      "section": "Enterprise Ops",
+      "words": 254,
+      "format": "brief",
+      "hero": null,
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "source_published_at": "2026-12-22T19:20:00+00:00",
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "article_id": "art_2a519ed88fc78ce2",
+      "slug": "mistral-discovery-research-access-and-reusable-tools",
+      "title": "Mistral Discovery Puts Research Access Beside Scientific Ambition",
+      "section": "Big Moves",
+      "words": 265,
+      "format": "brief",
+      "hero": null,
+      "source_url": "https://mistral.ai/news/mistral-discovery/",
+      "source_published_at": "2026-12-22T12:00:42.000Z",
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    }
+  ],
+  "article_target": [
+    3,
+    5
+  ],
+  "shortfall": 0,
+  "analyses": 0,
+  "briefs": 3,
+  "quick_hits": 0,
+  "new_heroes": 0,
+  "image_attempts": 0,
+  "format_reason": "Three focused reader jobs fit briefs, chosen before drafting. No analysis was downgraded. No image generation was attempted. Existing heroes remain byte-identical."
+}

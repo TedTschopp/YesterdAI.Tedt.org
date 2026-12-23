@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-12-23T13:08:19.256819Z",
+  "reader_contract": "2.0.3",
+  "preparation": "complete",
+  "publication": "pending guarded ship and exact-SHA deployment",
+  "prepared_at": "2026-12-23T13:03:57.367935Z",
+  "first_public_deployment_at": null,
+  "article_count": 3,
+  "shortfall": 0,
+  "new_heroes": 0,
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-23/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/",
+    "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/",
+    "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+  ],
+  "required_action": "Automation ships and verifies; no user action at this stage."
+}

@@ -1,0 +1,20 @@
+{
+  "edited_at": "2026-12-23T13:05:38.572911Z",
+  "mode": "technology/strategy",
+  "passed": true,
+  "changes": [
+    "Tightened the three factual openings and removed repeated source summaries, retaining specific evidence and limitations.",
+    "Separated Google’s engineer adoption count from the unspecified daily blind-test population.",
+    "Preserved METR’s constructed-test denominator and assessment era; removed any implication of observed sabotage or a current complete audit.",
+    "Kept Mistral’s planned dataset and scientific ambitions separate from delivered artifacts.",
+    "Applied AP title case to publication-authored headlines, with original source titles unchanged.",
+    "Read complete drafts as continuous prose, checking rhythm, attribution, practical consequences, and hypothetical-example labels."
+  ],
+  "preserved": [
+    "Publication byline and footer/About AI disclosure",
+    "Original publisher authors, dates and date precision",
+    "All previous article/edition/image bytes",
+    "No invented personal trial or review by Ted"
+  ],
+  "format_decision": "Three focused briefs selected before drafting; no analyses or hero attempts; no relabeling to evade image generation."
+}

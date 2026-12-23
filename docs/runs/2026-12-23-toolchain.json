@@ -1,0 +1,27 @@
+{
+  "recorded_at": "2026-12-23T13:06:59.628003Z",
+  "versions": {
+    "python": {
+      "exit_code": 0,
+      "output": "Python 3.13.18"
+    },
+    "ruby": {
+      "exit_code": 0,
+      "output": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]"
+    },
+    "bundler": {
+      "exit_code": 0,
+      "output": "Bundler version 2.7.2"
+    },
+    "node": {
+      "exit_code": 0,
+      "output": "v24.22.3"
+    }
+  },
+  "dependencies": "Reused publisher checkout Python and Node dependencies. Reused missing locked gems addressable 2.10.0 and public_suffix 7.1.0 in publisher ignored .cache/gems. No source dependency or lockfile changes. Every shell sources scheduled-tools/env.sh. Jekyll invoked through ruby -S bundle.",
+  "setup_diagnostics": [
+    "Initial restricted Git DNS failure recovered through authorized network retry.",
+    "Designated single publisher checkout is clean and based on fetched origin/main 991c99792bd0f802e80d5435eae25249867ad485.",
+    "Frozen Ruby 3.2.9 bundle check passed after copying already installed locked gems to the publisher cache."
+  ]
+}
