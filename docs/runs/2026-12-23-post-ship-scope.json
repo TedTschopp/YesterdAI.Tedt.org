@@ -1,0 +1,29 @@
+{
+  "recorded_at": "2026-12-23T13:13:02.508843Z",
+  "base_sha": "991c99792bd0f802e80d5435eae25249867ad485",
+  "content_sha": "d948d1838ab6c347659f3b878c5d74cc48a61c18",
+  "editorial_only": true,
+  "changed_files": [
+    "_articles/google-daily-agent-feedback-and-training-tasks.md",
+    "_articles/metr-agent-monitoring-and-human-intervention.md",
+    "_articles/mistral-discovery-research-access-and-reusable-tools.md",
+    "_data/discovery.json",
+    "_data/wire.json",
+    "_editions/2026-12-23.md",
+    "docs/runs/2026-12-23-article-manifest.json",
+    "docs/runs/2026-12-23-baseline.json",
+    "docs/runs/2026-12-23-daily-edition.md",
+    "docs/runs/2026-12-23-editing-pass.json",
+    "docs/runs/2026-12-23-feed-snapshot.json",
+    "docs/runs/2026-12-23-preflight.json",
+    "docs/runs/2026-12-23-publication.json",
+    "docs/runs/2026-12-23-rendered-verification.json",
+    "docs/runs/2026-12-23-source-audit.json",
+    "docs/runs/2026-12-23-toolchain.json"
+  ],
+  "preserved_file_count": 221,
+  "preserved_hero_files": 28,
+  "all_preserved_bytes_match": true,
+  "main_checkout_head": "f3abe6ab05a0966fe676c75f82e585acee643fa1",
+  "main_checkout_status": ""
+}

@@ -34,10 +34,10 @@ The single designated **/Users/tedtschopp/Developer/yesterdai-publisher** checko
 
 Tracked writes stay in editorial paths. Application code, approved screenshots, fixtures, policies, DNS, workflows, schedule and model are unchanged.
 
-**Publication outcome:** Pending guarded ship and exact-commit hosted deployment. **Required action:** This automation must ship the committed checkpoint and verify exact-SHA Pages deployment plus public edition/article/retained-hero URLs. No user action is required at this stage.
+**Publication outcome:** Published and publicly verified. Guarded ship reran all deterministic stages and pushed **d948d1838ab6c347659f3b878c5d74cc48a61c18** by normal fast-forward, with no concurrent rebase or force push. [Build and publish](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/51339992369) passed the hosted reader/accessibility/responsive, approved-visual and shared analytics gates, then deployed the exact content commit at **2026-12-23T13:11:46Z**. Pages deployment **8791776755** matches that SHA. The optional pull-request performance step was skipped by workflow condition. Public readback at **2026-12-23T13:12:12.609144Z** passed **385 checks across 42 URLs**, including all new edition/article bodies and metadata, feeds, health, disclosures and every retained hero. No deployment or public retries were needed. **Required action:** None. This automation ships these completion records with the same guard and verifies the final exact-commit deployment; final receipts stay in automation memory and external checkpoints to avoid another evidence-only loop.
 
 ## Scheduled
 
-December 23 is prepared and locally validated: three briefs, zero shortfall, contract 2.0.3, no new heroes. Five old originals and one unresolved original clock excluded; two lower-priority previews not selected. All deterministic stages and 385 local readback checks pass. Publication and public readback are pending within this run.
+December 23 is published and publicly verified: three briefs, zero shortfall, contract 2.0.3, no new heroes. Five old originals and one unresolved original clock excluded; two lower-priority previews not selected. All deterministic and hosted gates pass, plus 385 public checks across 42 URLs. No user action required. Final evidence-commit verification remains within this automation run.
 
 Edition: https://yesterdai.tedt.org/editions/2026-12-23/

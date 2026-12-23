@@ -1,10 +1,10 @@
 {
-  "recorded_at": "2026-12-23T13:08:19.256819Z",
+  "recorded_at": "2026-12-23T13:13:02.539308Z",
   "reader_contract": "2.0.3",
   "preparation": "complete",
-  "publication": "pending guarded ship and exact-SHA deployment",
+  "publication": "published and publicly verified",
   "prepared_at": "2026-12-23T13:03:57.367935Z",
-  "first_public_deployment_at": null,
+  "first_public_deployment_at": "2026-12-23T13:11:46Z",
   "article_count": 3,
   "shortfall": 0,
   "new_heroes": 0,
@@ -14,5 +14,11 @@
     "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/",
     "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
   ],
-  "required_action": "Automation ships and verifies; no user action at this stage."
+  "required_action": "None. Automation ships these completion records and verifies final exact-commit deployment; final receipts stay in automation memory and external checkpoints.",
+  "content_sha": "d948d1838ab6c347659f3b878c5d74cc48a61c18",
+  "workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/51339992369",
+  "pages_deployment_id": 8791776755,
+  "public_verification_at": "2026-12-23T13:12:12.609144Z",
+  "public_checks": 385,
+  "public_urls": 42
 }

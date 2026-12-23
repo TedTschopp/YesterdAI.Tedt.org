@@ -1,0 +1,12 @@
+{
+  "started_at": "2026-12-23T13:08:27.398387Z",
+  "phase": "content",
+  "command": [
+    ".venv/bin/python",
+    "scripts/publish.py",
+    "ship"
+  ],
+  "completed_at": "2026-12-23T13:08:32.828326Z",
+  "exit_code": 0,
+  "head_sha": "d948d1838ab6c347659f3b878c5d74cc48a61c18"
+}
