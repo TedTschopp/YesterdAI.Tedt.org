@@ -1,0 +1,45 @@
+{
+  "recorded_at": "2026-12-24T13:11:03.148983Z",
+  "skill": "ted-writing-style",
+  "skill_version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass_complete": true,
+  "title_policy": "Latest explicit user AGENTS and current docs/title-capitalization.md select AP title case over saved sentence-style instruction.",
+  "captions": "No new heroes or captions. All attached heroes, alt text, captions and provenance retained.",
+  "disclosure": "Publication byline Yesterday in AI; AI disclosure remains in footer and About. No Ted personal testimony or review claim.",
+  "articles": [
+    {
+      "slug": "verification-shortlists-and-shared-evidence-cost",
+      "words": 290,
+      "editing_changes": [
+        "Made the token-based compute proxy explicit; preserved default error penalties and the distinction from actual business costs."
+      ],
+      "source_pass": "Selected methods, quantitative results, denominators, experimental scope and limitations matched to original version 1 full text. Interpretation and hypothetical pilots remain distinct.",
+      "voice_pass": "Concrete opening, visible mechanism and practical consequence; no invented first person, review, independent reproduction, corporate filler or decorative analogy.",
+      "diagnostic_body_only": "Ted writing-style diagnostic (guidance, not a score)\nWords: 291\nParagraphs: 7\nSentences: 20\nMean sentence length: 14.6 words\nMedian sentence length: 13 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 42 words\nFirst person: 0.0 per 1,000 words\nSecond person: 3.44 per 1,000 words\nSemicolons: 3.44 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "body_sha256": "f3dcb0ea063023ef636456f88b77009faef722b7517e989bf7a0ceb1c10e2b12"
+    },
+    {
+      "slug": "decision-assistants-reader-forecasts-and-human-benefit",
+      "words": 295,
+      "editing_changes": [
+        "Clarified that the training reward scores probabilities against known outcomes; retained model readers, scientific gap, noncausal observations and no human study."
+      ],
+      "source_pass": "Selected methods, quantitative results, denominators, experimental scope and limitations matched to original version 1 full text. Interpretation and hypothetical pilots remain distinct.",
+      "voice_pass": "Concrete opening, visible mechanism and practical consequence; no invented first person, review, independent reproduction, corporate filler or decorative analogy.",
+      "diagnostic_body_only": "Ted writing-style diagnostic (guidance, not a score)\nWords: 300\nParagraphs: 7\nSentences: 21\nMean sentence length: 14.3 words\nMedian sentence length: 15 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 44 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 3.33 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "body_sha256": "00d86c263bdec30819dccdc0e52b5862708940e78397d1369e5073509f00a93e"
+    },
+    {
+      "slug": "tool-use-budgets-and-unnecessary-calls",
+      "words": 303,
+      "editing_changes": [
+        "Added model-selection scope; retained the denominator behind 96.5%, the hardest-level exception and mandatory evidence/authorization examples."
+      ],
+      "source_pass": "Selected methods, quantitative results, denominators, experimental scope and limitations matched to original version 1 full text. Interpretation and hypothetical pilots remain distinct.",
+      "voice_pass": "Concrete opening, visible mechanism and practical consequence; no invented first person, review, independent reproduction, corporate filler or decorative analogy.",
+      "diagnostic_body_only": "Ted writing-style diagnostic (guidance, not a score)\nWords: 311\nParagraphs: 8\nSentences: 23\nMean sentence length: 13.5 words\nMedian sentence length: 15 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 39 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 3.22 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "body_sha256": "e2173b47a36a0943048c61d8ecf6d0e60ba4d0088bf39aaab332417bfcd29a42"
+    }
+  ]
+}

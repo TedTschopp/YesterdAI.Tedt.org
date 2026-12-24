@@ -1,0 +1,55 @@
+{
+  "prepared_at": "2026-12-24T13:09:14.436088Z",
+  "articles": [
+    {
+      "article_id": "art_33feba626016353e",
+      "slug": "verification-shortlists-and-shared-evidence-cost",
+      "title": "Shortlisting Claims Leaves Much of the Verification Bill Intact",
+      "section": "Enterprise Ops",
+      "words": 290,
+      "format": "brief",
+      "hero": null,
+      "source_url": "https://arxiv.org/abs/2612.37895",
+      "source_submitted_at": "2026-12-22T20:28:46Z",
+      "source_published_at": "2026-12-24T01:00:00Z",
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "article_id": "art_11293d62af0856a6",
+      "slug": "decision-assistants-reader-forecasts-and-human-benefit",
+      "title": "Decision Assistants Learn From the Consequences Readers Predict",
+      "section": "Big Moves",
+      "words": 295,
+      "format": "brief",
+      "hero": null,
+      "source_url": "https://arxiv.org/abs/2612.37771",
+      "source_submitted_at": "2026-12-22T18:32:37Z",
+      "source_published_at": "2026-12-24T01:00:00Z",
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "article_id": "art_8d342bf7cf0a5a05",
+      "slug": "tool-use-budgets-and-unnecessary-calls",
+      "title": "A Tool Budget Reveals Costs That Accuracy Conceals",
+      "section": "Enterprise Ops",
+      "words": 303,
+      "format": "brief",
+      "hero": null,
+      "source_url": "https://arxiv.org/abs/2612.38889",
+      "source_submitted_at": "2026-12-23T11:37:12Z",
+      "source_published_at": "2026-12-24T01:00:00Z",
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    }
+  ],
+  "article_target": [
+    3,
+    5
+  ],
+  "shortfall": 0,
+  "analyses": 0,
+  "briefs": 3,
+  "quick_hits": 0,
+  "new_heroes": 0,
+  "image_attempts": 0,
+  "format_reason": "Three focused findings fit briefs, selected before drafting. No analysis was relabeled; all attached heroes are preserved."
+}

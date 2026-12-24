@@ -1,0 +1,222 @@
+{
+  "recorded_at": "2026-12-24T13:11:03.223635Z",
+  "initial": [
+    {
+      "name": "openai-eim",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "fetched_at": "2026-12-24T13:05:11.493075+00:00",
+      "status": 200,
+      "final_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "sha256": "c01307d29ea82286c867e4a901ce9ecec35d1f082311b1794b2967dd5006d209",
+      "title": "A Sonnet for Another Machine | OpenAI",
+      "text_chars": 181831
+    },
+    {
+      "name": "openai-rss",
+      "url": "https://openai.com/news/rss.xml",
+      "fetched_at": "2026-12-24T13:05:11.493713+00:00",
+      "status": 200,
+      "final_url": "https://openai.com/news/rss.xml",
+      "sha256": "9442394c7bd281c12bf3e900acec01f82167cc410580d30da28d30ca1353109c",
+      "title": "<![CDATA[OpenAI News]]>",
+      "text_chars": 551048
+    },
+    {
+      "name": "devin",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "fetched_at": "2026-12-24T13:05:11.493797+00:00",
+      "status": 200,
+      "final_url": "https://devin.ai/blog/neon-vs-opus",
+      "sha256": "b752d49548334d100dfe95700d25729ce12208e283f48844548e183a7d730c6e",
+      "title": "Neon vs Opus: we measured what benchmarks can’t tell you | Devin",
+      "text_chars": 9963
+    },
+    {
+      "name": "e2b",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "fetched_at": "2026-12-24T13:05:11.493866+00:00",
+      "status": 200,
+      "final_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "sha256": "30a27224e5b816c8a69f954a10949a86df41928be1966ae2e8f5c15f02de8194",
+      "title": "Firecracker vs. gVisor for AI Agent Sandboxes | E2B",
+      "text_chars": 23896
+    },
+    {
+      "name": "kimi",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "fetched_at": "2026-12-24T13:05:11.493918+00:00",
+      "status": 200,
+      "final_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "sha256": "e5be9cd24f9c98c6d44e75410f09fafab3736dd35fdebd617a6f957942c7c614",
+      "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
+      "text_chars": 5422
+    },
+    {
+      "name": "mollick",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "fetched_at": "2026-12-24T13:05:11.493959+00:00",
+      "status": 200,
+      "final_url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "sha256": "064e2e508a263c49f6fbd7115d966e0fb24f579e032f5f1e56032d9abe3b73bf",
+      "title": "Machines I Built in My Sleep - by Ethan Mollick",
+      "text_chars": 15288
+    },
+    {
+      "name": "deepmind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "fetched_at": "2026-12-24T13:05:11.494000+00:00",
+      "status": 200,
+      "final_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sha256": "7d186ce995b360a0afd1b7636c987b3fc161f82a4265ac377342a859f50851b5",
+      "title": "Real-time security oversight for autonomous AI agents — Google DeepMind",
+      "text_chars": 77
+    },
+    {
+      "name": "anthropic",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "fetched_at": "2026-12-24T13:05:11.590411+00:00",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "sha256": "1f9c227e64e24dd37f2862e90f7b7e0add0b832fdb4a0efdb8eaf220a9fb59a9",
+      "title": "How AI is changing AI research \\ Anthropic",
+      "text_chars": 48975
+    },
+    {
+      "name": "cherney",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "fetched_at": "2026-12-24T13:05:11.598049+00:00",
+      "status": 200,
+      "final_url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "sha256": "f8bb1fc4b8e494c271fd37b4351231380ef0da3dd345ecb53605b0d757a04b86",
+      "title": "Boris Cherny's Blog",
+      "text_chars": 10256
+    },
+    {
+      "name": "verification-abs",
+      "url": "https://arxiv.org/abs/2612.37895",
+      "fetched_at": "2026-12-24T13:05:11.732156+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.37895",
+      "sha256": "b866d92145894356f29fbe33981f9afef305146e671b414c726d557211aef59d",
+      "title": "[2612.37895] Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification",
+      "text_chars": 4655
+    },
+    {
+      "name": "verification-html",
+      "url": "https://arxiv.org/html/2612.37895v1",
+      "fetched_at": "2026-12-24T13:05:11.732246+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.37895v1",
+      "sha256": "028c3b6ba255564f219270059308f1528fd248c61b7bc1110cbf9b4a29f1e44d",
+      "title": "Efficient Assertion JudgmentNeeds More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification",
+      "text_chars": 67027
+    },
+    {
+      "name": "pair-abs",
+      "url": "https://arxiv.org/abs/2612.38177",
+      "fetched_at": "2026-12-24T13:05:11.743124+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.38177",
+      "sha256": "0b0a7d0f4b2640b0696429d3bf8b065496ce6f0a1af41d076e41ff006bda33f5",
+      "title": "[2612.38177] PAIR: A Private Agentic Ideation Recommender",
+      "text_chars": 4408
+    },
+    {
+      "name": "pair-html",
+      "url": "https://arxiv.org/html/2612.38177v1",
+      "fetched_at": "2026-12-24T13:05:11.784877+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.38177v1",
+      "sha256": "98587474237994ec119443b1c3b29a48c32c133f8a75422382a368a83794fe81",
+      "title": "PAIR: A Private Agentic Ideation Recommender",
+      "text_chars": 83392
+    },
+    {
+      "name": "outcomes-abs",
+      "url": "https://arxiv.org/abs/2612.37771",
+      "fetched_at": "2026-12-24T13:05:11.784955+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.37771",
+      "sha256": "9ce16f7358fb95914ab3405d5069de291121f25e973348ad4019d9d5a36a2934",
+      "title": "[2612.37771] Decision Assistants",
+      "text_chars": 4398
+    },
+    {
+      "name": "outcomes-html",
+      "url": "https://arxiv.org/html/2612.37771v1",
+      "fetched_at": "2026-12-24T13:05:11.859204+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.37771v1",
+      "sha256": "9188f93755dda8c9d9ea761968581c74b52367046db05836764e13da052b1a06",
+      "title": "Decision Assistants",
+      "text_chars": 131953
+    }
+  ],
+  "additional": [
+    {
+      "name": "arxiv-new",
+      "url": "https://arxiv.org/list/cs.CL/new",
+      "fetched_at": "2026-12-24T13:06:21.152984+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/list/cs.CL/new",
+      "sha256": "afdeb0c8338854b08e4aba439550c65ea6cc544677f964e9668ec5d43595eb79",
+      "title": "Computation and Language",
+      "text_chars": 374996
+    },
+    {
+      "name": "arxiv-availability",
+      "url": "https://info.arxiv.org/help/availability.html",
+      "fetched_at": "2026-12-24T13:06:21.153470+00:00",
+      "status": 200,
+      "final_url": "https://info.arxiv.org/help/availability.html",
+      "sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990",
+      "title": "Availability of submissions - arXiv info",
+      "text_chars": 2683
+    },
+    {
+      "name": "allocation-abs",
+      "url": "https://arxiv.org/abs/2612.38889",
+      "fetched_at": "2026-12-24T13:06:21.153539+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.38889",
+      "sha256": "89ab95d66c2318aa30123ef891d5f3a8acb42253eb2db4548633ce2f50a9e90b",
+      "title": "[2612.38889] Acting Less, Solving Well: Benchmarking Resource Allocation in Tool-Augmented Reasoning",
+      "text_chars": 4411
+    },
+    {
+      "name": "allocation-html",
+      "url": "https://arxiv.org/html/2612.38889v1",
+      "fetched_at": "2026-12-24T13:06:21.153580+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.38889v1",
+      "sha256": "abc30985f8702d91d38e1c4da2aaebf38da35ed623b245f491b909706f4500ed",
+      "title": "Acting Less, Solving Well: Benchmarking Resource Allocation in Tool-Augmented Reasoning",
+      "text_chars": 72233
+    },
+    {
+      "name": "graphs-abs",
+      "url": "https://arxiv.org/abs/2612.38979",
+      "fetched_at": "2026-12-24T13:06:21.153615+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.38979",
+      "sha256": "0cc207c336c487b74c5935b92064c894de2d09c422b3a8bacb8220059880a949",
+      "title": "[2612.38979] From Linear Sequences to Conceptual Graphs: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models",
+      "text_chars": 4792
+    },
+    {
+      "name": "graphs-html",
+      "url": "https://arxiv.org/html/2612.38979v1",
+      "fetched_at": "2026-12-24T13:06:21.153648+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.38979v1",
+      "sha256": "d9d99f834b2f0cffef878db9032dc57d4bdf2eee169a081d12bdffe30b848649",
+      "title": "From Linear Sequences to Conceptual Graphs:Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models",
+      "text_chars": 80194
+    }
+  ],
+  "notes": [
+    "Every source fetch returned HTTP 200. DeepMind body extraction is partial; it is excluded on original date and supplies no factual reporting.",
+    "OpenAI full text and official RSS fetched; report is excluded by original RSS time.",
+    "No paywall, audio, music or external image was fetched."
+  ]
+}

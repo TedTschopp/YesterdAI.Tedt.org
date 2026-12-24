@@ -1,0 +1,4102 @@
+{
+  "recorded_at": "2026-12-24T13:13:33.956542Z",
+  "mode": "local",
+  "ok": true,
+  "url_count": 70,
+  "check_count": 816,
+  "homepage_main_words": 400,
+  "health": {
+    "ok": true,
+    "expected_edition": "2026-12-23",
+    "latest_edition": "2026-12-24",
+    "edition_overdue": false,
+    "feed_stale": false,
+    "observed_at": "2026-12-24T13:13:33.954337Z",
+    "wire_checked_at": "2026-12-24T13:03:50.736503Z",
+    "wire_changed_at": "2026-12-24T13:03:50.736503Z",
+    "errors": []
+  },
+  "failures": [],
+  "checks": [
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/editions/2026-12-24/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/about/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/archive/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/search/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/live/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.json"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/search-index.json"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/sitemap.xml"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/status.json"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/pagefind/pagefind-entry.json"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/topics/agents/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/topics/evaluation/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/topics/security/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/topics/governance/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/topics/infrastructure/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/topics/economics-adoption/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/voxtral-voice-workflow.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/calibrated-disposition-drift.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/kapitsa-local-inference-operations.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/prompt-judge-evaluation.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/alphaproof-signal-binary-scope.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/scope-executable-policy.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/typed-decisions.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/materials-structure-ml.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/publication-share.png"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/memory-needs-relevance.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/cost-aware-ticket-routing.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/pew-task-level-adoption.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/minimax-flash-task-economics.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/multiagent-review-tradeoffs.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/authorization-agent-boundaries.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/hidden-instructions-public-pages.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/ai-recommendation-bias.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/llm-proxy-visibility.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/context-sensitive-model-boundaries.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/citation-relevance-verification.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/ai-reporting-lines-executive-incentives.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/agent-harness-state.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/catalog-field-grounding.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/meta-terms-data-governance.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/litellm-release-authority.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/google-agent-guidance-enforcement.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/mercury-diffusion-serving.webp"
+    },
+    {
+      "check": "Local artifact present",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/recoverable-agent-changes.webp"
+    },
+    {
+      "check": "Prior source file preserved: _articles/google-search-history-training-control.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/openai-physical-engineering-manufacturing-review.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/anthropic-s1-board-control.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/carbon-arc-pipeline-generation-and-delivery.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/openai-pierre-code-review-acquisition.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/calibrated-disposition-drift.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/cedar-policy-compilation-and-runtime-evidence.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/mercor-series-d-enterprise-evaluations.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/u-mobile-agentcore-routing-review.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/engineering-ai-time-and-mentoring.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/ai-capacity-construction-workers.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/context-sensitive-model-boundaries.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/carag-required-clause-evidence.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/enterprise-agents-role-specific-correctness.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/materials-structure-ml.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/recoverable-agent-changes.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/proton-engineering-workflow-bottlenecks.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/google-daily-agent-feedback-and-training-tasks.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/mistral-large-4-weights-license.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/pew-task-level-adoption.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/orchelio-routing-cost-and-data-boundaries.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/ciso-survey-security-deployment.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/agent-handoffs-check-actual-state.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/mitnc-license-anthropic-exclusion-and-tool-use.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/citation-relevance-verification.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/fowler-writing-and-understanding.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/skillsbench-gating-and-test-noise.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/screenshot-agent-gates-and-deceptive-popups.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/cellgemma-cell-context-and-lab-validation.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/copilot-fusion-model-policy.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/nemesiis-response-and-product-exposure.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/model-price-cuts-cache-accounting.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/copied-reports-ai-evidence.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/confidence-gates-automation-distribution-shift.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/catalog-field-grounding.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/openmeter-local-ai-meter-queries.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/volta-infostealer-victim-profiling.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/openai-grid-protectors-demand-flexibility.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/agentic-web-access-control.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/ai-reporting-lines-executive-incentives.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/mistral-discovery-research-access-and-reusable-tools.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/openai-aws-cyber-access-and-credits.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/litellm-release-authority.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/suse-workforce-reduction-ai-rationale.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/datasette-llm-tracing-and-cached-token-costs.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/coordination-agent-economics.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/meta-terms-data-governance.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/ai-recommendation-bias.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/mercury-diffusion-serving.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/databricks-genie-ontology-business-definitions.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/multiagent-review-tradeoffs.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/gemini-titanium-access-and-test-scope.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/llm-proxy-visibility.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/menlo-enterprise-ai-spending-run-rate.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/confidential-containers-gpu-attestation.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/amazon-ergo-open-weights-and-service-license.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/gemini-mid-conversation-rules-and-authorization.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/ryanair-ai-productivity-cost-review.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/hidden-instructions-public-pages.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/anthropic-amended-filing-compute-commitments.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/anthropic-training-delay-and-roadmap.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/authorization-agent-boundaries.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/claude-batch-review-evidence.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/mistral-keyrings-textorca-model-and-length.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/turbotap-confirmed-phone-actions.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/autorefine-code-judge-workflow-outcomes.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/metr-agent-monitoring-and-human-intervention.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/muse-ember-long-prompt-pricing.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/google-agent-guidance-enforcement.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/kapitsa-local-inference-operations.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/gemini-carbon-restricted-rollout.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/fractile-series-c-inference-chips.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/lmcache-two-node-cache-and-throughput.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/claude-5-6-trials-and-tool-access.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/manufacturing-ontology-and-output-formatting.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/nvidia-kress-interim-ceo.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/openai-funding-target-continuity.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/agent-optimization-budget.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/gpt-6-1-terra-computer-use-trials.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/gpt-6-cyber-scope-and-access.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/worley-ai-power-and-construction-constraints.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/legospec-draft-acceptance-and-serving-speed.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/mistral-5-preview-and-commercial-conditions.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/php-old-flaws-operating-pressure.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/otknow-device-facts-and-ideal-documentation.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/gemini-omni-1-2-video-workflow.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/gemini-4-hydrogen-model-routing.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/claude-meetings-google-meet-beta.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/voxtral-voice-workflow.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/gpt-live-video-speech-timing-and-step-verification.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/claude-watermark-rollout-detection-limits.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/reynolds-uk-ai-law-and-model-access.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/nano-banana-3-targeted-image-edits.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/partial-routing-cost-and-waiting.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/scarlet-video-review-workflow.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/gemini-live-duplex-and-conversation-control.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/cloudflare-cache-isolation-tests.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/modern-web-guidance-coding-agents.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/openai-alignment-evidence-and-deployment-frequency.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/agent-harness-state.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/google-school-search-ai-access-controls.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/gemini-decisions-api-bounded-choices.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/synthcorp-tests-data-agents-business-rules.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/doctorow-ai-control-at-work.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/multilingual-safety-template-evidence.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/alphaproof-signal-binary-scope.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/stripe-agent-shopping-denominator.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/rba-ai-shared-operational-dependencies.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/danco-ai-software-cost-and-disruption.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/aws-quick-source-linked-document-edits.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/coding-agents-first-correct-patch.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/mazda-ai-design-local-and-whole-vehicle-results.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/tidal-ai-music-removals-and-appeals.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/xai-pollution-lawsuit-dismissal-denied.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/cursor-extension-persistence-recovery.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/newslabs-evaluation-and-unflagged-errors.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/benchmark-audit-graders-and-purchasing-decisions.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/distillation-formatting-and-model-judges.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/openai-linux-patch-validation.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/notion-fireworks-ai-chat-exposure.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/cost-aware-ticket-routing.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/claude-fable-5-2-copilot-approval.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/voyager-partner-access-and-total-engineering-work.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/china-ai-overseas-compute-constraint.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/microsoft-buyouts-ai-staffing.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/qant-photonic-energy-hardware.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/gemini-helium-thinking-settings-and-completed-work.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/rao-ai-adoption-unserved-work.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/openai-frontier-demand-and-completed-work.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/asic-ai-cold-calls-sales-oversight.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/rattle-parser-report-and-specification-boundaries.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/minimax-flash-task-economics.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/typed-decisions.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/earshot-browser-transcription-and-verification.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/scope-executable-policy.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/prompt-judge-evaluation.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/nebius-capacity-financing-delivery.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/nadella-ai-cost-outcome-and-model-routing.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/memorydojo-cross-session-poisoning.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/claude-shared-workspaces-data-access.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/united-ai-agent-booking-restrictions.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/asterism-multi-image-reasoning-shortcuts.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/diffcontext-prompt-savings-and-answer-loss.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/intuit-nightfalcon-findings-and-business-rules.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/agent-substrate-state-and-compute.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/openai-anthropic-cryptography-migration-targets.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/updive-windows-desktop-control-and-stop-conditions.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/new-york-raise-act-registration.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/genie-4-preview-simulation.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _articles/memory-needs-relevance.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-20.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-24.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-04.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-30.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-10.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-20.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-31.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-01.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-21.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-21.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-25.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-04.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-30.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-14.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-10.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-01.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-11.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-05.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-18.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-02.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-12.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-08.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-26.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-28.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-06.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-18.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-19.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-19.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-03.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-13.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-09.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-27.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-29.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-02.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-22.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-22.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-26.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-28.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-06.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-17.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-23.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-27.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-29.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-07.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-11-09.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-12-03.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: _editions/2026-10-23.md",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/voxtral-voice-workflow.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/calibrated-disposition-drift.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/kapitsa-local-inference-operations.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/prompt-judge-evaluation.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/alphaproof-signal-binary-scope.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/scope-executable-policy.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/typed-decisions.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/materials-structure-ml.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/publication-share.png",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/memory-needs-relevance.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/cost-aware-ticket-routing.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/pew-task-level-adoption.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/minimax-flash-task-economics.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/multiagent-review-tradeoffs.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/authorization-agent-boundaries.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/hidden-instructions-public-pages.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/ai-recommendation-bias.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/llm-proxy-visibility.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/context-sensitive-model-boundaries.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/citation-relevance-verification.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/ai-reporting-lines-executive-incentives.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/agent-harness-state.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/catalog-field-grounding.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/meta-terms-data-governance.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/litellm-release-authority.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/google-agent-guidance-enforcement.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/mercury-diffusion-serving.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Prior source file preserved: assets/images/recoverable-agent-changes.webp",
+      "ok": true,
+      "url": null
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/voxtral-voice-workflow.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/calibrated-disposition-drift.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/kapitsa-local-inference-operations.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/prompt-judge-evaluation.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/alphaproof-signal-binary-scope.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/scope-executable-policy.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/typed-decisions.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/materials-structure-ml.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/publication-share.png"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/memory-needs-relevance.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/cost-aware-ticket-routing.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/pew-task-level-adoption.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/minimax-flash-task-economics.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/multiagent-review-tradeoffs.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/authorization-agent-boundaries.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/hidden-instructions-public-pages.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/ai-recommendation-bias.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/llm-proxy-visibility.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/context-sensitive-model-boundaries.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/citation-relevance-verification.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/ai-reporting-lines-executive-incentives.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/agent-harness-state.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/catalog-field-grounding.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/meta-terms-data-governance.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/litellm-release-authority.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/google-agent-guidance-enforcement.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/mercury-diffusion-serving.webp"
+    },
+    {
+      "check": "Retained image bytes match",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/assets/images/recoverable-agent-changes.webp"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Brief length and reading time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "No substituted hero",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "No public production sections",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Specific takeaway rendered",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Specific takeaway rendered",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Original research authors retained",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Original research authors retained",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Brief length and reading time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "No substituted hero",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "No public production sections",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Specific takeaway rendered",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Specific takeaway rendered",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Original research authors retained",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Original research authors retained",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Brief length and reading time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "No substituted hero",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "No public production sections",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Specific takeaway rendered",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Specific takeaway rendered",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Original research authors retained",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Original research authors retained",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-titanium-access-and-test-scope/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/lmcache-two-node-cache-and-throughput/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-live-duplex-and-conversation-control/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-5-preview-and-commercial-conditions/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/benchmark-audit-graders-and-purchasing-decisions/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/diffcontext-prompt-savings-and-answer-loss/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gpt-live-video-speech-timing-and-step-verification/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/gemini-helium-thinking-settings-and-completed-work/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/rattle-parser-report-and-specification-boundaries/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mitnc-license-anthropic-exclusion-and-tool-use/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/worley-ai-power-and-construction-constraints/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/updive-windows-desktop-control-and-stop-conditions/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/cedar-policy-compilation-and-runtime-evidence/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/orchelio-routing-cost-and-data-boundaries/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/newslabs-evaluation-and-unflagged-errors/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/claude-5-6-trials-and-tool-access/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/manufacturing-ontology-and-output-formatting/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/voyager-partner-access-and-total-engineering-work/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/google-daily-agent-feedback-and-training-tasks/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/mistral-discovery-research-access-and-reusable-tools/"
+    },
+    {
+      "check": "Headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "OG title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "OG description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Social title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Social description",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Publication author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Original publication time",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Complete rendered body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Canonical URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Stable article ID",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Visible publication byline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Footer AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Structured author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Structured article headline",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Structured original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Source attribution link",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/articles/metr-agent-monitoring-and-human-intervention/"
+    },
+    {
+      "check": "Exactly three edition article rows",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/"
+    },
+    {
+      "check": "Membership preserved",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/"
+    },
+    {
+      "check": "Explicit editorial lead",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/"
+    },
+    {
+      "check": "TLDR linked to article: verification-shortlists-and-shared-evidence-cost",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/"
+    },
+    {
+      "check": "TLDR linked to article: decision-assistants-reader-forecasts-and-human-benefit",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/"
+    },
+    {
+      "check": "TLDR linked to article: tool-use-budgets-and-unnecessary-calls",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/"
+    },
+    {
+      "check": "No public production sections",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/"
+    },
+    {
+      "check": "Homepage word budget",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/"
+    },
+    {
+      "check": "Exactly three edition article rows",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/editions/2026-12-24/"
+    },
+    {
+      "check": "Membership preserved",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/editions/2026-12-24/"
+    },
+    {
+      "check": "Explicit editorial lead",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/editions/2026-12-24/"
+    },
+    {
+      "check": "TLDR linked to article: verification-shortlists-and-shared-evidence-cost",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/editions/2026-12-24/"
+    },
+    {
+      "check": "TLDR linked to article: decision-assistants-reader-forecasts-and-human-benefit",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/editions/2026-12-24/"
+    },
+    {
+      "check": "TLDR linked to article: tool-use-budgets-and-unnecessary-calls",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/editions/2026-12-24/"
+    },
+    {
+      "check": "No public production sections",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/editions/2026-12-24/"
+    },
+    {
+      "check": "Populated sections in fixed order",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/editions/2026-12-24/"
+    },
+    {
+      "check": "Homepage publication metadata",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/"
+    },
+    {
+      "check": "Correction route",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/"
+    },
+    {
+      "check": "About AI disclosure",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/about/"
+    },
+    {
+      "check": "JSON feed stable identity",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.json"
+    },
+    {
+      "check": "JSON feed full body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.json"
+    },
+    {
+      "check": "JSON feed original date and author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.json"
+    },
+    {
+      "check": "RSS stable identity",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "RSS title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "RSS full body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "RSS original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "Search stable identity",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/search-index.json"
+    },
+    {
+      "check": "Sitemap article URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/sitemap.xml"
+    },
+    {
+      "check": "JSON feed stable identity",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.json"
+    },
+    {
+      "check": "JSON feed full body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.json"
+    },
+    {
+      "check": "JSON feed original date and author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.json"
+    },
+    {
+      "check": "RSS stable identity",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "RSS title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "RSS full body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "RSS original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "Search stable identity",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/search-index.json"
+    },
+    {
+      "check": "Sitemap article URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/sitemap.xml"
+    },
+    {
+      "check": "JSON feed stable identity",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.json"
+    },
+    {
+      "check": "JSON feed full body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.json"
+    },
+    {
+      "check": "JSON feed original date and author",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.json"
+    },
+    {
+      "check": "RSS stable identity",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "RSS title",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "RSS full body",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "RSS original date",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "check": "Search stable identity",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/search-index.json"
+    },
+    {
+      "check": "Sitemap article URL",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/sitemap.xml"
+    },
+    {
+      "check": "Latest edition is December 24",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/status.json"
+    },
+    {
+      "check": "Publication health passes",
+      "ok": true,
+      "url": "https://yesterdai.tedt.org/status.json"
+    }
+  ]
+}

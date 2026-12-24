@@ -1,0 +1,254 @@
+{
+  "recorded_at": "2026-12-24T13:11:03.222608Z",
+  "contract_version": "2.0.3",
+  "window_start": "2026-12-23T01:00:00Z",
+  "cutoff": "2026-12-24T05:00:00-08:00",
+  "both_feeds_considered": true,
+  "feed_failures": [],
+  "source_assessments": 13,
+  "selected_count": 3,
+  "exclusions_count": 9,
+  "outside_original_window_count": 8,
+  "unresolved_original_clock_count": 1,
+  "lower_priority_preview_count": 1,
+  "shortfall": 0,
+  "candidate_exhaustion_claim": false,
+  "quiet_day": false,
+  "selected": [
+    {
+      "article_id": "art_33feba626016353e",
+      "slug": "verification-shortlists-and-shared-evidence-cost",
+      "title": "Shortlisting Claims Leaves Much of the Verification Bill Intact",
+      "section": "Enterprise Ops",
+      "words": 290,
+      "format": "brief",
+      "hero": null,
+      "source_url": "https://arxiv.org/abs/2612.37895",
+      "source_submitted_at": "2026-12-22T20:28:46Z",
+      "source_published_at": "2026-12-24T01:00:00Z",
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/",
+      "listing_entry": "[5] arXiv:2612.37895 [ pdf , html , other ]",
+      "listing_group": "New submissions",
+      "announcement_event": "first_public_announcement",
+      "announcement_time": "2026-12-24T01:00:00Z",
+      "submission_time": "2026-12-22T20:28:46Z",
+      "date_evidence": "Observed Thursday December 24 new-submission listing and official Wednesday 20:00 Eastern announcement schedule; moderation can separate submission and public announcement."
+    },
+    {
+      "article_id": "art_11293d62af0856a6",
+      "slug": "decision-assistants-reader-forecasts-and-human-benefit",
+      "title": "Decision Assistants Learn From the Consequences Readers Predict",
+      "section": "Big Moves",
+      "words": 295,
+      "format": "brief",
+      "hero": null,
+      "source_url": "https://arxiv.org/abs/2612.37771",
+      "source_submitted_at": "2026-12-22T18:32:37Z",
+      "source_published_at": "2026-12-24T01:00:00Z",
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/",
+      "listing_entry": "[1] arXiv:2612.37771 [ pdf , html , other ]",
+      "listing_group": "New submissions",
+      "announcement_event": "first_public_announcement",
+      "announcement_time": "2026-12-24T01:00:00Z",
+      "submission_time": "2026-12-22T18:32:37Z",
+      "date_evidence": "Observed Thursday December 24 new-submission listing and official Wednesday 20:00 Eastern announcement schedule; moderation can separate submission and public announcement."
+    },
+    {
+      "article_id": "art_8d342bf7cf0a5a05",
+      "slug": "tool-use-budgets-and-unnecessary-calls",
+      "title": "A Tool Budget Reveals Costs That Accuracy Conceals",
+      "section": "Enterprise Ops",
+      "words": 303,
+      "format": "brief",
+      "hero": null,
+      "source_url": "https://arxiv.org/abs/2612.38889",
+      "source_submitted_at": "2026-12-23T11:37:12Z",
+      "source_published_at": "2026-12-24T01:00:00Z",
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/",
+      "listing_entry": "[47] arXiv:2612.38889 [ pdf , html , other ]",
+      "listing_group": "New submissions",
+      "announcement_event": "first_public_announcement",
+      "announcement_time": "2026-12-24T01:00:00Z",
+      "submission_time": "2026-12-23T11:37:12Z",
+      "date_evidence": "Observed Thursday December 24 new-submission listing and official Wednesday 20:00 Eastern announcement schedule; moderation can separate submission and public announcement."
+    }
+  ],
+  "exclusions_and_alternative": [
+    {
+      "name": "openai-eim",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-23T00:00:00Z",
+      "reason": "Official original RSS gives December 23 00:00 UTC, one hour before the reporting window. A later ranked feed discovery does not renew it.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-24T13:05:11.493075+00:00",
+      "html_sha256": "c01307d29ea82286c867e4a901ce9ecec35d1f082311b1794b2967dd5006d209",
+      "metadata_dates": []
+    },
+    {
+      "name": "devin",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-17",
+      "reason": "Visible original, published_time and BlogPosting all identify December 17; no verified later substantive update.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-24T13:05:11.493797+00:00",
+      "html_sha256": "b752d49548334d100dfe95700d25729ce12208e283f48844548e183a7d730c6e",
+      "metadata_dates": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Neon vs Opus: we measured what benchmarks can’t tell you",
+          "datePublished": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "e2b",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-17T00:00:00.000Z",
+      "reason": "Original BlogPosting and published_time identify December 17; dateModified agrees.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-24T13:05:11.493866+00:00",
+      "html_sha256": "30a27224e5b816c8a69f954a10949a86df41928be1966ae2e8f5c15f02de8194",
+      "metadata_dates": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Firecracker vs. gVisor for AI Agent Sandboxes",
+          "datePublished": "2026-12-17T00:00:00.000Z",
+          "dateModified": "2026-12-17T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "kimi",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "decision": "excluded",
+      "category": "unresolved_original_clock",
+      "original_date": "2026-12-22",
+      "reason": "Original Article datePublished and dateModified identify December 22 without an evidenced publisher timezone. Whole-day containment cannot be established; ranked discovery is not publication.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-24T13:05:11.493918+00:00",
+      "html_sha256": "e5be9cd24f9c98c6d44e75410f09fafab3736dd35fdebd617a6f957942c7c614",
+      "metadata_dates": [
+        {
+          "@type": "Article",
+          "headline": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
+          "datePublished": "2026-12-22",
+          "dateModified": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "name": "mollick",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-21T19:38:51+00:00",
+      "reason": "Original NewsArticle datePublished is December 21; modification metadata alone does not establish a later substantive development.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-24T13:05:11.493959+00:00",
+      "html_sha256": "064e2e508a263c49f6fbd7115d966e0fb24f579e032f5f1e56032d9abe3b73bf",
+      "metadata_dates": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Machines I Built in My Sleep",
+          "datePublished": "2026-12-21T19:38:51+00:00",
+          "dateModified": "2026-12-21T19:38:51+00:00"
+        }
+      ]
+    },
+    {
+      "name": "deepmind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-21T14:00:00+00:00",
+      "reason": "Original JSON-LD and published_time are December 21; later modification is December 22, also before the window. Body extraction is partial, so no reporting claims are made from it.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-24T13:05:11.494000+00:00",
+      "html_sha256": "7d186ce995b360a0afd1b7636c987b3fc161f82a4265ac377342a859f50851b5",
+      "metadata_dates": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Bringing real-time security oversight to AI agents",
+          "datePublished": "2026-12-21T14:00:00+00:00",
+          "dateModified": "2026-12-22T14:02:46.436808+00:00"
+        }
+      ]
+    },
+    {
+      "name": "anthropic",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-21T00:00:00.000Z",
+      "reason": "Original Article and published_time are December 21; December 22 modification is also before the window.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-24T13:05:11.590411+00:00",
+      "html_sha256": "1f9c227e64e24dd37f2862e90f7b7e0add0b832fdb4a0efdb8eaf220a9fb59a9",
+      "metadata_dates": [
+        {
+          "@type": "Article",
+          "headline": "How AI is changing AI research",
+          "datePublished": "2026-12-21T00:00:00.000Z",
+          "dateModified": "2026-12-22T16:46:53.780Z"
+        }
+      ]
+    },
+    {
+      "name": "cherney",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-21T00:00:00+00:00",
+      "reason": "Original published_time and BlogPosting datePublished/dateModified are December 21.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-24T13:05:11.598049+00:00",
+      "html_sha256": "f8bb1fc4b8e494c271fd37b4351231380ef0da3dd345ecb53605b0d757a04b86",
+      "metadata_dates": [
+        {
+          "@type": "BlogPosting",
+          "dateModified": "2026-12-21T00:00:00+00:00",
+          "datePublished": "2026-12-21T00:00:00+00:00",
+          "headline": "We are entering the software singularity"
+        }
+      ]
+    },
+    {
+      "name": "pair-abs",
+      "url": "https://arxiv.org/abs/2612.38177",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-08T15:09:52Z",
+      "reason": "Version 1 was submitted December 8 and appears only as a cross-list in today’s cs.CL listing. A new subject cross-list is not new reporting or a substantive revision.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-24T13:05:11.743124+00:00",
+      "html_sha256": "0b0a7d0f4b2640b0696429d3bf8b065496ce6f0a1af41d076e41ff006bda33f5",
+      "metadata_dates": []
+    },
+    {
+      "name": "graphs-abs",
+      "url": "https://arxiv.org/abs/2612.38979",
+      "decision": "not_selected",
+      "category": "lower_priority_preview",
+      "original_date": "2026-12-23T12:23:35Z",
+      "reason": "Original abstract and new-submission listing reviewed as a lower-priority alternative after three distinct reader jobs were supported. Full-text HTML retrieved but not used for a reported article.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-24T13:06:21.153615+00:00",
+      "html_sha256": "0cc207c336c487b74c5935b92064c894de2d09c422b3a8bacb8220059880a949",
+      "metadata_dates": []
+    }
+  ],
+  "announcement_listing_url": "https://arxiv.org/list/cs.CL/new",
+  "announcement_listing_sha256": "afdeb0c8338854b08e4aba439550c65ea6cc544677f964e9668ec5d43595eb79",
+  "announcement_schedule_url": "https://info.arxiv.org/help/availability.html",
+  "announcement_schedule_sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990",
+  "date_policy": "Original public announcement, not submission or discovery, controls these preprints. All original version-1 submission times and source authors are retained separately. Curated midnight UTC is a date-only placeholder.",
+  "deduplication": "Read all 21 article bodies in the seven preceding editions, December 17–23. The new papers are distinct developments, not repetitions of prior grader audits, newsroom scoring, daily training feedback or agent-control assessment.",
+  "research_stop": "Research continued beyond older high-ranked items until three supported distinct articles were reached; one further abstract-level alternative was considered. No exhaustion claim.",
+  "raw_evidence_directory": "/private/tmp/yesterdai-20261224"
+}

@@ -1,0 +1,26 @@
+{
+  "recorded_at": "2026-12-24T13:11:47.513444Z",
+  "versions": {
+    "python": {
+      "exit_code": 0,
+      "output": "Python 3.13.18"
+    },
+    "ruby": {
+      "exit_code": 0,
+      "output": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]"
+    },
+    "bundler": {
+      "exit_code": 0,
+      "output": "Bundler version 2.7.2"
+    },
+    "node": {
+      "exit_code": 0,
+      "output": "v24.22.3"
+    },
+    "bundle_check": {
+      "exit_code": 0,
+      "output": "The Gemfile's dependencies are satisfied"
+    }
+  },
+  "dependencies": "Reused existing publisher .venv, node_modules and ignored .cache/gems, without dependency or lockfile changes. Each shell sources scheduled-tools/env.sh. Jekyll uses ruby -S bundle."
+}
