@@ -1,0 +1,24 @@
+{
+  "recorded_at": "2026-12-24T13:19:54.208299Z",
+  "contract_version": "2.0.3",
+  "preparation": "complete",
+  "publication": "published_and_publicly_verified",
+  "prepared_at": "2026-12-24T13:09:14.436088Z",
+  "first_public_deployment_at": "2026-12-24T13:18:58Z",
+  "content_sha": "3962c55b7d17305ce9119e3ea81d66898b3c2b30",
+  "workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/51592646776",
+  "pages_deployment_id": 8821411867,
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-24/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/",
+    "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/",
+    "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+  ],
+  "required_checks_pass": true,
+  "public_checks": 816,
+  "public_urls": 70,
+  "new_heroes": 0,
+  "preserved_images": 28,
+  "article_shortfall": 0,
+  "required_action": "None. Final evidence commit is shipped and exact-SHA/public verification is completed within the same automation; final receipts remain outside Git and in automation memory to avoid a deployment loop."
+}

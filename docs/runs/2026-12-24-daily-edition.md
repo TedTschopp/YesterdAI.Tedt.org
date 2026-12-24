@@ -34,10 +34,10 @@ Used only the designated persistent **/Users/tedtschopp/Developer/yesterdai-publ
 
 Tracked changes remain in the authorized editorial paths. No application code, fixtures, approved screenshots, policies, DNS, workflows, schedule or model changes.
 
-**Publication outcome:** Pending guarded ship and the exact-commit GitHub Pages deployment/public URL checks. All preparation checkpoints are retained. **Required action:** This automation must complete ship, verify the exact deployed SHA and read back the public edition, article and retained hero URLs. No user approval is needed.
+**Publication outcome:** Published and publicly verified. Guarded ship reran all six deterministic stages and pushed **3962c55b7d17305ce9119e3ea81d66898b3c2b30** by normal fast-forward, without concurrent rebase or force push. [Build and publish](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/51592646776) passed the required hosted reader/accessibility/responsive, approved-visual and analytics gates, then deployed this exact content SHA at **2026-12-24T13:18:58Z**. Pages deployment **8821411867** matches the commit. The optional pull-request performance stage was skipped by workflow condition. Public readback at **2026-12-24T13:19:41.208757Z** passed **816 combined public/preservation checks across 70 URLs**, including all current and preceding-week article bodies, metadata, feeds, health and retained image bytes. No deployment or public retries were needed. **Required action:** None. The final evidence commit is shipped with the same guard and its exact deployment/public readback verified in this automation. Final receipts remain external and in automation memory to avoid another evidence-only deployment loop.
 
 ## Scheduled
 
-December 24 is prepared with three briefs, zero shortfall and contract 2.0.3. Eight older originals and one unresolved original clock excluded; one lower-priority preview not selected. All deterministic and local rendered/preservation checks pass. Automatic publication and exact-SHA public verification remain in progress; no user action requested.
+December 24 is published and publicly verified with three briefs, zero shortfall and contract 2.0.3. Eight older originals and one unresolved original clock excluded; one lower-priority preview not selected. All deterministic and required hosted gates pass, plus 816 combined public/preservation checks across 70 URLs. No user action required. Final evidence-commit verification remains within this automation run.
 
 Edition: https://yesterdai.tedt.org/editions/2026-12-24/
