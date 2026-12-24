@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-24T13:11:03.222608Z",
+  "recorded_at": "2026-12-24T13:21:50.346516Z",
   "contract_version": "2.0.3",
   "window_start": "2026-12-23T01:00:00Z",
   "cutoff": "2026-12-24T05:00:00-08:00",
@@ -7,8 +7,8 @@
   "feed_failures": [],
   "source_assessments": 13,
   "selected_count": 3,
-  "exclusions_count": 9,
-  "outside_original_window_count": 8,
+  "exclusions_count": 8,
+  "outside_original_window_count": 7,
   "unresolved_original_clock_count": 1,
   "lower_priority_preview_count": 1,
   "shortfall": 0,
@@ -221,14 +221,21 @@
     {
       "name": "pair-abs",
       "url": "https://arxiv.org/abs/2612.38177",
-      "decision": "excluded",
-      "category": "outside_original_window",
-      "original_date": "2026-12-08T15:09:52Z",
-      "reason": "Version 1 was submitted December 8 and appears only as a cross-list in today’s cs.CL listing. A new subject cross-list is not new reporting or a substantive revision.",
+      "decision": "not_selected",
+      "category": "eligible_alternative",
+      "reason": "Corrected after public edition completion: December 8 is submission, not public release. The primary cs.IR listing identifies PAIR as new submission [5] for Thursday December 24; the cs.CL entry is a simultaneous cross-list. Eligible alternative not selected after three distinct complete articles had been published. Preserve the completed edition membership.",
       "fetch_status": 200,
       "fetched_at": "2026-12-24T13:05:11.743124+00:00",
       "html_sha256": "0b0a7d0f4b2640b0696429d3bf8b065496ce6f0a1af41d076e41ff006bda33f5",
-      "metadata_dates": []
+      "metadata_dates": [],
+      "submitted_at": "2026-12-08T15:09:52Z",
+      "first_public_announcement": "2026-12-24T01:00:00Z",
+      "primary_listing_url": "https://arxiv.org/list/cs.IR/new",
+      "primary_listing_entry": "[5] arXiv:2612.38177 [ pdf , html , other ]",
+      "primary_listing_group": "New submissions (showing 14 of 14 entries)",
+      "primary_listing_sha256": "09670adce8d329cab45ac278382f2f2afe9d724fa94be607eb18dab2b1a95fc9",
+      "verified_at": "2026-12-24T13:21:50.346516Z",
+      "initial_decision": "Incorrectly excluded as an older original using submission time and secondary-category cross-list status."
     },
     {
       "name": "graphs-abs",
@@ -250,5 +257,14 @@
   "date_policy": "Original public announcement, not submission or discovery, controls these preprints. All original version-1 submission times and source authors are retained separately. Curated midnight UTC is a date-only placeholder.",
   "deduplication": "Read all 21 article bodies in the seven preceding editions, December 17–23. The new papers are distinct developments, not repetitions of prior grader audits, newsroom scoring, daily training feedback or agent-control assessment.",
   "research_stop": "Research continued beyond older high-ranked items until three supported distinct articles were reached; one further abstract-level alternative was considered. No exhaustion claim.",
-  "raw_evidence_directory": "/private/tmp/yesterdai-20261224"
+  "raw_evidence_directory": "/private/tmp/yesterdai-20261224",
+  "eligible_alternative_count": 1,
+  "not_selected_alternative_count": 2,
+  "audit_correction": {
+    "recorded_at": "2026-12-24T13:21:50.346516Z",
+    "reason": "Corrected after public edition completion: December 8 is submission, not public release. The primary cs.IR listing identifies PAIR as new submission [5] for Thursday December 24; the cs.CL entry is a simultaneous cross-list. Eligible alternative not selected after three distinct complete articles had been published. Preserve the completed edition membership.",
+    "affected_article_ids": [],
+    "edition_membership_changed": false,
+    "shortfall": 0
+  }
 }

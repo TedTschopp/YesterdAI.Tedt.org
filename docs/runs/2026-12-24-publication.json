@@ -20,5 +20,17 @@
   "new_heroes": 0,
   "preserved_images": 28,
   "article_shortfall": 0,
-  "required_action": "None. Final evidence commit is shipped and exact-SHA/public verification is completed within the same automation; final receipts remain outside Git and in automation memory to avoid a deployment loop."
+  "required_action": "None. Final evidence commit is shipped and exact-SHA/public verification is completed within the same automation; final receipts remain outside Git and in automation memory to avoid a deployment loop.",
+  "source_audit_correction": {
+    "recorded_at": "2026-12-24T13:21:50.346516Z",
+    "reason": "Corrected after public edition completion: December 8 is submission, not public release. The primary cs.IR listing identifies PAIR as new submission [5] for Thursday December 24; the cs.CL entry is a simultaneous cross-list. Eligible alternative not selected after three distinct complete articles had been published. Preserve the completed edition membership.",
+    "affected_article_ids": [],
+    "edition_membership_changed": false,
+    "shortfall": 0
+  },
+  "source_exclusions": {
+    "outside_original_window": 7,
+    "unresolved_clock": 1,
+    "unselected_alternatives": 2
+  }
 }

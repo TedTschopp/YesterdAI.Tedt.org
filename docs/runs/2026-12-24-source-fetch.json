@@ -212,11 +212,22 @@
       "sha256": "d9d99f834b2f0cffef878db9032dc57d4bdf2eee169a081d12bdffe30b848649",
       "title": "From Linear Sequences to Conceptual Graphs:Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models",
       "text_chars": 80194
+    },
+    {
+      "name": "arxiv-ir-new",
+      "url": "https://arxiv.org/list/cs.IR/new",
+      "fetched_at": "2026-12-24T13:21:50.273607+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/list/cs.IR/new",
+      "sha256": "09670adce8d329cab45ac278382f2f2afe9d724fa94be607eb18dab2b1a95fc9",
+      "title": "Information Retrieval",
+      "text_chars": 57126
     }
   ],
   "notes": [
     "Every source fetch returned HTTP 200. DeepMind body extraction is partial; it is excluded on original date and supplies no factual reporting.",
     "OpenAI full text and official RSS fetched; report is excluded by original RSS time.",
-    "No paywall, audio, music or external image was fetched."
+    "No paywall, audio, music or external image was fetched.",
+    "Final audit checked PAIR’s primary cs.IR new-submission listing. Its December 8 submission does not establish old publication; the candidate is eligible but unselected."
   ]
 }
