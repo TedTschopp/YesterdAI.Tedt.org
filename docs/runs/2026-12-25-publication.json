@@ -1,0 +1,42 @@
+{
+  "recorded_at": "2026-12-25T13:13:51.585059Z",
+  "contract_version": "2.0.3",
+  "preparation": "complete",
+  "publication": "published_and_publicly_verified",
+  "prepared_at": "2026-12-25T13:03:17.334729Z",
+  "first_public_deployment_at": "2026-12-25T13:10:40Z",
+  "content_sha": "1c6bc86affd48485a954889f924fc0f4c3ec052f",
+  "workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/51789841704",
+  "pages_deployment_id": 8843817533,
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-25/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/mars-serving-stack-search-and-real-capacity-cost/",
+    "https://yesterdai.tedt.org/articles/outcome-rewards-permission-checks-and-rare-denials/",
+    "https://yesterdai.tedt.org/articles/agent-handoffs-topic-recall-and-decision-changes/"
+  ],
+  "formats": {
+    "brief": 3,
+    "analysis": 0
+  },
+  "article_word_counts": [
+    294,
+    308,
+    312
+  ],
+  "article_shortfall": 0,
+  "source_assessments": 11,
+  "source_exclusions": {
+    "outside_original_window": 7,
+    "unselected_eligible_alternative": 1
+  },
+  "required_checks_pass": true,
+  "public_checks": 1346,
+  "public_urls": 71,
+  "public_checked_at": "2026-12-25T13:12:48.223919Z",
+  "new_heroes": 0,
+  "preserved_images": 28,
+  "preserved_files": 229,
+  "deployment_retries": 0,
+  "comparison_correction": "Jekyll sorts equal publication/edition dates differently across Mac and Linux. Verify exact search records by stable ID. Verify every public JSON feed record against its source and complete rendered body, descending original chronology, all new articles and all records newer than the 50-item boundary. Equal-clock boundary membership may differ; no application or published content changed.",
+  "required_action": "None. Final evidence-only commit is guarded and exact-SHA/public verification completed in this automation; final receipts remain external and in automation memory to avoid a deployment loop."
+}
