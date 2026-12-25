@@ -1,0 +1,27 @@
+{
+  "recorded_at": "2026-12-25T13:07:08.280904Z",
+  "diagnostics_are_guidance_not_quotas": true,
+  "articles": [
+    {
+      "slug": "mars-serving-stack-search-and-real-capacity-cost",
+      "publication_words": 294,
+      "input": "article prose only, front matter excluded",
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 301\nParagraphs: 7\nSentences: 19\nMean sentence length: 15.8 words\nMedian sentence length: 16 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 43 words\nFirst person: 0.0 per 1,000 words\nSecond person: 3.32 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "exit_code": 0
+    },
+    {
+      "slug": "outcome-rewards-permission-checks-and-rare-denials",
+      "publication_words": 308,
+      "input": "article prose only, front matter excluded",
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 315\nParagraphs: 8\nSentences: 21\nMean sentence length: 15.0 words\nMedian sentence length: 14 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 39 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 3.17 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "exit_code": 0
+    },
+    {
+      "slug": "agent-handoffs-topic-recall-and-decision-changes",
+      "publication_words": 312,
+      "input": "article prose only, front matter excluded",
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 316\nParagraphs: 7\nSentences: 20\nMean sentence length: 15.8 words\nMedian sentence length: 16 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 46 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 3.16 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "exit_code": 0
+    }
+  ]
+}

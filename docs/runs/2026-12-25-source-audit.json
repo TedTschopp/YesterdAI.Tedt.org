@@ -1,0 +1,373 @@
+{
+  "recorded_at": "2026-12-25T13:03:17.334729Z",
+  "contract_version": "2.0.3",
+  "window_start": "2026-12-24T01:00:00Z",
+  "cutoff": "2026-12-25T05:00:00-08:00",
+  "both_feeds_considered": true,
+  "feed_failures": [],
+  "source_assessments": 11,
+  "selected_count": 3,
+  "outside_original_window_count": 7,
+  "unselected_alternative_count": 1,
+  "shortfall": 0,
+  "candidate_exhaustion_claim": false,
+  "quiet_day": false,
+  "selected": [
+    {
+      "article_id": "art_f112374a786ee4e4",
+      "slug": "mars-serving-stack-search-and-real-capacity-cost",
+      "title": "MARS Finds Serving Savings by Searching the Whole Stack",
+      "section": "Enterprise Ops",
+      "words": 294,
+      "format": "brief",
+      "hero": null,
+      "url": "https://yesterdai.tedt.org/articles/mars-serving-stack-search-and-real-capacity-cost/",
+      "source_url": "https://arxiv.org/abs/2612.40066",
+      "source_submitted_at": "2026-12-23T23:10:50Z",
+      "source_published_at": "2026-12-25T01:00:00Z",
+      "authors": [
+        "Vishwanath Kumaraswamy",
+        "Rohit Saboo",
+        "Fatemeh Mansoori",
+        "Bharat Bojja",
+        "Deepak Gowda",
+        "Aditya Aggarwal",
+        "Nabeel Ahmad Khan",
+        "Prashant Chauhan",
+        "Andrei Zinovjev",
+        "Dan Liu",
+        "Shixian Cui",
+        "Abhishek Tiwary",
+        "Andrey Skripka",
+        "Abhinav Shankaranarayanan Venkataraman",
+        "Shreesha Prabhu Karkala",
+        "Laxman Muttineni",
+        "Udbhav Govil",
+        "Connor Hovanessian",
+        "Gabriele L. Norsworthy",
+        "Surya Vengadesan",
+        "Athanasios Nikolakopoulos",
+        "Vidit Bansal",
+        "Abhijit Shanbhag",
+        "Shruti Dubey",
+        "Haohang Huang",
+        "Emilio Maldonado",
+        "Venessa Tauro",
+        "Wisam Hussain",
+        "Tao Zhang",
+        "Erdinc Basci",
+        "Ido Rosen"
+      ],
+      "listing_entry": "[8] arXiv:2612.40066 [ pdf , html , other ]",
+      "listing_group": "New submissions (showing 20 of 20 entries)",
+      "listing_url": "https://arxiv.org/list/cs.DC/new",
+      "listing_sha256": "47cb023274f9d2742e4b8f82c4904db29c56d4e27c8cbf4902cbb50a41f19763",
+      "source_sha256": "405b9e759cdc8e0985a905f0ce988360513372476e2d14455518ca6c248f4716",
+      "evidence": "The primary cs.DC listing headed Friday, 25 December 2026 identifies this v1 as [8] arXiv:2612.40066 [ pdf , html , other ] in New submissions (showing 20 of 20 entries). The official Thursday announcement schedule is 20:00 Eastern, December 25 at 01:00 UTC. Observed first public announcement controls eligibility; the separate submission clock 2026-12-23T23:10:50Z and feed discovery clock are not substituted for it."
+    },
+    {
+      "article_id": "art_7093ce2c76b1e483",
+      "slug": "outcome-rewards-permission-checks-and-rare-denials",
+      "title": "Outcome Rewards Can Leave Permission Checks Unlearned",
+      "section": "Security",
+      "words": 308,
+      "format": "brief",
+      "hero": null,
+      "url": "https://yesterdai.tedt.org/articles/outcome-rewards-permission-checks-and-rare-denials/",
+      "source_url": "https://arxiv.org/abs/2612.40924",
+      "source_submitted_at": "2026-12-24T12:45:23Z",
+      "source_published_at": "2026-12-25T01:00:00Z",
+      "authors": [
+        "Yannick Limmer"
+      ],
+      "listing_entry": "[67] arXiv:2612.40924 [ pdf , html , other ]",
+      "listing_group": "New submissions (showing 97 of 97 entries)",
+      "listing_url": "https://arxiv.org/list/cs.LG/new",
+      "listing_sha256": "ea824e9baa67f10735d1a86ef7881e511b1ea2c6bfe70d8044f61da4f3aa205c",
+      "source_sha256": "c5e88d0492f1164d303a3404d33ca40a1af76c20c082ed4aa28f075bd76c867e",
+      "evidence": "The primary cs.LG listing headed Friday, 25 December 2026 identifies this v1 as [67] arXiv:2612.40924 [ pdf , html , other ] in New submissions (showing 97 of 97 entries). The official Thursday announcement schedule is 20:00 Eastern, December 25 at 01:00 UTC. Observed first public announcement controls eligibility; the separate submission clock 2026-12-24T12:45:23Z and feed discovery clock are not substituted for it."
+    },
+    {
+      "article_id": "art_d65b6965c0b149e6",
+      "slug": "agent-handoffs-topic-recall-and-decision-changes",
+      "title": "Agent Handoffs Can Change Decisions While Preserving Topic Recall",
+      "section": "Enterprise Ops",
+      "words": 312,
+      "format": "brief",
+      "hero": null,
+      "url": "https://yesterdai.tedt.org/articles/agent-handoffs-topic-recall-and-decision-changes/",
+      "source_url": "https://arxiv.org/abs/2612.40097",
+      "source_submitted_at": "2026-12-24T00:08:05Z",
+      "source_published_at": "2026-12-25T01:00:00Z",
+      "authors": [
+        "Yiheng Sun",
+        "Huifei Wang",
+        "Yancheng Zhu",
+        "Zhenyu Li",
+        "Zebin Zhao",
+        "Yifan Yuan"
+      ],
+      "listing_entry": "[14] arXiv:2612.40097 [ pdf , html , other ]",
+      "listing_group": "New submissions (showing 79 of 79 entries)",
+      "listing_url": "https://arxiv.org/list/cs.CL/new",
+      "listing_sha256": "b2e39d79d76854442ddf646e131ae2f521d5e171f52da303b746d06cdf91b3a0",
+      "source_sha256": "b53e74946f0a81aefe6495be3bc9b5f9786a32d8db4e4eabc3d82022d9c514c6",
+      "evidence": "The primary cs.CL listing headed Friday, 25 December 2026 identifies this v1 as [14] arXiv:2612.40097 [ pdf , html , other ] in New submissions (showing 79 of 79 entries). The official Thursday announcement schedule is 20:00 Eastern, December 25 at 01:00 UTC. Observed first public announcement controls eligibility; the separate submission clock 2026-12-24T00:08:05Z and feed discovery clock are not substituted for it."
+    }
+  ],
+  "exclusions": [
+    {
+      "name": "mollick",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-21T19:38:51Z",
+      "reason": "Original publication predates the window. No later substantive development is established; a newer feed timestamp does not renew it.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-25T12:59:10.460337+00:00",
+      "html_sha256": "5fb521f721f3c4c4b919b3b4cdfba84f40149204505b135bf8519d5be0004f7d",
+      "date_metadata": [
+        {
+          "data-rh": "true",
+          "property": "article:modified_time",
+          "content": "2026-12-22T02:50:38.643Z"
+        },
+        {
+          "name": "author",
+          "content": "Ethan Mollick"
+        }
+      ],
+      "date_evidence": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Machines I Built in My Sleep",
+          "datePublished": "2026-12-21T19:38:51+00:00",
+          "dateModified": "2026-12-21T19:38:51+00:00",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Ethan Mollick",
+              "url": "https://substack.com/@oneusefulthing",
+              "description": "I am a professor at the Wharton School of the University of Pennsylvania. I study entrepreneurship & innovation and AI. I am trying to understand what our new AI-haunted era means for work and education.",
+              "identifier": "user:846835",
+              "sameAs": [
+                "https://twitter.com/emollick"
+              ],
+              "image": {
+                "@type": "ImageObject",
+                "contentUrl": "https://substackcdn.com/image/fetch/$s_!l3g8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7c05cdbc-40fd-459b-915d-f8bc8ac8bf01_3509x5263.jpeg",
+                "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!l3g8!,w_128,h_128,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7c05cdbc-40fd-459b-915d-f8bc8ac8bf01_3509x5263.jpeg"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kimi",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-22 (date only; timezone absent)",
+      "reason": "Original JSON-LD date is December 22, before the window under any civil timezone; the absent timezone is not invented.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-25T12:59:10.460434+00:00",
+      "html_sha256": "d5d8a00564dcc788fd8029f3451a46e3f3768d92ac51a54f3108ee9f3c931ba7",
+      "date_metadata": [
+        {
+          "name": "msvalidate.01",
+          "content": "38E0A3C40C0983D8FED5BD0B59E78653"
+        }
+      ],
+      "date_evidence": [
+        {
+          "@type": "Article",
+          "headline": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
+          "author": {
+            "@type": "Organization",
+            "name": "Kimi",
+            "url": "https://www.kimi.ai/"
+          },
+          "datePublished": "2026-12-22",
+          "dateModified": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "name": "deepmind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-21T14:00:00Z",
+      "reason": "Original publication predates the window. No later substantive development is established; a newer feed timestamp does not renew it. Body extraction is partial and supplies no reporting; original publication and modification metadata both predate the window.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-25T12:59:10.460500+00:00",
+      "html_sha256": "7d186ce995b360a0afd1b7636c987b3fc161f82a4265ac377342a859f50851b5",
+      "date_metadata": [
+        {
+          "content": "Pushmeet Kohli and Raluca Ada Popa",
+          "name": "author"
+        },
+        {
+          "content": "Pushmeet Kohli and Raluca Ada Popa",
+          "property": "article:author"
+        },
+        {
+          "content": "2026-12-21T14:00:00+00:00",
+          "property": "article:published_time"
+        },
+        {
+          "content": "2026-12-22T14:02:46.436808+00:00",
+          "property": "article:modified_time"
+        }
+      ],
+      "date_evidence": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Bringing real-time security oversight to AI agents",
+          "datePublished": "2026-12-21T14:00:00+00:00",
+          "dateModified": "2026-12-22T14:02:46.436808+00:00",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Pushmeet Kohli"
+            },
+            {
+              "@type": "Person",
+              "name": "Raluca Ada Popa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cherni",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-21T00:00:00Z",
+      "reason": "Original publication predates the window. No later substantive development is established; a newer feed timestamp does not renew it.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-25T12:59:10.460564+00:00",
+      "html_sha256": "f8bb1fc4b8e494c271fd37b4351231380ef0da3dd345ecb53605b0d757a04b86",
+      "date_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-21T00:00:00+00:00"
+        }
+      ],
+      "date_evidence": [
+        {
+          "@type": "BlogPosting",
+          "dateModified": "2026-12-21T00:00:00+00:00",
+          "datePublished": "2026-12-21T00:00:00+00:00",
+          "headline": "We are entering the software singularity"
+        }
+      ]
+    },
+    {
+      "name": "anthropic",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-21T00:00:00Z",
+      "reason": "Original publication predates the window. No later substantive development is established; a newer feed timestamp does not renew it.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-25T12:59:10.460628+00:00",
+      "html_sha256": "835a61000b984032e9de7760c73d77033e6e464baccfdf32f2a4126636b0cce9",
+      "date_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-21T00:00:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-22T16:46:53.780Z"
+        }
+      ],
+      "date_evidence": [
+        {
+          "@type": "Article",
+          "headline": "How AI is changing AI research",
+          "datePublished": "2026-12-21T00:00:00.000Z",
+          "dateModified": "2026-12-22T16:46:53.780Z",
+          "author": {
+            "@type": "Organization",
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com"
+          }
+        }
+      ]
+    },
+    {
+      "name": "claude",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-21 (visible original date)",
+      "reason": "Original publication predates the window. No later substantive development is established; a newer feed timestamp does not renew it. December 22 edition already covers a distinct practitioner trial of these models; no new official launch is claimed.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-25T12:59:10.460676+00:00",
+      "html_sha256": "7c54e79e269c15950f66fdc0003fdcf311063d0c83b05e82ca1e0ac3e9322618",
+      "date_metadata": [],
+      "date_evidence": []
+    },
+    {
+      "name": "nvidia",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "decision": "excluded",
+      "category": "outside_original_window",
+      "original_date": "2026-12-22T16:13:19.230Z",
+      "reason": "Original publication predates the window. No later substantive development is established; a newer feed timestamp does not renew it.",
+      "fetch_status": 200,
+      "fetched_at": "2026-12-25T12:59:10.459555+00:00",
+      "html_sha256": "1f935f6be2984c23d01d7c9345fb6c5cb7789bdef65d743f53492477b506f7eb",
+      "date_metadata": [
+        {
+          "name": "author",
+          "content": "Vector Wire"
+        },
+        {
+          "name": "publisher",
+          "content": "Vector Wire"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-22T16:13:19.230Z"
+        }
+      ],
+      "date_evidence": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "datePublished": "2026-12-22T16:13:19.230Z",
+          "dateModified": "2026-12-22T16:13:19.230Z",
+          "author": {
+            "@type": "Organization",
+            "@id": "https://vectorwire.ai/desks/ai#desk",
+            "name": "The AI Desk — Vector Wire",
+            "url": "https://vectorwire.ai/desks/ai"
+          }
+        }
+      ]
+    }
+  ],
+  "alternatives": [
+    {
+      "name": "memory",
+      "url": "https://arxiv.org/abs/2612.40094",
+      "decision": "not_selected",
+      "category": "eligible_alternative",
+      "source_submitted_at": "2026-12-24T00:03:46Z",
+      "source_published_at": "2026-12-25T01:00:00Z",
+      "listing_entry": "[13] arXiv:2612.40094",
+      "listing_url": "https://arxiv.org/list/cs.CL/new",
+      "listing_group": "New submissions",
+      "reason": "Original abstract reviewed after three supported distinct reader jobs were reached. Full text retrieved but not used for reported claims. Prioritized measured serving economics, authorization training and handoff decisions. No exhaustion claim."
+    }
+  ],
+  "date_policy": "Original first public announcement controls selected v1 papers; primary-category New submissions listings plus the official Thursday 20:00 Eastern schedule establish December 25 01:00 UTC. Submission timestamps and all source authors remain separate. Curated midnight UTC is a placeholder.",
+  "source_schedule_sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990",
+  "raw_evidence_directory": "/private/tmp/yesterdai-20261225",
+  "research_stop": "Three complete distinct articles supported, plus one eligible abstract-level alternative; both feeds assessed. No viable-candidate exhaustion claim."
+}
