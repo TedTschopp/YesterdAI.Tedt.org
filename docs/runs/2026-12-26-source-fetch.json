@@ -5,7 +5,8 @@
       "name": "amazon-ft",
       "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
       "checked_at": "2026-12-26T13:04:36.913503+00:00",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "HTTP Error 403: Forbidden",
+      "metadata": []
     },
     {
       "name": "atelier",
@@ -41,7 +42,8 @@
       "name": "bloomberg-data",
       "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
       "checked_at": "2026-12-26T13:05:04.287493+00:00",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "HTTP Error 403: Forbidden",
+      "metadata": []
     },
     {
       "name": "butterfly",
@@ -112,12 +114,6 @@
       "text_chars": 4950,
       "metadata": [
         {
-          "content": "2026-12-25T12:00:01+0000"
-        },
-        {
-          "content": "2026-12-25T12:00:01+0000"
-        },
-        {
           "property": "article:published_time",
           "content": "2026-12-25T12:00:01+0000"
         },
@@ -126,19 +122,12 @@
           "content": "2026-12-25T12:00:01+0000"
         },
         {
-          "name": "tp:PreferredRuntimes",
-          "content": "universal"
-        },
-        {
           "property": "article:author",
           "content": "https://www.facebook.com/CNBC"
         },
         {
           "name": "author",
           "content": "Samantha Subin"
-        },
-        {
-          "content": "'1989-04-17'"
         },
         {
           "datetime": "2026-12-25T12:00:01+0000"
@@ -195,10 +184,6 @@
           "content": "Chong Ming Lee"
         },
         {
-          "name": "twitter:label1",
-          "content": "Reading time"
-        },
-        {
           "datetime": "2026-12-25T12:30:08.000Z"
         }
       ]
@@ -222,14 +207,6 @@
       "sha256": "c79834f6c309ae374ef611fcd179e44be1877e391385676f7fed8db105a0a823",
       "text_chars": 2579,
       "metadata": [
-        {
-          "name": "description",
-          "content": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive."
-        },
-        {
-          "property": "og:description",
-          "content": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive."
-        },
         {
           "property": "article:published_time",
           "content": "2026-12-25T19:35:47+00:00"
@@ -290,18 +267,6 @@
           "content": "AOL"
         },
         {
-          "name": "msvalidate.01",
-          "content": "AC51FE4BBA33843E8A3FC86F4B7024F2"
-        },
-        {
-          "property": "og:title",
-          "content": "Glean now plans hiring one month at a time - AOL"
-        },
-        {
-          "name": "twitter:title",
-          "content": "Glean now plans hiring one month at a time - AOL"
-        },
-        {
           "datetime": "2026-12-26T10:25:01.000Z"
         }
       ]
@@ -316,10 +281,6 @@
       "text_chars": 62,
       "metadata": [
         {
-          "name": "title",
-          "content": "Glean now plans hiring one month at a time"
-        },
-        {
           "name": "datePublished",
           "content": "2026-12-26T10:25:01.313Z"
         },
@@ -330,10 +291,6 @@
         {
           "property": "author",
           "content": "Brent D. Griffiths"
-        },
-        {
-          "property": "og:title",
-          "content": "Glean now plans hiring one month at a time"
         }
       ]
     },
@@ -347,28 +304,6 @@
       "text_chars": 7364,
       "metadata": [
         {
-          "property": "og:description",
-          "content": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say."
-        },
-        {
-          "name": "twitter:description",
-          "content": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say."
-        },
-        {
-          "name": "description",
-          "content": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say."
-        },
-        {
-          "property": "og:description",
-          "content": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say."
-        },
-        {
-          "content": "2026-12-25T01:00:01+0000"
-        },
-        {
-          "content": "2026-12-25T01:00:01+0000"
-        },
-        {
           "property": "article:published_time",
           "content": "2026-12-25T01:00:01+0000"
         },
@@ -377,19 +312,12 @@
           "content": "2026-12-25T01:00:01+0000"
         },
         {
-          "name": "tp:PreferredRuntimes",
-          "content": "universal"
-        },
-        {
           "property": "article:author",
           "content": "Lindsay Dodgson"
         },
         {
           "name": "author",
           "content": "Lindsay Dodgson"
-        },
-        {
-          "content": "'1989-04-17'"
         },
         {
           "datetime": "2026-12-25T01:00:01+0000"
@@ -414,12 +342,7 @@
       "final_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "sha256": "1dbfe5305c133a7eff72cc84d11ba10ba5ff499fe9b434f0752e05cc83b402c7",
       "text_chars": 5422,
-      "metadata": [
-        {
-          "name": "msvalidate.01",
-          "content": "38E0A3C40C0983D8FED5BD0B59E78653"
-        }
-      ]
+      "metadata": []
     },
     {
       "name": "licenses-yahoo",
@@ -430,19 +353,6 @@
       "sha256": "e943a026078cac264583a0d25e8854441392454da757b2d837d4c3fe58a3b37a",
       "text_chars": 4380,
       "metadata": [
-        {
-          "name": "twitter:image",
-          "content": "https://s.yimg.com/lo/mysterio/api/c6fd56508279e8cd920ddc289c14bf45a071a7f30cb0df1cb8490123d012306f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_insider_consolidated_articles_886%2F9cba9c8971797096a6d56b9076d1445f.jpg"
-        },
-        {
-          "name": "twitter:image:src",
-          "content": "https://s.yimg.com/lo/mysterio/api/c6fd56508279e8cd920ddc289c14bf45a071a7f30cb0df1cb8490123d012306f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_insider_consolidated_articles_886%2F9cba9c8971797096a6d56b9076d1445f.jpg"
-        },
-        {
-          "name": "ogImg",
-          "property": "og:image",
-          "content": "https://s.yimg.com/lo/mysterio/api/c6fd56508279e8cd920ddc289c14bf45a071a7f30cb0df1cb8490123d012306f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_insider_consolidated_articles_886%2F9cba9c8971797096a6d56b9076d1445f.jpg"
-        },
         {
           "datetime": "2026-12-25T11:23:20+00:00"
         }
@@ -497,7 +407,8 @@
       "name": "nk-wsj",
       "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology",
       "checked_at": "2026-12-26T13:04:36.913766+00:00",
-      "error": "HTTP Error 401: HTTP Forbidden"
+      "error": "HTTP Error 401: HTTP Forbidden",
+      "metadata": []
     },
     {
       "name": "photos",
@@ -519,10 +430,6 @@
         {
           "name": "author",
           "content": "Lisa Brown Jaloza"
-        },
-        {
-          "name": "twitter:label2",
-          "content": "Est. reading time"
         }
       ]
     },
@@ -565,10 +472,6 @@
         {
           "name": "cXenseParse:author",
           "content": "Chong Ming Lee"
-        },
-        {
-          "name": "twitter:label1",
-          "content": "Reading time"
         },
         {
           "datetime": "2026-12-26T06:38:09.000Z"
@@ -626,10 +529,6 @@
           "content": "Iris Deng"
         },
         {
-          "name": "twitter:label1",
-          "content": "Reading time"
-        },
-        {
           "datetime": "2026-12-25T03:00:13.000Z"
         },
         {
@@ -682,14 +581,6 @@
       "text_chars": 5229,
       "metadata": [
         {
-          "name": "description",
-          "content": "It blames ‘an internal security incident,’ after an employee modified the testing environment."
-        },
-        {
-          "property": "og:description",
-          "content": "It blames ‘an internal security incident,’ after an employee modified the testing environment."
-        },
-        {
           "property": "article:published_time",
           "content": "2026-12-24T10:50:37+00:00"
         },
@@ -700,10 +591,6 @@
         {
           "name": "author",
           "content": "Dominic Preston"
-        },
-        {
-          "name": "twitter:description",
-          "content": "It blames ‘an internal security incident,’ after an employee modified the testing environment."
         },
         {
           "name": "parsely-pub-date",
@@ -769,26 +656,6 @@
           "content": "Kate O'Flaherty"
         },
         {
-          "name": "description",
-          "content": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying."
-        },
-        {
-          "name": "parsely-metadata",
-          "content": "{\"description\":\"Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.\",\"image-16-9\":\"https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/16:9/w_1000,c_limit/Annoying-Reason-Keep-Updating-Phone-Security.jpg\",\"image-1-1\":\"https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/1:1/w_1000,c_limit/Annoying-Reason-Keep-Updating-Phone-Security.jpg\"}"
-        },
-        {
-          "property": "og:description",
-          "content": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying."
-        },
-        {
-          "property": "og:title",
-          "content": "You’ll Need to Update Your Phone More Often Now"
-        },
-        {
-          "property": "og:url",
-          "content": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
-        },
-        {
           "property": "article:published_time",
           "content": "2026-12-26T10:00:00.000Z"
         },
@@ -799,14 +666,6 @@
         {
           "property": "article:author",
           "content": "Kate O'Flaherty"
-        },
-        {
-          "property": "twitter:description",
-          "content": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying."
-        },
-        {
-          "property": "twitter:title",
-          "content": "You’ll Need to Update Your Phone More Often Now"
         }
       ]
     },
@@ -814,9 +673,10 @@
       "name": "yougov",
       "url": "https://yougov.com/en-gb/articles/56377-international-survey-how-do-westerners-feel-about-ai",
       "checked_at": "2026-12-26T13:03:04.736018+00:00",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 404: Not Found",
+      "metadata": []
     }
   ],
   "external_evidence_directory": "/private/tmp/yesterdai-20261226",
-  "note": "HTTP 200 alone does not establish complete article access. Short or navigation-only bodies, and the failed speculative YouGov lookup, are not publication evidence. Raw temporary HTML and complete source text stay outside Git."
+  "note": "Source records retain original date and author evidence, retrieval outcomes and body hashes. Publisher descriptions and unrelated metadata are omitted. HTTP 200 alone does not establish complete access. Short previews, navigation-only bodies and the failed YouGov lookup supplied no publication evidence. Raw temporary HTML and source text remain outside Git."
 }
