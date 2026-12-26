@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-12-26T13:16:41.502242Z",
+  "contract_version": "2.0.3",
+  "prepared_at": "2026-12-26T13:10:01.754306Z",
+  "first_publicly_deployed_at": "2026-12-26T13:15:31Z",
+  "source_sha": "a4ba53e11d572cb280925958e1e21254da30ee71",
+  "workflow_run_id": 51952580177,
+  "workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/51952580177",
+  "deployment_id": 8862524980,
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-26/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/ai-discovery-and-mobile-patch-delivery/",
+    "https://yesterdai.tedt.org/articles/ai-attack-speed-and-familiar-identity-controls/",
+    "https://yesterdai.tedt.org/articles/ai-hiring-judgment-and-evidence-of-correction/"
+  ],
+  "outcome": "published_and_verified",
+  "articles": 3,
+  "article_shortfall": 0,
+  "required_action": "None. Required local and hosted gates and exact-content public readback passed. This evidence-only commit follows the same guarded ship and deployment verification; final receipt remains in Scheduled and automation memory to avoid a recursive evidence-commit loop."
+}

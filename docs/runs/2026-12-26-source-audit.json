@@ -95,7 +95,7 @@
       "name": "butterfly",
       "url": "https://openbutterfly.com/research/ai-environmental-disclosure",
       "decision": "original_date_or_update_unverified",
-      "reason": "Complete research text read, including November 17 snapshot and December corrections. Article JSON-LD omits publication and revision dates; the December 26 discovery clock cannot establish eligibility. No footprint totals published."
+      "reason": "Original research body fetched; abstract, methods and limitations inspected, including November 17 snapshot and December corrections. Article JSON-LD omits publication and revision dates; the December 26 discovery clock cannot establish eligibility. No footprint totals published."
     },
     {
       "name": "inference",
@@ -190,5 +190,6 @@
   ],
   "selection_outcome": "Three complete distinct original reports supported. Zero article shortfall. Both feeds used, with additional research after older launches, incomplete previews and unresolved clocks were excluded. No exhaustive-feed or quiet-news claim.",
   "boundary_note": "CNBC hiring report is one second inside the inclusive boundary. JSON-LD, explicit meta and visible datetime agree; the older URL path is not the original clock.",
-  "copyright_review": "Paraphrased reported findings are kept compact, with independent practitioner guidance. No quotations reproduced; no Guardian survey figures used. Source bylines and publisher identities retained."
+  "copyright_review": "Paraphrased reported findings are kept compact, with independent practitioner guidance. No quotations reproduced; no Guardian survey figures used. Source bylines and publisher identities retained.",
+  "audit_clarification": "Environmental candidate read scope is stated precisely; a complete body was fetched, but only the relevant sections were inspected. It was excluded for missing publication evidence. Selected story bodies were read completely."
 }
