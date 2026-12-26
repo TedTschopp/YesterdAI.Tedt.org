@@ -1,0 +1,194 @@
+{
+  "recorded_at": "2026-12-26T13:10:01.754306Z",
+  "contract_version": "2.0.3",
+  "cutoff": "2026-12-26T05:00:00-08:00",
+  "window_start": "2026-12-25T01:00:00Z",
+  "feed_counts": {
+    "curated": 242,
+    "top": 200
+  },
+  "feeds_succeeded": true,
+  "selection_counts": {
+    "eligible_unselected": 1,
+    "incomplete_source": 6,
+    "original_date_or_update_unverified": 6,
+    "outside_window": 7,
+    "selected": 3,
+    "unselected_original_evidence": 4,
+    "unselected_unverified": 1
+  },
+  "assessed_candidates": 28,
+  "assessments": [
+    {
+      "name": "wired",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "decision": "selected",
+      "reason": "Original NewsArticle JSON-LD datePublished is 2026-12-26T05:00:00.000-05:00; article:published_time corroborates 2026-12-26T10:00:00.000Z. dateModified matches the original. Complete original report read. This is the reporting publication clock, not a claim that every advisory or quoted earlier announcement is new."
+    },
+    {
+      "name": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "decision": "selected",
+      "reason": "Original NewsArticle JSON-LD, article:published_time and visible time[datetime] all give 2026-12-25T12:00:01+0000. dateModified matches. Complete original report read; quoted supplier observations remain attributed and older incident disclosures are background, not redated announcements."
+    },
+    {
+      "name": "hiring-checks",
+      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "decision": "selected",
+      "reason": "Original NewsArticle JSON-LD, article:published_time and time[datetime] independently agree on 2026-12-25T01:00:01+0000, one second inside the inclusive 36-hour boundary. dateModified matches. The URL contains December 24, but the explicit original publication clocks control. Complete original interviews read; no unverified survey statistics are imported."
+    },
+    {
+      "name": "mollick",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "decision": "outside_window",
+      "reason": "Visible original December 21 and original structured clock 2026-12-21T19:38:51.444Z. Modified December 22 also precedes the window; curated December 23 is not publication evidence."
+    },
+    {
+      "name": "claude",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "decision": "outside_window",
+      "reason": "Official visible original December 21; curated December 23 does not renew the launch already covered in the preceding week."
+    },
+    {
+      "name": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "decision": "outside_window",
+      "reason": "Original and modified publisher metadata both 2026-12-24T10:50:37Z, before the window. December 26 feed discovery is not a new incident development."
+    },
+    {
+      "name": "photos",
+      "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/",
+      "decision": "outside_window",
+      "reason": "Publisher article:published_time 2026-12-22T22:15:07Z; December 26 feed discovery does not renew the report."
+    },
+    {
+      "name": "atelier",
+      "url": "https://rednafi.com/ai/atelier-not-factory/",
+      "decision": "outside_window",
+      "reason": "Original and modified metadata both 2026-12-25T00:00:00Z, one hour before the window; the date-only visible label cannot override the explicit clock."
+    },
+    {
+      "name": "founder",
+      "url": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
+      "decision": "outside_window",
+      "reason": "Original and modified Business Insider clocks 2026-12-24T08:37:01.295Z. Later feed discovery does not qualify."
+    },
+    {
+      "name": "court-news",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "decision": "outside_window",
+      "reason": "Original Amsterdam court news is visibly December 24, before the reporting window; the December 25 secondary report supplies no verified later substantive ruling."
+    },
+    {
+      "name": "kimi",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "decision": "original_date_or_update_unverified",
+      "reason": "Original HTML does not expose a verifiable publication clock with timezone; curated December 23 is a placeholder and supplies no eligible original date."
+    },
+    {
+      "name": "deepmind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "decision": "original_date_or_update_unverified",
+      "reason": "Fetched original extraction contains navigation rather than a complete reliably identified article and supplies no verified in-window clock. No reporting derived from it."
+    },
+    {
+      "name": "butterfly",
+      "url": "https://openbutterfly.com/research/ai-environmental-disclosure",
+      "decision": "original_date_or_update_unverified",
+      "reason": "Complete research text read, including November 17 snapshot and December corrections. Article JSON-LD omits publication and revision dates; the December 26 discovery clock cannot establish eligibility. No footprint totals published."
+    },
+    {
+      "name": "inference",
+      "url": "https://docs.inference.coop/",
+      "decision": "original_date_or_update_unverified",
+      "reason": "Undated documentation supplies no verified new announcement or substantive update in the window."
+    },
+    {
+      "name": "glean",
+      "url": "https://www.businessinsider.com/glean-growth-head-count-arvind-jain-2026-12",
+      "decision": "original_date_or_update_unverified",
+      "reason": "Complete publisher structured article and licensed AOL syndication read. The report dated December 26 relies on an earlier New Economies interview; available episode records date it December 13. No primary later interview or substantive company change verified. Do not recast it as a new hiring announcement."
+    },
+    {
+      "name": "licenses",
+      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+      "decision": "original_date_or_update_unverified",
+      "reason": "Complete original structured article and licensed Yahoo syndication read. December 25 reporting cites a December 23 filing; no later substantive filing or fresh primary disclosure verified. Not used to renew the older underlying development."
+    },
+    {
+      "name": "amazon-ft",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+      "decision": "incomplete_source",
+      "reason": "Original Financial Times page returned HTTP 403, and web reader did not supply the complete report."
+    },
+    {
+      "name": "nk-wsj",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology",
+      "decision": "incomplete_source",
+      "reason": "Original Wall Street Journal page returned HTTP 401; no complete authorized original or licensed syndication verified."
+    },
+    {
+      "name": "bloomberg-data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "decision": "incomplete_source",
+      "reason": "Original Bloomberg page returned HTTP 403; no complete verified original available."
+    },
+    {
+      "name": "data-rivalry",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+      "decision": "incomplete_source",
+      "reason": "Original date qualifies but only the opening preview was accessible. Full reporting required for publication."
+    },
+    {
+      "name": "tencent-team",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+      "decision": "incomplete_source",
+      "reason": "Original date qualifies but only the opening preview was accessible. Full reporting required for publication."
+    },
+    {
+      "name": "seres",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global",
+      "decision": "incomplete_source",
+      "reason": "Original date qualifies but only the opening preview was accessible. Full reporting required for publication."
+    },
+    {
+      "name": "plugins",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "decision": "eligible_unselected",
+      "reason": "Complete original link post dated December 25 at 11:31 UTC is eligible. Its short plugin-release overview is narrower than the selected endpoint, identity and hiring decisions; original linked tutorial not fully researched. No claim of exhaustive research."
+    },
+    {
+      "name": "software-clones",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "decision": "unselected_unverified",
+      "reason": "Secondary report date qualifies; no primary paper publication clock or complete primary study verified before three distinct supported articles were selected."
+    },
+    {
+      "name": "tencent",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "decision": "unselected_original_evidence",
+      "reason": "Original repository created December 22; last push and newest commits December 24. December 26 secondary reporting does not verify a new release or substantive update inside the window."
+    },
+    {
+      "name": "flash",
+      "url": "https://cmu-l3.github.io/blog/2026/flashcua/",
+      "decision": "unselected_original_evidence",
+      "reason": "Primary research post visibly December 22, before the window; December 25 secondary coverage does not renew it."
+    },
+    {
+      "name": "betterwright",
+      "url": "https://api.github.com/repos/BetterWright/betterwright",
+      "decision": "unselected_original_evidence",
+      "reason": "Official repository API: created July 13, latest push December 21. No dated new release in the window verified."
+    },
+    {
+      "name": "yougov-guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "decision": "unselected_original_evidence",
+      "reason": "Original report dated December 26; no complete primary survey methodology or independent primary date verified. Unselected after three stronger complete source packets. No survey figures imported."
+    }
+  ],
+  "selection_outcome": "Three complete distinct original reports supported. Zero article shortfall. Both feeds used, with additional research after older launches, incomplete previews and unresolved clocks were excluded. No exhaustive-feed or quiet-news claim.",
+  "boundary_note": "CNBC hiring report is one second inside the inclusive boundary. JSON-LD, explicit meta and visible datetime agree; the older URL path is not the original clock.",
+  "copyright_review": "Paraphrased reported findings are kept compact, with independent practitioner guidance. No quotations reproduced; no Guardian survey figures used. Source bylines and publisher identities retained."
+}

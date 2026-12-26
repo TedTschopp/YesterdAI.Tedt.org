@@ -1,0 +1,22 @@
+{
+  "recorded_at": "2026-12-26T13:10:01.754306Z",
+  "skill": "ted-writing-style",
+  "skill_version": "1.0.0",
+  "mode": "technology/strategy",
+  "references": [
+    "SKILL.md",
+    "references/style-profile.md",
+    "docs/ted-writing-style.md"
+  ],
+  "headline_policy": "Latest explicit user AGENTS and versioned docs/title-capitalization.md select AP title case, superseding saved automation sentence-style guidance.",
+  "complete": true,
+  "review": [
+    "Checked each complete original against the final prose, original date and byline. Identified observed facts, attributed interview claims and hypothetical practical examples.",
+    "Mobile: retained monthly Android schedule and uncertainty over frequency. Removed any inference that the aggregate flaw count establishes AI causation.",
+    "Identity: retained attribution and supplier interests. Did not turn older cited incidents into new announcements or claim every attack used AI.",
+    "Hiring: used primary CNBC interviews rather than unverified survey statistics. Distinguished hiring preferences from validated predictive selection tests.",
+    "Kept separate reader decisions: installed endpoint fixes, session containment/recovery and candidate verification judgment. Removed generic repeated advice.",
+    "Reviewed concrete openings, causal chain, paragraph rhythm and endings as continuous prose. No invented first-person experience, testing, Ted review or personal opinion.",
+    "Matched article-specific metadata to the headline and summary. Preserved publication authorship and footer/About AI disclosure. No empty sections, public production records or Looking Ahead."
+  ]
+}

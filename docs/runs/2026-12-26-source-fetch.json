@@ -1,0 +1,822 @@
+{
+  "recorded_at": "2026-12-26T13:10:01.754306Z",
+  "records": [
+    {
+      "name": "amazon-ft",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+      "checked_at": "2026-12-26T13:04:36.913503+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "atelier",
+      "url": "https://rednafi.com/ai/atelier-not-factory/",
+      "checked_at": "2026-12-26T13:02:05.906171+00:00",
+      "status": 200,
+      "final_url": "https://rednafi.com/ai/atelier-not-factory/",
+      "sha256": "753fd9d592310817501cc646947632bf1d93391241f60ecc95107b843083ebf1",
+      "text_chars": 12143,
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Redowan Delowar"
+        },
+        {
+          "property": "article:author",
+          "content": "https://rednafi.com/about/"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-25T00:00:00+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-25T00:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "name": "bloomberg-data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "checked_at": "2026-12-26T13:05:04.287493+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "butterfly",
+      "url": "https://openbutterfly.com/research/ai-environmental-disclosure",
+      "checked_at": "2026-12-26T13:02:05.906074+00:00",
+      "status": 200,
+      "final_url": "https://openbutterfly.com/research/ai-environmental-disclosure",
+      "sha256": "768afd3033338c30c51efe86a4272f8114efa6bb4a9098296a37dee9fb0440bd",
+      "text_chars": 44037,
+      "metadata": []
+    },
+    {
+      "name": "chat-search",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "checked_at": "2026-12-26T13:03:51.099758+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "sha256": "99decc224e4488c38f2e7352b1d01cc62706c948cd92b2fd12bdc87b44228cb7",
+      "text_chars": 5793,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-25T14:32:20+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-25T14:33:30+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Matthias Bastian"
+        },
+        {
+          "datetime": "2026-12-25T15:32:20+01:00"
+        },
+        {
+          "datetime": "2025-06-14T11:25:21+02:00"
+        },
+        {
+          "datetime": "2025-06-03T19:48:11+02:00"
+        },
+        {
+          "datetime": "2024-12-22T14:44:10+01:00"
+        }
+      ]
+    },
+    {
+      "name": "claude",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "checked_at": "2026-12-26T13:02:06.037525+00:00",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "sha256": "7c54e79e269c15950f66fdc0003fdcf311063d0c83b05e82ca1e0ac3e9322618",
+      "text_chars": 43993,
+      "metadata": [
+        {
+          "datetime": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "name": "cnbc",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "checked_at": "2026-12-26T13:03:51.099655+00:00",
+      "status": 200,
+      "final_url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "sha256": "f1574581771822668baa5688b392ebc5f9cd133824b17fa357eb75dbed4a3e2a",
+      "text_chars": 4950,
+      "metadata": [
+        {
+          "content": "2026-12-25T12:00:01+0000"
+        },
+        {
+          "content": "2026-12-25T12:00:01+0000"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-25T12:00:01+0000"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-25T12:00:01+0000"
+        },
+        {
+          "name": "tp:PreferredRuntimes",
+          "content": "universal"
+        },
+        {
+          "property": "article:author",
+          "content": "https://www.facebook.com/CNBC"
+        },
+        {
+          "name": "author",
+          "content": "Samantha Subin"
+        },
+        {
+          "content": "'1989-04-17'"
+        },
+        {
+          "datetime": "2026-12-25T12:00:01+0000"
+        }
+      ]
+    },
+    {
+      "name": "court-news",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "checked_at": "2026-12-26T13:03:51.099710+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "sha256": "ee7d160f8d7917b776d8b0753b603a7c66cd4281eba01e3e4ee095319331bbdc",
+      "text_chars": 3180,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-25T14:43:05+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Matthias Bastian"
+        },
+        {
+          "datetime": "2026-12-25T15:43:05+01:00"
+        },
+        {
+          "datetime": "2026-03-03T15:25:47+01:00"
+        },
+        {
+          "datetime": "2025-05-01T11:20:54+02:00"
+        }
+      ]
+    },
+    {
+      "name": "data-rivalry",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+      "checked_at": "2026-12-26T13:05:04.286863+00:00",
+      "status": 200,
+      "final_url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+      "sha256": "a9363f9f21b82c44a8152f0eb435226e0797339e52d806026b5d056570410b71",
+      "text_chars": 1047,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-25T20:30:08+08:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-25T20:30:08+08:00"
+        },
+        {
+          "name": "cXenseParse:author",
+          "content": "Chong Ming Lee"
+        },
+        {
+          "name": "twitter:label1",
+          "content": "Reading time"
+        },
+        {
+          "datetime": "2026-12-25T12:30:08.000Z"
+        }
+      ]
+    },
+    {
+      "name": "deepmind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "checked_at": "2026-12-26T13:02:06.077582+00:00",
+      "status": 200,
+      "final_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sha256": "9cf2eb19b34f1baace7ff670b0c9ac0eb8626af0e99065d6e9bdc649bc24a6d5",
+      "text_chars": 23822,
+      "metadata": []
+    },
+    {
+      "name": "flash",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "checked_at": "2026-12-26T13:03:04.735665+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "sha256": "c79834f6c309ae374ef611fcd179e44be1877e391385676f7fed8db105a0a823",
+      "text_chars": 2579,
+      "metadata": [
+        {
+          "name": "description",
+          "content": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive."
+        },
+        {
+          "property": "og:description",
+          "content": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-25T19:35:47+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-25T19:36:20+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Matthias Bastian"
+        },
+        {
+          "datetime": "2026-12-25T20:35:47+01:00"
+        },
+        {
+          "datetime": "2026-12-19T15:30:32+01:00"
+        },
+        {
+          "datetime": "2025-11-29T10:04:03+01:00"
+        }
+      ]
+    },
+    {
+      "name": "founder",
+      "url": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
+      "checked_at": "2026-12-26T13:03:51.099520+00:00",
+      "status": 200,
+      "final_url": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
+      "sha256": "180a50e4115f349848d420c940ee5a5e0eed18849e2db495beab4ac9d965acf7",
+      "text_chars": 62,
+      "metadata": [
+        {
+          "name": "datePublished",
+          "content": "2026-12-24T08:37:01.295Z"
+        },
+        {
+          "name": "dateModified",
+          "content": "2026-12-24T08:37:01.295Z"
+        },
+        {
+          "property": "author",
+          "content": "Thibault Spirlet"
+        }
+      ]
+    },
+    {
+      "name": "glean-aol",
+      "url": "https://www.aol.com/articles/glean-now-plans-hiring-one-102501000.html",
+      "checked_at": "2026-12-26T13:04:36.913836+00:00",
+      "status": 200,
+      "final_url": "https://www.aol.com/articles/glean-now-plans-hiring-one-102501000.html",
+      "sha256": "b4bbe9ed31df2969ac024287240bdb0d32a7e9e8230e3f41029684f1e17daad2",
+      "text_chars": 2869,
+      "metadata": [
+        {
+          "name": "author",
+          "content": "AOL"
+        },
+        {
+          "name": "msvalidate.01",
+          "content": "AC51FE4BBA33843E8A3FC86F4B7024F2"
+        },
+        {
+          "property": "og:title",
+          "content": "Glean now plans hiring one month at a time - AOL"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Glean now plans hiring one month at a time - AOL"
+        },
+        {
+          "datetime": "2026-12-26T10:25:01.000Z"
+        }
+      ]
+    },
+    {
+      "name": "glean",
+      "url": "https://www.businessinsider.com/glean-growth-head-count-arvind-jain-2026-12",
+      "checked_at": "2026-12-26T13:03:51.099244+00:00",
+      "status": 200,
+      "final_url": "https://www.businessinsider.com/glean-growth-head-count-arvind-jain-2026-12",
+      "sha256": "7231e03e6230981115c0e1036cbac36ab9f75045e972c908a29d613968adc24c",
+      "text_chars": 62,
+      "metadata": [
+        {
+          "name": "title",
+          "content": "Glean now plans hiring one month at a time"
+        },
+        {
+          "name": "datePublished",
+          "content": "2026-12-26T10:25:01.313Z"
+        },
+        {
+          "name": "dateModified",
+          "content": "2026-12-26T10:25:01.313Z"
+        },
+        {
+          "property": "author",
+          "content": "Brent D. Griffiths"
+        },
+        {
+          "property": "og:title",
+          "content": "Glean now plans hiring one month at a time"
+        }
+      ]
+    },
+    {
+      "name": "hiring-checks",
+      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "checked_at": "2026-12-26T13:05:53.331277+00:00",
+      "status": 200,
+      "final_url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "sha256": "9b59b54d74eafe35f174ef7418daa5d04b9b8cf5c6e578ff0ac291a113903d3a",
+      "text_chars": 7364,
+      "metadata": [
+        {
+          "property": "og:description",
+          "content": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say."
+        },
+        {
+          "name": "twitter:description",
+          "content": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say."
+        },
+        {
+          "name": "description",
+          "content": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say."
+        },
+        {
+          "property": "og:description",
+          "content": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say."
+        },
+        {
+          "content": "2026-12-25T01:00:01+0000"
+        },
+        {
+          "content": "2026-12-25T01:00:01+0000"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-25T01:00:01+0000"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-25T01:00:01+0000"
+        },
+        {
+          "name": "tp:PreferredRuntimes",
+          "content": "universal"
+        },
+        {
+          "property": "article:author",
+          "content": "Lindsay Dodgson"
+        },
+        {
+          "name": "author",
+          "content": "Lindsay Dodgson"
+        },
+        {
+          "content": "'1989-04-17'"
+        },
+        {
+          "datetime": "2026-12-25T01:00:01+0000"
+        }
+      ]
+    },
+    {
+      "name": "inference",
+      "url": "https://docs.inference.coop/",
+      "checked_at": "2026-12-26T13:03:04.736082+00:00",
+      "status": 200,
+      "final_url": "https://docs.inference.coop/",
+      "sha256": "b977f450179aef143ed6ae233c249e6b508a3501918b4787adce513971cf2876",
+      "text_chars": 1701,
+      "metadata": []
+    },
+    {
+      "name": "kimi",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "checked_at": "2026-12-26T13:02:06.037621+00:00",
+      "status": 200,
+      "final_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "sha256": "1dbfe5305c133a7eff72cc84d11ba10ba5ff499fe9b434f0752e05cc83b402c7",
+      "text_chars": 5422,
+      "metadata": [
+        {
+          "name": "msvalidate.01",
+          "content": "38E0A3C40C0983D8FED5BD0B59E78653"
+        }
+      ]
+    },
+    {
+      "name": "licenses-yahoo",
+      "url": "https://finance.yahoo.com/technology/ai/articles/meta-spending-somewhere-north-100-112320238.html",
+      "checked_at": "2026-12-26T13:04:36.913885+00:00",
+      "status": 200,
+      "final_url": "https://finance.yahoo.com/technology/ai/articles/meta-spending-somewhere-north-100-112320238.html",
+      "sha256": "e943a026078cac264583a0d25e8854441392454da757b2d837d4c3fe58a3b37a",
+      "text_chars": 4380,
+      "metadata": [
+        {
+          "name": "twitter:image",
+          "content": "https://s.yimg.com/lo/mysterio/api/c6fd56508279e8cd920ddc289c14bf45a071a7f30cb0df1cb8490123d012306f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_insider_consolidated_articles_886%2F9cba9c8971797096a6d56b9076d1445f.jpg"
+        },
+        {
+          "name": "twitter:image:src",
+          "content": "https://s.yimg.com/lo/mysterio/api/c6fd56508279e8cd920ddc289c14bf45a071a7f30cb0df1cb8490123d012306f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_insider_consolidated_articles_886%2F9cba9c8971797096a6d56b9076d1445f.jpg"
+        },
+        {
+          "name": "ogImg",
+          "property": "og:image",
+          "content": "https://s.yimg.com/lo/mysterio/api/c6fd56508279e8cd920ddc289c14bf45a071a7f30cb0df1cb8490123d012306f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_insider_consolidated_articles_886%2F9cba9c8971797096a6d56b9076d1445f.jpg"
+        },
+        {
+          "datetime": "2026-12-25T11:23:20+00:00"
+        }
+      ]
+    },
+    {
+      "name": "licenses",
+      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+      "checked_at": "2026-12-26T13:03:51.099598+00:00",
+      "status": 200,
+      "final_url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+      "sha256": "22e221ec66bfce981ce081e24b15b587273a2c2c6a8ed1195fd0307e2dc2e018",
+      "text_chars": 62,
+      "metadata": [
+        {
+          "name": "datePublished",
+          "content": "2026-12-25T11:23:20.119Z"
+        },
+        {
+          "name": "dateModified",
+          "content": "2026-12-25T11:42:04.950Z"
+        },
+        {
+          "property": "author",
+          "content": "Lara O'Reilly"
+        }
+      ]
+    },
+    {
+      "name": "mollick",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "checked_at": "2026-12-26T13:02:05.906295+00:00",
+      "status": 200,
+      "final_url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "sha256": "e9cdf89aff8173c652acbf858c99410ec037eb6a06349f09cf3ba61610f43b20",
+      "text_chars": 15290,
+      "metadata": [
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-22T02:50:38.643Z"
+        },
+        {
+          "name": "author",
+          "content": "Ethan Mollick"
+        },
+        {
+          "datetime": "2026-12-21T19:38:51.444Z"
+        }
+      ]
+    },
+    {
+      "name": "nk-wsj",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology",
+      "checked_at": "2026-12-26T13:04:36.913766+00:00",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "name": "photos",
+      "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/",
+      "checked_at": "2026-12-26T13:02:05.906261+00:00",
+      "status": 200,
+      "final_url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/",
+      "sha256": "c0637c688332be748a7dbfaba8bb149d986fdc891c2247e7ea2890f24eb09616",
+      "text_chars": 13030,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-22T22:15:07+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-22T22:15:08+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Lisa Brown Jaloza"
+        },
+        {
+          "name": "twitter:label2",
+          "content": "Est. reading time"
+        }
+      ]
+    },
+    {
+      "name": "plugins",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "checked_at": "2026-12-26T13:05:53.330993+00:00",
+      "status": 200,
+      "final_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "sha256": "ea4cbc98137462d3f54d9c0994fea20437a971ce0f1f7ff0877ced49f6284a84",
+      "text_chars": 1977,
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Simon Willison"
+        },
+        {
+          "property": "og:updated_time",
+          "content": "1798198314"
+        }
+      ]
+    },
+    {
+      "name": "seres",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global",
+      "checked_at": "2026-12-26T13:05:04.287414+00:00",
+      "status": 200,
+      "final_url": "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global",
+      "sha256": "542673ed9d7c4f3984929d3706080174ca2bb5ac43c104814f08f0fbe4f11f77",
+      "text_chars": 1462,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-26T14:38:09+08:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-26T14:40:41+08:00"
+        },
+        {
+          "name": "cXenseParse:author",
+          "content": "Chong Ming Lee"
+        },
+        {
+          "name": "twitter:label1",
+          "content": "Reading time"
+        },
+        {
+          "datetime": "2026-12-26T06:38:09.000Z"
+        },
+        {
+          "datetime": "2026-12-26T06:40:41.000Z"
+        }
+      ]
+    },
+    {
+      "name": "software-clones",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "checked_at": "2026-12-26T13:05:53.331352+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "sha256": "925cb97f59032030138c2db4efc68de86fe48fea9056537849fed98f75c3b4fd",
+      "text_chars": 1478,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-26T08:12:33+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-26T08:13:42+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Jonathan Kemper"
+        },
+        {
+          "datetime": "2026-12-26T09:12:33+01:00"
+        }
+      ]
+    },
+    {
+      "name": "tencent-team",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+      "checked_at": "2026-12-26T13:05:04.287323+00:00",
+      "status": 200,
+      "final_url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+      "sha256": "708278f563203b2e5cda1d881b7bf0255cb43858b608fdfb49bd21c170e6c444",
+      "text_chars": 961,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-25T11:00:13+08:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-25T16:19:11+08:00"
+        },
+        {
+          "name": "cXenseParse:author",
+          "content": "Iris Deng"
+        },
+        {
+          "name": "twitter:label1",
+          "content": "Reading time"
+        },
+        {
+          "datetime": "2026-12-25T03:00:13.000Z"
+        },
+        {
+          "datetime": "2026-12-25T08:19:11.000Z"
+        }
+      ]
+    },
+    {
+      "name": "tencent",
+      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "checked_at": "2026-12-26T13:02:05.906220+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "sha256": "68349ae2bb0a545a62ded07afed770a71c2a1af7e56a2bb91f0307e9b68fc415",
+      "text_chars": 2815,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-26T09:48:43+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-26T09:50:57+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Jonathan Kemper"
+        },
+        {
+          "datetime": "2026-12-26T10:48:43+01:00"
+        },
+        {
+          "datetime": "2026-12-14T17:07:19+01:00"
+        },
+        {
+          "datetime": "2026-11-05T17:06:31+01:00"
+        },
+        {
+          "datetime": "2026-09-10T14:40:51+02:00"
+        }
+      ]
+    },
+    {
+      "name": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "checked_at": "2026-12-26T13:02:05.905523+00:00",
+      "status": 200,
+      "final_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "sha256": "908b6a231b0e2c7b73238e06b65e62a6452ae93636cf1881eaabed0d1db98fd7",
+      "text_chars": 5229,
+      "metadata": [
+        {
+          "name": "description",
+          "content": "It blames ‘an internal security incident,’ after an employee modified the testing environment."
+        },
+        {
+          "property": "og:description",
+          "content": "It blames ‘an internal security incident,’ after an employee modified the testing environment."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-24T10:50:37+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-24T10:50:37+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Dominic Preston"
+        },
+        {
+          "name": "twitter:description",
+          "content": "It blames ‘an internal security incident,’ after an employee modified the testing environment."
+        },
+        {
+          "name": "parsely-pub-date",
+          "content": "2026-12-24T10:50:37+00:00"
+        },
+        {
+          "name": "parsely-author",
+          "content": "Dominic Preston"
+        },
+        {
+          "name": "cse-authors",
+          "content": "Dominic Preston"
+        },
+        {
+          "datetime": "2026-12-24T10:50:37+00:00"
+        },
+        {
+          "datetime": "2026-12-25T12:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-24T18:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-24T13:08:03+00:00"
+        },
+        {
+          "datetime": "2026-12-24T12:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-23T16:07:21+00:00"
+        },
+        {
+          "datetime": "2026-12-23T15:13:22+00:00"
+        },
+        {
+          "datetime": "2026-12-25T12:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-25T12:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-25T13:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-24T12:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-23T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "wired",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "checked_at": "2026-12-26T13:03:04.735945+00:00",
+      "status": 200,
+      "final_url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "sha256": "87b66616541ae9b0c9a604e68c9b5d93cded0e1cd61bb519bd14b7d58aaf75d7",
+      "text_chars": 6342,
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Kate O'Flaherty"
+        },
+        {
+          "name": "description",
+          "content": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying."
+        },
+        {
+          "name": "parsely-metadata",
+          "content": "{\"description\":\"Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.\",\"image-16-9\":\"https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/16:9/w_1000,c_limit/Annoying-Reason-Keep-Updating-Phone-Security.jpg\",\"image-1-1\":\"https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/1:1/w_1000,c_limit/Annoying-Reason-Keep-Updating-Phone-Security.jpg\"}"
+        },
+        {
+          "property": "og:description",
+          "content": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying."
+        },
+        {
+          "property": "og:title",
+          "content": "You’ll Need to Update Your Phone More Often Now"
+        },
+        {
+          "property": "og:url",
+          "content": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-26T10:00:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-26T10:00:00.000Z"
+        },
+        {
+          "property": "article:author",
+          "content": "Kate O'Flaherty"
+        },
+        {
+          "property": "twitter:description",
+          "content": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying."
+        },
+        {
+          "property": "twitter:title",
+          "content": "You’ll Need to Update Your Phone More Often Now"
+        }
+      ]
+    },
+    {
+      "name": "yougov",
+      "url": "https://yougov.com/en-gb/articles/56377-international-survey-how-do-westerners-feel-about-ai",
+      "checked_at": "2026-12-26T13:03:04.736018+00:00",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "external_evidence_directory": "/private/tmp/yesterdai-20261226",
+  "note": "HTTP 200 alone does not establish complete article access. Short or navigation-only bodies, and the failed speculative YouGov lookup, are not publication evidence. Raw temporary HTML and complete source text stay outside Git."
+}

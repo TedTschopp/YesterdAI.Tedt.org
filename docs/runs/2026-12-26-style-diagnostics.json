@@ -1,0 +1,21 @@
+{
+  "recorded_at": "2026-12-26T13:11:46.071688+00:00",
+  "diagnostics": [
+    {
+      "article_id": "art_1bb7eec51b988618",
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 304\nParagraphs: 7\nSentences: 17\nMean sentence length: 17.9 words\nMedian sentence length: 16 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 45 words\nFirst person: 0.0 per 1,000 words\nSecond person: 6.58 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "passed": true
+    },
+    {
+      "article_id": "art_8ae9d19bb01e63ea",
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 316\nParagraphs: 7\nSentences: 21\nMean sentence length: 15.0 words\nMedian sentence length: 16 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 45 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "passed": true
+    },
+    {
+      "article_id": "art_d7c2e93309688447",
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 318\nParagraphs: 8\nSentences: 22\nMean sentence length: 14.5 words\nMedian sentence length: 16 words\nQuestions: 13.64% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 38 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n",
+      "passed": true
+    }
+  ],
+  "note": "Body-only, one draft per invocation; advisory diagnostics complement completed manual source and voice review."
+}

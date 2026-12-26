@@ -1,0 +1,55 @@
+{
+  "prepared_at": "2026-12-26T13:10:01.754306Z",
+  "contract_version": "2.0.3",
+  "article_contract": 2,
+  "articles": [
+    {
+      "article_id": "art_1bb7eec51b988618",
+      "slug": "ai-discovery-and-mobile-patch-delivery",
+      "file": "_articles/ai-discovery-and-mobile-patch-delivery.md",
+      "title": "AI Discovery Puts Mobile Patch Delivery Under Pressure",
+      "url": "https://yesterdai.tedt.org/articles/ai-discovery-and-mobile-patch-delivery/",
+      "words": 291,
+      "format": "brief",
+      "section": "Security",
+      "hero": null,
+      "source": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "original_published_at": "2026-12-26T10:00:00Z"
+    },
+    {
+      "article_id": "art_8ae9d19bb01e63ea",
+      "slug": "ai-attack-speed-and-familiar-identity-controls",
+      "file": "_articles/ai-attack-speed-and-familiar-identity-controls.md",
+      "title": "AI Attack Reports Keep Identity Controls in View",
+      "url": "https://yesterdai.tedt.org/articles/ai-attack-speed-and-familiar-identity-controls/",
+      "words": 307,
+      "format": "brief",
+      "section": "Security",
+      "hero": null,
+      "source": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "original_published_at": "2026-12-25T12:00:01Z"
+    },
+    {
+      "article_id": "art_d7c2e93309688447",
+      "slug": "ai-hiring-judgment-and-evidence-of-correction",
+      "file": "_articles/ai-hiring-judgment-and-evidence-of-correction.md",
+      "title": "Hiring Leaders Ask How Candidates Caught an AI Mistake",
+      "url": "https://yesterdai.tedt.org/articles/ai-hiring-judgment-and-evidence-of-correction/",
+      "words": 306,
+      "format": "brief",
+      "section": "Enterprise Ops",
+      "hero": null,
+      "source": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "original_published_at": "2026-12-25T01:00:01Z"
+    }
+  ],
+  "lead_article_id": "art_1bb7eec51b988618",
+  "counts": {
+    "briefs": 3,
+    "analyses": 0,
+    "quick_hits": 0,
+    "new_heroes": 0,
+    "article_shortfall": 0
+  },
+  "hero_decision": "Three focused briefs need no additional illustration; no image generation attempted. Every existing attached hero and image byte is preserved. No analysis was reclassified to avoid image generation."
+}

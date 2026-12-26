@@ -1,0 +1,18 @@
+{
+  "python": "Python 3.13.18",
+  "node": "v24.22.3",
+  "ruby": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]",
+  "recorded_at": "2026-12-26T13:11:46.071688+00:00",
+  "shell_environment": "Source scheduled-tools/env.sh in every shell",
+  "dependency_directories": "Reused publisher .venv, node_modules and ignored .cache/gems; no tracked dependency files changed.",
+  "jekyll_command": [
+    "ruby",
+    "-S",
+    "bundle",
+    "exec",
+    "jekyll",
+    "build",
+    "--strict_front_matter"
+  ],
+  "ship_bundle_wrapper": "/private/tmp/yesterdai-20261226/bin/bundle"
+}
