@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-12-27T13:16:23.277067Z",
+  "contract_version": "2.0.3",
+  "prepared_at": "2026-12-27T13:11:18.833946Z",
+  "first_publicly_deployed_at": "2026-12-27T13:15:07Z",
+  "source_sha": "423654154ca544c05e3170444bacbb5149ff220f",
+  "workflow_run_id": 52113718016,
+  "workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/52113718016",
+  "deployment_id": 8881545936,
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-27/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/miser-large-input-scan-queue-and-enforcement/",
+    "https://yesterdai.tedt.org/articles/prburn-pull-request-cost-assumptions/",
+    "https://yesterdai.tedt.org/articles/claude-widget-trials-refresh-and-usage-limits/"
+  ],
+  "outcome": "published_and_verified",
+  "articles": 3,
+  "article_shortfall": 0,
+  "required_action": "None. All required local and hosted gates and exact-content public verification passed. The evidence-only follow-up uses guarded ship and exact-commit verification; its final receipt remains in Scheduled and automation memory without a recursive evidence deployment loop."
+}
