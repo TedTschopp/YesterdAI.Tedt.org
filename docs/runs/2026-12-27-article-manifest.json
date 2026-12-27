@@ -1,0 +1,55 @@
+{
+  "prepared_at": "2026-12-27T13:11:18.833946Z",
+  "contract_version": "2.0.3",
+  "article_contract": 2,
+  "articles": [
+    {
+      "article_id": "art_6ffb9173ac5e6ab0",
+      "slug": "miser-large-input-scan-queue-and-enforcement",
+      "file": "_articles/miser-large-input-scan-queue-and-enforcement.md",
+      "title": "Miser’s New Scan Queue Separates Monitoring From Enforcement",
+      "url": "https://yesterdai.tedt.org/articles/miser-large-input-scan-queue-and-enforcement/",
+      "words": 293,
+      "format": "brief",
+      "section": "Security",
+      "hero": null,
+      "source": "https://github.com/rShetty/miser/commit/da56fa07642150b4d31f1c968b6629118402b12f",
+      "original_published_at": "2026-12-27T07:13:33Z"
+    },
+    {
+      "article_id": "art_29232c9615e2b0ff",
+      "slug": "prburn-pull-request-cost-assumptions",
+      "file": "_articles/prburn-pull-request-cost-assumptions.md",
+      "title": "PRBurn Makes Its Pull Request Cost Assumptions Visible",
+      "url": "https://yesterdai.tedt.org/articles/prburn-pull-request-cost-assumptions/",
+      "words": 307,
+      "format": "brief",
+      "section": "Enterprise Ops",
+      "hero": null,
+      "source": "https://news.ycombinator.com/item?id=51070856",
+      "original_published_at": "2026-12-27T05:56:09Z"
+    },
+    {
+      "article_id": "art_891f6ceccb79f09b",
+      "slug": "claude-widget-trials-refresh-and-usage-limits",
+      "file": "_articles/claude-widget-trials-refresh-and-usage-limits.md",
+      "title": "Claude Widget Trials Put Personalization Beside Waiting and Limits",
+      "url": "https://yesterdai.tedt.org/articles/claude-widget-trials-refresh-and-usage-limits/",
+      "words": 302,
+      "format": "brief",
+      "section": "Vendors",
+      "hero": null,
+      "source": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "original_published_at": "2026-12-27T10:30:00Z"
+    }
+  ],
+  "lead_article_id": "art_6ffb9173ac5e6ab0",
+  "counts": {
+    "briefs": 3,
+    "analyses": 0,
+    "quick_hits": 0,
+    "new_heroes": 0,
+    "article_shortfall": 0
+  },
+  "hero_decision": "Three focused briefs need no additional illustration; zero generation attempts and no analysis reclassification. Preserve all existing heroes and assets."
+}

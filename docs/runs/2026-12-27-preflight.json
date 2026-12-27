@@ -1,0 +1,94 @@
+{
+  "started_at": "2026-12-27T13:11:35.579307Z",
+  "contract_version": "2.0.3",
+  "checkout": "/Users/tedtschopp/Developer/yesterdai-publisher",
+  "checks": [
+    {
+      "command": [
+        "/Users/tedtschopp/Developer/yesterdai-publisher/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests"
+      ],
+      "started_at": "2026-12-27T13:11:35.579509Z",
+      "completed_at": "2026-12-27T13:11:36.131500Z",
+      "exit_code": 0,
+      "passed": true,
+      "log": "/private/tmp/yesterdai-20261227/preflight-1.log",
+      "output": "................................................\n----------------------------------------------------------------------\nRan 48 tests in 0.433s\n\nOK\n{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T12:00:00Z\"}\n{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T13:00:00Z\"}\n"
+    },
+    {
+      "command": [
+        "/Users/tedtschopp/Developer/yesterdai-publisher/.venv/bin/python",
+        "scripts/publish.py",
+        "validate"
+      ],
+      "started_at": "2026-12-27T13:11:36.131950Z",
+      "completed_at": "2026-12-27T13:11:36.524087Z",
+      "exit_code": 0,
+      "passed": true,
+      "log": "/private/tmp/yesterdai-20261227/preflight-2.log",
+      "output": "Validated 51 editions and 162 complete researched stories.\n"
+    },
+    {
+      "command": [
+        "ruby",
+        "-S",
+        "bundle",
+        "exec",
+        "jekyll",
+        "build",
+        "--strict_front_matter"
+      ],
+      "started_at": "2026-12-27T13:11:36.524210Z",
+      "completed_at": "2026-12-27T13:11:37.433661Z",
+      "exit_code": 0,
+      "passed": true,
+      "log": "/private/tmp/yesterdai-20261227/preflight-3.log",
+      "output": "Configuration file: /Users/tedtschopp/Developer/yesterdai-publisher/_config.yml\n            Source: /Users/tedtschopp/Developer/yesterdai-publisher\n       Destination: /Users/tedtschopp/Developer/yesterdai-publisher/_site\n Incremental build: disabled. Enable with --incremental\n      Generating... \n                    done in 0.58 seconds.\n Auto-regeneration: disabled. Use --watch to enable.\n"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "index"
+      ],
+      "started_at": "2026-12-27T13:11:37.433871Z",
+      "completed_at": "2026-12-27T13:11:38.119297Z",
+      "exit_code": 0,
+      "passed": true,
+      "log": "/private/tmp/yesterdai-20261227/preflight-4.log",
+      "output": "\n> index\n> pagefind --site _site --glob 'articles/**/index.html'\n\n\nRunning Pagefind v1.5.2 (Extended)\nRunning from: \"/Users/tedtschopp/Developer/yesterdai-publisher\"\nSource:       \"_site\"\nOutput:       \"_site/pagefind\"\n\n[Walking source directory]\nFound 162 files matching articles/**/index.html\n\n[Parsing files]\nFound a data-pagefind-body element on the site.\n↳ Ignoring pages without this tag.\n\n[Reading languages]\nDiscovered 1 language: en\n\n[Building search indexes]\nTotal: \n  Indexed 1 language\n  Indexed 162 pages\n  Indexed 5542 words\n  Indexed 2 filters\n  Indexed 0 sorts\n\nFinished in 0.107 seconds\nnpm notice\nnpm notice New major version of npm available! 11.13.0 -> 12.2.3\nnpm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3\nnpm notice To update run: npm install -g npm@12.2.3\nnpm notice\n"
+    },
+    {
+      "command": [
+        "/Users/tedtschopp/Developer/yesterdai-publisher/.venv/bin/python",
+        "scripts/check_site.py"
+      ],
+      "started_at": "2026-12-27T13:11:38.119538Z",
+      "completed_at": "2026-12-27T13:11:39.365986Z",
+      "exit_code": 0,
+      "passed": true,
+      "log": "/private/tmp/yesterdai-20261227/preflight-5.log",
+      "output": "Checked 226 HTML pages, internal links, accessibility metadata, feeds, and sitemap; 6.8 MB.\n"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "test:smoke"
+      ],
+      "started_at": "2026-12-27T13:11:39.366146Z",
+      "completed_at": "2026-12-27T13:11:39.570397Z",
+      "exit_code": 0,
+      "passed": true,
+      "log": "/private/tmp/yesterdai-20261227/preflight-6.log",
+      "output": "\n> test:smoke\n> node --test tests/js/*.test.mjs && node scripts/publication-smoke.mjs\n\n✔ an untouched visit loads the shared runtime once, idle API true (1.234042ms)\n✔ an untouched visit loads the shared runtime once, idle API false (0.583208ms)\n✔ early interaction and navigation do not double-load analytics (0.833042ms)\n✔ interaction during the idle wait takes priority and runs only once (0.225583ms)\n✔ the current edition stays quiet and the prior one gets a grace period (26.498ms)\n✔ the seven-am deadline follows both DST transitions (0.404375ms)\n✔ midnight does not warn about an edition that is not due yet (0.197417ms)\n✔ recent successful checks stay quiet even if the content was unchanged (0.143125ms)\nℹ tests 8\nℹ suites 0\nℹ pass 8\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 68.543292\nStatic publication smoke passed: client syntax, stable search identities, Pagefind bundle, and pinned fonts.\nInteractive browser, accessibility, and visual checks run as the GitHub deployment gate.\n"
+    }
+  ],
+  "complete": true,
+  "passed": true,
+  "completed_at": "2026-12-27T13:11:39.570571Z"
+}

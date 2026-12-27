@@ -1,0 +1,205 @@
+{
+  "recorded_at": "2026-12-27T13:11:18.833946Z",
+  "editions": [
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+  ],
+  "articles": [
+    {
+      "edition_date": "2026-12-20",
+      "article_id": "art_fc275cc38c1af103",
+      "file": "_articles/worley-ai-power-and-construction-constraints.md",
+      "title": "Worley Puts AI Power Plans Against Construction Constraints",
+      "story_key": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power",
+      "body_words": 306,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-20",
+      "article_id": "art_da8a37e0b4973d67",
+      "file": "_articles/mitnc-license-anthropic-exclusion-and-tool-use.md",
+      "title": "MITNC Adds an Anthropic Exclusion to MIT-Style Terms",
+      "story_key": "https://github.com/the-shop/mitnc",
+      "body_words": 300,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-20",
+      "article_id": "art_3f9a7d1004fd9bbb",
+      "file": "_articles/updive-windows-desktop-control-and-stop-conditions.md",
+      "title": "UpDive Brings Windows Desktop Actions Into Antigravity",
+      "story_key": "https://github.com/DrCarmine/UpDive",
+      "body_words": 304,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-21",
+      "article_id": "art_1ad4e3ad81c65266",
+      "file": "_articles/cedar-policy-compilation-and-runtime-evidence.md",
+      "title": "A Cedar Policy Study Tests the Runtime Evidence Behind Authorization",
+      "story_key": "https://arxiv.org/abs/2612.29911",
+      "body_words": 309,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-21",
+      "article_id": "art_c7f43032efa6efc8",
+      "file": "_articles/orchelio-routing-cost-and-data-boundaries.md",
+      "title": "Orchelio Tests Model Routing With a Narrower Data Boundary",
+      "story_key": "https://arxiv.org/abs/2612.29874",
+      "body_words": 307,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-21",
+      "article_id": "art_45a3b6636388143c",
+      "file": "_articles/newslabs-evaluation-and-unflagged-errors.md",
+      "title": "NewsLabs Puts Confirmed Errors Beside Writing Time and Cost",
+      "story_key": "https://arxiv.org/abs/2612.30496",
+      "body_words": 315,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-22",
+      "article_id": "art_9935b53850acd722",
+      "file": "_articles/voyager-partner-access-and-total-engineering-work.md",
+      "title": "OpenAI Voyager Links Partner Access to Specific Engineering Work",
+      "story_key": "https://openai.com/index/voyager",
+      "body_words": 331,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-22",
+      "article_id": "art_96f349ad0804e67b",
+      "file": "_articles/claude-5-6-trials-and-tool-access.md",
+      "title": "Claude 5.6 Trials Expose the Tools Behind the Output",
+      "story_key": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "body_words": 329,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-22",
+      "article_id": "art_40d29be0e1bafae6",
+      "file": "_articles/manufacturing-ontology-and-output-formatting.md",
+      "title": "A Manufacturing Study Separates Domain Knowledge From Output Formatting",
+      "story_key": "https://arxiv.org/abs/2612.34915",
+      "body_words": 331,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-23",
+      "article_id": "art_e60c249c3f8a0ed8",
+      "file": "_articles/metr-agent-monitoring-and-human-intervention.md",
+      "title": "METR Finds Gaps Between Agent Monitoring and Human Intervention",
+      "story_key": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "body_words": 225,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-23",
+      "article_id": "art_c05100c725de54f9",
+      "file": "_articles/google-daily-agent-feedback-and-training-tasks.md",
+      "title": "Google Turns Daily Agent Failures Into Training Tasks",
+      "story_key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "body_words": 254,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-23",
+      "article_id": "art_2a519ed88fc78ce2",
+      "file": "_articles/mistral-discovery-research-access-and-reusable-tools.md",
+      "title": "Mistral Discovery Puts Research Access Beside Scientific Ambition",
+      "story_key": "https://mistral.ai/news/mistral-discovery",
+      "body_words": 265,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-24",
+      "article_id": "art_33feba626016353e",
+      "file": "_articles/verification-shortlists-and-shared-evidence-cost.md",
+      "title": "Shortlisting Claims Leaves Much of the Verification Bill Intact",
+      "story_key": "https://arxiv.org/abs/2612.37895",
+      "body_words": 290,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-24",
+      "article_id": "art_11293d62af0856a6",
+      "file": "_articles/decision-assistants-reader-forecasts-and-human-benefit.md",
+      "title": "Decision Assistants Learn From the Consequences Readers Predict",
+      "story_key": "https://arxiv.org/abs/2612.37771",
+      "body_words": 295,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-24",
+      "article_id": "art_8d342bf7cf0a5a05",
+      "file": "_articles/tool-use-budgets-and-unnecessary-calls.md",
+      "title": "A Tool Budget Reveals Costs That Accuracy Conceals",
+      "story_key": "https://arxiv.org/abs/2612.38889",
+      "body_words": 303,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-25",
+      "article_id": "art_f112374a786ee4e4",
+      "file": "_articles/mars-serving-stack-search-and-real-capacity-cost.md",
+      "title": "MARS Finds Serving Savings by Searching the Whole Stack",
+      "story_key": "https://arxiv.org/abs/2612.40066",
+      "body_words": 294,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-25",
+      "article_id": "art_7093ce2c76b1e483",
+      "file": "_articles/outcome-rewards-permission-checks-and-rare-denials.md",
+      "title": "Outcome Rewards Can Leave Permission Checks Unlearned",
+      "story_key": "https://arxiv.org/abs/2612.40924",
+      "body_words": 308,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-25",
+      "article_id": "art_d65b6965c0b149e6",
+      "file": "_articles/agent-handoffs-topic-recall-and-decision-changes.md",
+      "title": "Agent Handoffs Can Change Decisions While Preserving Topic Recall",
+      "story_key": "https://arxiv.org/abs/2612.40097",
+      "body_words": 312,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-26",
+      "article_id": "art_1bb7eec51b988618",
+      "file": "_articles/ai-discovery-and-mobile-patch-delivery.md",
+      "title": "AI Discovery Puts Mobile Patch Delivery Under Pressure",
+      "story_key": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
+      "body_words": 291,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-26",
+      "article_id": "art_8ae9d19bb01e63ea",
+      "file": "_articles/ai-attack-speed-and-familiar-identity-controls.md",
+      "title": "AI Attack Reports Keep Identity Controls in View",
+      "story_key": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "body_words": 307,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-26",
+      "article_id": "art_d7c2e93309688447",
+      "file": "_articles/ai-hiring-judgment-and-evidence-of-correction.md",
+      "title": "Hiring Leaders Ask How Candidates Caught an AI Mistake",
+      "story_key": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "body_words": 306,
+      "complete_body_reviewed": true
+    }
+  ],
+  "complete_body_count": 21,
+  "deduplication": "Read all 21 complete bodies, December 20–26. A new gateway overflow policy, a newly published PR cost-audit tool and a new week-long widget trial are distinct developments. Earlier Orchelio routing, METR monitoring, permission training and Claude creative-tool trials are not republished or divided into extra stories. No repeated source URL or development, and no update_of required."
+}

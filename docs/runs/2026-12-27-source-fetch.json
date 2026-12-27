@@ -1,0 +1,676 @@
+{
+  "recorded_at": "2026-12-27T13:11:18.833946Z",
+  "records": [
+    {
+      "name": "anthropic-research",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "checked_at": "2026-12-27T13:01:47.253021+00:00",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "sha256": "835a61000b984032e9de7760c73d77033e6e464baccfdf32f2a4126636b0cce9",
+      "text_chars": 48975,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-21T00:00:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-22T16:46:53.780Z"
+        },
+        {
+          "datetime": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "name": "chase",
+      "url": "https://fortune.com/2026/12/26/chris-stang-chase-infatuation-ai-agents-instinct-jpmorgan/",
+      "checked_at": "2026-12-27T13:01:46.770874+00:00",
+      "status": 200,
+      "final_url": "https://fortune.com/2026/12/26/chris-stang-chase-infatuation-ai-agents-instinct-jpmorgan/",
+      "sha256": "96e2ba98e8b0784409e462f14d85c8763943b2e5a7f870c857d7b48582a910c4",
+      "text_chars": 9502,
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Nick Lichtenberg"
+        }
+      ]
+    },
+    {
+      "name": "cherny",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "checked_at": "2026-12-27T13:01:47.210682+00:00",
+      "status": 200,
+      "final_url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "sha256": "f8bb1fc4b8e494c271fd37b4351231380ef0da3dd345ecb53605b0d757a04b86",
+      "text_chars": 10256,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-21T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "citations",
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "checked_at": "2026-12-27T13:04:41.178411+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "sha256": "2edcf274b09fdcef80994a2f5b5d4aac1a9a60794cbb130afbbc417ee924ce5e",
+      "text_chars": 4729,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-26T11:32:50+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Manuel Uth"
+        },
+        {
+          "datetime": "2026-12-26T12:32:50+01:00"
+        },
+        {
+          "datetime": "2026-05-26T14:36:11+02:00"
+        },
+        {
+          "datetime": "2026-03-08T10:00:25+01:00"
+        },
+        {
+          "datetime": "2026-01-22T14:30:00+01:00"
+        }
+      ]
+    },
+    {
+      "name": "claude",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "checked_at": "2026-12-27T13:01:47.082937+00:00",
+      "status": 200,
+      "final_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "sha256": "7c54e79e269c15950f66fdc0003fdcf311063d0c83b05e82ca1e0ac3e9322618",
+      "text_chars": 43993,
+      "metadata": [
+        {
+          "datetime": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "name": "clones",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "checked_at": "2026-12-27T13:04:41.178338+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "sha256": "8818ac1e7b9d407af5c858e9748ce8d83f1631a9c635fe5dff43c0eace6a5fae",
+      "text_chars": 1478,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-26T08:12:33+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-26T08:13:42+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Jonathan Kemper"
+        },
+        {
+          "datetime": "2026-12-26T09:12:33+01:00"
+        }
+      ]
+    },
+    {
+      "name": "deepmind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "checked_at": "2026-12-27T13:01:47.096331+00:00",
+      "status": 200,
+      "final_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sha256": "9cf2eb19b34f1baace7ff670b0c9ac0eb8626af0e99065d6e9bdc649bc24a6d5",
+      "text_chars": 23822,
+      "metadata": []
+    },
+    {
+      "name": "DeepTrainer 0.8.1 Community Research Preview",
+      "url": "https://api.github.com/repos/bulyaki/DeepTrainer/releases/494539743"
+    },
+    {
+      "name": "deeptrainer",
+      "url": "https://deeptrainer.com",
+      "checked_at": "2026-12-27T13:04:41.178241+00:00",
+      "status": 200,
+      "final_url": "https://deeptrainer.com",
+      "sha256": "08e92dd21080bb0030a551913074b07356734dcd4e08474c06916362f3f662f9",
+      "text_chars": 6559,
+      "metadata": []
+    },
+    {
+      "name": "epoch",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "checked_at": "2026-12-27T13:01:46.724964+00:00",
+      "status": 200,
+      "final_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "sha256": "ec2bf10f72d01285199143cf06a870cca31ec021d5a75bb3fc2a054c92f29397",
+      "text_chars": 21372,
+      "metadata": [
+        {
+          "property": "pagefind:authors",
+          "content": "Avery Yen"
+        },
+        {
+          "property": "pagefind:date",
+          "content": "Tue Dec 22 2026 00:00:00 GMT+0000 (Coordinated Universal Time)"
+        },
+        {
+          "property": "pagefind:date",
+          "content": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index."
+        },
+        {
+          "property": "article:author",
+          "content": "Avery Yen"
+        }
+      ]
+    },
+    {
+      "name": "finance",
+      "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
+      "checked_at": "2026-12-27T13:01:46.725636+00:00",
+      "status": 200,
+      "final_url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
+      "sha256": "da6c43a528f41de2c57672f2568ffce8e462e8fd16ac7eedc931b21ca407bca5",
+      "text_chars": 7716,
+      "metadata": [
+        {
+          "property": "og:description",
+          "content": "How Inspired Entertainment reduced integration development from 8 weeks to 1 week       A special thank you to Simon Twigg, CTO of Inspired Entertainment, and Trace Wax, Head of AI Engineering at Barefoot Coders, for partnering to bring this incredible story to life!\"  Problem At Inspired Entertainment, our core technology is processing the secure financial transactions that power the global online betting industry. Our centralized platform, the Remote Gaming Server (RGS), handles real-time wall..."
+        },
+        {
+          "name": "twitter:description",
+          "content": "How Inspired Entertainment reduced integration development from 8 weeks to 1 week       A special thank you to Simon Twigg, CTO of Inspired Entertainment, and Trace Wax, Head of AI Engineering at Barefoot Coders, for partnering to bring this incredible story to life!\"  Problem At Inspired Entertainment, our core technology is processing the secure financial transactions that power the global online betting industry. Our centralized platform, the Remote Gaming Server (RGS), handles real-time wall..."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-07-20T19:24:56+00:00"
+        },
+        {
+          "content": "2026-07-20T19:24:56Z"
+        },
+        {
+          "datetime": "2026-07-20T19:24:56Z"
+        },
+        {
+          "content": "2026-07-20T19:54:59Z"
+        }
+      ]
+    },
+    {
+      "name": "guardian-economy",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "checked_at": "2026-12-27T13:01:46.886582+00:00",
+      "status": 200,
+      "final_url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "sha256": "f58ba0774eddbacbd2d02d2bb8ae129fc1390aa88edc26ebd8ce1668bb7c5e7a",
+      "text_chars": 9959,
+      "metadata": [
+        {
+          "property": "article:author",
+          "content": "https://www.theguardian.com/profile/eduardo-porter"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-26T15:58:31.000Z"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-26T13:00:23.000Z"
+        }
+      ]
+    },
+    {
+      "name": "intel",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "checked_at": "2026-12-27T13:01:46.725681+00:00",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
+    },
+    {
+      "name": "kimi",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "checked_at": "2026-12-27T13:01:47.196281+00:00",
+      "status": 200,
+      "final_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "sha256": "1dbfe5305c133a7eff72cc84d11ba10ba5ff499fe9b434f0752e05cc83b402c7",
+      "text_chars": 5422,
+      "metadata": [
+        {
+          "name": "msvalidate.01",
+          "content": "38E0A3C40C0983D8FED5BD0B59E78653"
+        }
+      ]
+    },
+    {
+      "name": "miser-blog-feed",
+      "url": "https://rajeev.me/rss.xml",
+      "checked_at": "2026-12-27T13:02:56.622059+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "miser",
+      "url": "https://rajeev.me/writing/miser-dlp-ai-gateway",
+      "checked_at": "2026-12-27T13:01:46.725424+00:00",
+      "status": 200,
+      "final_url": "https://rajeev.me/writing/miser-dlp-ai-gateway",
+      "sha256": "6cb66c57bcceea2abd50329abebefd39f43223178013fd0d2b7ac270ce94501b",
+      "text_chars": 51,
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Rajeev Bharshetty"
+        }
+      ]
+    },
+    {
+      "name": "mistral",
+      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+      "checked_at": "2026-12-27T13:03:59.761843+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+      "sha256": "b6d0f7d5a9e5414584e1a2f4c44401279baaf369758cd095fdad751bb37cb682",
+      "text_chars": 2533,
+      "metadata": [
+        {
+          "name": "description",
+          "content": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index."
+        },
+        {
+          "property": "og:title",
+          "content": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update"
+        },
+        {
+          "property": "og:description",
+          "content": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index."
+        },
+        {
+          "property": "og:url",
+          "content": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-26T09:34:13+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-26T09:39:15+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Jonathan Kemper"
+        },
+        {
+          "datetime": "2026-12-26T10:34:13+01:00"
+        },
+        {
+          "datetime": "2026-12-18T12:49:29+01:00"
+        },
+        {
+          "datetime": "2026-11-18T15:40:52+01:00"
+        },
+        {
+          "datetime": "2026-01-27T17:54:46+01:00"
+        }
+      ]
+    },
+    {
+      "name": "mollick",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "checked_at": "2026-12-27T13:01:47.013080+00:00",
+      "status": 200,
+      "final_url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "sha256": "8312d7e7ac85eefef23045b33b295a0be2b74958d54d0363a44bec0fa2a3abb8",
+      "text_chars": 15290,
+      "metadata": [
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-22T02:50:38.643Z"
+        },
+        {
+          "name": "author",
+          "content": "Ethan Mollick"
+        },
+        {
+          "datetime": "2026-12-21T19:38:51.444Z"
+        }
+      ]
+    },
+    {
+      "name": "netflix",
+      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+      "checked_at": "2026-12-27T13:01:46.949015+00:00",
+      "status": 200,
+      "final_url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+      "sha256": "360d130e5aa7f68632956b956fda13b10000f1748ae27bfb5fc08b20f7f310c2",
+      "text_chars": 7679,
+      "metadata": [
+        {
+          "content": "private,no-cache,no-store,must-revalidate"
+        }
+      ]
+    },
+    {
+      "name": "oecd",
+      "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+      "checked_at": "2026-12-27T13:03:59.762343+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "pangram",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "checked_at": "2026-12-27T13:01:46.725528+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "sha256": "803b1687b6bf6daabc53b5a69a3e052ca4c2ad342776e47fc7cc94a5bbac5c48",
+      "text_chars": 5528,
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-27T09:50:42+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-27T09:51:55+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Matthias Bastian"
+        },
+        {
+          "datetime": "2026-12-27T10:50:42+01:00"
+        },
+        {
+          "datetime": "2026-12-06T12:44:43+01:00"
+        },
+        {
+          "datetime": "2026-11-18T17:09:08+01:00"
+        },
+        {
+          "datetime": "2026-09-03T20:07:26+02:00"
+        }
+      ]
+    },
+    {
+      "name": "prburn",
+      "url": "https://api.github.com/repos/BlackBadHope/prburn"
+    },
+    {
+      "name": "prburn",
+      "url": "https://prburn.pages.dev/",
+      "checked_at": "2026-12-27T13:04:41.177670+00:00",
+      "status": 200,
+      "final_url": "https://prburn.pages.dev/",
+      "sha256": "741c1b8d8cc288592d73bdbdb3808e20f92974debf47aca2460434f9f707f5df",
+      "text_chars": 4123,
+      "metadata": []
+    },
+    {
+      "name": "public-opinion",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "checked_at": "2026-12-27T13:03:59.762272+00:00",
+      "status": 200,
+      "final_url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "sha256": "411cfdb5774828a8afa930321243343417719a31037de690de527b1f35d6a730",
+      "text_chars": 4822,
+      "metadata": [
+        {
+          "property": "article:author",
+          "content": "https://www.theguardian.com/profile/jonhenley"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-26T08:10:29.000Z"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-26T08:08:11.000Z"
+        }
+      ]
+    },
+    {
+      "name": "puzzles",
+      "url": "https://adventofpuzzles.io/blog/25-days-advent-of-puzzles",
+      "checked_at": "2026-12-27T13:04:41.178174+00:00",
+      "status": 200,
+      "final_url": "https://adventofpuzzles.io/blog/25-days-advent-of-puzzles",
+      "sha256": "a592f7a772a90f0488605c2206940d0f04cd863fe31d798299fa7c7dd09eefed",
+      "text_chars": 9269,
+      "metadata": []
+    },
+    {
+      "name": "red-lines",
+      "url": "https://en.andros.dev/blog/fa345c8b/my-red-lines-for-coding-with-ai/",
+      "checked_at": "2026-12-27T13:01:46.725586+00:00",
+      "status": 200,
+      "final_url": "https://en.andros.dev/blog/fa345c8b/my-red-lines-for-coding-with-ai/",
+      "sha256": "27ac599b4e793efe8a2b19a14cc7f181498fc1ef5794fd3b58671ef29aa944cb",
+      "text_chars": 6137,
+      "metadata": [
+        {
+          "datetime": "2026-12-23T22:02:03.080675+01:00"
+        },
+        {
+          "datetime": "2026-12-23T19:23:33.740967+01:00"
+        },
+        {
+          "datetime": "2026-03-23T15:57:07+01:00"
+        },
+        {
+          "datetime": "2026-11-23T16:53:08.895108+01:00"
+        },
+        {
+          "datetime": "2026-07-14T08:06:15+02:00"
+        }
+      ]
+    },
+    {
+      "name": "type-primary",
+      "url": "https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time",
+      "checked_at": "2026-12-27T13:02:56.621972+00:00",
+      "status": 200,
+      "final_url": "https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time",
+      "sha256": "5666b4c7caa210814bb466924528863a044dc07dfbd72d12173d892122cb20a9",
+      "text_chars": 33203,
+      "metadata": [
+        {
+          "name": "description",
+          "content": "Type errors took under 1% of our coding agents' time. In three public benchmarks, TypeScript fixes scored no higher than plain JavaScript ones, and adding Sorbet or RBS to a Rails app left the solve rate unchanged."
+        },
+        {
+          "name": "twitter:title",
+          "content": "Type errors cost our coding agents under 1% of their time—Martian Chronicles, Evil Martians’ team blog"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Type errors took under 1% of our coding agents' time. In three public benchmarks, TypeScript fixes scored no higher than plain JavaScript ones, and adding Sorbet or RBS to a Rails app left the solve rate unchanged."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://evilmartians.com/social-cards/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time.jpg"
+        },
+        {
+          "property": "og:title",
+          "content": "Type errors cost our coding agents under 1% of their time—Martian Chronicles, Evil Martians’ team blog"
+        },
+        {
+          "property": "og:url",
+          "content": "https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time"
+        },
+        {
+          "property": "og:image",
+          "content": "https://evilmartians.com/social-cards/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time.jpg"
+        },
+        {
+          "property": "og:description",
+          "content": "Type errors took under 1% of our coding agents' time. In three public benchmarks, TypeScript fixes scored no higher than plain JavaScript ones, and adding Sorbet or RBS to a Rails app left the solve rate unchanged."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-11-24"
+        },
+        {
+          "name": "author",
+          "content": "Irina Nazarova"
+        },
+        {
+          "content": "Type errors cost our coding agents under 1% of their time—Martian Chronicles, Evil Martians’ team blog"
+        },
+        {
+          "content": "Type errors took under 1% of our coding agents' time. In three public benchmarks, TypeScript fixes scored no higher than plain JavaScript ones, and adding Sorbet or RBS to a Rails app left the solve rate unchanged."
+        },
+        {
+          "content": "https://evilmartians.com/social-cards/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time.jpg"
+        },
+        {
+          "datetime": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "name": "types",
+      "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/",
+      "checked_at": "2026-12-27T13:01:46.928995+00:00",
+      "status": 200,
+      "final_url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/",
+      "sha256": "f08b1d306bd7444a1e34302c08c5df24266e6f9fdbeacc30b2f8dec8d412c290",
+      "text_chars": 7272,
+      "metadata": [
+        {
+          "content": "private,no-cache,no-store,must-revalidate"
+        },
+        {
+          "name": "description",
+          "content": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not exten"
+        },
+        {
+          "property": "og:description",
+          "content": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast their assumptions regarding coding agents with the available evidence."
+        },
+        {
+          "name": "twitter:description",
+          "content": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast their assumptions regarding coding agents with the available evidence."
+        }
+      ]
+    },
+    {
+      "name": "widget",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "checked_at": "2026-12-27T13:01:46.916849+00:00",
+      "status": 200,
+      "final_url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "sha256": "14cf68e4b83e4f0d14d75677fb50bd343e13df8651a4495e0b34aa2c381aba6f",
+      "text_chars": 4719,
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Reece Rogers"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-27T10:30:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-27T10:30:00.000Z"
+        },
+        {
+          "property": "article:author",
+          "content": "Reece Rogers"
+        }
+      ]
+    },
+    {
+      "name": "world",
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "checked_at": "2026-12-27T13:04:41.178289+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "sha256": "13d85cc6f1d8e1775060ce59ea467be078cdf3412271c789865565e0e5929a09",
+      "text_chars": 1464,
+      "metadata": [
+        {
+          "name": "description",
+          "content": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability."
+        },
+        {
+          "property": "og:description",
+          "content": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-27T09:54:10+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-27T10:42:02+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Jonathan Kemper"
+        },
+        {
+          "datetime": "2026-12-27T10:54:10+01:00"
+        }
+      ]
+    },
+    {
+      "name": "xda",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "checked_at": "2026-12-27T13:02:56.621485+00:00",
+      "status": 200,
+      "final_url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "sha256": "da6db90f20e3c10db1e8609784357fc3ed1b08fc23468ea7739383e3f841a3d1",
+      "text_chars": 189429,
+      "metadata": [
+        {
+          "name": "description",
+          "content": "Pangram has a lot of failure modes, and none of them are to do with authorship."
+        },
+        {
+          "property": "og:description",
+          "content": "Pangram has a lot of failure modes, and none of them are to do with authorship."
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-21T15:30:17Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-21T15:30:17Z"
+        },
+        {
+          "property": "article:author",
+          "content": "Adam Conway"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Pangram has a lot of failure modes, and none of them are to do with authorship."
+        },
+        {
+          "datetime": "2026-12-21T15:30:17Z"
+        }
+      ]
+    }
+  ],
+  "external_evidence_directory": "/private/tmp/yesterdai-20261227",
+  "additional_primary_evidence": {
+    "miser_commit_api": "miser-commit-api.json",
+    "miser_pinned_docs": "miser-dlp.md",
+    "prburn_repository": "prburn-repo.json",
+    "prburn_history": "prburn-commits.json",
+    "original_launch": "prburn-post.json",
+    "launch_profile": "prburn-author.json",
+    "deeptrainer_release": "deeptrainer-release.json"
+  },
+  "note": "HTTP 200 is not proof of complete access. Raw temporary HTML, text, API receipts and code stay outside Git. Only relevant pinned DLP sections were reviewed, not the whole exhaustive reference. Publicly dead PRBurn comment contains no evidence."
+}

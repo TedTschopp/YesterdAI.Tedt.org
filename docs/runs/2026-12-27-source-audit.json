@@ -1,0 +1,187 @@
+{
+  "recorded_at": "2026-12-27T13:11:18.833946Z",
+  "contract_version": "2.0.3",
+  "cutoff": "2026-12-27T05:00:00-08:00",
+  "window_start": "2026-12-26T01:00:00Z",
+  "feeds_succeeded": true,
+  "feed_counts": {
+    "curated": 236,
+    "top": 200
+  },
+  "assessed_candidates": 27,
+  "selection_counts": {
+    "selected": 3,
+    "outside_window": 11,
+    "older_underlying_development": 2,
+    "original_date_or_update_unverified": 4,
+    "incomplete_source": 2,
+    "unselected_primary_not_verified": 3,
+    "eligible_unselected": 2
+  },
+  "assessments": [
+    {
+      "name": "miser",
+      "url": "https://github.com/rshetty/miser",
+      "decision": "selected",
+      "reason": "GitHub commit API verifies substantive queue change da56fa0 at 2026-12-27T07:13:33Z, with matching author and committer clocks. The repository was last pushed at 12:57:23Z, before the 13:00Z cutoff. Pinned DLP documentation and changed implementation were inspected. This is a new overflow policy, not a claim that the August-created gateway launched today. The feed blog was a JavaScript shell; no article content was inferred from it."
+    },
+    {
+      "name": "prburn",
+      "url": "https://github.com/BlackBadHope/prburn",
+      "decision": "selected",
+      "reason": "Original Show HN item 51070856 was submitted by Integrityo at Unix 1798350969 / 2026-12-27T05:56:09Z, confirmed by Firebase and Algolia APIs. Its URL is the discovery URL. The author profile links BlackBadHope; that public repository identifies the same homepage, was created today at 05:22:24Z and pushed at 05:38:16Z. Pinned implementation bf8352a and README substantiate the methodology. Commit clock 05:31:22Z is retained separately from public announcement. A dead child comment provides no publication evidence and was not used."
+    },
+    {
+      "name": "widget",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "decision": "selected",
+      "reason": "Original WIRED NewsArticle JSON-LD and article:published_time agree at 2026-12-27T10:30:00.000Z; modification is identical. Complete original article and its structured articleBody read. Reece Rogers reports a new week of trials. The earlier December product launch is background, not redated as a new release, and his experiences are never assigned to Ted or the publication."
+    },
+    {
+      "name": "mollick",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "decision": "outside_window",
+      "reason": "Original visible and structured publication December 21, 19:38:51Z; modified December 22. December 23 curated placeholder is not a new clock."
+    },
+    {
+      "name": "claude",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "decision": "outside_window",
+      "reason": "Official visible December 21 launch, already represented in the prior week. No later substantive launch verified."
+    },
+    {
+      "name": "cherny",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "decision": "outside_window",
+      "reason": "Publisher metadata and JSON-LD original and modification December 21 00:00Z."
+    },
+    {
+      "name": "anthropic-research",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "decision": "outside_window",
+      "reason": "Original December 21 00:00Z, modification December 22 16:46:53Z. Both precede window."
+    },
+    {
+      "name": "epoch",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "decision": "outside_window",
+      "reason": "Publisher visible original December 22 and pagefind date December 22 UTC. Ranked December 26 discovery does not renew the analysis."
+    },
+    {
+      "name": "red-lines",
+      "url": "https://en.andros.dev/blog/fa345c8b/my-red-lines-for-coding-with-ai/",
+      "decision": "outside_window",
+      "reason": "Original time element December 23 22:02:03+01:00, before window."
+    },
+    {
+      "name": "finance",
+      "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
+      "decision": "outside_window",
+      "reason": "Google forum article:published_time and visible original July 20 19:24:56Z, with July modification. December 27 feed date is discovery."
+    },
+    {
+      "name": "type-primary",
+      "url": "https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time",
+      "decision": "outside_window",
+      "reason": "Original Evil Martians November 24, corroborated by visible date, meta and time tag. December 27 InfoQ coverage cannot renew the underlying study."
+    },
+    {
+      "name": "xda",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "decision": "outside_window",
+      "reason": "Original XDA publication and modification December 21 15:30:17Z. December 27 secondary Pangram coverage adds no verified new test."
+    },
+    {
+      "name": "intel",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "decision": "outside_window",
+      "reason": "Direct fetch had a certificate validation failure and was not weakened or retried insecurely. Web reader independently displays official original December 23; no new substantive update verified."
+    },
+    {
+      "name": "deeptrainer",
+      "url": "https://deeptrainer.com",
+      "decision": "outside_window",
+      "reason": "Official releases API gives v0.8.1 December 23 12:21:07Z and v0.8.0 December 23 12:08:13Z. Latest main commit December 24 08:30:26Z. New December 27 Show HN discovery does not renew those releases."
+    },
+    {
+      "name": "pangram",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "decision": "older_underlying_development",
+      "reason": "Secondary report original December 27 is eligible as a page, but its XDA investigation is December 21. No later substantive test or vendor response verified."
+    },
+    {
+      "name": "types",
+      "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/",
+      "decision": "older_underlying_development",
+      "reason": "InfoQ original December 27 reports a November 24 study. Original study date controls; no new experiment verified."
+    },
+    {
+      "name": "kimi",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "decision": "original_date_or_update_unverified",
+      "reason": "No evidenced original timestamp with timezone in original page/JSON-LD; curated midnight placeholder does not qualify it."
+    },
+    {
+      "name": "deepmind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "decision": "original_date_or_update_unverified",
+      "reason": "Extraction contains extensive navigation, no independently verified in-window publication or substantive update. No reporting derived from this fetch."
+    },
+    {
+      "name": "puzzles",
+      "url": "https://adventofpuzzles.io/blog/25-days-advent-of-puzzles",
+      "decision": "original_date_or_update_unverified",
+      "reason": "New retrospective body includes an as-of December 26 count, but no evidenced original clock and timezone. A data-as-of date alone is not publication evidence."
+    },
+    {
+      "name": "mistral",
+      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+      "decision": "original_date_or_update_unverified",
+      "reason": "December 26 secondary report points to an earlier Mistral X post. The post is inaccessible to the reader; its ID suggests December 24 but is not accepted as publisher date verification. Artificial Analysis live table has no verified new result-release clock. No in-window substantive update established."
+    },
+    {
+      "name": "world",
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "decision": "incomplete_source",
+      "reason": "Original page date is in range but only a short paywalled preview was available. Complete original study/release and its clock were not verified; no reporting derived from preview."
+    },
+    {
+      "name": "clones",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "decision": "incomplete_source",
+      "reason": "Original page date is in range but only a short paywalled preview was available. Complete original study/release and its clock were not verified; no reporting derived from preview."
+    },
+    {
+      "name": "netflix",
+      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+      "decision": "unselected_primary_not_verified",
+      "reason": "Eligible December 26 InfoQ report, but the original conference presentation and any later substantive update were not fully researched. Three stronger distinct supported candidates were selected."
+    },
+    {
+      "name": "citations",
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "decision": "unselected_primary_not_verified",
+      "reason": "Complete secondary body fetched and original university link identified; primary study and release clock not verified. No fake-citation totals imported."
+    },
+    {
+      "name": "public-opinion",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "decision": "unselected_primary_not_verified",
+      "reason": "Eligible original December 26 reporting, but original YouGov release and methods not verified. No survey statistics imported."
+    },
+    {
+      "name": "chase",
+      "url": "https://fortune.com/2026/12/26/chris-stang-chase-infatuation-ai-agents-instinct-jpmorgan/",
+      "decision": "eligible_unselected",
+      "reason": "Eligible December 26 new Fortune interview, complete body read. Selected narrower primary implementation and inspection decisions; no interview claims or quotations reused."
+    },
+    {
+      "name": "guardian-economy",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "decision": "eligible_unselected",
+      "reason": "Eligible December 26 commentary read completely. Linked OECD primary returned 403. Chose inspectable new tools and a new trial rather than reproducing unverified statistics or inferred adoption causes."
+    }
+  ],
+  "selection_outcome": "Three distinct fully supported briefs; zero shortfall. Both feeds used, including verification of the newest curated originals and continued ranked-source research after old originals and incomplete sources were excluded. No exhaustion or quiet-news claim.",
+  "copyright_review": "No reproduced quotations. Reported trial findings are paraphrased compactly; practical evaluation guidance is original. No Fortune, Guardian or secondary Pangram/type-study material reproduced in articles. Source authorship, original clocks and experimental limits preserved."
+}
