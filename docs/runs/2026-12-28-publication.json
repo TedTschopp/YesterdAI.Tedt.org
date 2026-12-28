@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-12-28T13:21:50.438398Z",
+  "contract_version": "2.0.3",
+  "prepared_at": "2026-12-28T13:15:36.030790Z",
+  "first_publicly_deployed_at": "2026-12-28T13:21:08Z",
+  "source_sha": "051761a3c40cef32a752d14055b64bce1cc5bcff",
+  "workflow_run_id": 52303095516,
+  "workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/52303095516",
+  "deployment_id": 8904078235,
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-28/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/mistral-sandbox-confirmation-and-exposure-records/",
+    "https://yesterdai.tedt.org/articles/autosheetbench-model-rankings-and-agent-context/",
+    "https://yesterdai.tedt.org/articles/chip-export-bill-statement-and-enactment-status/"
+  ],
+  "outcome": "published_and_verified",
+  "articles": 3,
+  "article_shortfall": 0,
+  "required_action": "None. All local and hosted gates and exact-content public verification passed. Evidence-only follow-up uses guarded ship and exact-commit verification; its final receipt stays in Scheduled and automation memory without a recursive evidence deployment loop."
+}

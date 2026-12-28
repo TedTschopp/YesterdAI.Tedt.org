@@ -1,0 +1,37 @@
+{
+  "recorded_at": "2026-12-28T13:21:50.437954Z",
+  "first_attempt": {
+    "started_at": "2026-12-28T13:16:46.986141Z",
+    "before_sha": "051761a3c40cef32a752d14055b64bce1cc5bcff",
+    "command": [
+      "/Users/tedtschopp/Developer/yesterdai-publisher/.venv/bin/python",
+      "scripts/publish.py",
+      "ship"
+    ],
+    "label": "content",
+    "completed_at": "2026-12-28T13:16:48.756741Z",
+    "exit_code": 1,
+    "passed": false,
+    "sha": "051761a3c40cef32a752d14055b64bce1cc5bcff",
+    "log": "/private/tmp/yesterdai-20261228/content-ship.log"
+  },
+  "failure": "The temporary bundle shell wrapper did not source scheduled-tools/env.sh in its own interpreter. macOS removed the inherited dynamic-library path, so psych could not load libyaml. Guarded ship stopped at Jekyll before pushing.",
+  "correction": "Reused the established external wrapper, sourcing scheduled-tools/env.sh and setting the local gem path inside that shell before exec ruby -S bundle. No repository script, runtime install, policy or workflow changes.",
+  "retry": {
+    "started_at": "2026-12-28T13:17:25.553393Z",
+    "before_sha": "051761a3c40cef32a752d14055b64bce1cc5bcff",
+    "command": [
+      "/Users/tedtschopp/Developer/yesterdai-publisher/.venv/bin/python",
+      "scripts/publish.py",
+      "ship"
+    ],
+    "label": "content",
+    "completed_at": "2026-12-28T13:17:30.660067Z",
+    "exit_code": 0,
+    "passed": true,
+    "sha": "051761a3c40cef32a752d14055b64bce1cc5bcff",
+    "log": "/private/tmp/yesterdai-20261228/content-ship.log"
+  },
+  "recovered": true,
+  "failed_attempt_log": "From https://github.com/TedTschopp/YesterdAI.Tedt.org\n * branch            main       -> FETCH_HEAD\nCurrent branch codex/yesterdai-publisher is up to date.\nValidated 52 editions and 165 complete researched stories.\n................................................\n----------------------------------------------------------------------\nRan 48 tests in 0.318s\n\nOK\n{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T12:00:00Z\"}\n{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T13:00:00Z\"}\n/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/3.2.0/yaml.rb:3: warning: It seems your ruby installation is missing psych (for YAML output).\nTo eliminate this warning, please install libyaml and reinstall your ruby.\nbundler: failed to load command: jekyll (/Users/tedtschopp/.rbenv/versions/3.2.9/bin/jekyll)\n<internal:/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require': dlopen(/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/3.2.0/arm64-darwin25/psych.bundle, 0x0009): Library not loaded: /opt/homebrew/opt/libyaml/lib/libyaml-0.2.dylib (LoadError)\n  Referenced from: <207843EE-E6BB-34FE-9A61-B8C985F7BF23> /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/3.2.0/arm64-darwin25/psych.bundle\n  Reason: tried: '/opt/homebrew/opt/libyaml/lib/libyaml-0.2.dylib' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/opt/homebrew/opt/libyaml/lib/libyaml-0.2.dylib' (no such file), '/opt/homebrew/opt/libyaml/lib/libyaml-0.2.dylib' (no such file) - /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/3.2.0/arm64-darwin25/psych.bundle\n\tfrom <internal:/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/3.2.0/psych.rb:13:in `<top (required)>'\n\tfrom <internal:/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'\n\tfrom <internal:/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/3.2.0/yaml.rb:4:in `<top (required)>'\n\tfrom <internal:/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'\n\tfrom <internal:/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/safe_yaml-1.0.5/lib/safe_yaml/load.rb:2:in `<top (required)>'\n\tfrom <internal:/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'\n\tfrom <internal:/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/lib/jekyll.rb:34:in `<top (required)>'\n\tfrom <internal:/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'\n\tfrom <internal:/Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems/core_ext/kernel_require.rb>:37:in `require'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/jekyll-4.3.4/exe/jekyll:8:in `<top (required)>'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems.rb:319:in `load'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems.rb:319:in `activate_and_load_bin_path'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/bin/jekyll:25:in `<top (required)>'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli/exec.rb:59:in `load'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli/exec.rb:59:in `kernel_load'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli/exec.rb:23:in `run'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli.rb:456:in `exec'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/vendor/thor/lib/thor/command.rb:28:in `run'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/vendor/thor/lib/thor/invocation.rb:127:in `invoke_command'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/vendor/thor/lib/thor.rb:538:in `dispatch'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli.rb:35:in `dispatch'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/vendor/thor/lib/thor/base.rb:584:in `start'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/cli.rb:29:in `start'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/exe/bundle:28:in `block in <top (required)>'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/lib/bundler/friendly_errors.rb:118:in `with_friendly_errors'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/gems/3.2.0/gems/bundler-2.7.2/exe/bundle:20:in `<top (required)>'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems.rb:319:in `load'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/lib/ruby/site_ruby/3.2.0/rubygems.rb:319:in `activate_and_load_bin_path'\n\tfrom /Users/tedtschopp/.rbenv/versions/3.2.9/bin/bundle:25:in `<main>'\nPublication stopped: Command '('bundle', 'exec', 'jekyll', 'build', '--strict_front_matter')' returned non-zero exit status 1.\n"
+}

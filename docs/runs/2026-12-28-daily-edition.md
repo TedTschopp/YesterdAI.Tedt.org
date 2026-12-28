@@ -22,8 +22,16 @@ The AFP statement is a new December 27 confirmation of a November incident, pres
 
 ## Validation and Publication
 
-Complete editorial checkpoint prepared. All six deterministic stages passed: 48 Python tests, 52 editions and 165 articles, strict Jekyll through ruby -S bundle, 165 indexed articles, 230 HTML pages and eight JavaScript tests plus publication smoke. Local rendered verification passed 1,357 checks across 71 URL targets; homepage main is 323 words. Guarded ship, exact-commit hosted gates and public URL readback remain pending. Actual public publication time is not yet claimed. Last successful site remains protected by required deployment gates. No application, design, fixture, policy, DNS, workflow, schedule or model changes.
+All six deterministic stages passed locally and again in successful guarded ship: **48 Python tests**, **52 editions / 165 complete articles**, strict Jekyll through **ruby -S bundle**, **165** indexed articles, **230** HTML pages, and **eight JavaScript tests plus publication smoke**. Local and public rendered verification each passed **1,357 checks across 71 URL targets**. Homepage main is **323 words**. All **241** original article, edition and image files, including **28** retained image hashes, remain intact.
+
+Content commit **051761a3c40cef32a752d14055b64bce1cc5bcff** was pushed through scripts/publish.py ship without force or conflict. [Build and publish run 52303095516](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/52303095516) passed the required reader/accessibility/responsive, approved visual and shared analytics gates. The pull-request-only performance step was correctly skipped. Exact-SHA Pages deployment **8904078235** completed **2026-12-28T13:21:08Z**, establishing the first actual public deployment. Preparation was **2026-12-28T13:15:36.030790Z**; these clocks remain separate.
+
+Public readback at **2026-12-28T13:21:33.810974Z** verified the edition, all three complete article bodies, headlines and article-specific metadata, direct source links, publication authorship, JSON/RSS original identities/dates, search, sitemap, disclosures, preceding-week content and retained image URLs. Equal-clock feed/search records are compared by stable identity.
+
+The first local ship stopped before pushing when the temporary shell wrapper omitted its own scheduled environment, preventing psych from loading libyaml. Reusing the established wrapper corrected the environment; the complete guarded retry passed. The failure and recovery are recorded separately. No deployment retry, application, design, fixture, policy, DNS, workflow, schedule or model changes. The persistent publisher checkout and dependencies are retained; no temporary or sibling checkout was created. Main remains intact.
+
+The evidence-only follow-up uses the same guarded ship and exact-commit deployment/public verification. Its final receipt remains in Scheduled and automation memory without another evidence-only loop.
 
 ## Scheduled
 
-Prepared three briefs with zero shortfall. Required action: complete full validation, guarded ship and exact-commit/public URL verification. Reuse this checkpoint on retry.
+**Published and verified:** December 28 is live with three briefs, zero shortfall and every required gate passed for the content commit. Required action: **None**. Contract 2.0.3, all 19 assessments and exclusions, original clocks, format decisions, omitted new heroes, preparation and actual first deployment are recorded here and in companion JSON. Preserve this edition on retries; an unchanged fully validated edition is a quiet no-op.
