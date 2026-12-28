@@ -1,0 +1,148 @@
+{
+  "recorded_at": "2026-12-28T13:15:36.030790Z",
+  "contract_version": "2.0.3",
+  "cutoff": "2026-12-28T05:00:00-08:00",
+  "window_start": "2026-12-27T01:00:00Z",
+  "feeds_succeeded": true,
+  "feed_counts": {
+    "curated": 236,
+    "top": 199
+  },
+  "ingestion_exclusions": {
+    "curated": [],
+    "top": [
+      {
+        "id": "sty_5ee6c6baf9971307",
+        "reason": "malformed item fields"
+      }
+    ]
+  },
+  "assessed_candidates": 19,
+  "selection_counts": {
+    "selected": 3,
+    "original_source_unavailable": 5,
+    "original_date_unverified": 4,
+    "outside_window": 3,
+    "eligible_unselected": 1,
+    "substantive_update_unverified": 1,
+    "incomplete_source": 2
+  },
+  "assessments": [
+    {
+      "name": "mistral",
+      "url": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+      "decision": "selected",
+      "reason": "Licensed original AFP report on Sud Radio: Article/WebPage JSON-LD and article:published_time agree at 2026-12-27T18:15:59+00:00; modification 20:50:02Z. The complete wire body identifies AFP and reports a new Sunday company statement, including revoked system credentials and decommissioned sandboxes. It retains November incident dates and the December 24 customer notification. Euronext’s complete Reuters story corroborates the company’s response; its 2026-12-28T02:09:50Z time is separately identified as the syndication clock, not Reuters’s original release time."
+    },
+    {
+      "name": "autosheet",
+      "url": "https://autosheet.com/blog/autosheetbench-now-ranks-ai-models",
+      "decision": "selected",
+      "reason": "Original Talarian/Autosheet BlogPosting JSON-LD and article:published_time agree at 2026-12-27T12:00:00.000Z; dateModified is identical. Complete new post read. It announces a redesigned model-first benchmark page with agent comparisons and a unified frontier, while explicitly using the older December 22 AutosheetBench 2.0.2 run. The benchmark’s original October date and repository’s December 23 release commits are retained as older background, not renewed test clocks."
+    },
+    {
+      "name": "chip",
+      "url": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+      "decision": "selected",
+      "reason": "Truth Social public status API /api/v1/statuses/117860386332225859 identifies realDonaldTrump and created_at 2026-12-27T21:26:13.867Z, with edited_at null. Complete original post read. Axios original JSON-LD/meta gives 21:49:17Z and later modification; Guardian original 2026-12-28T00:39:46Z corroborates. Official GovInfo enrolled S.6088, version ENR dated December 22, was inspected for section 2 license scope and congressional notice. The new development is the Sunday position, not the earlier vote or a claim of enacted law."
+    },
+    {
+      "name": "openai-animation",
+      "url": "https://x.com/OpenAI/status/2135793003688288338",
+      "decision": "original_source_unavailable",
+      "reason": "New curated date is a midnight placeholder. Original X page unavailable to web reader; no original clock or development verified."
+    },
+    {
+      "name": "cyber-compute",
+      "url": "https://x.com/JayaGup10/status/2135850590294970526",
+      "decision": "original_source_unavailable",
+      "reason": "Original X page unavailable to web reader; curated December 28 date is discovery, not an original publication clock."
+    },
+    {
+      "name": "box-bottleneck",
+      "url": "https://x.com/Box/status/2136862292147118390",
+      "decision": "original_source_unavailable",
+      "reason": "Original X page unavailable to web reader; neither the original time nor substantive new material was verified."
+    },
+    {
+      "name": "wedding",
+      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "decision": "original_source_unavailable",
+      "reason": "Direct original 403 and web reader unavailable. December 24 URL is a clue, not accepted timestamp evidence. No claim or reported cause inferred from feed text."
+    },
+    {
+      "name": "magnific",
+      "url": "https://claude.com/customers/magnific",
+      "decision": "original_date_unverified",
+      "reason": "Complete original vendor case study fetched but no date in publication metadata or Article JSON-LD. December 28 curated placeholder cannot establish eligibility."
+    },
+    {
+      "name": "zuora",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "decision": "outside_window",
+      "reason": "Publisher meta, visible date property and modification agree at December 22 15:26:22-08:00. New curated discovery does not renew it."
+    },
+    {
+      "name": "hypersleep",
+      "url": "https://hypersleep.ai/news/energy-per-token/",
+      "decision": "original_date_unverified",
+      "reason": "Original page, Article JSON-LD and time give December 28 only, with no evidenced timezone or exact clock. The entire stated day is not demonstrably inside this window. No 860x claim reproduced."
+    },
+    {
+      "name": "dovilo",
+      "url": "https://dovilo.app/blog/switching-ai-models-without-losing-context/",
+      "decision": "outside_window",
+      "reason": "Original BlogPosting/meta December 22 09:00Z, modified December 23 09:50:17Z; both outside."
+    },
+    {
+      "name": "diodebug",
+      "url": "https://github.com/giulioea/DiodeBug-core",
+      "decision": "outside_window",
+      "reason": "GitHub repository created December 21, last pushed December 23 14:25:47Z. Latest commit 900238b is December 23 14:25:46Z. No later substantive release verified."
+    },
+    {
+      "name": "gulf",
+      "url": "https://www.semafor.com/article/12/28/2026/us-gulf-ties-face-key-test-over-chips",
+      "decision": "eligible_unselected",
+      "reason": "Complete original new report, JSON-LD original December 28 11:44:09Z, modified 12:12:58Z. Supporting July rule fetched. Selected the more immediate new presidential position instead; no new UAE rule or restructuring decision inferred."
+    },
+    {
+      "name": "google-ads",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "decision": "substantive_update_unverified",
+      "reason": "Body includes a December 28 clarification, but the linked original liaison post was not timestamp-verified and other reporting locates the policy announcement December 18–23. Current official policy page still displays August 5, 2025. No new restriction or applicable permission procedure inferred."
+    },
+    {
+      "name": "coordination",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "decision": "incomplete_source",
+      "reason": "Only a short paywalled preview was available. The complete underlying study and its date were not verified; no economic or employment conclusions reproduced."
+    },
+    {
+      "name": "fabr",
+      "url": "https://team-fabr.github.io/fabr/",
+      "decision": "original_date_unverified",
+      "reason": "Homepage fetched and repository identified; original benchmark release clock and complete protocol were not verified. No 98% performance claim reproduced."
+    },
+    {
+      "name": "royalsociety",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "decision": "original_source_unavailable",
+      "reason": "Certificate validation failed; no insecure retry. Original publication time and complete essay not verified."
+    },
+    {
+      "name": "sculta",
+      "url": "https://sculta.net/",
+      "decision": "original_date_unverified",
+      "reason": "Original web studio distinguishes itself from the upstream open-source engine. No verified new release clock; avoided calling an older engine a new launch."
+    },
+    {
+      "name": "appfold",
+      "url": "https://www.appfold.ai",
+      "decision": "incomplete_source",
+      "reason": "Fetched page supplies only a minimal JavaScript shell. No complete capability evidence or verified original launch time; feed description does not establish either."
+    }
+  ],
+  "selection_outcome": "Three distinct supported briefs; zero article shortfall. Both feeds used, all six newest curated candidates checked, and ranked-source research continued until three were supported. No candidate-exhaustion or quiet-news claim.",
+  "copyright_review": "No quotations reproduced. Supplier results, AFP statements and political position compactly paraphrased with authorship; most practical application is original. Earlier experiments and events are not redated."
+}

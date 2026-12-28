@@ -1,0 +1,53 @@
+{
+  "prepared_at": "2026-12-28T13:15:36.030790Z",
+  "contract_version": "2.0.3",
+  "articles": [
+    {
+      "article_id": "art_bd1f6b305cdf52c7",
+      "slug": "mistral-sandbox-confirmation-and-exposure-records",
+      "file": "_articles/mistral-sandbox-confirmation-and-exposure-records.md",
+      "title": "Mistral Confirms Sandbox Incident and Says Stolen Credentials Were Revoked",
+      "url": "https://yesterdai.tedt.org/articles/mistral-sandbox-confirmation-and-exposure-records/",
+      "words": 283,
+      "format": "brief",
+      "section": "Security",
+      "hero": null,
+      "source": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+      "original_published_at": "2026-12-27T18:15:59Z"
+    },
+    {
+      "article_id": "art_2438783306b65ed2",
+      "slug": "autosheetbench-model-rankings-and-agent-context",
+      "file": "_articles/autosheetbench-model-rankings-and-agent-context.md",
+      "title": "AutosheetBench Adds Model Rankings While Preserving the Agent Comparison",
+      "url": "https://yesterdai.tedt.org/articles/autosheetbench-model-rankings-and-agent-context/",
+      "words": 301,
+      "format": "brief",
+      "section": "Enterprise Ops",
+      "hero": null,
+      "source": "https://autosheet.com/blog/autosheetbench-now-ranks-ai-models",
+      "original_published_at": "2026-12-27T12:00:00Z"
+    },
+    {
+      "article_id": "art_5a965ee48e58b29e",
+      "slug": "chip-export-bill-statement-and-enactment-status",
+      "file": "_articles/chip-export-bill-statement-and-enactment-status.md",
+      "title": "Trump Plans to Let Chip Export Bill Advance Without Signing",
+      "url": "https://yesterdai.tedt.org/articles/chip-export-bill-statement-and-enactment-status/",
+      "words": 318,
+      "format": "brief",
+      "section": "Policy",
+      "hero": null,
+      "source": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+      "original_published_at": "2026-12-27T21:26:13.867Z"
+    }
+  ],
+  "article_target": [
+    3,
+    5
+  ],
+  "article_shortfall": 0,
+  "analyses": 0,
+  "quick_hits": 0,
+  "hero_decision": "Three focused briefs selected before drafting. No new heroes or generation attempts; preserve all 28 existing image assets."
+}

@@ -1,0 +1,220 @@
+{
+  "recorded_at": "2026-12-28T13:15:36.030790Z",
+  "temporary_evidence_directory": "/private/tmp/yesterdai-20261228",
+  "fetches": [
+    {
+      "name": "appfold",
+      "url": "https://www.appfold.ai",
+      "checked_at": "2026-12-28T13:09:40.734189+00:00",
+      "status": 200,
+      "final_url": "https://www.appfold.ai",
+      "sha256": "1013011758995bcaa08fc39fee48977ad2197370762e0eb9535083226b8f1f71",
+      "text_chars": 40
+    },
+    {
+      "name": "autosheet-compare",
+      "url": "https://autosheet.com/blog/spreadsheetbench-2-verified-vs-autosheetbench",
+      "checked_at": "2026-12-28T13:09:40.605059+00:00",
+      "status": 200,
+      "final_url": "https://autosheet.com/blog/spreadsheetbench-2-verified-vs-autosheetbench",
+      "sha256": "d4b109bb45a2a11a2fecfe9019d89238b8198dedf9715d4db854e1a1d5b48aad",
+      "text_chars": 19622
+    },
+    {
+      "name": "autosheet-rank",
+      "url": "https://autosheet.com/blog/autosheetbench-now-ranks-ai-models",
+      "checked_at": "2026-12-28T13:09:40.605023+00:00",
+      "status": 200,
+      "final_url": "https://autosheet.com/blog/autosheetbench-now-ranks-ai-models",
+      "sha256": "b703777ebf1d14dd141d6e2d66dc7c456fe0e2a62bfca5dfe7cdbbefc9ee57e8",
+      "text_chars": 9527
+    },
+    {
+      "name": "autosheet",
+      "url": "https://autosheet.com/benchmark",
+      "checked_at": "2026-12-28T13:07:57.623651+00:00",
+      "status": 200,
+      "final_url": "https://autosheet.com/benchmark",
+      "sha256": "4deea8dfc2fe7ce99ef6ab0b10f3ca6c20744fe945b6cffbe56cf53aac0d838c",
+      "text_chars": 112516
+    },
+    {
+      "name": "chip-axios",
+      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "checked_at": "2026-12-28T13:10:40.515712+00:00",
+      "status": 200,
+      "final_url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "sha256": "8ef5616d0dea6f8336c0cd8fd26e436efd3e7e56eb9fcef2616d898c7303451c",
+      "text_chars": 1446
+    },
+    {
+      "name": "chip-guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "checked_at": "2026-12-28T13:10:40.515785+00:00",
+      "status": 200,
+      "final_url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "sha256": "b11185c51c9d3ce7e545469d3f7868f3e71f99bc3eaab1923ea8b2dc06b0e052",
+      "text_chars": 5210
+    },
+    {
+      "name": "coordination",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "checked_at": "2026-12-28T13:07:57.623736+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "sha256": "0ab500bff831e04d9183f3b97379a080965d0f0e51bb8af49b0a473bd6b6bda8",
+      "text_chars": 1393
+    },
+    {
+      "name": "diodebug",
+      "url": "https://github.com/giulioea/DiodeBug-core",
+      "checked_at": "2026-12-28T13:07:57.374134+00:00",
+      "status": 200,
+      "final_url": "https://github.com/giulioea/DiodeBug-core",
+      "sha256": "094b70bb00c7e1743e7f8c3e73bc5e1a4b04c67974a9bab4ad2afc1f390d595b",
+      "text_chars": 7229
+    },
+    {
+      "name": "dovilo",
+      "url": "https://dovilo.app/blog/switching-ai-models-without-losing-context/",
+      "checked_at": "2026-12-28T13:07:57.374059+00:00",
+      "status": 200,
+      "final_url": "https://dovilo.app/blog/switching-ai-models-without-losing-context/",
+      "sha256": "fa98131ac01aec8f1e7bbbd2a8936807c75b9740b857459182cdca8003fb2961",
+      "text_chars": 8143
+    },
+    {
+      "name": "fabr",
+      "url": "https://team-fabr.github.io/fabr/",
+      "checked_at": "2026-12-28T13:07:57.748594+00:00",
+      "status": 200,
+      "final_url": "https://team-fabr.github.io/fabr/",
+      "sha256": "955844f8e98e665e3d5e8af45ba7b6236d28825c27da44ac1b63062a24df848c",
+      "text_chars": 523
+    },
+    {
+      "name": "google-ads",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "checked_at": "2026-12-28T13:07:57.616739+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "sha256": "255b8c5fa93632346285afb5eb30117eeeb8dd5f98665da3c6e8009984deb121",
+      "text_chars": 2811
+    },
+    {
+      "name": "gulf-official",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-14/html/2026-14132.htm",
+      "checked_at": "2026-12-28T13:09:40.604977+00:00",
+      "status": 200,
+      "final_url": "https://www.govinfo.gov/content/pkg/FR-2026-07-14/html/2026-14132.htm",
+      "sha256": "0a81752e2ebd78313f3298142a1a41f0efdc2ff5a0354e31a04756acea3bfc8a",
+      "text_chars": 36477
+    },
+    {
+      "name": "gulf",
+      "url": "https://www.semafor.com/article/12/28/2026/us-gulf-ties-face-key-test-over-chips",
+      "checked_at": "2026-12-28T13:07:57.431084+00:00",
+      "status": 200,
+      "final_url": "https://www.semafor.com/article/12/28/2026/us-gulf-ties-face-key-test-over-chips",
+      "sha256": "00f2564e9a7235e3e7688a906858d86e5a106a3d6f104348b022b25333f1beb1",
+      "text_chars": 8525
+    },
+    {
+      "name": "hypersleep",
+      "url": "https://hypersleep.ai/news/energy-per-token/",
+      "checked_at": "2026-12-28T13:07:57.373973+00:00",
+      "status": 200,
+      "final_url": "https://hypersleep.ai/news/energy-per-token/",
+      "sha256": "7da5a9c069ff1d2c658d2bd8a4eb22948e5f7d596658afa71ddc89f963e93b7e",
+      "text_chars": 8234
+    },
+    {
+      "name": "magnific",
+      "url": "https://claude.com/customers/magnific",
+      "checked_at": "2026-12-28T13:07:57.373763+00:00",
+      "status": 200,
+      "final_url": "https://claude.com/customers/magnific",
+      "sha256": "fed5ccf4f4afc87b294399afef0420b0fc5f6009d411b1a0a1318cc63709aaa0",
+      "text_chars": 7030
+    },
+    {
+      "name": "mistral-afp-sud",
+      "url": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+      "checked_at": "2026-12-28T13:10:40.514733+00:00",
+      "status": 200,
+      "final_url": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+      "sha256": "5fac133f14848b1556a26b21f30070abdddf52b9a11394133bb23541d1c3da2b",
+      "text_chars": 6893
+    },
+    {
+      "name": "mistral-afp",
+      "url": "https://information.tv5monde.com/economie/incident-de-securite-en-novembre-chez-mistral-qui-depuis-renforce-sa-plateforme-2850529",
+      "checked_at": "2026-12-28T13:09:40.604661+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "mistral-original-reuters",
+      "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/",
+      "checked_at": "2026-12-28T13:10:40.515471+00:00",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "name": "mistral-reuters",
+      "url": "https://live.euronext.com/en/financial-news/frances-mistral-says-security-incident-hit-sandboxes",
+      "checked_at": "2026-12-28T13:09:40.604909+00:00",
+      "status": 200,
+      "final_url": "https://live.euronext.com/en/financial-news/frances-mistral-says-security-incident-hit-sandboxes",
+      "sha256": "5a690ac988cbaf3080bfc788f2f676c8765c33489fb78494ff7c704c06991f27",
+      "text_chars": 1544
+    },
+    {
+      "name": "mistral",
+      "url": "https://www.semafor.com/article/12/28/2026/ai-firm-mistral-hit-by-cyberattack-underscoring-hacking-threats",
+      "checked_at": "2026-12-28T13:07:57.535257+00:00",
+      "status": 200,
+      "final_url": "https://www.semafor.com/article/12/28/2026/ai-firm-mistral-hit-by-cyberattack-underscoring-hacking-threats",
+      "sha256": "4e732b408bf1968032e10002eee1068b4d10e28d9f6cf4d4bfa449b4e7d0b251",
+      "text_chars": 952
+    },
+    {
+      "name": "royalsociety",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "checked_at": "2026-12-28T13:09:40.605091+00:00",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1035)>"
+    },
+    {
+      "name": "sculta",
+      "url": "https://sculta.net/",
+      "checked_at": "2026-12-28T13:09:40.733326+00:00",
+      "status": 200,
+      "final_url": "https://sculta.net/",
+      "sha256": "2f9df43edd25bfd553f93b59b88e35096c50df3e4134425e4898db2b73b37fbc",
+      "text_chars": 5948
+    },
+    {
+      "name": "wedding",
+      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "checked_at": "2026-12-28T13:07:57.373151+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "zuora",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "checked_at": "2026-12-28T13:07:57.373919+00:00",
+      "status": 200,
+      "final_url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "sha256": "65a27f4f3498adda9c03c4c45ef22ad4c699701ca9da5f0ae5ee15bcf581b650",
+      "text_chars": 13240
+    }
+  ],
+  "additional_evidence": [
+    "chip-truth-api.json",
+    "chip-enrolled-xml.xml",
+    "chip-official-mods.xml",
+    "autosheet-commits.json",
+    "diodebug-commits.json",
+    "diodebug-repo.json",
+    "autosheet-repo.json"
+  ],
+  "web_reader_limits": "Three original X posts unavailable. Original NYT and Reuters URLs unavailable; complete licensed AFP and Reuters material used with distinct source and syndication clocks. No access control or certificate validation bypass."
+}

@@ -1,0 +1,25 @@
+{
+  "completed_at": "2026-12-28T13:15:36.030790Z",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "complete": true,
+  "reviewed_against": [
+    "reader-contract 2.0.3",
+    "portable writing policy",
+    "AP title-case policy",
+    "complete cited sources"
+  ],
+  "checks": [
+    "Concrete openings name an exposure record, a spreadsheet model label and a signing decision.",
+    "Reasoning moves from attributed observation through scope and limits to a concrete owner’s decision.",
+    "No invented first-person experience, Ted review, testing, deployment or causal claim.",
+    "November intrusion, December 24 notice, December 27 confirmation and syndication remain distinct.",
+    "December 22 benchmark run is older background to a newly published interface change.",
+    "Political position, enrolled bill and enactment/implementation clocks remain distinct.",
+    "Removed redundant summaries and repeated consultant instructions; read all prose continuously for rhythm.",
+    "AP title case checked in authored titles; no CSS or template change.",
+    "No new images, captions, public production sections or feed-summary records.",
+    "No quotations or near-verbatim passage; attribution and factual qualifications retained."
+  ]
+}
