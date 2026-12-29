@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-12-29T13:13:54.977526Z",
+  "contract_version": "2.0.3",
+  "prepared_at": "2026-12-29T13:05:59.247562Z",
+  "first_publicly_deployed_at": "2026-12-29T13:12:48Z",
+  "source_sha": "cff6f4b3f2913f01c4e8dc8e696669fc74e1e477",
+  "workflow_run_id": 52527553916,
+  "workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/52527553916",
+  "deployment_id": 8931491509,
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-29/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/claude-device-test-removal-and-personal-work-accounts/",
+    "https://yesterdai.tedt.org/articles/agent-cache-replay-and-task-success/",
+    "https://yesterdai.tedt.org/articles/reed-graduate-vacancies-and-ai-hiring-claims/"
+  ],
+  "outcome": "published_and_verified",
+  "articles": 3,
+  "article_shortfall": 0,
+  "required_action": "None. Local, hosted and exact-commit public checks passed. The single evidence follow-up will use guarded ship and exact-SHA verification; its final receipt stays in automation memory and Scheduled without a recursive evidence commit."
+}
