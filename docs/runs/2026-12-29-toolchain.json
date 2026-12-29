@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-29T13:08:37.313803Z",
+  "python": "Python 3.13.18",
+  "ruby": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]",
+  "node": "v24.22.3",
+  "jekyll_command": [
+    "ruby",
+    "-S",
+    "bundle",
+    "exec",
+    "jekyll",
+    "build",
+    "--strict_front_matter"
+  ],
+  "dependency_directories": {
+    ".venv": "/Users/tedtschopp/Developer/yesterdai-publisher/.venv",
+    "node_modules": "/Users/tedtschopp/Developer/yesterdai-publisher/node_modules",
+    ".cache/gems": "/Users/tedtschopp/Developer/yesterdai-publisher/.cache/gems"
+  },
+  "ship_bundle_wrapper": "External temporary zsh wrapper sources scheduled-tools/env.sh in its own interpreter, uses publisher gem libraries and execs ruby -S bundle after removing itself from PATH. No repository runtime or workflow change.",
+  "runtime_installed": false
+}

@@ -1,0 +1,1151 @@
+{
+  "recorded_at": "2026-12-29T13:05:59.247562Z",
+  "contract_version": "2.0.3",
+  "cutoff": "2026-12-29T05:00:00-08:00",
+  "window_start": "2026-12-28T01:00:00Z",
+  "candidate_assessments": 19,
+  "decision_counts": {
+    "selected": 3,
+    "outside_window": 10,
+    "merged_development": 1,
+    "original_date_unverified": 2,
+    "substantive_update_unverified": 1,
+    "eligible_unselected": 2
+  },
+  "article_shortfall": 0,
+  "all_six_newest_curated_entries_checked": true,
+  "candidate_exhaustion_claimed": false,
+  "quiet_day": false,
+  "assessments": [
+    {
+      "name": "claude",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "decision": "selected",
+      "reason": "Original Verge NewsArticle JSON-LD, article:published_time, parsely-pub-date and visible time agree at 2026-12-29T11:11:29+00:00; author Jess Weatherbed. Complete body reports the removal and links the official support explanation. The support page exposes only dateModified/time 2026-12-29T00:52:55Z, not an original publication clock. Its material account-scope, deletion and update details corroborate the new report; that update time is explicitly marked as an update in the source record."
+    },
+    {
+      "name": "cache",
+      "url": "https://arxiv.org/abs/2612.44916",
+      "decision": "selected",
+      "reason": "Original arXiv submission history explicitly gives v1 Mon, 28 Dec 2026 14:28:35 UTC. Read full HTML methods, experiments, tables and limitations. This is a new single-call replay protocol and cache characterization, not a new release of an older serving tuner. Authors are Arya Raeesi, Isak Olav Sjøberg and Einar Nævdal; no independent replication or completed-task-success result is claimed."
+    },
+    {
+      "name": "reed",
+      "url": "https://www.cityam.com/reed-boss-warns-uk-jobs-are-being-devoured-by-ai/",
+      "decision": "selected",
+      "reason": "City AM original Article/NewsArticle JSON-LD, article:published_time and visible datetime agree at 2026-12-29T11:37:48Z; author Rosie Harris-Davison. Read the complete report of James Reed’s BBC Today interview. Guardian discovery original 10:09:46Z is independently in-window, but the article relies on the complete City AM report and does not reproduce Guardian prose or claim to have listened to the original broadcast. Vacancy counts stay limited to Reed’s website, and AI causation remains the interviewee’s attribution."
+    },
+    {
+      "name": "golden-age",
+      "url": "https://snscratchpad.com/posts/a-golden-age-for-the-living/",
+      "decision": "outside_window",
+      "reason": "Original BlogPosting/meta December 27 00:00Z, last modified December 27 15:31:51Z. Both precede the window."
+    },
+    {
+      "name": "traces",
+      "url": "https://www.decodingai.com/p/failure-patterns-in-ai-traces",
+      "decision": "outside_window",
+      "reason": "Original NewsArticle JSON-LD December 22 12:02:33Z; time element adds milliseconds .105. Latest meta modification December 22 12:23:42.943Z. Curated date does not renew it."
+    },
+    {
+      "name": "orlando",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "decision": "outside_window",
+      "reason": "Original NewsArticle JSON-LD December 26 11:49:38-05:00, modified December 26 12:19:06-05:00; visible December 26. No newly timed substantive update."
+    },
+    {
+      "name": "bain",
+      "url": "https://www.bain.com/insights/ais-impact-on-early-careers-its-complicated/",
+      "decision": "outside_window",
+      "reason": "Original article:published_time December 16 12:00Z, modification one second later. No later substantive update established."
+    },
+    {
+      "name": "rsi",
+      "url": "https://arxiv.org/abs/2612.41368",
+      "decision": "outside_window",
+      "reason": "arXiv has only v1 December 24 18:21:59 UTC. Curated December 29 discovery is not a new paper."
+    },
+    {
+      "name": "liquid",
+      "url": "https://alphasignal.ai/paper/liquid-ai-s-lfm3-beats-9b-rivals-running-fully-on-your-phone",
+      "decision": "outside_window",
+      "reason": "Original meta/JSON-LD/time December 27 01:18:17.472Z, modified December 27 03:17:36.955Z. No later update."
+    },
+    {
+      "name": "umber-check",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "decision": "merged_development",
+      "reason": "Read repository documentation as context for the Claude device-test story, not a fourth article. Detection output not independently executed or validated; a local file alone does not establish collection under the official advisory."
+    },
+    {
+      "name": "cross-project",
+      "url": "https://de-claude.net/",
+      "decision": "original_date_unverified",
+      "reason": "Feed points to an unofficial, broad aggregation page whose visible dates concern many other entries. A new original product release and exact clock were not independently verified; no cross-project messaging article."
+    },
+    {
+      "name": "inference-coop",
+      "url": "https://inference.coop/",
+      "decision": "original_date_unverified",
+      "reason": "Complete current product and price page supplies no original publication clock. Later discovery cannot establish a new launch; third-party references to an older launch are not independently verified original evidence."
+    },
+    {
+      "name": "control-plane",
+      "url": "https://arxiv.org/abs/2612.42955",
+      "decision": "outside_window",
+      "reason": "arXiv only v1 December 26 17:47:36 UTC. New ranked feed time cannot renew its completed-task cost study."
+    },
+    {
+      "name": "sourcekv",
+      "url": "https://arxiv.org/abs/2612.41824",
+      "decision": "outside_window",
+      "reason": "arXiv only v1 December 25 06:17:58 UTC. Exclude from the current reporting window."
+    },
+    {
+      "name": "lora-audit",
+      "url": "https://arxiv.org/abs/2612.41691",
+      "decision": "outside_window",
+      "reason": "arXiv only v1 December 25 03:07:49 UTC. Exclude despite later discovery."
+    },
+    {
+      "name": "memsp",
+      "url": "https://arxiv.org/abs/2612.43997",
+      "decision": "outside_window",
+      "reason": "arXiv only v1 December 27 22:26:31 UTC, before December 28 01:00 UTC. Do not widen the window for this near-boundary candidate."
+    },
+    {
+      "name": "context-cost",
+      "url": "https://arxiv.org/abs/2606.17016",
+      "decision": "substantive_update_unverified",
+      "reason": "v1 June 15, v2 August 28, v3 December 28 02:40:35 UTC. A new version clock alone does not establish a substantive development; no verified version-to-version change, so no article."
+    },
+    {
+      "name": "validator",
+      "url": "https://arxiv.org/abs/2612.44534",
+      "decision": "eligible_unselected",
+      "reason": "New v1 December 28 09:18:17 UTC; fetched complete paper and inspected discussion/limitations. Simulated references, AI-generated code/reference, LLM-only labels and matching limits narrow its claims. Three better-balanced briefs selected; no exhaustion claim."
+    },
+    {
+      "name": "cheap-classifier",
+      "url": "https://arxiv.org/abs/2612.45058",
+      "decision": "eligible_unselected",
+      "reason": "New v1 December 28 15:56:28 UTC; fetched full paper and inspected discussion/limitations. Cost-weight choice, few tasks and untuned larger models limit generalization. Retained the narrower cache mechanism alongside the privacy and hiring developments."
+    }
+  ],
+  "source_receipts": [
+    {
+      "name": "bain",
+      "url": "https://www.bain.com/insights/ais-impact-on-early-careers-its-complicated/",
+      "checked_at": "2026-12-29T12:59:36.568052+00:00",
+      "status": 200,
+      "final_url": "https://www.bain.com/insights/ais-impact-on-early-careers-its-complicated/",
+      "sha256": "1aaaf2aac08c061aea909b266193cd3d77fc9f6d3939c83973cc1218374f0043",
+      "metadata": [
+        {
+          "property": "article:author",
+          "content": "https://www.bain.com/our-team/abigail-smith/"
+        },
+        {
+          "property": "article:author",
+          "content": "https://www.bain.com/our-team/rebecca-russell/"
+        },
+        {
+          "property": "article:author",
+          "content": "https://www.bain.com/our-team/jue-wang/"
+        },
+        {
+          "property": "article:author",
+          "content": "https://www.bain.com/our-team/yael-mohan/"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-16T12:00:00.0000000+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-16T12:00:01.0000000+00:00"
+        }
+      ],
+      "text_chars": 14292
+    },
+    {
+      "name": "cache-interventions",
+      "url": "https://arxiv.org/abs/2612.44916",
+      "checked_at": "2026-12-29T13:00:45.232696+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.44916",
+      "sha256": "69d4334b7ee905454eeb2618709168d9de5f48440b2908ed1e0db48942a429ef",
+      "metadata": [
+        {
+          "property": "og:description",
+          "content": "The context of a large language model (LLM) agent grows with every tool response. A serving system can free memory by removing the responses the agent has acted on from the key-value (KV) cache. The cache entries of the agent's own messages stay, and they still depend on what was removed. We introduce a method that replays single LLM calls with different cache contents and measures how the agent's next action changes, and apply it to three open-weight LLMs on a coding and a search benchmark. Removing up to 81.4% of the context from the cache changes the agent's next action at least 83.7% less than removing all earlier messages and responses. When the cache is later evicted, recomputing it from only the remaining context gives the first token up to 12.7 times sooner than recomputing it from the full context. Compared with the full recomputation, the cheaper one changes the agent's next action at least 84.9% less than removing all earlier messages and responses. These results suggest that a serving system can remove these tool responses from the cache, keep the agent's messages, and recompute an evicted cache from the remaining context. We propose the method as a protocol that future work on cache management for LLM agents can use to free GPU memory safely."
+        },
+        {
+          "name": "citation_author",
+          "content": "Raeesi, Arya"
+        },
+        {
+          "name": "citation_author",
+          "content": "Sjøberg, Isak Olav"
+        },
+        {
+          "name": "citation_author",
+          "content": "Nævdal, Einar"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/28"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/28"
+        },
+        {
+          "name": "citation_abstract",
+          "content": "The context of a large language model (LLM) agent grows with every tool response. A serving system can free memory by removing the responses the agent has acted on from the key-value (KV) cache. The cache entries of the agent's own messages stay, and they still depend on what was removed. We introduce a method that replays single LLM calls with different cache contents and measures how the agent's next action changes, and apply it to three open-weight LLMs on a coding and a search benchmark. Removing up to 81.4% of the context from the cache changes the agent's next action at least 83.7% less than removing all earlier messages and responses. When the cache is later evicted, recomputing it from only the remaining context gives the first token up to 12.7 times sooner than recomputing it from the full context. Compared with the full recomputation, the cheaper one changes the agent's next action at least 84.9% less than removing all earlier messages and responses. These results suggest that a serving system can remove these tool responses from the cache, keep the agent's messages, and recompute an evicted cache from the remaining context. We propose the method as a protocol that future work on cache management for LLM agents can use to free GPU memory safely."
+        }
+      ],
+      "text_chars": 4407
+    },
+    {
+      "name": "cache-paper",
+      "url": "https://arxiv.org/html/2612.44916v1",
+      "checked_at": "2026-12-29T13:01:28.625506+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.44916v1",
+      "sha256": "eb0aa27477374e0573a722ecb5ff46627bcc0d3dc453ebfd191bd3655f5eccb9",
+      "metadata": [],
+      "text_chars": 73738
+    },
+    {
+      "name": "cheap-classifier-paper",
+      "url": "https://arxiv.org/html/2612.45058v1",
+      "checked_at": "2026-12-29T13:01:28.626102+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.45058v1",
+      "sha256": "08d4f50305b4b966d8c5274022716add7fab31b241dde6ef957c0d1e5b50591b",
+      "metadata": [],
+      "text_chars": 78276
+    },
+    {
+      "name": "cheap-classifier",
+      "url": "https://arxiv.org/abs/2612.45058",
+      "checked_at": "2026-12-29T13:01:28.626028+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.45058",
+      "sha256": "b1ef55dfbfaee899cc1bdc73ef05d79fe92dfc1a4c3eebe6eb3d556a1090b465",
+      "metadata": [
+        {
+          "name": "citation_author",
+          "content": "Singh, Vivek Kumar"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/28"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/28"
+        }
+      ],
+      "text_chars": 4528
+    },
+    {
+      "name": "claude-official",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "checked_at": "2026-12-29T12:59:36.567452+00:00",
+      "status": 200,
+      "final_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "sha256": "5d7043bc65eb8dc4d603c6a4be8a8c614a8235a35357d7e4c603cdf5ac2bbeeb",
+      "metadata": [
+        {
+          "datetime": "2026-12-29T00:52:55Z"
+        }
+      ],
+      "text_chars": 5781
+    },
+    {
+      "name": "claude-verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "checked_at": "2026-12-29T12:59:36.567791+00:00",
+      "status": 200,
+      "final_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "sha256": "9d28616d4a3370442e355841e48743f0f4a0a43c31dc15d858b533bf6da590d5",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-29T11:11:29+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-29T11:11:29+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Jess Weatherbed"
+        },
+        {
+          "name": "parsely-pub-date",
+          "content": "2026-12-29T11:11:29+00:00"
+        },
+        {
+          "name": "parsely-author",
+          "content": "Jess Weatherbed"
+        },
+        {
+          "name": "cse-authors",
+          "content": "Jess Weatherbed"
+        },
+        {
+          "datetime": "2026-12-29T11:11:29+00:00"
+        },
+        {
+          "datetime": "2026-12-28T15:13:10+00:00"
+        },
+        {
+          "datetime": "2026-12-28T13:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-28T12:30:00+00:00"
+        },
+        {
+          "datetime": "2026-12-28T12:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-25T12:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-24T18:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-28T14:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-28T12:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-28T13:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-28T12:00:00+00:00"
+        },
+        {
+          "datetime": "2026-12-28T12:30:00+00:00"
+        }
+      ],
+      "text_chars": 5731
+    },
+    {
+      "name": "context-cost",
+      "url": "https://arxiv.org/abs/2606.17016",
+      "checked_at": "2026-12-29T13:00:45.232751+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2606.17016",
+      "sha256": "8ea43df056663b31c0e04d802c2198851da3d023e6ecfdc24aac29ccba9f1ed1",
+      "metadata": [
+        {
+          "name": "citation_author",
+          "content": "Xu, Buqiang"
+        },
+        {
+          "name": "citation_author",
+          "content": "Xue, Zirui"
+        },
+        {
+          "name": "citation_author",
+          "content": "Chen, Dianmou"
+        },
+        {
+          "name": "citation_author",
+          "content": "Fu, Chenyang"
+        },
+        {
+          "name": "citation_author",
+          "content": "Wu, Chiyu"
+        },
+        {
+          "name": "citation_author",
+          "content": "Huang, Caiying"
+        },
+        {
+          "name": "citation_author",
+          "content": "Jiang, Chen"
+        },
+        {
+          "name": "citation_author",
+          "content": "Fang, Jizhan"
+        },
+        {
+          "name": "citation_author",
+          "content": "Deng, Xinle"
+        },
+        {
+          "name": "citation_author",
+          "content": "Chen, Yijun"
+        },
+        {
+          "name": "citation_author",
+          "content": "Yao, Yunzhi"
+        },
+        {
+          "name": "citation_author",
+          "content": "Wang, Xuehai"
+        },
+        {
+          "name": "citation_author",
+          "content": "Shang, Jin"
+        },
+        {
+          "name": "citation_author",
+          "content": "Yu, Gong"
+        },
+        {
+          "name": "citation_author",
+          "content": "Zhang, Ningyu"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/06/15"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/28"
+        }
+      ],
+      "text_chars": 4517
+    },
+    {
+      "name": "control-plane",
+      "url": "https://arxiv.org/abs/2612.42955",
+      "checked_at": "2026-12-29T13:00:45.232272+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.42955",
+      "sha256": "83adb55546baf9ce83c554e64ebfcfb7d6af0d5e14a4e0505a7dafa1f32eaed0",
+      "metadata": [
+        {
+          "property": "og:description",
+          "content": "Language model inference is shifting toward agentic tasks that run for hundreds of model turns, so deployments should be evaluated per completed task rather than per model query. Completing a task spans the models that run, the middleware that serves them, and the machines they run on. We call this decision space the Intelligence Control Plane and one instantiation within it an Intelligence System, and we measure completed-task cost in dollars and joules across 18 model tiers on TerminalBench V2.1, SWE-bench Verified, GAIA, and Terminal-Bench 4.0. We find that a simple structure, local-first escalation, performs strongly: a local model attempts every task, and only its observed failures escalate, first to an open-weight model on owned accelerators and then to a provider model. On TerminalBench V2.1 this Intelligence System keeps 75.1% of tasks on a laptop and sends 7.6% to a closed-source provider, reaching 86.3% at $53\\times$ lower cost than the Claude Fable 5.1 anchor on owned hardware, and on that basis no single model we measure is both more accurate and cheaper. The laptop draws more joules per solved task than a datacenter accelerator serving sixteen agents, but the deployment owns it rather than renting it, so each task is charged only for electricity. Local-first escalation repeats its result on SWE-bench Verified but not on GAIA, where local failures are hard to observe, or Terminal-Bench 4.0, where the local model rarely succeeds; there the most accurate system starts from the open-weight model. Which system is cheapest depends on the accuracy target and on whether accelerators are owned or rented, so a deployment should fix a strategy rather than a configuration and re-select models, middleware, and machines as new ones become available"
+        },
+        {
+          "name": "citation_author",
+          "content": "Saad-Falcon, Jon"
+        },
+        {
+          "name": "citation_author",
+          "content": "Narayan, Avanika"
+        },
+        {
+          "name": "citation_author",
+          "content": "Deng, Catherine"
+        },
+        {
+          "name": "citation_author",
+          "content": "Davion, Ravenor"
+        },
+        {
+          "name": "citation_author",
+          "content": "Slusky, Elliot"
+        },
+        {
+          "name": "citation_author",
+          "content": "Zeinali, Amirreza"
+        },
+        {
+          "name": "citation_author",
+          "content": "Hart, Matthew"
+        },
+        {
+          "name": "citation_author",
+          "content": "Hennessy, John"
+        },
+        {
+          "name": "citation_author",
+          "content": "Mirhoseini, Azalia"
+        },
+        {
+          "name": "citation_author",
+          "content": "Ré, Christopher"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/26"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/26"
+        },
+        {
+          "name": "citation_abstract",
+          "content": "Language model inference is shifting toward agentic tasks that run for hundreds of model turns, so deployments should be evaluated per completed task rather than per model query. Completing a task spans the models that run, the middleware that serves them, and the machines they run on. We call this decision space the Intelligence Control Plane and one instantiation within it an Intelligence System, and we measure completed-task cost in dollars and joules across 18 model tiers on TerminalBench V2.1, SWE-bench Verified, GAIA, and Terminal-Bench 4.0. We find that a simple structure, local-first escalation, performs strongly: a local model attempts every task, and only its observed failures escalate, first to an open-weight model on owned accelerators and then to a provider model. On TerminalBench V2.1 this Intelligence System keeps 75.1% of tasks on a laptop and sends 7.6% to a closed-source provider, reaching 86.3% at $53\\times$ lower cost than the Claude Fable 5.1 anchor on owned hardware, and on that basis no single model we measure is both more accurate and cheaper. The laptop draws more joules per solved task than a datacenter accelerator serving sixteen agents, but the deployment owns it rather than renting it, so each task is charged only for electricity. Local-first escalation repeats its result on SWE-bench Verified but not on GAIA, where local failures are hard to observe, or Terminal-Bench 4.0, where the local model rarely succeeds; there the most accurate system starts from the open-weight model. Which system is cheapest depends on the accuracy target and on whether accelerators are owned or rented, so a deployment should fix a strategy rather than a configuration and re-select models, middleware, and machines as new ones become available"
+        }
+      ],
+      "text_chars": 5081
+    },
+    {
+      "name": "cross-project",
+      "url": "https://de-claude.net/",
+      "checked_at": "2026-12-29T12:59:36.982793+00:00",
+      "status": 200,
+      "final_url": "https://de-claude.net/",
+      "sha256": "af54394d20140264df4fefef582e579b2e771616860b2252b1a6d8d91ec724c5",
+      "metadata": [
+        {
+          "property": "og:title",
+          "content": "Time to DeClaude"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Time to DeClaude"
+        },
+        {
+          "datetime": "2026-12-22"
+        },
+        {
+          "datetime": "2026-12-22"
+        },
+        {
+          "datetime": "2026-12-22"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-19"
+        },
+        {
+          "datetime": "2026-12-18"
+        },
+        {
+          "datetime": "2026-12-18"
+        },
+        {
+          "datetime": "2026-12-18"
+        },
+        {
+          "datetime": "2026-12-18"
+        },
+        {
+          "datetime": "2026-12-18"
+        },
+        {
+          "datetime": "2026-12-18"
+        },
+        {
+          "datetime": "2026-12-17"
+        },
+        {
+          "datetime": "2026-12-16"
+        },
+        {
+          "datetime": "2026-12-10"
+        },
+        {
+          "datetime": "2026-12-08"
+        },
+        {
+          "datetime": "2026-12-03"
+        },
+        {
+          "datetime": "2026-12-01"
+        },
+        {
+          "datetime": "2026-10-22"
+        },
+        {
+          "datetime": "2026-10-02"
+        },
+        {
+          "datetime": "2026-04-22"
+        },
+        {
+          "datetime": "2026-04-18"
+        },
+        {
+          "datetime": "2026-12-20"
+        },
+        {
+          "datetime": "2026-12-18"
+        },
+        {
+          "datetime": "2026-12-17"
+        },
+        {
+          "datetime": "2026-12-22"
+        },
+        {
+          "datetime": "2026-12-21"
+        },
+        {
+          "datetime": "2026-12-22"
+        },
+        {
+          "datetime": "2026-12-22"
+        }
+      ],
+      "text_chars": 44418
+    },
+    {
+      "name": "golden-age",
+      "url": "https://snscratchpad.com/posts/a-golden-age-for-the-living/",
+      "checked_at": "2026-12-29T12:59:36.671062+00:00",
+      "status": 200,
+      "final_url": "https://snscratchpad.com/posts/a-golden-age-for-the-living/",
+      "sha256": "3760271eed7ea9fef7229fc64e786630f1a561bcc7bd6b4bce54270fd43047bc",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-27T00:00:00Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-27T15:31:51Z"
+        },
+        {
+          "property": "article:author",
+          "content": "https://snscratchpad.com/"
+        }
+      ],
+      "text_chars": 7002
+    },
+    {
+      "name": "inference-coop",
+      "url": "https://inference.coop/",
+      "checked_at": "2026-12-29T12:59:36.856352+00:00",
+      "status": 200,
+      "final_url": "https://inference.coop/",
+      "sha256": "e86d7a1df9a7dd940348479b0b6e7c7db8c42e48c0f602dad65d2be00e95fd54",
+      "metadata": [],
+      "text_chars": 2495
+    },
+    {
+      "name": "liquid",
+      "url": "https://alphasignal.ai/paper/liquid-ai-s-lfm3-beats-9b-rivals-running-fully-on-your-phone",
+      "checked_at": "2026-12-29T12:59:36.732949+00:00",
+      "status": 200,
+      "final_url": "https://alphasignal.ai/paper/liquid-ai-s-lfm3-beats-9b-rivals-running-fully-on-your-phone",
+      "sha256": "ea8958e7e375db98ff0cf204fa546ace31b636cdbaa0d6f4188eac46d429413e",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-27T01:18:17.472Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-27T03:17:36.955Z"
+        },
+        {
+          "datetime": "2026-12-27T01:18:17.472Z"
+        }
+      ],
+      "text_chars": 3780
+    },
+    {
+      "name": "lora-audit",
+      "url": "https://arxiv.org/abs/2612.41691",
+      "checked_at": "2026-12-29T13:00:45.232584+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.41691",
+      "sha256": "e665f3e5ab5ae43cfd2f2e93b8f57dbb52bb7a625de863ed79ddcd7fa9bb5cbd",
+      "metadata": [
+        {
+          "property": "og:description",
+          "content": "Fine-tuning can give a language model hidden behaviors that are difficult to detect with black-box auditing. Most auditing methods require running the model, but models can tell when they are being evaluated and might act differently. We therefore present a weights-only auditing method for LoRA adapters. We project the weight updates onto the vocabulary, standardize the word scores against benign adapters, and present only the highest-scoring words to an LLM auditor (Claude Opus 5.5). In a pre-specified test on 45 held-out adapters from AuditBench, a benchmark of adapters with known hidden behaviors, each auditor was given the word lists of about 20 adapters. The auditors correctly identified the hidden behavior of all 45 adapters and did not flag any of the 37 benign adapters included with them. In a later test, each auditor was given the word lists of only one adapter, and the auditors identified 37 of the 45 adapters and flagged 4 of the 37 benign adapters. Because Claude Opus 5.5 may have recognized the benchmark, we repeated the first test with two alternatives. One was GPT-5.4, which did not list any of the benchmark's behaviors in a contamination check. The other was a word-overlap baseline that selects from a list of behavior descriptions without using a language model. Both were less successful but still recovered the behavior of about two thirds of the held-out adapters. On a separately constructed collection of adapters, Claude Opus 5.5 identified the hidden behavior of just over half of the adapters in a pre-specified test and its replication. However, the word lists revealed the subject of a behavior more consistently than its direction (for example, for or against regulation). Overall, the weights of the adapters we audited contain recoverable information about hidden behaviors, but what an auditor infers from this information seems to depend in part on its prior knowledge."
+        },
+        {
+          "name": "citation_author",
+          "content": "Sokol, Yosef"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/25"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/25"
+        },
+        {
+          "name": "citation_abstract",
+          "content": "Fine-tuning can give a language model hidden behaviors that are difficult to detect with black-box auditing. Most auditing methods require running the model, but models can tell when they are being evaluated and might act differently. We therefore present a weights-only auditing method for LoRA adapters. We project the weight updates onto the vocabulary, standardize the word scores against benign adapters, and present only the highest-scoring words to an LLM auditor (Claude Opus 5.5). In a pre-specified test on 45 held-out adapters from AuditBench, a benchmark of adapters with known hidden behaviors, each auditor was given the word lists of about 20 adapters. The auditors correctly identified the hidden behavior of all 45 adapters and did not flag any of the 37 benign adapters included with them. In a later test, each auditor was given the word lists of only one adapter, and the auditors identified 37 of the 45 adapters and flagged 4 of the 37 benign adapters. Because Claude Opus 5.5 may have recognized the benchmark, we repeated the first test with two alternatives. One was GPT-5.4, which did not list any of the benchmark's behaviors in a contamination check. The other was a word-overlap baseline that selects from a list of behavior descriptions without using a language model. Both were less successful but still recovered the behavior of about two thirds of the held-out adapters. On a separately constructed collection of adapters, Claude Opus 5.5 identified the hidden behavior of just over half of the adapters in a pre-specified test and its replication. However, the word lists revealed the subject of a behavior more consistently than its direction (for example, for or against regulation). Overall, the weights of the adapters we audited contain recoverable information about hidden behaviors, but what an auditor infers from this information seems to depend in part on its prior knowledge."
+        }
+      ],
+      "text_chars": 5285
+    },
+    {
+      "name": "memsp",
+      "url": "https://arxiv.org/abs/2612.43997",
+      "checked_at": "2026-12-29T13:00:45.232626+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.43997",
+      "sha256": "2bafbf6f67c257c200c4082abefddbfa5ffe5083f77ebf6e7568409758345965",
+      "metadata": [
+        {
+          "name": "citation_author",
+          "content": "Bahloul, Ahmed"
+        },
+        {
+          "name": "citation_author",
+          "content": "Yan, Sikuan"
+        },
+        {
+          "name": "citation_author",
+          "content": "Liu, Yilun"
+        },
+        {
+          "name": "citation_author",
+          "content": "Lu, Zhengxi"
+        },
+        {
+          "name": "citation_author",
+          "content": "Zhu, Yuqicheng"
+        },
+        {
+          "name": "citation_author",
+          "content": "Liu, Boliang"
+        },
+        {
+          "name": "citation_author",
+          "content": "Wang, Yujun"
+        },
+        {
+          "name": "citation_author",
+          "content": "Wang, Zefeng"
+        },
+        {
+          "name": "citation_author",
+          "content": "Liu, Yanchen"
+        },
+        {
+          "name": "citation_author",
+          "content": "Tresp, Volker"
+        },
+        {
+          "name": "citation_author",
+          "content": "Ma, Yunpu"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/27"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/27"
+        }
+      ],
+      "text_chars": 4349
+    },
+    {
+      "name": "orlando",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "checked_at": "2026-12-29T12:59:36.567927+00:00",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "sha256": "77410509a0fa70dd2b7ece5be4bb57dee7ae6f15dfc3892dc38e7c456b73a159",
+      "metadata": [],
+      "text_chars": 5579
+    },
+    {
+      "name": "reed-cityam",
+      "url": "https://www.cityam.com/reed-boss-warns-uk-jobs-are-being-devoured-by-ai/",
+      "checked_at": "2026-12-29T13:01:28.626150+00:00",
+      "status": 200,
+      "final_url": "https://www.cityam.com/reed-boss-warns-uk-jobs-are-being-devoured-by-ai/",
+      "sha256": "125d1038cb466abb34fd2ea305056116792a9599051551c1e71df49b11706576",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-29T11:37:48+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Rosie Harris-Davison"
+        },
+        {
+          "name": "twitter:label2",
+          "content": "Est. reading time"
+        },
+        {
+          "datetime": "2026-12-29T11:37:48+00:00"
+        }
+      ],
+      "text_chars": 2953
+    },
+    {
+      "name": "rsi",
+      "url": "https://arxiv.org/abs/2612.41368",
+      "checked_at": "2026-12-29T12:59:36.689461+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.41368",
+      "sha256": "f4a5c092b867975011b4a38d22fa1f9436bc67f0ec9f8ffea87471858ea5487c",
+      "metadata": [
+        {
+          "property": "og:description",
+          "content": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses."
+        },
+        {
+          "name": "citation_author",
+          "content": "Li, Yingxin"
+        },
+        {
+          "name": "citation_author",
+          "content": "Liu, Mingqiao"
+        },
+        {
+          "name": "citation_author",
+          "content": "Jiang, Kaiyu"
+        },
+        {
+          "name": "citation_author",
+          "content": "Fan, Yiyang"
+        },
+        {
+          "name": "citation_author",
+          "content": "Diao, Muxi"
+        },
+        {
+          "name": "citation_author",
+          "content": "Yang, Lele"
+        },
+        {
+          "name": "citation_author",
+          "content": "Li, Chunyang"
+        },
+        {
+          "name": "citation_author",
+          "content": "Liu, Xikai"
+        },
+        {
+          "name": "citation_author",
+          "content": "Chen, Xiaohui"
+        },
+        {
+          "name": "citation_author",
+          "content": "Wen, Bin"
+        },
+        {
+          "name": "citation_author",
+          "content": "Gao, Tingting"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/24"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/24"
+        },
+        {
+          "name": "citation_abstract",
+          "content": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses."
+        }
+      ],
+      "text_chars": 4821
+    },
+    {
+      "name": "sourcekv",
+      "url": "https://arxiv.org/abs/2612.41824",
+      "checked_at": "2026-12-29T13:00:45.232510+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.41824",
+      "sha256": "c95e1a35cad9dabb6a68295a96701f5423c4997ae34a66b9d713b1cc1dd5e506",
+      "metadata": [
+        {
+          "property": "og:description",
+          "content": "Long-context LLM inference is increasingly constrained by the KV cache, whose memory footprint and per-step access cost grow with context length. To mitigate this bottleneck, KV retrieval preserves the complete historical cache for later access and dynamically selects a subset of KV pairs at each decode step. However, many existing retrieval methods reduce per-head selection cost by grouping tokens into pages and ranking pages rather than individual positions. We instead reduce full-history scoring along the head dimension. We find that each KV head can reuse token indices from one of a few source KV heads, yielding outputs closer to those under its own token-level top-$b$ indices than those from page-level proxies. Based on this observation, we propose SourceKV, which performs one-time offline calibration to select source heads and target-to-source routes. During decoding, only the selected source heads perform token-level scoring over the complete history; each KV head reuses its routed source indices and computes attention with its own retrieved KV pairs. Experiments on four long-context benchmarks and six models spanning dense, MoE, and hybrid-attention architectures show that SourceKV matches or outperforms all evaluated KV cache compression baselines while remaining close to FullKV, with 17.7% lower decode latency than FreeKV on an A800 GPU at 128K context."
+        },
+        {
+          "name": "citation_author",
+          "content": "Long, Chengwu"
+        },
+        {
+          "name": "citation_author",
+          "content": "Huang, Weizhong"
+        },
+        {
+          "name": "citation_author",
+          "content": "Zhang, Yue"
+        },
+        {
+          "name": "citation_author",
+          "content": "Liu, Zhipiao"
+        },
+        {
+          "name": "citation_author",
+          "content": "Weng, Xutao"
+        },
+        {
+          "name": "citation_author",
+          "content": "Yao, Yiwu"
+        },
+        {
+          "name": "citation_author",
+          "content": "Ren, Zhixiang"
+        },
+        {
+          "name": "citation_author",
+          "content": "Zhang, Yan"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/25"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/25"
+        },
+        {
+          "name": "citation_abstract",
+          "content": "Long-context LLM inference is increasingly constrained by the KV cache, whose memory footprint and per-step access cost grow with context length. To mitigate this bottleneck, KV retrieval preserves the complete historical cache for later access and dynamically selects a subset of KV pairs at each decode step. However, many existing retrieval methods reduce per-head selection cost by grouping tokens into pages and ranking pages rather than individual positions. We instead reduce full-history scoring along the head dimension. We find that each KV head can reuse token indices from one of a few source KV heads, yielding outputs closer to those under its own token-level top-$b$ indices than those from page-level proxies. Based on this observation, we propose SourceKV, which performs one-time offline calibration to select source heads and target-to-source routes. During decoding, only the selected source heads perform token-level scoring over the complete history; each KV head reuses its routed source indices and computes attention with its own retrieved KV pairs. Experiments on four long-context benchmarks and six models spanning dense, MoE, and hybrid-attention architectures show that SourceKV matches or outperforms all evaluated KV cache compression baselines while remaining close to FullKV, with 17.7% lower decode latency than FreeKV on an A800 GPU at 128K context."
+        }
+      ],
+      "text_chars": 4622
+    },
+    {
+      "name": "traces",
+      "url": "https://www.decodingai.com/p/failure-patterns-in-ai-traces",
+      "checked_at": "2026-12-29T12:59:36.567988+00:00",
+      "status": 200,
+      "final_url": "https://www.decodingai.com/p/failure-patterns-in-ai-traces",
+      "sha256": "161b9f75621fc92ab4012e031467f1957aec254d6bcc828d98ca92e151d6c3db",
+      "metadata": [
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-22T12:23:42.943Z"
+        },
+        {
+          "name": "author",
+          "content": "Antaripa Saha"
+        },
+        {
+          "datetime": "2026-12-22T12:02:33.105Z"
+        }
+      ],
+      "text_chars": 21035
+    },
+    {
+      "name": "umber-check",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "checked_at": "2026-12-29T12:59:36.567871+00:00",
+      "status": 200,
+      "final_url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "sha256": "e997956eaa3b8b21bdefd3647359eab985094bafeecea9a505da46ab0735dbbe",
+      "metadata": [
+        {
+          "name": "react-import-map",
+          "content": "@github/wp-runtime,react,react-dom,react-dom/client,react-dom/profiling,react-is,react/compiler-runtime,react/jsx-dev-runtime,react/jsx-runtime,scheduler@5fe17448a41f"
+        }
+      ],
+      "text_chars": 8238
+    },
+    {
+      "name": "validator-paper",
+      "url": "https://arxiv.org/html/2612.44534v1",
+      "checked_at": "2026-12-29T13:01:28.625975+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.44534v1",
+      "sha256": "88090a66b2935951110c2c443b7e4dc0d960cbe0b98bf7e6dcbc5a1e5b22744b",
+      "metadata": [],
+      "text_chars": 88413
+    },
+    {
+      "name": "validator",
+      "url": "https://arxiv.org/abs/2612.44534",
+      "checked_at": "2026-12-29T13:01:28.625885+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.44534",
+      "sha256": "06d14ae2d0799f00885c03d568a50460f1dc93f3c591639521b3184b2a3d84d5",
+      "metadata": [
+        {
+          "name": "citation_author",
+          "content": "Razavi, Hamed"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/28"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/28"
+        }
+      ],
+      "text_chars": 4992
+    }
+  ],
+  "copyright_note": "No quotations from the Guardian discovery article. Article reporting relies on the independently read City AM original. Raw third-party HTML and complete source text remain outside the repository."
+}

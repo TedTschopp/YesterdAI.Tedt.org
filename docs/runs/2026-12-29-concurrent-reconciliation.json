@@ -1,0 +1,38 @@
+{
+  "recorded_at": "2026-12-29T13:09:34.162932Z",
+  "initial_ship": {
+    "started_at": "2026-12-29T13:08:37.617804Z",
+    "before_sha": "adf5d4d39fb8f4cddb7f94c5d6afae0fd570864c",
+    "command": [
+      "/Users/tedtschopp/Developer/yesterdai-publisher/.venv/bin/python",
+      "scripts/publish.py",
+      "ship"
+    ],
+    "label": "content",
+    "completed_at": "2026-12-29T13:08:38.426614Z",
+    "exit_code": 1,
+    "passed": false,
+    "sha": "d580b9a137ea79145015d312c9a30dc3f7b698b3",
+    "log": "/private/tmp/yesterdai-20261229/content-ship.log"
+  },
+  "concurrent_origin_sha": "d580b9a137ea79145015d312c9a30dc3f7b698b3",
+  "concurrent_paths": [
+    "_data/discovery.json",
+    "_data/wire.json"
+  ],
+  "identical_wire_items": true,
+  "identical_discovery": true,
+  "resolution": "Keep the later verified successful/check time from this editorial run and its earlier observed content-change time; retain all identical source items and discovery records. Existing articles/editions/images and new article checkpoints remain unchanged. Continue the ordinary rebase and rerun guarded ship without force.",
+  "selected_wire_times": {
+    "last_success_at": "2026-12-29T13:05:59.194877Z",
+    "last_checked_at": "2026-12-29T13:05:59.194877Z",
+    "last_changed_at": "2026-12-29T12:58:31.981342Z"
+  },
+  "other_wire_times": {
+    "last_success_at": "2026-12-29T13:04:24.459889Z",
+    "last_checked_at": "2026-12-29T13:04:24.459889Z",
+    "last_changed_at": "2026-12-29T13:04:24.459889Z"
+  },
+  "failure_stage": "rebase before validation or push",
+  "automatic_retry": "No deployment had been attempted; ordinary reconciliation followed by the same guarded ship."
+}

@@ -1,0 +1,205 @@
+{
+  "recorded_at": "2026-12-29T13:05:59.247562Z",
+  "editions": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+  ],
+  "articles": [
+    {
+      "edition_date": "2026-12-22",
+      "article_id": "art_9935b53850acd722",
+      "file": "_articles/voyager-partner-access-and-total-engineering-work.md",
+      "title": "OpenAI Voyager Links Partner Access to Specific Engineering Work",
+      "story_key": "https://openai.com/index/voyager",
+      "body_words": 331,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-22",
+      "article_id": "art_96f349ad0804e67b",
+      "file": "_articles/claude-5-6-trials-and-tool-access.md",
+      "title": "Claude 5.6 Trials Expose the Tools Behind the Output",
+      "story_key": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "body_words": 329,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-22",
+      "article_id": "art_40d29be0e1bafae6",
+      "file": "_articles/manufacturing-ontology-and-output-formatting.md",
+      "title": "A Manufacturing Study Separates Domain Knowledge From Output Formatting",
+      "story_key": "https://arxiv.org/abs/2612.34915",
+      "body_words": 331,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-23",
+      "article_id": "art_e60c249c3f8a0ed8",
+      "file": "_articles/metr-agent-monitoring-and-human-intervention.md",
+      "title": "METR Finds Gaps Between Agent Monitoring and Human Intervention",
+      "story_key": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "body_words": 225,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-23",
+      "article_id": "art_c05100c725de54f9",
+      "file": "_articles/google-daily-agent-feedback-and-training-tasks.md",
+      "title": "Google Turns Daily Agent Failures Into Training Tasks",
+      "story_key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "body_words": 254,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-23",
+      "article_id": "art_2a519ed88fc78ce2",
+      "file": "_articles/mistral-discovery-research-access-and-reusable-tools.md",
+      "title": "Mistral Discovery Puts Research Access Beside Scientific Ambition",
+      "story_key": "https://mistral.ai/news/mistral-discovery",
+      "body_words": 265,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-24",
+      "article_id": "art_33feba626016353e",
+      "file": "_articles/verification-shortlists-and-shared-evidence-cost.md",
+      "title": "Shortlisting Claims Leaves Much of the Verification Bill Intact",
+      "story_key": "https://arxiv.org/abs/2612.37895",
+      "body_words": 290,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-24",
+      "article_id": "art_11293d62af0856a6",
+      "file": "_articles/decision-assistants-reader-forecasts-and-human-benefit.md",
+      "title": "Decision Assistants Learn From the Consequences Readers Predict",
+      "story_key": "https://arxiv.org/abs/2612.37771",
+      "body_words": 295,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-24",
+      "article_id": "art_8d342bf7cf0a5a05",
+      "file": "_articles/tool-use-budgets-and-unnecessary-calls.md",
+      "title": "A Tool Budget Reveals Costs That Accuracy Conceals",
+      "story_key": "https://arxiv.org/abs/2612.38889",
+      "body_words": 303,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-25",
+      "article_id": "art_f112374a786ee4e4",
+      "file": "_articles/mars-serving-stack-search-and-real-capacity-cost.md",
+      "title": "MARS Finds Serving Savings by Searching the Whole Stack",
+      "story_key": "https://arxiv.org/abs/2612.40066",
+      "body_words": 294,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-25",
+      "article_id": "art_7093ce2c76b1e483",
+      "file": "_articles/outcome-rewards-permission-checks-and-rare-denials.md",
+      "title": "Outcome Rewards Can Leave Permission Checks Unlearned",
+      "story_key": "https://arxiv.org/abs/2612.40924",
+      "body_words": 308,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-25",
+      "article_id": "art_d65b6965c0b149e6",
+      "file": "_articles/agent-handoffs-topic-recall-and-decision-changes.md",
+      "title": "Agent Handoffs Can Change Decisions While Preserving Topic Recall",
+      "story_key": "https://arxiv.org/abs/2612.40097",
+      "body_words": 312,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-26",
+      "article_id": "art_1bb7eec51b988618",
+      "file": "_articles/ai-discovery-and-mobile-patch-delivery.md",
+      "title": "AI Discovery Puts Mobile Patch Delivery Under Pressure",
+      "story_key": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
+      "body_words": 291,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-26",
+      "article_id": "art_8ae9d19bb01e63ea",
+      "file": "_articles/ai-attack-speed-and-familiar-identity-controls.md",
+      "title": "AI Attack Reports Keep Identity Controls in View",
+      "story_key": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "body_words": 307,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-26",
+      "article_id": "art_d7c2e93309688447",
+      "file": "_articles/ai-hiring-judgment-and-evidence-of-correction.md",
+      "title": "Hiring Leaders Ask How Candidates Caught an AI Mistake",
+      "story_key": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "body_words": 306,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-27",
+      "article_id": "art_6ffb9173ac5e6ab0",
+      "file": "_articles/miser-large-input-scan-queue-and-enforcement.md",
+      "title": "Miser’s New Scan Queue Separates Monitoring From Enforcement",
+      "story_key": "https://github.com/rshetty/miser",
+      "body_words": 293,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-27",
+      "article_id": "art_29232c9615e2b0ff",
+      "file": "_articles/prburn-pull-request-cost-assumptions.md",
+      "title": "PRBurn Makes Its Pull Request Cost Assumptions Visible",
+      "story_key": "https://github.com/BlackBadHope/prburn",
+      "body_words": 307,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-27",
+      "article_id": "art_891f6ceccb79f09b",
+      "file": "_articles/claude-widget-trials-refresh-and-usage-limits.md",
+      "title": "Claude Widget Trials Put Personalization Beside Waiting and Limits",
+      "story_key": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+      "body_words": 302,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-28",
+      "article_id": "art_bd1f6b305cdf52c7",
+      "file": "_articles/mistral-sandbox-confirmation-and-exposure-records.md",
+      "title": "Mistral Confirms Sandbox Incident and Says Stolen Credentials Were Revoked",
+      "story_key": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+      "body_words": 283,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-28",
+      "article_id": "art_2438783306b65ed2",
+      "file": "_articles/autosheetbench-model-rankings-and-agent-context.md",
+      "title": "AutosheetBench Adds Model Rankings While Preserving the Agent Comparison",
+      "story_key": "https://autosheet.com/blog/autosheetbench-now-ranks-ai-models",
+      "body_words": 301,
+      "complete_body_reviewed": true
+    },
+    {
+      "edition_date": "2026-12-28",
+      "article_id": "art_5a965ee48e58b29e",
+      "file": "_articles/chip-export-bill-statement-and-enactment-status.md",
+      "title": "Trump Plans to Let Chip Export Bill Advance Without Signing",
+      "story_key": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+      "body_words": 318,
+      "complete_body_reviewed": true
+    }
+  ],
+  "complete_body_count": 21,
+  "deduplication": "Read all 21 complete article bodies and seven edition records, December 22–28. The Claude personal-account device-test removal is a separate development from creative tools, widgets and METR control research. The new KV-cache replay study tests a distinct mechanism from MARS serving-stack selection and the agent-handoff paper. The new Reed interview and recruitment-platform vacancy disclosure differ from December 26 hiring-interview advice. No development or source repeated; no update_of needed."
+}

@@ -1,0 +1,53 @@
+{
+  "prepared_at": "2026-12-29T13:05:59.247562Z",
+  "contract_version": "2.0.3",
+  "articles": [
+    {
+      "article_id": "art_5f7be6b405c87c77",
+      "slug": "claude-device-test-removal-and-personal-work-accounts",
+      "file": "_articles/claude-device-test-removal-and-personal-work-accounts.md",
+      "title": "Claude Removes Device Test and Advises Desktop Updates",
+      "url": "https://yesterdai.tedt.org/articles/claude-device-test-removal-and-personal-work-accounts/",
+      "words": 297,
+      "format": "brief",
+      "section": "Security",
+      "hero": null,
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "original_published_at": "2026-12-29T11:11:29Z"
+    },
+    {
+      "article_id": "art_b76ae20b5b799ec6",
+      "slug": "agent-cache-replay-and-task-success",
+      "file": "_articles/agent-cache-replay-and-task-success.md",
+      "title": "Agent Cache Study Measures Faster Restarts, Leaving Task Success Untested",
+      "url": "https://yesterdai.tedt.org/articles/agent-cache-replay-and-task-success/",
+      "words": 315,
+      "format": "brief",
+      "section": "Enterprise Ops",
+      "hero": null,
+      "source": "https://arxiv.org/abs/2612.44916",
+      "original_published_at": "2026-12-28T14:28:35Z"
+    },
+    {
+      "article_id": "art_00620c55aa293e55",
+      "slug": "reed-graduate-vacancies-and-ai-hiring-claims",
+      "file": "_articles/reed-graduate-vacancies-and-ai-hiring-claims.md",
+      "title": "Reed Reports Fewer Graduate Adverts Amid Its Chief’s AI Warning",
+      "url": "https://yesterdai.tedt.org/articles/reed-graduate-vacancies-and-ai-hiring-claims/",
+      "words": 270,
+      "format": "brief",
+      "section": "Big Moves",
+      "hero": null,
+      "source": "https://www.cityam.com/reed-boss-warns-uk-jobs-are-being-devoured-by-ai/",
+      "original_published_at": "2026-12-29T11:37:48Z"
+    }
+  ],
+  "article_target": [
+    3,
+    5
+  ],
+  "article_shortfall": 0,
+  "analyses": 0,
+  "quick_hits": 0,
+  "hero_decision": "Three focused briefs selected before drafting; no new heroes or image attempts. Preserve all existing article heroes and image assets."
+}

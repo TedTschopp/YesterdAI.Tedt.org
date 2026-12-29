@@ -1,0 +1,60 @@
+{
+  "reviewed_at": "2026-12-29T13:07:31.519976Z",
+  "skill": "ted-writing-style",
+  "skill_version": "1.0.0",
+  "mode": "technology/strategy",
+  "contract_version": "2.0.3",
+  "completed": true,
+  "editing_pass": [
+    "Read all three complete drafts against original sources and the reader/voice contracts.",
+    "Made the cache headline describe the finding and limitation, adding model-size and single-serving-system scope.",
+    "Replaced the abstract causal-boundary hiring headline with the concrete development and removed a redundant final summary.",
+    "Retained Claude account/plan scope, supplier attribution, code-removal and data-deletion distinction, retention exceptions and file-presence caveat.",
+    "Preserved the preprint’s single-action metric, small sample, five-step exception and lack of whole-task success testing.",
+    "Kept recruitment figures tied to Reed’s platform and AI causation attributed to the interviewee; practical recommendations are editorial interpretation.",
+    "Reviewed prose rhythm as continuous text; no decorative rhetorical questions, invented personal testimony, copied quotes or claim of Ted’s review.",
+    "Reviewed AP title case, inline links, article-specific descriptions, truthful byline and retained footer/About disclosure."
+  ],
+  "articles": [
+    {
+      "article_id": "art_5f7be6b405c87c77",
+      "file": "_articles/claude-device-test-removal-and-personal-work-accounts.md",
+      "before_sha256": "007e1d33a8f46a815badfb4367f0f21ce2633d014ddd3a378aed909aa40f551f",
+      "after_sha256": "007e1d33a8f46a815badfb4367f0f21ce2633d014ddd3a378aed909aa40f551f",
+      "old_title": "Claude Removes Device Test and Advises Desktop Updates",
+      "reviewed_title": "Claude Removes Device Test and Advises Desktop Updates",
+      "body_words": 297,
+      "complete_prose_read": true,
+      "source_claims_checked": true,
+      "opening_and_consequence_reviewed": true,
+      "invented_Ted_experience_or_review": false
+    },
+    {
+      "article_id": "art_b76ae20b5b799ec6",
+      "file": "_articles/agent-cache-replay-and-task-success.md",
+      "before_sha256": "8b101527410f9fc9e2b081ae13638bbdd9bac5c5238454a89d64d15ba2bc3948",
+      "after_sha256": "ccef2c5ae0214f60d2ad38182bf793cdd5c0d85ff03f075571181d06988ba1d5",
+      "old_title": "Agent Cache Savings Need a Separate Task-Success Check",
+      "reviewed_title": "Agent Cache Study Measures Faster Restarts, Leaving Task Success Untested",
+      "body_words": 315,
+      "complete_prose_read": true,
+      "source_claims_checked": true,
+      "opening_and_consequence_reviewed": true,
+      "invented_Ted_experience_or_review": false
+    },
+    {
+      "article_id": "art_00620c55aa293e55",
+      "file": "_articles/reed-graduate-vacancies-and-ai-hiring-claims.md",
+      "before_sha256": "7fc0bc4aef267cd8c98991271bdf872747384eaf2965ff00a834fb37f0bb863a",
+      "after_sha256": "f70ec68c15b1f19abb7e66d6284f6f147f51dcf1d965c681b65635206014b120",
+      "old_title": "Reed’s Graduate Vacancy Decline Needs a Clear Causal Boundary",
+      "reviewed_title": "Reed Reports Fewer Graduate Adverts Amid Its Chief’s AI Warning",
+      "body_words": 270,
+      "complete_prose_read": true,
+      "source_claims_checked": true,
+      "opening_and_consequence_reviewed": true,
+      "invented_Ted_experience_or_review": false
+    }
+  ],
+  "new_hero_decision": "Briefs were chosen before drafting. No illustration requested or generated; preserve all attached earlier heroes."
+}
