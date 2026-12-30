@@ -1,0 +1,425 @@
+{
+  "recorded_at": "2026-12-30T13:03:06.944167Z",
+  "contract_version": "2.0.3",
+  "cutoff": "2026-12-30T05:00:00-08:00",
+  "window_start": "2026-12-29T01:00:00Z",
+  "candidate_count": 13,
+  "counts": {
+    "selected": 3,
+    "outside_window": 3,
+    "source_unavailable": 2,
+    "merged_supporting_development": 1,
+    "incomplete_original": 1,
+    "eligible_unselected": 3
+  },
+  "selected_count": 3,
+  "article_shortfall": 0,
+  "candidate_exhaustion_claimed": false,
+  "quiet_day": false,
+  "both_feeds_researched": true,
+  "all_six_newest_curated_items_checked": true,
+  "assessments": [
+    {
+      "candidate": "google",
+      "status": "selected",
+      "reason": "Original JSON-LD and metadata: 2026-12-29T14:00:00Z. Public disclosure is new; incident was December 24–25.",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "checked_at": "2026-12-30T12:58:04.922364+00:00"
+    },
+    {
+      "candidate": "paradigm",
+      "status": "outside_window",
+      "reason": "Original 2026-12-17T08:00:00-08:00; modification 17:14:04.864Z the same date. Curated December 30 midnight is discovery only.",
+      "url": "https://www.paradigm.xyz/writing/liquid-software",
+      "checked_at": "2026-12-30T12:58:04.922683+00:00"
+    },
+    {
+      "candidate": "bain",
+      "status": "outside_window",
+      "reason": "Original metadata 2026-12-16T12:00:00Z, modified 13:42:12Z. No new substantive update.",
+      "url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "checked_at": "2026-12-30T12:58:04.922769+00:00"
+    },
+    {
+      "candidate": "register",
+      "status": "outside_window",
+      "reason": "Original 2026-12-28T22:03:09Z precedes window; same Claude device-test development already covered December 29.",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "checked_at": "2026-12-30T12:58:04.922846+00:00"
+    },
+    {
+      "candidate": "curated-wsj",
+      "status": "source_unavailable",
+      "reason": "Original returned HTTP 401; no complete body or original clock verified.",
+      "url": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac",
+      "checked_at": "2026-12-30T12:58:04.922810+00:00"
+    },
+    {
+      "candidate": "suleyman",
+      "status": "source_unavailable",
+      "reason": "X supplied only a one-character shell; no original text or publisher clock. No reconstruction from discovery summary.",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "checked_at": "2026-12-30T12:58:04.922889+00:00"
+    },
+    {
+      "candidate": "marlin",
+      "status": "selected",
+      "reason": "Pinned substantive correction cc6168c at 2026-12-30T12:25:32Z separates BF16/H100 accuracy, Q4_K_M footprint/device speed and modeled decode. No claim of fresh experimental execution.",
+      "url": "https://api.github.com/repos/simeronAI/marlin/commits/cc6168c20e71a31c91f0e787e340873b0fd0fb56",
+      "checked_at": "2026-12-30T12:58:44.353897+00:00"
+    },
+    {
+      "candidate": "trapman",
+      "status": "selected",
+      "reason": "Version 1.0.2 substantive implementation 141a576 at 2026-12-30T10:07:26Z expands optional capture masking; retained-data limitations preserved.",
+      "url": "https://api.github.com/repos/colombo-77/trapman/commits/141a576c8158a551d500cc900c873f84158e9dca",
+      "checked_at": "2026-12-30T12:58:44.354337+00:00"
+    },
+    {
+      "candidate": "bbc-google",
+      "status": "merged_supporting_development",
+      "reason": "Original BBC JSON-LD 2026-12-30T01:21:01.001Z; later modified 10:47:35.885Z. Same Google disclosure, not a separate article.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "checked_at": "2026-12-30T12:58:05.232435+00:00"
+    },
+    {
+      "candidate": "qwen",
+      "status": "incomplete_original",
+      "reason": "Official URL returned a client shell/title without substantive text or independently verified original publication time.",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "checked_at": "2026-12-30T12:58:05.096653+00:00"
+    },
+    {
+      "candidate": "semafor",
+      "status": "eligible_unselected",
+      "reason": "JSON-LD original 2026-12-30T11:06:41Z differs from modified/metadata 11:09:04Z. Short synthesis refers to earlier December developments; no chip or model announcement redated.",
+      "url": "https://www.semafor.com/article/12/30/2026/china-moves-to-reduce-its-chip-reliance-on-the-us",
+      "checked_at": "2026-12-30T12:58:05.200539+00:00"
+    },
+    {
+      "candidate": "camera",
+      "status": "eligible_unselected",
+      "reason": "Original JSON-LD, metadata and visible datetime 2026-12-30T11:00:48Z. Complete report read; consumer retirement is lower enterprise priority than the selected changes.",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "checked_at": "2026-12-30T12:58:05.436002+00:00"
+    },
+    {
+      "candidate": "wired-privacy",
+      "status": "eligible_unselected",
+      "reason": "Original NewsArticle 2026-12-30T06:00:00-05:00 / 11:00Z; new reporting, but selected implementation changes supply more concrete current decisions.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "checked_at": "2026-12-30T12:58:44.354420+00:00"
+    }
+  ],
+  "source_receipts": [
+    {
+      "name": "google",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "checked_at": "2026-12-30T12:58:04.922364+00:00",
+      "status": 200,
+      "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "metadata": [
+        {
+          "name": "article-author",
+          "content": "Heather Adkins, Chris Betz"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-29"
+        },
+        {
+          "name": "published_time",
+          "content": "2026-12-29T14:00:00+00:00"
+        }
+      ],
+      "times": [],
+      "text_length": 1754
+    },
+    {
+      "name": "paradigm",
+      "url": "https://www.paradigm.xyz/writing/liquid-software",
+      "checked_at": "2026-12-30T12:58:04.922683+00:00",
+      "status": 200,
+      "final_url": "https://www.paradigm.xyz/writing/liquid-software",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-17T08:00:00-08:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-17T17:14:04.864Z"
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-17T08:00:00-08:00",
+          "text": "12.17.2026"
+        }
+      ],
+      "text_length": 6353
+    },
+    {
+      "name": "bain",
+      "url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "checked_at": "2026-12-30T12:58:04.922769+00:00",
+      "status": 200,
+      "final_url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-16T12:00:00.0000000+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-16T13:42:12.0000000+00:00"
+        }
+      ],
+      "times": [],
+      "text_length": 7954
+    },
+    {
+      "name": "curated-wsj",
+      "url": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac",
+      "checked_at": "2026-12-30T12:58:04.922810+00:00",
+      "error": "HTTP Error 401: HTTP Forbidden",
+      "metadata": [],
+      "times": []
+    },
+    {
+      "name": "register",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "checked_at": "2026-12-30T12:58:04.922846+00:00",
+      "status": 200,
+      "final_url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-28T22:03:09.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": ""
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-28T22:03:09.000Z",
+          "text": "mon 28 Dec 2026 // 22:03 UTC"
+        },
+        {
+          "datetime": "6 days ago",
+          "class": [
+            "publishedTime",
+            "fi-clock"
+          ],
+          "text": "6 days ago"
+        }
+      ],
+      "text_length": 4306
+    },
+    {
+      "name": "suleyman",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "checked_at": "2026-12-30T12:58:04.922889+00:00",
+      "status": 200,
+      "final_url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "metadata": [],
+      "times": [],
+      "text_length": 1
+    },
+    {
+      "name": "marlin-latest",
+      "url": "https://api.github.com/repos/simeronAI/marlin/commits/cc6168c20e71a31c91f0e787e340873b0fd0fb56",
+      "checked_at": "2026-12-30T12:58:44.353897+00:00",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/simeronAI/marlin/commits/cc6168c20e71a31c91f0e787e340873b0fd0fb56",
+      "api": true,
+      "metadata": [],
+      "times": []
+    },
+    {
+      "name": "marlin-readme",
+      "url": "https://raw.githubusercontent.com/simeronAI/marlin/cc6168c20e71a31c91f0e787e340873b0fd0fb56/README.md",
+      "checked_at": "2026-12-30T12:58:44.354228+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/simeronAI/marlin/cc6168c20e71a31c91f0e787e340873b0fd0fb56/README.md",
+      "metadata": [],
+      "times": [],
+      "text_length": 12566
+    },
+    {
+      "name": "marlin-initial",
+      "url": "https://api.github.com/repos/simeronAI/marlin/commits/997aec8b710ab133c505ff4291243fbae1c9059f",
+      "checked_at": "2026-12-30T12:58:44.354294+00:00",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/simeronAI/marlin/commits/997aec8b710ab133c505ff4291243fbae1c9059f",
+      "api": true,
+      "metadata": [],
+      "times": []
+    },
+    {
+      "name": "trapman-latest",
+      "url": "https://api.github.com/repos/colombo-77/trapman/commits/141a576c8158a551d500cc900c873f84158e9dca",
+      "checked_at": "2026-12-30T12:58:44.354337+00:00",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/colombo-77/trapman/commits/141a576c8158a551d500cc900c873f84158e9dca",
+      "api": true,
+      "metadata": [],
+      "times": []
+    },
+    {
+      "name": "trapman-pinned-readme",
+      "url": "https://raw.githubusercontent.com/colombo-77/trapman/141a576c8158a551d500cc900c873f84158e9dca/README.md",
+      "checked_at": "2026-12-30T12:59:41.859019+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/colombo-77/trapman/141a576c8158a551d500cc900c873f84158e9dca/README.md",
+      "metadata": [],
+      "times": [],
+      "text_length": 27127
+    },
+    {
+      "name": "trapman-capture",
+      "url": "https://raw.githubusercontent.com/colombo-77/trapman/141a576c8158a551d500cc900c873f84158e9dca/src/capture.js",
+      "checked_at": "2026-12-30T12:59:41.859253+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/colombo-77/trapman/141a576c8158a551d500cc900c873f84158e9dca/src/capture.js",
+      "metadata": [],
+      "times": [],
+      "text_length": 14308
+    },
+    {
+      "name": "trapman-package",
+      "url": "https://raw.githubusercontent.com/colombo-77/trapman/141a576c8158a551d500cc900c873f84158e9dca/package.json",
+      "checked_at": "2026-12-30T12:59:41.859315+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/colombo-77/trapman/141a576c8158a551d500cc900c873f84158e9dca/package.json",
+      "api": true,
+      "metadata": [],
+      "times": []
+    },
+    {
+      "name": "qwen",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "checked_at": "2026-12-30T12:58:05.096653+00:00",
+      "status": 200,
+      "final_url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "metadata": [],
+      "times": [],
+      "text_length": 28
+    },
+    {
+      "name": "semafor",
+      "url": "https://www.semafor.com/article/12/30/2026/china-moves-to-reduce-its-chip-reliance-on-the-us",
+      "checked_at": "2026-12-30T12:58:05.200539+00:00",
+      "status": 200,
+      "final_url": "https://www.semafor.com/article/12/30/2026/china-moves-to-reduce-its-chip-reliance-on-the-us",
+      "metadata": [
+        {
+          "name": "article:published_time",
+          "content": "2026-12-30T11:09:04Z"
+        },
+        {
+          "name": "article:modified_time",
+          "content": "2026-12-30T11:09:04Z"
+        }
+      ],
+      "times": [],
+      "text_length": 929
+    },
+    {
+      "name": "bbc-google",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "checked_at": "2026-12-30T12:58:05.232435+00:00",
+      "status": 200,
+      "final_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "metadata": [],
+      "times": [
+        {
+          "data-testid": "timestamp",
+          "datetime": "2026-12-30T01:21:01.001Z",
+          "text": "30 December 2026, 01:21 GMT"
+        },
+        {
+          "data-testid": "timestamp",
+          "datetime": "2026-12-30T10:47:35.885Z",
+          "text": "Updated 2 hours ago"
+        }
+      ],
+      "text_length": 5308
+    },
+    {
+      "name": "camera",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "checked_at": "2026-12-30T12:58:05.436002+00:00",
+      "status": 200,
+      "final_url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-30T11:00:48+00:00",
+          "data-next-head": ""
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-30T11:00:48+00:00",
+          "data-next-head": ""
+        },
+        {
+          "name": "author",
+          "content": "Jess Weatherbed",
+          "data-next-head": ""
+        },
+        {
+          "name": "parsely-author",
+          "content": "Jess Weatherbed",
+          "data-next-head": ""
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-30T11:00:48+00:00",
+          "text": "Dec 30, 2026, 11:00 AM UTC"
+        },
+        {
+          "datetime": "2026-10-29T20:57:13+00:00",
+          "text": "Oct 29"
+        }
+      ],
+      "text_length": 5743
+    },
+    {
+      "name": "wired-privacy",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "checked_at": "2026-12-30T12:58:44.354420+00:00",
+      "status": 200,
+      "final_url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Matt Burgess"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-30T11:00:00.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-30T11:00:00.000Z"
+        }
+      ],
+      "times": [
+        {
+          "data-testid": "ContentHeaderPublishDate",
+          "class": [
+            "SplitScreenContentHeaderPublishDate-fCOwWm",
+            "fJlxYj"
+          ],
+          "text": "Dec 30, 2026 6:00 AM"
+        }
+      ],
+      "text_length": 8059
+    }
+  ],
+  "evidence_note": "Full third-party bodies and raw HTML remain in external temporary evidence, not in Git. New code reporting concerns artifact access, measurement provenance and defensive log handling; no third-party execution or independent performance test is claimed."
+}

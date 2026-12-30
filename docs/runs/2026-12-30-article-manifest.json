@@ -1,0 +1,47 @@
+{
+  "prepared_at": "2026-12-30T13:03:06.944167Z",
+  "contract_version": "2.0.3",
+  "articles": [
+    {
+      "article_id": "art_a086fe2d2e529233",
+      "slug": "google-gemini-code-theft-and-testing-access",
+      "file": "_articles/google-gemini-code-theft-and-testing-access.md",
+      "title": "Google Discloses Gemini Code Theft From a Testing Environment",
+      "url": "https://yesterdai.tedt.org/articles/google-gemini-code-theft-and-testing-access/",
+      "words": 298,
+      "format": "brief",
+      "section": "Security",
+      "source_published_at": "2026-12-29T14:00:00Z",
+      "hero": null
+    },
+    {
+      "article_id": "art_123a25d231950b96",
+      "slug": "marlin-benchmark-builds-and-device-speed",
+      "file": "_articles/marlin-benchmark-builds-and-device-speed.md",
+      "title": "Marlin Separates Benchmark Accuracy From Its Smaller Model Build",
+      "url": "https://yesterdai.tedt.org/articles/marlin-benchmark-builds-and-device-speed/",
+      "words": 287,
+      "format": "brief",
+      "section": "Vendors",
+      "source_published_at": "2026-12-30T12:25:32Z",
+      "hero": null
+    },
+    {
+      "article_id": "art_ed9098a7bc84453f",
+      "slug": "trapman-capture-log-secret-masking",
+      "file": "_articles/trapman-capture-log-secret-masking.md",
+      "title": "Trapman Expands Secret Masking in Its Optional Capture Logs",
+      "url": "https://yesterdai.tedt.org/articles/trapman-capture-log-secret-masking/",
+      "words": 304,
+      "format": "brief",
+      "section": "Security",
+      "source_published_at": "2026-12-30T10:07:26Z",
+      "hero": null
+    }
+  ],
+  "article_target": "3–5",
+  "article_shortfall": 0,
+  "analyses": 0,
+  "quick_hits": 0,
+  "hero_decision": "Three focused briefs selected before drafting; no new heroes or generation attempts. Preserve all existing attached heroes and images byte-for-byte."
+}

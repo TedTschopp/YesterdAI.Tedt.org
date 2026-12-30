@@ -1,0 +1,22 @@
+{
+  "recorded_at": "2026-12-30T13:04:33.410426+00:00",
+  "python": "Python 3.13.18",
+  "node": "v24.22.3",
+  "ruby": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]",
+  "jekyll_command": [
+    "ruby",
+    "-S",
+    "bundle",
+    "exec",
+    "jekyll",
+    "build",
+    "--strict_front_matter"
+  ],
+  "dependency_reuse": [
+    ".venv",
+    "node_modules",
+    ".cache/gems"
+  ],
+  "shell_environment": "scheduled-tools/env.sh sourced in every project shell, including external bundle wrapper",
+  "network_note": "Restricted-shell GitHub DNS failed; authorized host-network fetch and feed/source reads succeeded. No approval rejection or insecure transport retry."
+}

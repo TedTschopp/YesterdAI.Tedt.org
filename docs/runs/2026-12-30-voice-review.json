@@ -1,0 +1,46 @@
+{
+  "reviewed_at": "2026-12-30T13:03:06.944167Z",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass_complete": true,
+  "title_policy": "Current explicit user AGENTS and versioned docs/title-capitalization.md require AP title case.",
+  "article_checks": [
+    {
+      "article_id": "art_a086fe2d2e529233",
+      "concrete_opening": true,
+      "visible_reasoning": true,
+      "specific_practical_consequence": true,
+      "source_scope_preserved": true,
+      "fictional_personal_testimony": false,
+      "false_Ted_review_claim": false
+    },
+    {
+      "article_id": "art_123a25d231950b96",
+      "concrete_opening": true,
+      "visible_reasoning": true,
+      "specific_practical_consequence": true,
+      "source_scope_preserved": true,
+      "fictional_personal_testimony": false,
+      "false_Ted_review_claim": false
+    },
+    {
+      "article_id": "art_ed9098a7bc84453f",
+      "concrete_opening": true,
+      "visible_reasoning": true,
+      "specific_practical_consequence": true,
+      "source_scope_preserved": true,
+      "fictional_personal_testimony": false,
+      "false_Ted_review_claim": false
+    }
+  ],
+  "editing_notes": [
+    "Kept Google’s incident date distinct from disclosure; copied code does not establish stolen weights.",
+    "Separated all Marlin builds, hardware and estimated versus measured figures; unequal sample sizes do not establish compression loss.",
+    "Kept Trapman masking fallibility, optional capture and operator-controlled deletion together; no measured attacker-delay claim.",
+    "Read continuous prose for concrete openings, clear mechanisms, varied sentence rhythm and useful endings. Removed generic advice and avoided invented personal experience.",
+    "Replaced full-precision with the exact BF16 representation in metadata and TL;DR.",
+    "Changed Google’s opening to model code, avoiding an unsupported label for production material."
+  ],
+  "authorship": "Yesterday in AI; existing footer and About AI disclosures retained."
+}
