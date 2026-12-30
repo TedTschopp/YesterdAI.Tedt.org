@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-12-30T13:09:17.476069Z",
+  "contract_version": "2.0.3",
+  "prepared_at": "2026-12-30T13:03:06.944167Z",
+  "first_publicly_deployed_at": "2026-12-30T13:07:54Z",
+  "source_sha": "035b27aa7ab200340bee831d2545b7e634996ebf",
+  "workflow_run_id": 52755873520,
+  "workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/52755873520",
+  "deployment_id": 8959337844,
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-30/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/google-gemini-code-theft-and-testing-access/",
+    "https://yesterdai.tedt.org/articles/marlin-benchmark-builds-and-device-speed/",
+    "https://yesterdai.tedt.org/articles/trapman-capture-log-secret-masking/"
+  ],
+  "outcome": "published_and_verified",
+  "articles": 3,
+  "article_shortfall": 0,
+  "required_action": "None. Local, hosted and exact-commit public checks passed. Verify the single evidence-follow-up commit through guarded ship; keep its final receipt in Scheduled and automation memory without a recursive evidence commit."
+}

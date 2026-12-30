@@ -24,10 +24,16 @@ Paradigm’s original is December 17, Bain’s December 16 and the Register’s 
 
 ## Validation and Publication
 
-All six deterministic stages passed: 48 Python tests; 54 editions and 171 complete articles validated; strict Jekyll through ruby -S bundle; 171 articles indexed; 238 HTML pages, links, metadata, feeds and sitemap checked; eight JavaScript tests and publication smoke passed. The additional local rendered verification passed 1,366 checks across 71 targets. Homepage editorial content is 311 words. All 249 previous article, edition and image files, including 28 images, remain byte-identical.
+All six deterministic stages passed locally and in guarded ship: **48 Python tests**, **54 editions / 171 articles**, strict Jekyll through **ruby -S bundle**, **171** indexed articles, **238** checked HTML pages, and **eight JavaScript tests plus publication smoke**. Local rendered verification passed **1,366 checks**. Public readback passed **1,366 checks across 71 URLs**. Homepage editorial content is **311 words**. All **249** previous article, edition and image files, including **28** images, remain byte-identical.
 
-Preparation completed at 2026-12-30T13:03:06.944167Z, after the 5 a.m. cutoff. Publication is pending guarded ship, exact-SHA hosted gates, Pages deployment and public readback. The last successful public edition remains the publication checkpoint until those stages pass.
+Prepared **2026-12-30T13:03:06.944167Z**. The guarded ship pushed content commit **035b27aa7ab200340bee831d2545b7e634996ebf** without a conflict or force push. [Build and publish run 52755873520](https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/52755873520) passed reader/accessibility/responsive behavior, approved visual baselines and shared analytics gates, as well as deterministic validation and build checks. Optional pull-request performance was correctly skipped. Exact-SHA Pages deployment **8959337844** completed **2026-12-30T13:07:54Z**. The first public deployment is recorded separately from preparation. No deployment retry was needed.
+
+Public verification at **2026-12-30T13:08:51.618784Z** confirmed the edition and all three full articles, article-specific metadata, source links, identities and dates, publication byline, full-content JSON/RSS, search, sitemap, disclosures, the preceding seven editions and their 21 complete articles, and all retained image URLs. Tied-clock feed/search records are compared by stable identity.
+
+The designated publisher checkout and its existing dependencies are retained. No temporary or sibling worktree was created. The main checkout remains intact. The initial restricted-shell DNS failure was resolved by the authorized host-network fetch; all required feeds and selected originals were read successfully. No application, design, fixture, policy, DNS, workflow, schedule or model changes.
+
+The single evidence follow-up uses guarded ship and exact-commit hosted/public verification. Its final receipt stays in Scheduled and automation memory without another evidence-only loop.
 
 ## Scheduled
 
-**Validated; publication pending.** Three briefs, zero article shortfall. Required action: guarded ship, exact-commit hosted deployment and public verification. No application, design, fixture, policy, DNS, workflow, schedule or model changes. Reuse the persistent publisher and all checkpoints on retry.
+**Published and verified:** December 30 is live with three researched briefs, zero article shortfall and every required gate passed for the content commit. Required action: **None**. Contract 2.0.3, all 13 candidate assessments and exclusions, source clocks, format/hero decisions, actual preparation and first public deployment, and published URLs are committed here and in companion JSON. Preserve completed work; an unchanged fully validated edition is a quiet no-op.

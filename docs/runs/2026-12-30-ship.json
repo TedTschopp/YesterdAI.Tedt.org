@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-12-30T13:04:33.571895Z",
+  "before_sha": "035b27aa7ab200340bee831d2545b7e634996ebf",
+  "command": [
+    "/Users/tedtschopp/Developer/yesterdai-publisher/.venv/bin/python",
+    "scripts/publish.py",
+    "ship"
+  ],
+  "label": "content",
+  "completed_at": "2026-12-30T13:04:39.257290Z",
+  "exit_code": 0,
+  "passed": true,
+  "sha": "035b27aa7ab200340bee831d2545b7e634996ebf",
+  "log": "/private/tmp/yesterdai-20261230/content-ship.log"
+}
