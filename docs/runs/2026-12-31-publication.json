@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-12-31T13:16:13.150608Z",
+  "contract_version": "2.0.3",
+  "prepared_at": "2026-12-31T13:10:26.321005Z",
+  "first_publicly_deployed_at": "2026-12-31T13:15:08Z",
+  "source_sha": "f5f4dad2dc1f1e83864a38c0da075ab29fec4968",
+  "workflow_run_id": 52970801816,
+  "workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/52970801816",
+  "deployment_id": 8985357245,
+  "edition_url": "https://yesterdai.tedt.org/editions/2026-12-31/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/claude-sift-cache-disclosure-and-chat-title-privacy/",
+    "https://yesterdai.tedt.org/articles/ucagent-review-costs-and-final-answer-errors/",
+    "https://yesterdai.tedt.org/articles/evimap-harness-edits-and-repeated-baselines/"
+  ],
+  "outcome": "published_and_verified",
+  "articles": 3,
+  "article_shortfall": 0,
+  "required_action": "None. Local, hosted and exact-commit public checks passed. Verify the single evidence-follow-up commit through guarded ship; keep its final receipt in Scheduled and automation memory without a recursive evidence commit."
+}
