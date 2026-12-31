@@ -1,0 +1,47 @@
+{
+  "prepared_at": "2026-12-31T13:10:26.321005Z",
+  "contract_version": "2.0.3",
+  "articles": [
+    {
+      "article_id": "art_d6da1f75ced86206",
+      "slug": "claude-sift-cache-disclosure-and-chat-title-privacy",
+      "file": "_articles/claude-sift-cache-disclosure-and-chat-title-privacy.md",
+      "title": "Researcher Reports Claude Chat Titles in Sift Cache Evidence",
+      "url": "https://yesterdai.tedt.org/articles/claude-sift-cache-disclosure-and-chat-title-privacy/",
+      "words": 277,
+      "format": "brief",
+      "section": "Security",
+      "source_published_at": "2026-12-31T04:38:23Z",
+      "hero": null
+    },
+    {
+      "article_id": "art_8ed6bcac56e3b13c",
+      "slug": "ucagent-review-costs-and-final-answer-errors",
+      "file": "_articles/ucagent-review-costs-and-final-answer-errors.md",
+      "title": "ucagent Measures Review Savings Alongside Final Answer Errors",
+      "url": "https://yesterdai.tedt.org/articles/ucagent-review-costs-and-final-answer-errors/",
+      "words": 303,
+      "format": "brief",
+      "section": "Enterprise Ops",
+      "source_published_at": "2026-12-30T10:51:01Z",
+      "hero": null
+    },
+    {
+      "article_id": "art_f145f33b3a1e24a0",
+      "slug": "evimap-harness-edits-and-repeated-baselines",
+      "file": "_articles/evimap-harness-edits-and-repeated-baselines.md",
+      "title": "EviMap Tests Whether Agent Edits Earn Credit for a Fix",
+      "url": "https://yesterdai.tedt.org/articles/evimap-harness-edits-and-repeated-baselines/",
+      "words": 310,
+      "format": "brief",
+      "section": "Enterprise Ops",
+      "source_published_at": "2026-12-30T17:25:50Z",
+      "hero": null
+    }
+  ],
+  "article_target": "3–5",
+  "article_shortfall": 0,
+  "analyses": 0,
+  "quick_hits": 0,
+  "hero_decision": "Three focused briefs chosen before drafting. No new heroes or generation attempts; all existing attached heroes remain byte-identical."
+}

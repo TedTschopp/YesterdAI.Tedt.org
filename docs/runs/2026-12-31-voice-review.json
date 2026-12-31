@@ -1,0 +1,45 @@
+{
+  "reviewed_at": "2026-12-31T13:10:26.321005Z",
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass_complete": true,
+  "title_policy": "Current explicit user AGENTS and docs/title-capitalization.md require AP title case.",
+  "article_checks": [
+    {
+      "article_id": "art_d6da1f75ced86206",
+      "concrete_opening": true,
+      "visible_reasoning": true,
+      "specific_practical_consequence": true,
+      "source_scope_preserved": true,
+      "fictional_personal_testimony": false,
+      "false_Ted_review_claim": false
+    },
+    {
+      "article_id": "art_8ed6bcac56e3b13c",
+      "concrete_opening": true,
+      "visible_reasoning": true,
+      "specific_practical_consequence": true,
+      "source_scope_preserved": true,
+      "fictional_personal_testimony": false,
+      "false_Ted_review_claim": false
+    },
+    {
+      "article_id": "art_f145f33b3a1e24a0",
+      "concrete_opening": true,
+      "visible_reasoning": true,
+      "specific_practical_consequence": true,
+      "source_scope_preserved": true,
+      "fictional_personal_testimony": false,
+      "false_Ted_review_claim": false
+    }
+  ],
+  "editing_notes": [
+    "Kept cache artifact dates separate from the new repository publication and current behavior; did not conflate Sift with Umber Finch.",
+    "Kept cost savings beside observed error changes, simulated review and calibration dependencies.",
+    "Kept repeated baseline results, individual fix credit, AppWorld transfer and experiment-setting limitations distinct.",
+    "Reviewed continuous prose for concrete openings, causal reasoning, sentence rhythm and earned practical endings; removed generic summaries and repeated advice."
+  ],
+  "authorship": "Yesterday in AI; existing footer and About disclosures retained.",
+  "diagnostic": "All three body-only style diagnostics completed successfully with no generic phrase flags. Diagnostics are guidance; editorial word counts use scripts/publish.py."
+}

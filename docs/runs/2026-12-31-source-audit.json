@@ -1,0 +1,240 @@
+{
+  "recorded_at": "2026-12-31T13:10:26.321005Z",
+  "contract_version": "2.0.3",
+  "cutoff": "2026-12-31T05:00:00-08:00",
+  "window_start": "2026-12-30T01:00:00Z",
+  "candidate_count": 12,
+  "counts": {
+    "source_unavailable": 2,
+    "outside_window": 6,
+    "selected": 3,
+    "eligible_unselected": 1
+  },
+  "selected_count": 3,
+  "article_shortfall": 0,
+  "candidate_exhaustion_claimed": false,
+  "quiet_day": false,
+  "both_feeds_researched": true,
+  "all_six_newest_curated_items_checked": true,
+  "assessments": [
+    {
+      "candidate": "curated-0",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "status": "source_unavailable",
+      "reason": "X returns a one-character shell; original text and publication clock remain unverified.",
+      "checked_at": "2026-12-31T13:05:45.506188+00:00"
+    },
+    {
+      "candidate": "curated-1",
+      "url": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac",
+      "status": "source_unavailable",
+      "reason": "WSJ returns HTTP 401; no original body or clock verified.",
+      "checked_at": "2026-12-31T13:05:45.506790+00:00"
+    },
+    {
+      "candidate": "curated-2",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "status": "outside_window",
+      "reason": "Original December 28 22:03:09Z; no verified substantive update. Also repeats the December 29 covered device-test story.",
+      "checked_at": "2026-12-31T13:05:45.506966+00:00"
+    },
+    {
+      "candidate": "curated-3",
+      "url": "https://www.paradigm.xyz/writing/liquid-software",
+      "status": "outside_window",
+      "reason": "Original December 17 16:00Z, modified 17:14:04.864Z the same day. Curated midnight is discovery only.",
+      "checked_at": "2026-12-31T13:05:45.507078+00:00"
+    },
+    {
+      "candidate": "curated-4",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "status": "outside_window",
+      "reason": "Original December 29 14:00Z, modified 14:12:48.739206Z. Already covered December 30; no verified new substantive development.",
+      "checked_at": "2026-12-31T13:05:45.507182+00:00"
+    },
+    {
+      "candidate": "curated-5",
+      "url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "status": "outside_window",
+      "reason": "Original December 16 12:00Z, modified 13:42:12Z; no verified substantive update.",
+      "checked_at": "2026-12-31T13:05:45.507268+00:00"
+    },
+    {
+      "candidate": "privacy",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "status": "selected",
+      "reason": "Initial repository push December 31 04:38:23Z, root commit 04:36:50Z. New attributed disclosure about September/November artifacts, with explicit follow-up and scope limits.",
+      "checked_at": "2026-12-31T13:05:45.602661+00:00"
+    },
+    {
+      "candidate": "policy-report",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "status": "eligible_unselected",
+      "reason": "Original JSON-LD/meta December 30 13:41:36-05:00 / 18:41:36Z, not the ranked December 31 clock. Full reporting read; statutory scope and effective-date claims were not independently corroborated in this run and are not republished.",
+      "checked_at": "2026-12-31T13:05:45.681560+00:00"
+    },
+    {
+      "candidate": "reproducibility",
+      "url": "https://arxiv.org/abs/2612.47345",
+      "status": "outside_window",
+      "reason": "Original arXiv v1 December 29 20:46:43Z. December 31 feed announcement does not renew it.",
+      "checked_at": "2026-12-31T13:05:45.681847+00:00"
+    },
+    {
+      "candidate": "signoff",
+      "url": "https://arxiv.org/abs/2612.47438",
+      "status": "outside_window",
+      "reason": "Original arXiv v1 December 29 22:45:37Z. December 31 feed announcement does not renew it.",
+      "checked_at": "2026-12-31T13:05:45.750185+00:00"
+    },
+    {
+      "candidate": "ucagent",
+      "url": "https://arxiv.org/abs/2612.48205",
+      "status": "selected",
+      "reason": "Original arXiv v1 December 30 10:51:01Z; complete main text and limitations read.",
+      "checked_at": "2026-12-31T13:05:45.749897+00:00"
+    },
+    {
+      "candidate": "evimap",
+      "url": "https://arxiv.org/abs/2612.48915",
+      "status": "selected",
+      "reason": "Original arXiv v1 December 30 17:25:50Z; complete main text and limitations read.",
+      "checked_at": "2026-12-31T13:06:22.694382+00:00"
+    }
+  ],
+  "source_receipts": [
+    {
+      "name": "curated-0",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "checked_at": "2026-12-31T13:05:45.506188+00:00",
+      "status": 200,
+      "final_url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "text_length": 1
+    },
+    {
+      "name": "curated-1",
+      "url": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac",
+      "checked_at": "2026-12-31T13:05:45.506790+00:00",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "name": "curated-2",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "checked_at": "2026-12-31T13:05:45.506966+00:00",
+      "status": 200,
+      "final_url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "text_length": 4306
+    },
+    {
+      "name": "curated-3",
+      "url": "https://www.paradigm.xyz/writing/liquid-software",
+      "checked_at": "2026-12-31T13:05:45.507078+00:00",
+      "status": 200,
+      "final_url": "https://www.paradigm.xyz/writing/liquid-software",
+      "text_length": 6353
+    },
+    {
+      "name": "curated-4",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "checked_at": "2026-12-31T13:05:45.507182+00:00",
+      "status": 200,
+      "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "text_length": 1754
+    },
+    {
+      "name": "curated-5",
+      "url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "checked_at": "2026-12-31T13:05:45.507268+00:00",
+      "status": 200,
+      "final_url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "text_length": 7954
+    },
+    {
+      "name": "privacy",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "checked_at": "2026-12-31T13:05:45.602661+00:00",
+      "status": 200,
+      "final_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "text_length": 2896
+    },
+    {
+      "name": "policy-report",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "checked_at": "2026-12-31T13:05:45.681560+00:00",
+      "status": 200,
+      "final_url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "text_length": 5004
+    },
+    {
+      "name": "reproducibility",
+      "url": "https://arxiv.org/abs/2612.47345",
+      "checked_at": "2026-12-31T13:05:45.681847+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.47345",
+      "text_length": 5320
+    },
+    {
+      "name": "signoff",
+      "url": "https://arxiv.org/abs/2612.47438",
+      "checked_at": "2026-12-31T13:05:45.750185+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.47438",
+      "text_length": 4093
+    },
+    {
+      "name": "ucagent",
+      "url": "https://arxiv.org/abs/2612.48205",
+      "checked_at": "2026-12-31T13:05:45.749897+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.48205",
+      "text_length": 4164
+    },
+    {
+      "name": "evimap",
+      "url": "https://arxiv.org/abs/2612.48915",
+      "checked_at": "2026-12-31T13:06:22.694382+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.48915",
+      "text_length": 4095
+    },
+    {
+      "name": "privacy-pinned-readme",
+      "url": "https://raw.githubusercontent.com/DavidBellamy/claude-sift-beacon-evidence/d22d896800f39986a912138c5848a84500e1e9fe/README.md",
+      "checked_at": "2026-12-31T13:07:19.070078+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/DavidBellamy/claude-sift-beacon-evidence/d22d896800f39986a912138c5848a84500e1e9fe/README.md",
+      "text_length": 3067
+    },
+    {
+      "name": "privacy-initial",
+      "url": "https://api.github.com/repos/DavidBellamy/claude-sift-beacon-evidence/commits/d22d896800f39986a912138c5848a84500e1e9fe",
+      "checked_at": "2026-12-31T13:07:19.070665+00:00",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/DavidBellamy/claude-sift-beacon-evidence/commits/d22d896800f39986a912138c5848a84500e1e9fe"
+    },
+    {
+      "name": "ucagent-paper",
+      "url": "https://arxiv.org/html/2612.48205v1",
+      "checked_at": "2026-12-31T13:05:45.784228+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.48205v1",
+      "text_length": 43185
+    },
+    {
+      "name": "evimap-paper",
+      "url": "https://arxiv.org/html/2612.48915v1",
+      "checked_at": "2026-12-31T13:06:22.694447+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.48915v1",
+      "text_length": 77133
+    },
+    {
+      "name": "anthropic-subprocessors",
+      "url": "https://www.anthropic.com/legal/subprocessors",
+      "checked_at": "2026-12-31T13:06:22.694549+00:00",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "supplementary_lookup": "The guessed Anthropic /legal/subprocessors URL returned 404. No claim from that missing page is used; the practitioner disclosure remains explicitly attributed.",
+  "evidence_note": "Full third-party bodies and raw HTML stay in external temporary evidence. No raw personal identifiers, private title wording or third-party execution enters the article or Git records."
+}

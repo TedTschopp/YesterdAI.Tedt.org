@@ -1,0 +1,443 @@
+{
+  "checked_at": "2026-12-31T13:11:04.398260Z",
+  "mode": "local",
+  "contract_version": "2.0.3",
+  "passed": true,
+  "checks": 1373,
+  "url_count": 71,
+  "homepage_editorial_words": 327,
+  "new_articles": 3,
+  "preceding_week_articles": 21,
+  "preserved_files": 253,
+  "preserved_images": 28,
+  "serialization_note": "Jekyll sorts equal publication/edition dates differently across Mac and Linux. Verify exact search records by stable ID. Verify every public JSON feed record against its source and complete rendered body, descending original chronology, all new articles and all records newer than the 50-item boundary. Equal-clock boundary membership may differ; no application or published content changed.",
+  "errors": [],
+  "urls": [
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "c12492dbc84ca5ef73691fd41d475af5a9ff5debf2d5f77669450e983c829b6c",
+      "url": "https://yesterdai.tedt.org/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "13b493e4a6f3f5608d619e9dd7979fea721e635f022c682331900d8cdc9c9607",
+      "url": "https://yesterdai.tedt.org/about/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "6abcd59471f1c1a510562df54a4a8cb5d5a166f51ddbb654f1405aaaa0d5a997",
+      "url": "https://yesterdai.tedt.org/archive/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "4b04254e386d2ab1b4e9bcca02e85f0920332739f5c7b2739182a2ddeb534e3e",
+      "url": "https://yesterdai.tedt.org/articles/agent-cache-replay-and-task-success/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "781737e35c73eeab8d765bc38be338e70bf84179628f120bd31a44c8a0e55ae2",
+      "url": "https://yesterdai.tedt.org/articles/agent-handoffs-topic-recall-and-decision-changes/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "b99195ae10ff382762d534f8310dfa45752d78bf98bc6e52f2f2fbe5ac0e028c",
+      "url": "https://yesterdai.tedt.org/articles/ai-attack-speed-and-familiar-identity-controls/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "f5f402bc07e31d9f9e6cf8352c7e11da9eb5748197974023af69d7370a008f69",
+      "url": "https://yesterdai.tedt.org/articles/ai-discovery-and-mobile-patch-delivery/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "18b4bb6c89926384f25942cd35f7df824307ca446d846147445d3a5963a3ea75",
+      "url": "https://yesterdai.tedt.org/articles/ai-hiring-judgment-and-evidence-of-correction/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "354691686bbe40bd7d7d799e2c9b119556d3c3f0ec0f40325f20249a10ee2227",
+      "url": "https://yesterdai.tedt.org/articles/autosheetbench-model-rankings-and-agent-context/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "9454313bef0b242292094faee35aeac9bbf0afdf360863dfbbe0b56262ccf978",
+      "url": "https://yesterdai.tedt.org/articles/chip-export-bill-statement-and-enactment-status/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "223052ba7783bc1d67d84f0c91da284dca581e554026ed477b1762d549809404",
+      "url": "https://yesterdai.tedt.org/articles/claude-device-test-removal-and-personal-work-accounts/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "3c63cfd1b620846280e056a892a0bf1f60670d9d739dd2141f5d1a438f4c2d2c",
+      "url": "https://yesterdai.tedt.org/articles/claude-sift-cache-disclosure-and-chat-title-privacy/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "6f9981bec3830747e588c7d4e65c69e9b10fbb295a866937e5edd292a7b71612",
+      "url": "https://yesterdai.tedt.org/articles/claude-widget-trials-refresh-and-usage-limits/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "64343c2abc5dc52792a10cff3c3ecad1a618105224705fc1bac03c3ca5f7b11e",
+      "url": "https://yesterdai.tedt.org/articles/decision-assistants-reader-forecasts-and-human-benefit/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "727f882238a02df052c53f531b3c0beb3232fbd17d4c03eaf56c4735b930686b",
+      "url": "https://yesterdai.tedt.org/articles/evimap-harness-edits-and-repeated-baselines/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "c44920d39571cf21e0bcda6d35f9fb2e0c3232f33206c2235003a0dae2082012",
+      "url": "https://yesterdai.tedt.org/articles/google-gemini-code-theft-and-testing-access/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "308c3181da2ee07c27116eef74e3bb7797c473da8b963f016781bf204b32b21c",
+      "url": "https://yesterdai.tedt.org/articles/marlin-benchmark-builds-and-device-speed/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "8afe6ce889437a39613ac09329e35fb66f0751b00832ca09cda44656c1cc3e19",
+      "url": "https://yesterdai.tedt.org/articles/mars-serving-stack-search-and-real-capacity-cost/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "52056e09cea440902a311bfbf6ad13cb168d748898d996a013c0545bad11efa6",
+      "url": "https://yesterdai.tedt.org/articles/miser-large-input-scan-queue-and-enforcement/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "dc79cfcee402edbf0d4d80097c35e4220020f87fb468fc8f8315a99719b934bb",
+      "url": "https://yesterdai.tedt.org/articles/mistral-sandbox-confirmation-and-exposure-records/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "da3da5783960ec250c93e0ac88ff84999673ad96979607a23983237f00279e56",
+      "url": "https://yesterdai.tedt.org/articles/outcome-rewards-permission-checks-and-rare-denials/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "1bc02bf4a9fe8baba2ac4a30049290c2c09607a01b52ca047f25150fc1b13193",
+      "url": "https://yesterdai.tedt.org/articles/prburn-pull-request-cost-assumptions/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "1fd721c55c69aa2a094e9c52c003c1b62a3acb88622d73a598a67b8368fa8d58",
+      "url": "https://yesterdai.tedt.org/articles/reed-graduate-vacancies-and-ai-hiring-claims/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "90d4f922495e68a3f6ecc78a133887c8e5563d9fb79fc861f6430d2079289ff0",
+      "url": "https://yesterdai.tedt.org/articles/tool-use-budgets-and-unnecessary-calls/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "877d978750150e90e07485c649ae7aaa11f48adf1b65457f342e274b8af84faf",
+      "url": "https://yesterdai.tedt.org/articles/trapman-capture-log-secret-masking/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "4f99823b7ced57be95be9458854af4349f1dd2716cb59538e4028043aed09c46",
+      "url": "https://yesterdai.tedt.org/articles/ucagent-review-costs-and-final-answer-errors/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "3e9644361fce47c97f21b690f6336567e38ad27e9739ef716be94eb9aa4c9a23",
+      "url": "https://yesterdai.tedt.org/articles/verification-shortlists-and-shared-evidence-cost/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "01f33bd223cecf2d8b7f65697077d2ebcf045ba52a0405747c8bb955c8c92e8e",
+      "url": "https://yesterdai.tedt.org/assets/images/agent-harness-state.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "0330e5f93ef8b3264243e93ae7927a1e29b62841a3fd3e7205f35d70455e4275",
+      "url": "https://yesterdai.tedt.org/assets/images/ai-recommendation-bias.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "4a3b8e0918295fd08ea32b7b6614ed21d0c63efc3d8b3133fcd0ccdd4153f3b2",
+      "url": "https://yesterdai.tedt.org/assets/images/ai-reporting-lines-executive-incentives.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "e5a450f227eef193b61caa39138827f4323f8fe9ed6dd70de3416c0b831c492e",
+      "url": "https://yesterdai.tedt.org/assets/images/alphaproof-signal-binary-scope.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "bb93931f1b71df3f00926a43f2a485b35ea2d5e35deae6268bd283420fda5f6c",
+      "url": "https://yesterdai.tedt.org/assets/images/authorization-agent-boundaries.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "df21d8cd80995e3abd76886530e517849b23f4aac6d855a4b6d33c8ec6f5f429",
+      "url": "https://yesterdai.tedt.org/assets/images/calibrated-disposition-drift.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "f1e08e789daf9ba09aa19e7ad7e971a43cbc96241c9557d6e0b417d2b6bd444c",
+      "url": "https://yesterdai.tedt.org/assets/images/catalog-field-grounding.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "e687d422fee1df642045b636707f177d18b594525de2f329604276698d4cfc49",
+      "url": "https://yesterdai.tedt.org/assets/images/citation-relevance-verification.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "5117036f5ef059cffe4987548c6593021543954c4ed106c2e1c4c6c12bbd4641",
+      "url": "https://yesterdai.tedt.org/assets/images/context-sensitive-model-boundaries.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "b1f9163851f711cdb7f9238104e0c2ab12dd01abbc40afaa83cb6bb5dae9c623",
+      "url": "https://yesterdai.tedt.org/assets/images/cost-aware-ticket-routing.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "808fccc3a6a15f40f4b541b6eaf229b52b4cd7a2b4ab690e66db4923f9d87ef6",
+      "url": "https://yesterdai.tedt.org/assets/images/google-agent-guidance-enforcement.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "016b9b119ce5d731cc67cadf2b38dc26fd1590c662cad299ead11b2dc45f3877",
+      "url": "https://yesterdai.tedt.org/assets/images/hidden-instructions-public-pages.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "45b905c593a8e8c822174ecb6d3c1ff11214451ce9f2dbba8721b635a309e9e3",
+      "url": "https://yesterdai.tedt.org/assets/images/kapitsa-local-inference-operations.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "1491003f2bbfb855e732c16b2050f2261ab51c458340eac7e55101405c81b9b8",
+      "url": "https://yesterdai.tedt.org/assets/images/litellm-release-authority.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "95fca92c613e59e7e542f0cf97a67f27d08c0b1ba281d790577269c332c5a854",
+      "url": "https://yesterdai.tedt.org/assets/images/llm-proxy-visibility.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "2e4753999801b1201884cf398ca60ceea3f6960c849d9ecc6285e70da4a5f349",
+      "url": "https://yesterdai.tedt.org/assets/images/materials-structure-ml.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "2af6aeb1d6a6e1560fc588e172dbf26e7bc63ec7a3b649f02c40c0ac3ec22785",
+      "url": "https://yesterdai.tedt.org/assets/images/memory-needs-relevance.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "01abeb13d3369f555670aa3d0c887aadb435c49df8bb85334cbe0e8808b729e8",
+      "url": "https://yesterdai.tedt.org/assets/images/mercury-diffusion-serving.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "19cf2ca1f5bbd305e72979a952e626ef27260b423c84e26ebc7f7658913f2a09",
+      "url": "https://yesterdai.tedt.org/assets/images/meta-terms-data-governance.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "c1b41276b71964cdcd0d4c6b1323b9e8f17a0113dbf3f3baa018e5ba12d65041",
+      "url": "https://yesterdai.tedt.org/assets/images/minimax-flash-task-economics.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "5a13cd070dd0778a8042e9e7d5703b71561a03733e67e4fa32d3497b9197af1a",
+      "url": "https://yesterdai.tedt.org/assets/images/multiagent-review-tradeoffs.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "4cbc77641c9207738a8ca47f6c789c94dd97df411742f02a9e2bf428018ef105",
+      "url": "https://yesterdai.tedt.org/assets/images/pew-task-level-adoption.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "765639f144e74ee4b3fef1a2149487b0a6e676b9ea6dfc04fb86e5ffac64adbc",
+      "url": "https://yesterdai.tedt.org/assets/images/prompt-judge-evaluation.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "017139d2962cae546fd63339351c583b1ca3692e447377a9877e6d3a66cac610",
+      "url": "https://yesterdai.tedt.org/assets/images/publication-share.png"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "77139497bef5e6e3f097c7e99cc97aa4f230fbadd093d5339a2c80b03b33d1c2",
+      "url": "https://yesterdai.tedt.org/assets/images/recoverable-agent-changes.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "0beccf5367405185c6157597050aa413b52da7d77c46b7c7db59fbea0338d46f",
+      "url": "https://yesterdai.tedt.org/assets/images/scope-executable-policy.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "03c44008a2ae7b30813124e1d0a355019f8d36171a9cf846d7065338b07e9ebf",
+      "url": "https://yesterdai.tedt.org/assets/images/typed-decisions.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "26a880597e2f66da2c1b9aaa836a0d81dd45d4a6935f133a3cd3b2f003b1e9e5",
+      "url": "https://yesterdai.tedt.org/assets/images/voxtral-voice-workflow.webp"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "df23daede1411dd147bc134e9ee5d3673a2091973907db9d49bb9c46a6e67013",
+      "url": "https://yesterdai.tedt.org/editions/2026-12-24/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "c817a328b6b7656c6b7bf86df2fc1597723b672def764ab29015fa850167093f",
+      "url": "https://yesterdai.tedt.org/editions/2026-12-25/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "a3c72609f68a87d875c73a892e438ef9fc10d5c6c3353edbc3bed5bb40e4b670",
+      "url": "https://yesterdai.tedt.org/editions/2026-12-26/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "39d35180eaacee9541f755c5ad5dfce81ba3bfb1123ee0a85ce4d7bd01003cc0",
+      "url": "https://yesterdai.tedt.org/editions/2026-12-27/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "3194d592d3a408bb65f5fb53e147079c22a59890580c54cf1a1176ce5aa4c030",
+      "url": "https://yesterdai.tedt.org/editions/2026-12-28/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "d60be870ea46c1a82f0564fad4cb0a16e0ba18df2ef11746b957fd0c6f49d729",
+      "url": "https://yesterdai.tedt.org/editions/2026-12-29/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "ad115c562f0bbb8f10def415e0aac5fb263a3e879154fc622508899917424327",
+      "url": "https://yesterdai.tedt.org/editions/2026-12-30/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "9ba70fc53db19bfd5bc4c34f57efcfcb5a94fbb12026e1702edb77843e566529",
+      "url": "https://yesterdai.tedt.org/editions/2026-12-31/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "77234b25cf7cc0dadcaffa3791d0069551c02cc9c8b3ec9f9c00dff89a8686e1",
+      "url": "https://yesterdai.tedt.org/feed.json"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "d3e8b04e8f2831aa78811710dbd2781c5c231aa23ac7a7858ff5fd2debc9e0f1",
+      "url": "https://yesterdai.tedt.org/feed.xml"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "c7f306b550dd113ecccaa212221584cdc846542f5886a18b63ff7dcba08c1a21",
+      "url": "https://yesterdai.tedt.org/live/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "252d272bd34d483d19a752060f6a065114d15ab12c42d8f905ca565e2768a009",
+      "url": "https://yesterdai.tedt.org/pagefind/pagefind.js"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "f52f9b305bc11181b10b31e493056dc810ce3019838855b337e287947a0f6f07",
+      "url": "https://yesterdai.tedt.org/search-index.json"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "01e9e1be6ed1a5163d774c07403d82b8d49b80810b9728ad54d6ce2a0811ed97",
+      "url": "https://yesterdai.tedt.org/search/"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "b3a521f3ee224b8314f8ec6a2bc4ca358c119798da91ce501f5e056d794e8c91",
+      "url": "https://yesterdai.tedt.org/sitemap.xml"
+    },
+    {
+      "status": 200,
+      "headers": {},
+      "sha256": "0024e4ced76fdeaa721bf3ace11bb079b9e22ac737b4035fb6de01e19d06a4c5",
+      "url": "https://yesterdai.tedt.org/status.json"
+    }
+  ]
+}
