@@ -1,0 +1,556 @@
+{
+  "receipts": [
+    {
+      "name": "apodex",
+      "url": "https://www.apodex.com/flash",
+      "checked_at": "2027-01-01T12:57:50.224478+00:00",
+      "status": 200,
+      "final_url": "https://www.apodex.com/flash",
+      "metadata": [],
+      "times": [],
+      "text_length": 10472
+    },
+    {
+      "name": "curated-0",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "checked_at": "2027-01-01T12:57:50.038881+00:00",
+      "status": 200,
+      "final_url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "metadata": [],
+      "times": [],
+      "text_length": 1
+    },
+    {
+      "name": "curated-1",
+      "url": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac",
+      "checked_at": "2027-01-01T12:57:50.039160+00:00",
+      "error": "HTTP Error 401: HTTP Forbidden",
+      "metadata": [],
+      "times": []
+    },
+    {
+      "name": "curated-2",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "checked_at": "2027-01-01T12:57:50.039243+00:00",
+      "status": 200,
+      "final_url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-28T22:03:09.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": ""
+        },
+        {
+          "property": "article:author",
+          "content": "Tobias Mann"
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-28T22:03:09.000Z",
+          "text": "mon 28 Dec 2026 // 22:03 UTC"
+        },
+        {
+          "itemprop": "datePublished",
+          "datetime": "2026-12-31T20:42:50+01:00",
+          "text": ""
+        },
+        {
+          "itemprop": "datePublished",
+          "datetime": "2026-12-31T18:17:01+01:00",
+          "text": ""
+        },
+        {
+          "itemprop": "datePublished",
+          "datetime": "2026-12-22T10:00:00+01:00",
+          "text": ""
+        }
+      ],
+      "text_length": 4307,
+      "structured_dates": [
+        {
+          "@type": "NewsArticle",
+          "datePublished": "2026-12-28T22:03:09.000Z"
+        }
+      ]
+    },
+    {
+      "name": "curated-3",
+      "url": "https://www.paradigm.xyz/writing/liquid-software",
+      "checked_at": "2027-01-01T12:57:50.039305+00:00",
+      "status": 200,
+      "final_url": "https://www.paradigm.xyz/writing/liquid-software",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-17T08:00:00-08:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-17T17:14:04.864Z"
+        },
+        {
+          "property": "article:author",
+          "content": "Georgios Konstantopoulos"
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-17T08:00:00-08:00",
+          "text": "12.17.2026"
+        }
+      ],
+      "text_length": 6353,
+      "structured_dates": [
+        {
+          "@type": "Article",
+          "datePublished": "2026-12-17T08:00:00-08:00",
+          "dateModified": "2026-12-17T17:14:04.864Z"
+        }
+      ]
+    },
+    {
+      "name": "curated-4",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "checked_at": "2027-01-01T12:57:50.039359+00:00",
+      "status": 200,
+      "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "metadata": [
+        {
+          "name": "article-author",
+          "content": "Heather Adkins, Chris Betz"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-29"
+        },
+        {
+          "name": "published_time",
+          "content": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "name": "authors",
+          "content": "Heather Adkins,Chris Betz"
+        }
+      ],
+      "times": [],
+      "text_length": 1754,
+      "structured_dates": [
+        {
+          "@type": "NewsArticle",
+          "datePublished": "2026-12-29T14:00:00+00:00",
+          "dateModified": "2026-12-29T14:12:48.739206+00:00"
+        }
+      ]
+    },
+    {
+      "name": "curated-5",
+      "url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "checked_at": "2027-01-01T12:57:50.039403+00:00",
+      "status": 200,
+      "final_url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "metadata": [
+        {
+          "property": "article:author",
+          "content": "https://www.bain.com/our-team/rebecca-russell/"
+        },
+        {
+          "property": "article:author",
+          "content": "https://www.bain.com/our-team/john-hazan/"
+        },
+        {
+          "property": "article:author",
+          "content": "https://www.bain.com/our-team/natalia-lejarraga-alumni/"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-16T12:00:00.0000000+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-16T13:42:12.0000000+00:00"
+        }
+      ],
+      "times": [],
+      "text_length": 7954,
+      "structured_dates": [
+        {
+          "@type": "Article",
+          "datePublished": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "name": "europe",
+      "url": "https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12",
+      "checked_at": "2027-01-01T12:57:50.276227+00:00",
+      "status": 200,
+      "final_url": "https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12",
+      "metadata": [
+        {
+          "name": "datePublished",
+          "content": "2026-12-29T10:30:02.552Z"
+        },
+        {
+          "name": "dateModified",
+          "content": "2026-12-29T10:30:02.552Z"
+        },
+        {
+          "property": "author",
+          "content": "Thibault Spirlet"
+        }
+      ],
+      "times": [],
+      "text_length": 62,
+      "structured_dates": [
+        {
+          "@type": "NewsArticle",
+          "datePublished": "2026-12-29T10:30:02.552Z",
+          "dateModified": "2026-12-29T10:30:02.552Z"
+        }
+      ]
+    },
+    {
+      "name": "ny-ag",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and",
+      "checked_at": "2027-01-01T12:59:49.772134+00:00",
+      "status": 200,
+      "final_url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and",
+      "metadata": [],
+      "times": [
+        {
+          "datetime": "2026-11-17T12:00:00Z",
+          "text": "November 17, 2026"
+        }
+      ],
+      "text_length": 4859
+    },
+    {
+      "name": "ny-digit",
+      "url": "https://www.dfs.ny.gov/industry/AI",
+      "checked_at": "2027-01-01T12:58:48.398084+00:00",
+      "error": "HTTP Error 404: Not Found",
+      "metadata": [],
+      "times": []
+    },
+    {
+      "name": "ny-governor",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models",
+      "checked_at": "2027-01-01T12:58:48.397817+00:00",
+      "status": 200,
+      "final_url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models",
+      "metadata": [],
+      "times": [],
+      "text_length": 5282
+    },
+    {
+      "name": "ny-law",
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/1422",
+      "checked_at": "2027-01-01T12:58:48.397986+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "metadata": [],
+      "times": []
+    },
+    {
+      "name": "openai-comments",
+      "url": "https://api.github.com/repos/openai/codex/issues/71902/comments?per_page=100",
+      "checked_at": "2027-01-01T12:58:48.254717+00:00",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/openai/codex/issues/71902/comments?per_page=100",
+      "api": true,
+      "metadata": [],
+      "times": []
+    },
+    {
+      "name": "openai-issue",
+      "url": "https://api.github.com/repos/openai/codex/issues/71902",
+      "checked_at": "2027-01-01T12:58:48.254680+00:00",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/openai/codex/issues/71902",
+      "api": true,
+      "metadata": [],
+      "times": []
+    },
+    {
+      "name": "openai-privacy",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "checked_at": "2027-01-01T12:57:50.349712+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2027-01-01T09:01:47+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2027-01-01T09:03:40+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Matthias Bastian"
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2027-01-01T10:01:47+01:00",
+          "data-feed-date": "",
+          "data-today": "Today",
+          "data-yesterday": "Yesterday",
+          "data-minutes": "{count} min",
+          "data-hours": "{count} h",
+          "data-days": "{count} days ago",
+          "text": "Jan 1, 2027"
+        },
+        {
+          "class": [
+            "feed-thread__meta"
+          ],
+          "datetime": "2026-10-31T17:38:37+01:00",
+          "text": "Oct 31, 2026"
+        },
+        {
+          "class": [
+            "feed-thread__meta"
+          ],
+          "datetime": "2026-08-14T18:43:43+02:00",
+          "text": "Aug 14, 2026"
+        }
+      ],
+      "text_length": 6357,
+      "structured_dates": [
+        {
+          "@type": "NewsArticle",
+          "datePublished": "2027-01-01T09:01:47+00:00",
+          "dateModified": "2027-01-01T09:03:40+00:00"
+        },
+        {
+          "@type": "WebPage",
+          "datePublished": "2027-01-01T09:01:47+00:00",
+          "dateModified": "2027-01-01T09:03:40+00:00"
+        }
+      ]
+    },
+    {
+      "name": "openai-research",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "checked_at": "2027-01-01T12:59:49.771564+00:00",
+      "status": 200,
+      "final_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "metadata": [
+        {
+          "name": "author",
+          "content": "Clark Holton"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-31"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-31"
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-31",
+          "text": "Dec 31, 2026"
+        },
+        {
+          "datetime": "2026-10-22",
+          "text": "Oct 22, 2026"
+        },
+        {
+          "datetime": "2026-08-05",
+          "text": "Aug 5, 2026"
+        },
+        {
+          "datetime": "2026-05-19",
+          "text": "May 19, 2026"
+        }
+      ],
+      "text_length": 15342,
+      "structured_dates": [
+        {
+          "@type": "BlogPosting",
+          "datePublished": "2026-12-31",
+          "dateModified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "name": "openai-response",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "checked_at": "2027-01-01T12:59:49.772053+00:00",
+      "status": 200,
+      "final_url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "metadata": [],
+      "times": [],
+      "text_length": 1
+    },
+    {
+      "name": "raise",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "checked_at": "2027-01-01T12:57:50.329388+00:00",
+      "status": 200,
+      "final_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "metadata": [
+        {
+          "itemprop": "dateCreated",
+          "content": "2027-01-01T11:00:01+0000"
+        },
+        {
+          "itemprop": "dateModified",
+          "content": "2027-01-01T11:00:01+0000"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2027-01-01T11:00:01+0000"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2027-01-01T11:00:01+0000"
+        },
+        {
+          "name": "tp:PreferredRuntimes",
+          "content": "universal"
+        },
+        {
+          "property": "article:author",
+          "content": "https://www.facebook.com/CNBC"
+        },
+        {
+          "name": "author",
+          "content": "Isabel O'Brien"
+        },
+        {
+          "itemprop": "foundingDate",
+          "content": "'1989-04-17'"
+        }
+      ],
+      "times": [
+        {
+          "data-testid": "published-timestamp",
+          "datetime": "2027-01-01T11:00:01+0000",
+          "itemprop": "datePublished",
+          "text": "Published Fri, Jan 1 2027 6:00 AM EST"
+        }
+      ],
+      "text_length": 5303,
+      "structured_dates": [
+        {
+          "@type": "NewsArticle",
+          "dateCreated": "2027-01-01T11:00:01+0000",
+          "datePublished": "2027-01-01T11:00:01+0000",
+          "dateModified": "2027-01-01T11:00:01+0000"
+        }
+      ]
+    },
+    {
+      "name": "river-commits",
+      "url": "https://huggingface.co/api/models/riverai-org/River-1-Base/commits/main",
+      "checked_at": "2027-01-01T12:58:48.254517+00:00",
+      "status": 200,
+      "final_url": "https://huggingface.co/api/models/riverai-org/River-1-Base/commits/main",
+      "api": true,
+      "metadata": [],
+      "times": []
+    },
+    {
+      "name": "river-license",
+      "url": "https://huggingface.co/riverai-org/River-1-Base/raw/main/LICENSE",
+      "checked_at": "2027-01-01T12:58:48.254643+00:00",
+      "status": 200,
+      "final_url": "https://huggingface.co/riverai-org/River-1-Base/raw/main/LICENSE",
+      "metadata": [],
+      "times": [],
+      "text_length": 11495
+    },
+    {
+      "name": "river-pinned-license",
+      "url": "https://huggingface.co/riverai-org/River-1-Base/raw/89ec1a28776df17cd27a4289a83b4ff00e93e298/LICENSE",
+      "checked_at": "2027-01-01T12:59:49.772406+00:00",
+      "status": 200,
+      "final_url": "https://huggingface.co/riverai-org/River-1-Base/raw/89ec1a28776df17cd27a4289a83b4ff00e93e298/LICENSE",
+      "metadata": [],
+      "times": [],
+      "text_length": 11495
+    },
+    {
+      "name": "river-pinned-readme",
+      "url": "https://huggingface.co/riverai-org/River-1-Base/raw/89ec1a28776df17cd27a4289a83b4ff00e93e298/README.md",
+      "checked_at": "2027-01-01T12:59:49.772223+00:00",
+      "status": 200,
+      "final_url": "https://huggingface.co/riverai-org/River-1-Base/raw/89ec1a28776df17cd27a4289a83b4ff00e93e298/README.md",
+      "metadata": [],
+      "times": [],
+      "text_length": 7264
+    },
+    {
+      "name": "river-readme",
+      "url": "https://huggingface.co/riverai-org/River-1-Base/raw/main/README.md",
+      "checked_at": "2027-01-01T12:58:48.254593+00:00",
+      "status": 200,
+      "final_url": "https://huggingface.co/riverai-org/River-1-Base/raw/main/README.md",
+      "metadata": [],
+      "times": [],
+      "text_length": 7264
+    },
+    {
+      "name": "river",
+      "url": "https://river.ai/river-1-base",
+      "checked_at": "2027-01-01T12:57:50.122275+00:00",
+      "status": 200,
+      "final_url": "https://river.ai/river-1-base",
+      "metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-31"
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-31",
+          "text": "Dec 31, 2026"
+        }
+      ],
+      "text_length": 26545,
+      "structured_dates": [
+        {
+          "@type": "BlogPosting",
+          "datePublished": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "name": "science",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "checked_at": "2027-01-01T12:57:50.224221+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "metadata": [],
+      "times": []
+    },
+    {
+      "name": "umberwatch",
+      "url": "https://github.com/zerotrustiq/umberwatch/",
+      "checked_at": "2027-01-01T12:57:50.259982+00:00",
+      "status": 200,
+      "final_url": "https://github.com/zerotrustiq/umberwatch/",
+      "metadata": [],
+      "times": [],
+      "text_length": 2433
+    }
+  ],
+  "note": "Complete fetched pages and API responses remain outside the checkout. Only concise date/access evidence is committed.",
+  "official_statutory_readback": {
+    "url": "https://legislation.nysenate.gov/pdf/laws/GBS1422",
+    "reader": "web",
+    "pages": 4,
+    "read_complete": true,
+    "evidence": "Section 1422(3) provides determination/reasonable-belief and imminent-danger clocks. Subdivisions 8–10 provide designated-federal arrangements. Final note states Effective January 1, 2027. S8828 action history records signed Chapter 96 on March 27, 2026.",
+    "direct_html_result": 403
+  }
+}

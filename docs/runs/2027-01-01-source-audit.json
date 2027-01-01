@@ -1,0 +1,175 @@
+{
+  "contract_version": "2.0.3",
+  "edition_date": "2027-01-01",
+  "cutoff": "2027-01-01T05:00:00-08:00",
+  "window_start": "2026-12-31T01:00:00Z",
+  "feeds_checked_at": "2027-01-01T13:00:31.195800Z",
+  "feed_counts": {
+    "curated": 236,
+    "top": 200
+  },
+  "malformed_items": {
+    "curated": [],
+    "top": []
+  },
+  "assessed": 14,
+  "decisions": {
+    "unavailable_original": 4,
+    "outside_window": 4,
+    "selected": 3,
+    "duplicate_development": 1,
+    "original_clock_unverified_unselected": 2
+  },
+  "selected_articles": 3,
+  "article_target": "3–5",
+  "article_shortfall": 0,
+  "research_stopping_reason": "Three distinct supported articles established after reviewing candidates from both feeds; no viable-candidate exhaustion or quiet-news claim.",
+  "candidates": [
+    {
+      "feed": "curated",
+      "feed_id": "9bde2a7c75fd2b58e3bbab06911ce26b",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "title": "15 Predictions for AI in 2027 [ ! ]",
+      "feed_published_at": "2026-12-30T00:00:00+00:00",
+      "decision": "unavailable_original",
+      "original_at": null,
+      "reason": "X returns only a one-character shell; no original body or clock verified."
+    },
+    {
+      "feed": "curated",
+      "feed_id": "086003f6904c4f13738834cca0aefa58",
+      "url": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac",
+      "title": "A New Breed of Firms Is Encroaching on Private Equity's Turf [ * ]",
+      "feed_published_at": "2026-12-30T00:00:00+00:00",
+      "decision": "unavailable_original",
+      "original_at": null,
+      "reason": "WSJ returns HTTP 401; no complete original or timestamp verified."
+    },
+    {
+      "feed": "curated",
+      "feed_id": "5b12f9b2e77c860e8139f8f4afcdf9cc",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users [ ! ]",
+      "feed_published_at": "2026-12-30T00:00:00+00:00",
+      "decision": "outside_window",
+      "original_at": "2026-12-28T22:03:09Z",
+      "reason": "Original Register publication is outside the window and repeats the device-test development covered December 29; unrelated page/sidebar dates do not renew it."
+    },
+    {
+      "feed": "curated",
+      "feed_id": "4d553436577fee672177ac7d3ecd4635",
+      "url": "https://www.paradigm.xyz/writing/liquid-software",
+      "title": "The Dawn of Liquid Software [ ~ ]",
+      "feed_published_at": "2026-12-30T00:00:00+00:00",
+      "decision": "outside_window",
+      "original_at": "2026-12-17T08:00:00-08:00",
+      "reason": "Original Paradigm JSON-LD/meta/time; December 17 modification is also outside the window."
+    },
+    {
+      "feed": "curated",
+      "feed_id": "d46397d16f5a89d64bf967ae5d078bcf",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "Unauthorized exfiltration from a testing environment [ ! ]",
+      "feed_published_at": "2026-12-30T00:00:00+00:00",
+      "decision": "outside_window",
+      "original_at": "2026-12-29T14:00:00Z",
+      "reason": "Original Google NewsArticle clock is outside the window, and the disclosure was already covered December 30. No later substantive update verified."
+    },
+    {
+      "feed": "curated",
+      "feed_id": "ba82120e330c80b5d05561d33e9b4f7a",
+      "url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "title": "Rethinking Work Holistically Is the Key to Unlocking Results from AI [ * ]",
+      "feed_published_at": "2026-12-30T00:00:00+00:00",
+      "decision": "outside_window",
+      "original_at": "2026-12-16T12:00:00Z",
+      "reason": "Original Bain publication metadata; December 16 modification is also outside. Curated midnight is a date-only placeholder."
+    },
+    {
+      "feed": "top",
+      "feed_id": "sty_ffb06e5e15997833",
+      "url": "https://river.ai/river-1-base",
+      "title": "River AI releases River-1-Base, a 2.66T-parameter open-weight model with 52.8B active parameters per token and a 1M-token context [ * ] [ ◼ ]",
+      "feed_published_at": "2026-12-31T18:35:42Z",
+      "decision": "selected",
+      "original_at": "2026-12-31T12:30:05Z",
+      "reason": "Official original release commit supplies the clock; pinned model card/license and complete technical post substantiate a focused serving-decision brief."
+    },
+    {
+      "feed": "top",
+      "feed_id": "sty_692f30ab27719437",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "GitHub post presents Claude Desktop cache files that appear to show Sift receiving private chat titles and account identifiers",
+      "feed_published_at": "2026-12-31T16:22:24Z",
+      "decision": "duplicate_development",
+      "original_at": "2026-12-31T04:38:23Z",
+      "reason": "Covered in the completed December 31 edition. A later feed timestamp alone is not a later substantive development; preserve the published article."
+    },
+    {
+      "feed": "top",
+      "feed_id": "sty_ab30b26bc516bed6",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "title": "AI audits of scientific papers raise questions about distinguishing honest errors from fraud [ ~ ] [ ◻ ]",
+      "feed_published_at": "2026-12-31T22:05:10Z",
+      "decision": "unavailable_original",
+      "original_at": null,
+      "reason": "Original returns HTTP 403. No article claim is based on its feed summary."
+    },
+    {
+      "feed": "top",
+      "feed_id": "sty_442714286a1f4c20",
+      "url": "https://www.apodex.com/flash",
+      "title": "Apodex launches Flash 1.0, a 200B-parameter AI model for scientific research with 7B active parameters per token [ ~ ] [ ◻ ]",
+      "feed_published_at": "2027-01-01T09:11:08Z",
+      "decision": "original_clock_unverified_unselected",
+      "original_at": null,
+      "reason": "Complete vendor page read. It describes availability beginning January 1 but supplies no verified original publication time or timezone; January 1 as a whole cannot fit before this cutoff. Not selected; no exhaustion claim."
+    },
+    {
+      "feed": "top",
+      "feed_id": "sty_685b6aa605d279ca",
+      "url": "https://github.com/zerotrustiq/umberwatch/",
+      "title": "Umberwatch releases a local tool to show what Claude, ChatGPT, and Cursor send from your computer [ ~ ] [ ◼ ]",
+      "feed_published_at": "2027-01-01T10:34:42Z",
+      "decision": "original_clock_unverified_unselected",
+      "original_at": null,
+      "reason": "README read. A potentially useful but overlapping privacy tool; original release clock and implementation validation were not completed after three stronger distinct stories were supported. Not described as exhausted or independently tested."
+    },
+    {
+      "feed": "top",
+      "feed_id": "sty_1a703a8d029896cc",
+      "url": "https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12",
+      "title": "European firms drop US AI models over concerns about continued access [ * ] [ ◼ ]",
+      "feed_published_at": "2027-01-01T11:20:02Z",
+      "decision": "unavailable_original",
+      "original_at": null,
+      "reason": "HTTP 200 supplies only a 62-character publisher shell. No complete original body or publication clock established."
+    },
+    {
+      "feed": "top",
+      "feed_id": "sty_9e4fcf508fd319ba",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "title": "New York's RAISE Act takes effect, requiring six AI developers to report critical safety incidents within 72 hours [ * ] [ ◼ ]",
+      "feed_published_at": "2027-01-01T11:00:01Z",
+      "decision": "selected",
+      "original_at": "2027-01-01T11:00:01Z",
+      "reason": "Original CNBC publication clock verified in JSON-LD/meta/time; official Senate reporting text and Attorney General effective-date statement corroborate the narrowly stated obligations."
+    },
+    {
+      "feed": "top",
+      "feed_id": "sty_ef9c8cc634d6240d",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "title": "OpenAI disabled a desktop-app bug that sent local code and project files to analytics servers despite users' opt-outs [ * ] [ ◼ ]",
+      "feed_published_at": "2027-01-01T09:01:47Z",
+      "decision": "selected",
+      "original_at": "2027-01-01T09:01:47Z",
+      "reason": "Original report clock verified; original GitHub issue read completely. Supplier response remains explicitly attributed through the report; transmission is distinct from training/retention."
+    }
+  ],
+  "supplemental_access_limits": [
+    "Official Senate HTML law URL returned 403; complete official Senate PDF was read through the web tool.",
+    "Guessed DFS /industry/AI returned 404 and supplies no evidence.",
+    "The direct X response supplies only a shell; OpenAI response claims are attributed through the complete Decoder report."
+  ],
+  "external_evidence_directory": "/private/tmp/yesterdai-20270101"
+}

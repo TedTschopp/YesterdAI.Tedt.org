@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2027-01-01T13:05:30.883269Z",
+  "versions": {
+    ".venv/bin/python": "Python 3.13.18",
+    "ruby": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]",
+    "node": "v24.22.3"
+  },
+  "jekyll": "ruby -S bundle exec jekyll build --strict_front_matter",
+  "checkout": "/Users/tedtschopp/Developer/yesterdai-publisher",
+  "base_sha": "d6af9c7f742a7aac8756c1acb95e4ff68ed02795"
+}

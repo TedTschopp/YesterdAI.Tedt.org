@@ -1,0 +1,38 @@
+{
+  "edition_date": "2027-01-01",
+  "contract_version": "2.0.3",
+  "prepared_at": "2027-01-01T13:04:10.292015Z",
+  "format_decision": "Three focused briefs chosen before drafting; no analysis quota, new heroes or generation attempts.",
+  "articles": [
+    {
+      "article_id": "art_f496946944a8f02a",
+      "slug": "openai-desktop-diff-analytics-and-privacy-controls",
+      "title": "OpenAI Says It Disabled Desktop Analytics That Bypassed Opt-Outs",
+      "url": "https://yesterdai.tedt.org/articles/openai-desktop-diff-analytics-and-privacy-controls/",
+      "word_count": 303,
+      "format": "brief",
+      "hero": "omitted",
+      "section": "Security"
+    },
+    {
+      "article_id": "art_37ed4be5160f9311",
+      "slug": "river-1-base-open-weights-and-serving-footprint",
+      "title": "River-1-Base Offers Open Weights With a Large Serving Footprint",
+      "url": "https://yesterdai.tedt.org/articles/river-1-base-open-weights-and-serving-footprint/",
+      "word_count": 319,
+      "format": "brief",
+      "hero": "omitted",
+      "section": "Vendors"
+    },
+    {
+      "article_id": "art_8e5c763ac80654f0",
+      "slug": "new-york-raise-act-incident-reporting-clock",
+      "title": "New York’s RAISE Act Starts Its AI Incident Reporting Clock",
+      "url": "https://yesterdai.tedt.org/articles/new-york-raise-act-incident-reporting-clock/",
+      "word_count": 324,
+      "format": "brief",
+      "hero": "omitted",
+      "section": "Policy"
+    }
+  ]
+}

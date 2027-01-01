@@ -1,0 +1,21 @@
+{
+  "skill": "ted-writing-style",
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass_completed": true,
+  "note": "Body diagnostics are guidance. Contract word counts strip link targets; this diagnostic counts them differently.",
+  "articles": [
+    {
+      "slug": "openai-desktop-diff-analytics-and-privacy-controls",
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 333\nParagraphs: 7\nSentences: 21\nMean sentence length: 15.9 words\nMedian sentence length: 14 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 48 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 3.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n"
+    },
+    {
+      "slug": "river-1-base-open-weights-and-serving-footprint",
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 342\nParagraphs: 8\nSentences: 22\nMean sentence length: 15.5 words\nMedian sentence length: 16 words\nQuestions: 0.0% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 42 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 0.0 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n"
+    },
+    {
+      "slug": "new-york-raise-act-incident-reporting-clock",
+      "diagnostic": "Ted writing-style diagnostic (guidance, not a score)\nWords: 357\nParagraphs: 8\nSentences: 18\nMean sentence length: 19.8 words\nMedian sentence length: 17 words\nQuestions: 5.56% of sentences\nExclamations: 0.0% of sentences\nMedian paragraph length: 46 words\nFirst person: 0.0 per 1,000 words\nSecond person: 0.0 per 1,000 words\nSemicolons: 2.8 per 1,000 words\nEm dashes: 0.0 per 1,000 words\nGeneric phrase check: none found\nManual checks:\n- Does the opening give the reader a scene, claim, comparison, or real question?\n- Is the reasoning visible from observation to consequence?\n- Do analogies explain a mechanism?\n- Does the ending land on a challenge, consequence, hope, or image?\n- Are all first-person experiences and beliefs true and supplied?\n"
+    }
+  ]
+}

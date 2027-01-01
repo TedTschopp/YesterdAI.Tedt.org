@@ -1,0 +1,926 @@
+{
+  "editions": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "articles": [
+    {
+      "title": "Agent Cache Study Measures Faster Restarts, Leaving Task Success Untested",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.44916",
+          "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents — v1 submission history",
+          "publisher": "arXiv",
+          "authors": [
+            "Arya Raeesi",
+            "Isak Olav Sjøberg",
+            "Einar Nævdal"
+          ],
+          "published_at": "2026-12-28T14:28:35Z",
+          "kind": "preprint"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.44916v1",
+          "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents — complete v1 paper",
+          "publisher": "arXiv",
+          "authors": [
+            "Arya Raeesi",
+            "Isak Olav Sjøberg",
+            "Einar Nævdal"
+          ],
+          "published_at": "2026-12-28T14:28:35Z",
+          "kind": "preprint"
+        }
+      ],
+      "article_id": "art_b76ae20b5b799ec6",
+      "story_key": "https://arxiv.org/abs/2612.44916",
+      "edition_date": "2026-12-29",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.44916",
+        "published_at": "2026-12-28T14:28:35Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "Original arXiv submission history explicitly gives v1 Mon, 28 Dec 2026 14:28:35 UTC. Read full HTML methods, experiments, tables and limitations. This is a new single-call replay protocol and cache characterization, not a new release of an older serving tuner. Authors are Arya Raeesi, Isak Olav Sjøberg and Einar Nævdal; no independent replication or completed-task-success result is claimed.",
+        "timestamp_url": "https://arxiv.org/abs/2612.44916",
+        "verified_at": "2026-12-29T13:05:59.247562Z"
+      },
+      "path": "_articles/agent-cache-replay-and-task-success.md",
+      "body": "An agent can discard an old tool response and still produce a similar next action. A [new cache study](https://arxiv.org/html/2612.44916v1) asks what a serving system can save by doing so, while drawing a clear boundary around what that similarity establishes.\n\nThe key–value cache stores intermediate model computations for earlier text. Arya Raeesi and colleagues compare removing older tool-response entries while retaining the rest with rebuilding the cache from the remaining text. The visible messages can match while their stored computations differ.\n\nTheir protocol replays individual calls from three open models, with 21–30.5 billion parameters, on coding and search tasks in one serving system. In one gpt-oss search configuration, rebuilding from the shorter context reduced the median wait for the first token from 14.06 seconds to 1.11 seconds. That is a particular restart measurement, rather than a speedup for the whole task.\n\nThe [methods and limitations](https://arxiv.org/html/2612.44916v1#S5) matter. The study uses 25 tasks per benchmark, and compares the words in sampled next actions. It does not measure completed-task success. Qwen3 contributes only five measured search steps, too few for the authors to draw conclusions about that case.\n\nA constructed detail-recall test supplies another caution. After an older response containing a required code was removed, retaining later cache entries did not let the models recover that unwritten code. An agent’s message about having found something cannot be assumed to preserve the thing itself.\n\nFor a serving trial, keep memory released, restart delay and accepted final results in separate columns. Replay the same workload under the proposed policy, then let each task finish. Include a case that must reuse an exact earlier value, with harmless synthetic data.\n\nRepeat after several removals and a full cache eviction. Small changes in individual calls may accumulate across a longer job. Approve the saving when the service owner can see both the resources recovered and the work that still completes correctly."
+    },
+    {
+      "title": "Agent Handoffs Can Change Decisions While Preserving Topic Recall",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.40097",
+          "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+          "publisher": "Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li, Zebin Zhao, Yifan Yuan",
+          "authors": [
+            "Yiheng Sun",
+            "Huifei Wang",
+            "Yancheng Zhu",
+            "Zhenyu Li",
+            "Zebin Zhao",
+            "Yifan Yuan"
+          ],
+          "published_at": "2026-12-25T01:00:00Z",
+          "kind": "preprint",
+          "submitted_at": "2026-12-24T00:08:05Z",
+          "version": "v1"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.40097v1",
+          "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs (full text)",
+          "publisher": "Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li, Zebin Zhao, Yifan Yuan",
+          "authors": [
+            "Yiheng Sun",
+            "Huifei Wang",
+            "Yancheng Zhu",
+            "Zhenyu Li",
+            "Zebin Zhao",
+            "Yifan Yuan"
+          ],
+          "published_at": "2026-12-25T01:00:00Z",
+          "kind": "preprint",
+          "submitted_at": "2026-12-24T00:08:05Z",
+          "version": "v1"
+        }
+      ],
+      "article_id": "art_d65b6965c0b149e6",
+      "story_key": "https://arxiv.org/abs/2612.40097",
+      "edition_date": "2026-12-25",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.40097",
+        "published_at": "2026-12-25T01:00:00Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "The primary cs.CL listing headed Friday, 25 December 2026 identifies this v1 as [14] arXiv:2612.40097 [ pdf , html , other ] in New submissions (showing 79 of 79 entries). The official Thursday announcement schedule is 20:00 Eastern, December 25 at 01:00 UTC. Observed first public announcement controls eligibility; the separate submission clock 2026-12-24T00:08:05Z and feed discovery clock are not substituted for it.",
+        "timestamp_url": "https://arxiv.org/list/cs.CL/new",
+        "verified_at": "2026-12-25T13:03:17.334729Z",
+        "event": "first_public_announcement",
+        "submitted_at": "2026-12-24T00:08:05Z",
+        "schedule_url": "https://info.arxiv.org/help/availability.html"
+      },
+      "path": "_articles/agent-handoffs-topic-recall-and-decision-changes.md",
+      "body": "A summary can keep the right topics while changing what the next agent thinks it should do. The [State in Plain Words preprint](https://arxiv.org/html/2612.40097v1) studies that gap across 360 tasks drawn from six public corpora.\n\nYiheng Sun and colleagues compare decisions made from original records with decisions made from agent-written handoffs. In the subset where all queried topics remained recoverable, readers changed 117 of 358 decisions, or 32.7%. Some changes corrected mistakes; others introduced them. Topic recall does not establish that every relevant fact or qualification survived.\n\nThe researchers track a claim's content, its status and the evidence that would justify revising it. A requirement can become a suggestion, or an unresolved question can sound settled. A handoff that correctly supports waiting can also leave an agent waiting after sufficient evidence arrives.\n\nThe [limitations](https://arxiv.org/html/2612.40097v1#Sx1) matter: tasks offer three actions, some decisions are debatable, model judges lack independent human validation, and the four primary model configurations were selected after results were seen. A structured protocol helped some restricted tasks while encouraging unnecessary caution elsewhere.\n\nFor a team building a relay between agents, choose one decision whose prerequisites the task owner can state plainly. Preserve which statements are requirements, which are suggestions and which remain uncertain. Keep links to the original evidence so a later reviewer can challenge an inherited conclusion.\n\nTest the handoff under three conditions: nothing changes, some work finishes, and the required evidence becomes complete. Have the receiving agent explain which condition controls its next action. Check the decision against the source record, rather than judging the summary only for readable prose or familiar keywords.\n\nAlso leave an optional improvement unfinished when the required work is complete. That exposes a relay that silently turns every open item into a blocker. A useful working record must let the next agent recognize both why it should wait and what would justify moving on."
+    },
+    {
+      "title": "AI Attack Reports Keep Identity Controls in View",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+          "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "publisher": "CNBC",
+          "authors": [
+            "Samantha Subin"
+          ],
+          "published_at": "2026-12-25T12:00:01Z",
+          "kind": "reporting"
+        }
+      ],
+      "article_id": "art_8ae9d19bb01e63ea",
+      "story_key": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "edition_date": "2026-12-26",
+      "eligibility": {
+        "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "published_at": "2026-12-25T12:00:01Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original NewsArticle JSON-LD, article:published_time and visible time[datetime] all give 2026-12-25T12:00:01+0000. dateModified matches. Complete original report read; quoted supplier observations remain attributed and older incident disclosures are background, not redated announcements.",
+        "timestamp_url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "verified_at": "2026-12-26T13:03:51.099655+00:00"
+      },
+      "path": "_articles/ai-attack-speed-and-familiar-identity-controls.md",
+      "body": "A faster attacker can still enter through a stolen password. In [CNBC’s December 25 report](https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html), security providers describe AI-assisted activity that repeatedly returns to compromised credentials and phishing.\n\nSamantha Subin reports that Okta identified attacks on chipmakers and news organizations using stolen credentials, while a separate Unit 42 investigation involved phishing emails. Interviewees describe increasing speed and more convincing messages. They also point to gaps in training and in knowing who can access corporate systems.\n\nThese are reported incidents and commercially interested security providers’ observations. They do not establish that AI caused every recent attack, or supply a controlled comparison of organizations with and without a particular defense. The operational question is whether a familiar entry path can still support damage at a higher pace.\n\nChoose one important service and ask its owner to demonstrate the response to a compromised identity. Use an approved test account with harmless records. Check how the team identifies its access, ends active sessions and removes delegated permissions in connected applications.\n\nA password reset is one event in that process. The exercise should reveal which sessions or integrations remain usable afterward and who must revoke them. Preserve the times at which the alert arrives, a person accepts responsibility and access actually ends. That makes a delay visible without relying on a description of the procedure.\n\nInclude a legitimate user who needs to recover access. An emergency response that leaves the account owner locked out indefinitely can interrupt the business long after the original alert. Give the support team a verified recovery route and a named escalation contact.\n\nUse the result to assign specific repairs: an unowned integration, a missing notification or a session that survives the expected stop. Increased attack speed makes these handoffs more consequential. The useful evidence is a completed containment and recovery path that the service owner can demonstrate."
+    },
+    {
+      "title": "AI Discovery Puts Mobile Patch Delivery Under Pressure",
+      "sources": [
+        {
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "title": "You’ll Need to Update Your Phone More Often Now",
+          "publisher": "WIRED",
+          "authors": [
+            "Kate O’Flaherty"
+          ],
+          "published_at": "2026-12-26T10:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "article_id": "art_1bb7eec51b988618",
+      "story_key": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
+      "edition_date": "2026-12-26",
+      "eligibility": {
+        "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+        "published_at": "2026-12-26T10:00:00Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original NewsArticle JSON-LD datePublished is 2026-12-26T05:00:00.000-05:00; article:published_time corroborates 2026-12-26T10:00:00.000Z. dateModified matches the original. Complete original report read. This is the reporting publication clock, not a claim that every advisory or quoted earlier announcement is new.",
+        "timestamp_url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+        "verified_at": "2026-12-26T13:03:04.735945+00:00"
+      },
+      "path": "_articles/ai-discovery-and-mobile-patch-delivery.md",
+      "body": "A security fix protects a phone only after it reaches the device. [WIRED’s new reporting](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/) puts that delivery problem beside the growing volume of flaws found with help from AI.\n\nKate O’Flaherty reports that Apple addressed 798 iOS vulnerabilities in 2026 and Google addressed 755 Android vulnerabilities. Apple has described separating some security fixes from broader releases. Android’s routine security schedule remains monthly, and the report cautions that larger patch totals do not necessarily mean more frequent phone updates.\n\nThe interviewees also describe a competing pressure: rushing a release can introduce failures. The article supplies reported counts and expert assessments, without isolating how much of the increase AI caused or measuring an enterprise rollout.\n\nFor an endpoint owner, follow one urgent advisory from publication to confirmed installation. Identify which device models can receive the fix, which application owners must check compatibility and who can shorten the ordinary rollout timetable. A supplier’s release date leaves each of those obligations open.\n\nUse a small device group that represents the fleet’s actual work. A hypothetical field-service team should check sign-in, its dispatch application and the connection it uses away from the office. Include an update that fails, so the recovery procedure gets exercised before a larger deployment depends on it.\n\nKeep two clocks visible: time until the vendor supplies a fix and time until your supported devices have it. Record the reason for each exception, with an owner and a next review date. Devices that have lost update support need a separate replacement or access decision.\n\nAn announced patch can make a dashboard look current while employees still carry the affected version. Close the incident with installation evidence and working applications, so the people responsible for the service can see what protection actually arrived."
+    },
+    {
+      "title": "Hiring Leaders Ask How Candidates Caught an AI Mistake",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+          "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+          "publisher": "CNBC",
+          "authors": [
+            "Lindsay Dodgson"
+          ],
+          "published_at": "2026-12-25T01:00:01Z",
+          "kind": "reporting"
+        }
+      ],
+      "article_id": "art_d7c2e93309688447",
+      "story_key": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "edition_date": "2026-12-26",
+      "eligibility": {
+        "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+        "published_at": "2026-12-25T01:00:01Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original NewsArticle JSON-LD, article:published_time and time[datetime] independently agree on 2026-12-25T01:00:01+0000, one second inside the inclusive 36-hour boundary. dateModified matches. The URL contains December 24, but the explicit original publication clocks control. Complete original interviews read; no unverified survey statistics are imported.",
+        "timestamp_url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+        "verified_at": "2026-12-26T13:05:53.331277+00:00"
+      },
+      "path": "_articles/ai-hiring-judgment-and-evidence-of-correction.md",
+      "body": "A polished answer leaves an interviewer wondering who did the checking. In [new CNBC interviews](https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html), employers make that judgment part of the hiring conversation.\n\nPrevalent AI chief executive Paul Stokes tells Lindsay Dodgson he asks how a candidate spotted an AI-generated mistake. He looks for curiosity about the source, awareness of missing business context and willingness to challenge the answer. Augustova co-founder Zain Masroor recommends keeping a short record of an AI experiment and the error the person caught.\n\nThat is advice from people describing how they hire, rather than evidence that one interview question predicts later job performance. The useful idea is to give the interviewer something concrete to examine beyond the finished output.\n\nFor a hypothetical operations-analyst role, use a small, nonconfidential report and its supporting table. Ask the candidate to explain one conclusion, identify what would make it unreliable and show how they would check it. If AI assistance is permitted, give every candidate the same access and time allowance.\n\nKeep the scoring criteria close to the actual job. Did the person locate the relevant evidence? Did the correction change the recommendation? Could they explain what remained uncertain? A fluent account of prompting can leave those questions unanswered.\n\nInclude a case where the generated result is already correct. That gives the candidate an opportunity to justify keeping it and helps the interviewer distinguish careful review from reflexive rejection. Have interviewers score the same sample before using the exercise, so disagreements in the rubric are visible.\n\nCandidates can prepare a similar example from public or invented practice data, clearly labeled as such. Preserve the first result, the evidence that challenged it and the final change. Never bring confidential employer material to demonstrate diligence.\n\nThe hiring decision then has a more useful basis: how the person handles evidence when an attractive answer may be wrong."
+    },
+    {
+      "title": "AutosheetBench Adds Model Rankings While Preserving the Agent Comparison",
+      "sources": [
+        {
+          "url": "https://autosheet.com/blog/autosheetbench-now-ranks-ai-models",
+          "title": "AutosheetBench now ranks AI models in Excel and Google Sheets",
+          "publisher": "Stanislas Marion / Talarian",
+          "authors": [
+            "Stanislas Marion"
+          ],
+          "published_at": "2026-12-27T12:00:00Z",
+          "kind": "vendor"
+        },
+        {
+          "url": "https://autosheet.com/benchmark",
+          "title": "AutosheetBench 2.0.2: December 22 run and December 27 interface",
+          "publisher": "Talarian / Autosheet",
+          "published_at": "2026-12-27T12:00:00Z",
+          "kind": "vendor",
+          "date_note": "The dated new post establishes availability of this interface by noon December 27. The underlying test run is December 22; the dataset’s original date is October 6. This is not a new experiment or model release."
+        }
+      ],
+      "article_id": "art_2438783306b65ed2",
+      "story_key": "https://autosheet.com/blog/autosheetbench-now-ranks-ai-models",
+      "edition_date": "2026-12-28",
+      "eligibility": {
+        "url": "https://autosheet.com/blog/autosheetbench-now-ranks-ai-models",
+        "published_at": "2026-12-27T12:00:00Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original Talarian/Autosheet BlogPosting JSON-LD and article:published_time agree at 2026-12-27T12:00:00.000Z; dateModified is identical. Complete new post read. It announces a redesigned model-first benchmark page with agent comparisons and a unified frontier, while explicitly using the older December 22 AutosheetBench 2.0.2 run. The benchmark’s original October date and repository’s December 23 release commits are retained as older background, not renewed test clocks.",
+        "timestamp_url": "https://autosheet.com/blog/autosheetbench-now-ranks-ai-models",
+        "verified_at": "2026-12-28T13:15:36.030790Z"
+      },
+      "path": "_articles/autosheetbench-model-rankings-and-agent-context.md",
+      "body": "A model name leaves much of a spreadsheet assistant unspecified. [Autosheet’s new benchmark interface](https://autosheet.com/blog/autosheetbench-now-ranks-ai-models) starts with model rankings, then lets readers compare the agents that run each model in Excel or Google Sheets.\n\nThe change is a new way to inspect existing results. Stanislas Marion, chief executive of Autosheet maker Talarian, explicitly bases the post’s tables on the December 22 run of AutosheetBench 2.0.2. It covers 191 tasks. The post does not establish a newly run experiment or a new model release.\n\nOne comparison makes the missing context visible. With Haiku 5.5 at High effort, Talarian reports 92.1% in Autosheet in Excel and 82.7% in Claude in Excel. Autosheet was faster in that comparison but cost more. The agent supplies instructions and tools, and it can choose another model for bulk work.\n\nThat last detail matters. The supplier says bulk tasks account for about half of Autosheet’s Haiku advantage in Excel. Some other comparisons also use different reasoning effort. Those results describe complete configurations; they do not isolate the underlying model’s ability.\n\nThe [benchmark page](https://autosheet.com/benchmark) provides task outputs and cost information. Talarian sells one of the products being compared. Its announced prices, score definitions and plan-based estimates for products without token reporting need to stay beside the numbers. The results have not been independently replayed here.\n\nFor a purchasing trial, first choose a task staff actually perform: repairing a formula, normalizing a column or making a readable chart. Keep the source workbook, expected result and permitted data access the same across the products available to the team.\n\nInspect the delivered sheet, including values, formulas and display problems. Record correction time and the charges your account incurs. A model-first ranking helps locate a candidate; the product and its complete working arrangement still determine what the employee receives."
+    },
+    {
+      "title": "Trump Plans to Let Chip Export Bill Advance Without Signing",
+      "sources": [
+        {
+          "url": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+          "title": "Statement on the Export Controls Modernization Act of 2026",
+          "publisher": "Donald J. Trump / Truth Social",
+          "authors": [
+            "Donald J. Trump"
+          ],
+          "published_at": "2026-12-27T21:26:13.867Z",
+          "kind": "reporting",
+          "timestamp_url": "https://truthsocial.com/api/v1/statuses/117860386332225859"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+          "title": "Trump says he’ll let chip export bill move forward but won’t sign it",
+          "publisher": "Dan Primack / Axios",
+          "authors": [
+            "Dan Primack"
+          ],
+          "published_at": "2026-12-27T21:49:17Z",
+          "kind": "reporting"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+          "title": "S.6088, Export Controls Modernization Act of 2026, enrolled text",
+          "publisher": "U.S. Congress / Government Publishing Office",
+          "published_at": "2026-12-22T00:00:00Z",
+          "precision": "day",
+          "kind": "reporting",
+          "date_note": "GovInfo ENR metadata gives December 22, a date-only supporting document. Midnight UTC is a storage normalization, not a verified release second. Eligibility uses the new original presidential post."
+        }
+      ],
+      "article_id": "art_5a965ee48e58b29e",
+      "story_key": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+      "edition_date": "2026-12-28",
+      "eligibility": {
+        "url": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+        "published_at": "2026-12-27T21:26:13.867Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "Truth Social public status API /api/v1/statuses/117860386332225859 identifies realDonaldTrump and created_at 2026-12-27T21:26:13.867Z, with edited_at null. Complete original post read. Axios original JSON-LD/meta gives 21:49:17Z and later modification; Guardian original 2026-12-28T00:39:46Z corroborates. Official GovInfo enrolled S.6088, version ENR dated December 22, was inspected for section 2 license scope and congressional notice. The new development is the Sunday position, not the earlier vote or a claim of enacted law.",
+        "timestamp_url": "https://truthsocial.com/api/v1/statuses/117860386332225859",
+        "verified_at": "2026-12-28T13:15:36.030790Z"
+      },
+      "path": "_articles/chip-export-bill-statement-and-enactment-status.md",
+      "body": "Refusing to sign a bill can still leave it moving toward law. In [his Sunday statement](https://truthsocial.com/@realDonaldTrump/posts/117860386332225859), President Donald Trump says he will allow the Export Controls Modernization Act of 2026 to move forward while declining to sign it.\n\n[Axios reports](https://www.axios.com/2026/12/27/trump-chip-exports-china-bill) that this reverses his stated intention to sign the measure after Congress passed it the previous week. The new development is the president’s position. His objections do not establish that the bill has been withdrawn, and the statement itself is not a record of enactment.\n\nThe [official enrolled text of S.6088](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf) provides a firmer starting point for assessing scope. Section 2 addresses licenses for specified advanced integrated-circuit transfers to entities located or headquartered in a country of concern, including cases involving an ultimate parent headquartered there. It also requires at least 15 days’ congressional notice before specified covered-chip licenses are approved.\n\nThose details matter to a computing purchase. The physical location of a data center is one fact; the customer’s ownership and the kind of chip are others. A broad headline about exports to China cannot resolve a particular transaction or establish that every foreign customer faces the same restriction.\n\nFor a planned deployment, have the export-control owner identify the actual hardware, destination, recipient and parent-company relationships. Ask the supplier which existing authorization supports delivery and which assumptions depend on the pending measure. Keep that answer with the capacity reservation and expected delivery date.\n\nTrack enactment and any required implementation separately from the political announcement. Use the official status and the provisions applicable to that transaction before changing a delivery promise. The enrolled text contains several obligations with different triggers, so one headline date cannot stand in for the complete review.\n\nGive the project owner a specific decision: proceed under documented authority, wait for a defined event or select another supported arrangement. Planning improves when the authority behind available compute is as visible as its advertised capacity."
+    },
+    {
+      "title": "Claude Removes Device Test and Advises Desktop Updates",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "publisher": "The Verge",
+          "authors": [
+            "Jess Weatherbed"
+          ],
+          "published_at": "2026-12-29T11:11:29Z",
+          "kind": "reporting"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "title": "Removing a fraud prevention test from Claude — December 29 support update",
+          "publisher": "Anthropic / Claude Help Center",
+          "published_at": "2026-12-29T00:52:55Z",
+          "modified_at": "2026-12-29T00:52:55Z",
+          "original_published_at": null,
+          "timestamp_type": "substantive_update",
+          "kind": "vendor",
+          "date_note": "The required source timestamp records the verified support-update time, not an invented original publication time. Article JSON-LD exposes dateModified only. Eligibility is the independently timed original Verge report."
+        }
+      ],
+      "article_id": "art_5f7be6b405c87c77",
+      "story_key": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "edition_date": "2026-12-29",
+      "eligibility": {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "published_at": "2026-12-29T11:11:29Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original Verge NewsArticle JSON-LD, article:published_time, parsely-pub-date and visible time agree at 2026-12-29T11:11:29+00:00; author Jess Weatherbed. Complete body reports the removal and links the official support explanation. The support page exposes only dateModified/time 2026-12-29T00:52:55Z, not an original publication clock. Its material account-scope, deletion and update details corroborate the new report; that update time is explicitly marked as an update in the source record.",
+        "timestamp_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "verified_at": "2026-12-29T13:05:59.247562Z"
+      },
+      "path": "_articles/claude-device-test-removal-and-personal-work-accounts.md",
+      "body": "A work computer can run a personal AI account. That distinction matters in [Anthropic’s explanation of its now-ended device test](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude): personal accounts could be included even when the machine belonged to an employer.\n\nThe company says the Claude Desktop test ran December 15–27 on fewer than 10% of Free, Pro, Max and Ultra accounts. It excludes Team, Enterprise and API accounts, and Claude Code in the terminal. [Jess Weatherbed’s new reporting for The Verge](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) describes the removal after developers uncovered the Umber Finch module.\n\nAnthropic lists hardware, network, region and security settings among the information collected. It says the test left chats, documents and typed content unread. Data deletion is underway, with exceptions where retention is legally required. These remain the supplier’s statements about collection and cleanup.\n\nEnding collection and removing installed code are separate steps. The advisory says updating Desktop removes the inactive code; stable-channel version 20.3155.2 includes that change. Other release channels have their own minimum versions. Managed installations may need an administrator to deliver the update.\n\nFor an endpoint owner, start with the account used on the device. An inventory containing only the approved enterprise subscription can miss personal-account use. Keep that question separate from whether the application is installed or current.\n\nThen record the release channel, installed version and update result. Preserve the supplier’s notice for the privacy owner to assess against the organization’s own requirements. An updated application establishes one part of the response; the supplier’s deletion process needs its own record.\n\nA local Umber Finch file alone does not establish that collection ran, according to the advisory. Avoid turning a file-presence check into a definitive exposure list. Close the review with what the account and version evidence actually support, and name any questions that still require a supplier answer."
+    },
+    {
+      "title": "Researcher Reports Claude Chat Titles in Sift Cache Evidence",
+      "sources": [
+        {
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "title": "Raw Claude Desktop Cache Evidence: Sift Science",
+          "publisher": "DavidBellamy",
+          "authors": [
+            "DavidBellamy"
+          ],
+          "published_at": "2026-12-31T04:38:23Z",
+          "kind": "practitioner",
+          "date_note": "Initial repository push; commit authored at 04:36:50Z. Artifact dates remain September 11 and November 24."
+        },
+        {
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence/blob/d22d896800f39986a912138c5848a84500e1e9fe/README.md",
+          "title": "Initial README describing the Claude Desktop Sift cache records",
+          "publisher": "DavidBellamy",
+          "authors": [
+            "DavidBellamy"
+          ],
+          "published_at": "2026-12-31T04:38:23Z",
+          "kind": "practitioner"
+        }
+      ],
+      "article_id": "art_d6da1f75ced86206",
+      "story_key": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "edition_date": "2026-12-31",
+      "eligibility": {
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "published_at": "2026-12-31T04:38:23Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "GitHub repository API created_at is 2026-12-31T04:38:19Z and its sole initial pushed_at is 04:38:23Z. The only root commit d22d896800f39986a912138c5848a84500e1e9fe has author/committer clocks 04:36:50Z and no parents. Eligibility uses the initial repository push, separately from commit authorship and the older artifact clocks. Pinned README read in full. No raw cache identifiers, health-query wording or executable verification commands are reproduced; no independent traffic capture is claimed.",
+        "timestamp_url": "https://api.github.com/repos/DavidBellamy/claude-sift-beacon-evidence",
+        "verified_at": "2026-12-31T13:10:26.321005Z",
+        "event": "original_publication"
+      },
+      "path": "_articles/claude-sift-cache-disclosure-and-chat-title-privacy.md",
+      "body": "A conversation title can reveal sensitive information before anyone reads the conversation. In a [new public repository](https://github.com/DavidBellamy/claude-sift-beacon-evidence), researcher DavidBellamy reports Claude Desktop cache records that associate private chat titles with account and device identifiers in a Sift fraud-detection beacon.\n\nThe [initial README](https://github.com/DavidBellamy/claude-sift-beacon-evidence/blob/d22d896800f39986a912138c5848a84500e1e9fe/README.md) describes a cached response dated September 11 and a script artifact dated November 24. It says the beacon contains a title, a conversation address, account identifiers and roughly 75 browser or hardware parameters. The author explicitly says message body text was absent from that beacon.\n\nThe new development is publication of those records. Their older dates matter: they do not show that the same transmission continues today. The repository also does not establish how many users were affected, which subscription plans were involved or whether enterprise accounts followed the same path. These are the researcher's findings from local artifacts, without an independent network-capture validation here.\n\nKeep this disclosure separate from [Claude's earlier device-test removal](/articles/claude-device-test-removal-and-personal-work-accounts/). That report concerned the December Umber Finch test. A shared privacy concern does not establish that Sift's integration and that test are the same mechanism.\n\nFor a privacy owner, ask the supplier to identify which fields each telemetry recipient receives, which products and account types are covered, and how those records are retained. Include conversation titles explicitly. A statement about excluding message bodies leaves title handling unresolved.\n\nIf an authorized review is needed, use an invented, nonconfidential title and preserve only the evidence necessary to answer that question. Restrict access to the result and remove account identifiers before sharing it.\n\nThe immediate lesson is practical: a short label can carry the very information the organization meant to keep inside the conversation."
+    },
+    {
+      "title": "Claude Widget Trials Put Personalization Beside Waiting and Limits",
+      "sources": [
+        {
+          "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+          "title": "It’s Official. I’m a Widget Guy Now",
+          "publisher": "Reece Rogers / WIRED",
+          "authors": [
+            "Reece Rogers"
+          ],
+          "published_at": "2026-12-27T10:30:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "article_id": "art_891f6ceccb79f09b",
+      "story_key": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+      "edition_date": "2026-12-27",
+      "eligibility": {
+        "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+        "published_at": "2026-12-27T10:30:00Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original WIRED NewsArticle JSON-LD and article:published_time agree at 2026-12-27T10:30:00.000Z; modification is identical. Complete original article and its structured articleBody read. Reece Rogers reports a new week of trials. The earlier December product launch is background, not redated as a new release, and his experiences are never assigned to Ted or the publication.",
+        "timestamp_url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+        "verified_at": "2026-12-27T13:11:18.833946Z"
+      },
+      "path": "_articles/claude-widget-trials-refresh-and-usage-limits.md",
+      "body": "A useful dashboard can be small enough to live on a phone’s home screen. In [WIRED’s new account of a week with Claude widgets](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/), Reece Rogers describes making displays for the particular information he wanted to see.\n\nHis examples include recent uploads from selected YouTube channels and a Warriors ticket-price tracker. He reports that one requested widget had only just finished generating when he returned after 30 minutes. The mobile beta requires a paid Claude plan, and requests consume usage allowance.\n\nRogers also reports a limit of one directly connected app per widget and restrictions on sensitive applications. These are his consumer-product trials, with useful examples and rough edges. They establish neither an enterprise rollout nor the reliability of every refresh. The feature’s earlier December launch is background to this new review.\n\nThe practical opportunity is a recurring view that spares someone from reopening a larger application. Its value depends on whether the displayed information remains fit for the decision. A well-arranged screen can keep looking plausible after its data stops updating.\n\nFor a small, nonconfidential trial, choose one value with an original source you can check easily. Write down how current it must be and what the reader should do if it becomes unavailable. Compare the widget with that source across several expected refreshes, including a period when the source changes.\n\nRecord setup and correction time alongside the time saved. Check what happens when the usage allowance is reached or a connection fails. The person using the display should be able to recognize stale information and return to the original application.\n\nKeep any workplace-data proposal separate until the organization approves the account, data access and support arrangement. A personal experiment can reveal a useful interface idea. Responsibility for the information still belongs to the people who decide to rely on it."
+    },
+    {
+      "title": "EviMap Tests Whether Agent Edits Earn Credit for a Fix",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.48915",
+          "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+          "publisher": "arXiv",
+          "authors": [
+            "Yan Zhan",
+            "Ziteng Feng",
+            "Yuxiang Xie",
+            "Zhenyu Cui",
+            "Mengkai Hou",
+            "Wanting Zhang",
+            "Tingyuan Zhu",
+            "Xin Wang",
+            "Yunze Song",
+            "Shaobo Liu",
+            "Zhijun Gao"
+          ],
+          "published_at": "2026-12-30T17:25:50Z",
+          "kind": "preprint"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.48915v1",
+          "title": "EviMap — version 1 full text",
+          "publisher": "arXiv",
+          "published_at": "2026-12-30T17:25:50Z",
+          "kind": "preprint"
+        }
+      ],
+      "article_id": "art_f145f33b3a1e24a0",
+      "story_key": "https://arxiv.org/abs/2612.48915",
+      "edition_date": "2026-12-31",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.48915",
+        "published_at": "2026-12-30T17:25:50Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "Original arXiv submission history identifies v1 Wednesday December 30 2026 at 17:25:50 UTC, not the feed’s next-day announcement. Read the full main text, Sections 4–5 and Section 7 limitations. The 31.9% figure is a mean across six new parent trials per case in 23 cases with all earlier failures, not the whole 63-case audit. Three searches, a fixed executor and post-OfficeQA setting selection remain explicit.",
+        "timestamp_url": "https://arxiv.org/abs/2612.48915",
+        "verified_at": "2026-12-31T13:10:26.321005Z",
+        "event": "original_publication"
+      },
+      "path": "_articles/evimap-harness-edits-and-repeated-baselines.md",
+      "body": "An agent succeeds after a prompt change. Did the change fix anything? The [EviMap preprint](https://arxiv.org/html/2612.48915v1) tests that familiar inference by rerunning both the edited system and the version it replaced.\n\nYan Zhan and colleagues examine 63 apparent fixes on OfficeQA. In 23 cases, every earlier attempt had failed. Even there, the unchanged harness reached a mean 31.9% pass rate across six fresh trials per case. The edited versions averaged 50.0%, but won only 12 of those 23 comparisons. Improvement across a group does not establish that each individual change repaired its assigned problem.\n\nThe harness is the collection of prompts, tools and control logic around the model. EviMap keeps task outcomes and traces across versions, separating the decision to retain an edit from the evidence that a particular failure was resolved. Its proposal process can compare successful and failed runs and identify their first differing tool call.\n\nAcross three searches per method, the authors report mean accuracy above Meta-Harness by 6.3 percentage points on OfficeQA and 8.6 on BrowseComp-Plus. Results on AppWorld were similar between the two methods. All compared optimizers improved its Challenge split but fell below the unchanged baseline on the separate Normal split.\n\nThese are results from a fixed executor and the researchers' chosen setup. The [limitations](https://arxiv.org/html/2612.48915v1#S7) say search settings were fixed after the OfficeQA experiments. In one controlled comparison, the benefit combines paired traces with additional proposal guidance, so it cannot be assigned to memory alone.\n\nFor a team maintaining an agent, save the unchanged version before accepting an automatic edit. Repeat both versions on the same cases, retain successes as well as failures, and keep a separate test set outside the editing loop.\n\nRecord two conclusions independently: whether the complete configuration improved and which individual failures remain convincingly repaired. A useful maintenance history lets the next person challenge the word fixed."
+    },
+    {
+      "title": "Google Discloses Gemini Code Theft From a Testing Environment",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "title": "Unauthorized exfiltration from a testing environment",
+          "publisher": "Google",
+          "authors": [
+            "Heather Adkins",
+            "Chris Betz"
+          ],
+          "published_at": "2026-12-29T14:00:00Z",
+          "modified_at": "2026-12-29T14:12:48.739206Z",
+          "kind": "vendor"
+        }
+      ],
+      "article_id": "art_a086fe2d2e529233",
+      "story_key": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "edition_date": "2026-12-30",
+      "eligibility": {
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "published_at": "2026-12-29T14:00:00Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original Google NewsArticle JSON-LD datePublished and published_time metadata agree on 2026-12-29T14:00:00+00:00. dateModified is separately 14:12:48.739206Z. Visible byline names Heather Adkins and Chris Betz. Complete disclosure read; original BBC reporting is 2026-12-30T01:21:01.001Z, with modification at 10:47:35.885Z. The December 24–25 incident is distinct from the December 29 public disclosure. No inferred model-weight theft, independent incident audit, attacker attribution or AI causation.",
+        "timestamp_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "verified_at": "2026-12-30T13:03:06.944167Z",
+        "event": "original_publication"
+      },
+      "path": "_articles/google-gemini-code-theft-and-testing-access.md",
+      "body": "A testing environment can hold valuable model code. In [Google’s December 29 disclosure](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/), Heather Adkins and Chris Betz say an attacker exploited a vulnerability involving an employee credential to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nThe intrusion occurred December 24–25 in a standalone cloud testing environment. Google says it blocked the attacker’s access. It reports no signs of model tampering, insider involvement or unauthorized access to customer, user or training data, and says its products and operations continue normally.\n\nThose are the company’s findings at disclosure. The statement describes copied code; it does not establish that model weights, the learned numerical parameters, were stolen. It also reports no indication of access to unreleased models. Keep the affected artifacts, the investigation’s limits and the supplier’s response claims together.\n\nFor an enterprise model owner, the useful question is what a test identity can actually reach. A separate environment may still contain valuable source code or hold permission to retrieve other artifacts. Its name alone does not establish that separation.\n\nChoose one important test workspace and have its owner list the model files, repositories, storage locations and connected services available to its accounts. Compare that inventory with the access needed for the test. Include temporary credentials and permissions inherited from a broader group.\n\nThen conduct an authorized review of the boundary: can the account obtain only its intended artifacts, and does ending the account’s access also end its active sessions and delegated connections? Record the result with the person responsible for the environment.\n\nKeep incident planning specific about what could be copied. Source code, model parameters and customer records create different exposure questions. The response owner needs an inventory precise enough to decide what to investigate when a supposedly temporary workspace becomes an entry point."
+    },
+    {
+      "title": "Marlin Separates Benchmark Accuracy From Its Smaller Model Build",
+      "sources": [
+        {
+          "url": "https://github.com/simeronAI/marlin/commit/cc6168c20e71a31c91f0e787e340873b0fd0fb56",
+          "title": "Clarify BF16 vs Q4_K_M build, add Est. Decode formula footnote, and clarify Devstral 24B parity",
+          "publisher": "Simeron Technologies / simeronAI",
+          "authors": [
+            "Konstantinos Sarantinos"
+          ],
+          "published_at": "2026-12-30T12:25:32Z",
+          "kind": "vendor",
+          "timestamp_type": "substantive_update"
+        },
+        {
+          "url": "https://github.com/simeronAI/marlin/blob/cc6168c20e71a31c91f0e787e340873b0fd0fb56/README.md",
+          "title": "Marlin README at cc6168c — build and benchmark clarification",
+          "publisher": "Simeron Technologies / simeronAI",
+          "authors": [
+            "Konstantinos Sarantinos",
+            "Gregory Sarantinos"
+          ],
+          "published_at": "2026-12-30T12:25:32Z",
+          "kind": "vendor",
+          "timestamp_type": "substantive_update",
+          "date_note": "Timestamp identifies the pinned documentation revision, not the README’s original publication or a newly executed experiment."
+        }
+      ],
+      "article_id": "art_123a25d231950b96",
+      "story_key": "https://github.com/simeronAI/marlin",
+      "edition_date": "2026-12-30",
+      "eligibility": {
+        "url": "https://github.com/simeronAI/marlin/commit/cc6168c20e71a31c91f0e787e340873b0fd0fb56",
+        "published_at": "2026-12-30T12:25:32Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "GitHub commit API author and committer clocks agree at 2026-12-30T12:25:32Z for cc6168c20e71a31c91f0e787e340873b0fd0fb56. Inspected its README diff and exact pinned README: it adds BF16/H100 versus Q4_K_M build labels, sample-slice qualifications and the estimated-decode formula. This materially clarifies the comparison. The API also exposes an initial-release-labeled commit at 2026-12-29T15:21:24Z; the repository itself was created December 24. No assertion that the current documentation is a new model training run or that an authored commit alone establishes public launch time. No independently executed benchmark.",
+        "timestamp_url": "https://api.github.com/repos/simeronAI/marlin/commits/cc6168c20e71a31c91f0e787e340873b0fd0fb56",
+        "verified_at": "2026-12-30T13:03:06.944167Z",
+        "event": "substantive_update"
+      },
+      "path": "_articles/marlin-benchmark-builds-and-device-speed.md",
+      "body": "One headline can join measurements from different model builds. A [new Marlin documentation correction](https://github.com/simeronAI/marlin/commit/cc6168c20e71a31c91f0e787e340873b0fd0fb56) makes that distinction explicit for a small model advertised for local use.\n\nThe maintainer now identifies Marlin-4B’s 66% average across six exams as a BF16 result on an H100 GPU. The 2.6 GB footprint and reported 114.9 tokens per second on an Apple M4 Max concern the compressed Q4_K_M build. BF16 uses a different numerical representation from that four-bit file; an accuracy score from one cannot automatically be assigned to the other.\n\nThe [pinned benchmark explanation](https://github.com/simeronAI/marlin/blob/cc6168c20e71a31c91f0e787e340873b0fd0fb56/README.md#benchmarks) supplies another qualification. Its 11.2-second estimated decode figure comes from generated-token totals, four-bit model size and an assumed 100 GB/s bandwidth. That calculation is separate from a measured run on the purchasing team’s hardware.\n\nThe updated documentation also reports small, 30-problem slices for the compact build. Its GPQA result is 43.3%, alongside a 54% BF16 figure from the larger benchmark. Different samples and configurations prevent treating that gap as a controlled measurement of compression’s effect.\n\nThese remain maintainer measurements and estimates. The correction improves the description of what was measured; it does not provide independent replication or establish performance on a workplace task.\n\nFor a local-model trial, choose the exact downloadable file first. Preserve its hash, runtime version, device, context allowance and generation settings. Run the same reviewed examples on that build and on the alternative the team could actually deploy.\n\nMeasure accepted answers, peak memory and complete-response time together. Include a request long enough to expose context-memory costs, rather than relying only on the file’s download size.\n\nThe deployment decision needs one coherent record: the quality, resource use and waiting time of the model that will run on the employee’s machine."
+    },
+    {
+      "title": "MARS Finds Serving Savings by Searching the Whole Stack",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.40066",
+          "title": "Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations",
+          "publisher": "Vishwanath Kumaraswamy, Rohit Saboo, Fatemeh Mansoori, Bharat Bojja, Deepak Gowda, Aditya Aggarwal, Nabeel Ahmad Khan, Prashant Chauhan, Andrei Zinovjev, Dan Liu, Shixian Cui, Abhishek Tiwary, Andrey Skripka, Abhinav Shankaranarayanan Venkataraman, Shreesha Prabhu Karkala, Laxman Muttineni, Udbhav Govil, Connor Hovanessian, Gabriele L. Norsworthy, Surya Vengadesan, Athanasios Nikolakopoulos, Vidit Bansal, Abhijit Shanbhag, Shruti Dubey, Haohang Huang, Emilio Maldonado, Venessa Tauro, Wisam Hussain, Tao Zhang, Erdinc Basci, Ido Rosen",
+          "authors": [
+            "Vishwanath Kumaraswamy",
+            "Rohit Saboo",
+            "Fatemeh Mansoori",
+            "Bharat Bojja",
+            "Deepak Gowda",
+            "Aditya Aggarwal",
+            "Nabeel Ahmad Khan",
+            "Prashant Chauhan",
+            "Andrei Zinovjev",
+            "Dan Liu",
+            "Shixian Cui",
+            "Abhishek Tiwary",
+            "Andrey Skripka",
+            "Abhinav Shankaranarayanan Venkataraman",
+            "Shreesha Prabhu Karkala",
+            "Laxman Muttineni",
+            "Udbhav Govil",
+            "Connor Hovanessian",
+            "Gabriele L. Norsworthy",
+            "Surya Vengadesan",
+            "Athanasios Nikolakopoulos",
+            "Vidit Bansal",
+            "Abhijit Shanbhag",
+            "Shruti Dubey",
+            "Haohang Huang",
+            "Emilio Maldonado",
+            "Venessa Tauro",
+            "Wisam Hussain",
+            "Tao Zhang",
+            "Erdinc Basci",
+            "Ido Rosen"
+          ],
+          "published_at": "2026-12-25T01:00:00Z",
+          "kind": "preprint",
+          "submitted_at": "2026-12-23T23:10:50Z",
+          "version": "v1"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.40066v1",
+          "title": "Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations (full text)",
+          "publisher": "Vishwanath Kumaraswamy, Rohit Saboo, Fatemeh Mansoori, Bharat Bojja, Deepak Gowda, Aditya Aggarwal, Nabeel Ahmad Khan, Prashant Chauhan, Andrei Zinovjev, Dan Liu, Shixian Cui, Abhishek Tiwary, Andrey Skripka, Abhinav Shankaranarayanan Venkataraman, Shreesha Prabhu Karkala, Laxman Muttineni, Udbhav Govil, Connor Hovanessian, Gabriele L. Norsworthy, Surya Vengadesan, Athanasios Nikolakopoulos, Vidit Bansal, Abhijit Shanbhag, Shruti Dubey, Haohang Huang, Emilio Maldonado, Venessa Tauro, Wisam Hussain, Tao Zhang, Erdinc Basci, Ido Rosen",
+          "authors": [
+            "Vishwanath Kumaraswamy",
+            "Rohit Saboo",
+            "Fatemeh Mansoori",
+            "Bharat Bojja",
+            "Deepak Gowda",
+            "Aditya Aggarwal",
+            "Nabeel Ahmad Khan",
+            "Prashant Chauhan",
+            "Andrei Zinovjev",
+            "Dan Liu",
+            "Shixian Cui",
+            "Abhishek Tiwary",
+            "Andrey Skripka",
+            "Abhinav Shankaranarayanan Venkataraman",
+            "Shreesha Prabhu Karkala",
+            "Laxman Muttineni",
+            "Udbhav Govil",
+            "Connor Hovanessian",
+            "Gabriele L. Norsworthy",
+            "Surya Vengadesan",
+            "Athanasios Nikolakopoulos",
+            "Vidit Bansal",
+            "Abhijit Shanbhag",
+            "Shruti Dubey",
+            "Haohang Huang",
+            "Emilio Maldonado",
+            "Venessa Tauro",
+            "Wisam Hussain",
+            "Tao Zhang",
+            "Erdinc Basci",
+            "Ido Rosen"
+          ],
+          "published_at": "2026-12-25T01:00:00Z",
+          "kind": "preprint",
+          "submitted_at": "2026-12-23T23:10:50Z",
+          "version": "v1"
+        }
+      ],
+      "article_id": "art_f112374a786ee4e4",
+      "story_key": "https://arxiv.org/abs/2612.40066",
+      "edition_date": "2026-12-25",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.40066",
+        "published_at": "2026-12-25T01:00:00Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "The primary cs.DC listing headed Friday, 25 December 2026 identifies this v1 as [8] arXiv:2612.40066 [ pdf , html , other ] in New submissions (showing 20 of 20 entries). The official Thursday announcement schedule is 20:00 Eastern, December 25 at 01:00 UTC. Observed first public announcement controls eligibility; the separate submission clock 2026-12-23T23:10:50Z and feed discovery clock are not substituted for it.",
+        "timestamp_url": "https://arxiv.org/list/cs.DC/new",
+        "verified_at": "2026-12-25T13:03:17.334729Z",
+        "event": "first_public_announcement",
+        "submitted_at": "2026-12-23T23:10:50Z",
+        "schedule_url": "https://info.arxiv.org/help/availability.html"
+      },
+      "path": "_articles/mars-serving-stack-search-and-real-capacity-cost.md",
+      "body": "Changing the machine can matter more than tuning the engine. A [new MARS paper](https://arxiv.org/html/2612.40066v1) examines that choice by searching cloud instances, serving software, numerical precision and how a model is split across GPUs together.\n\nVishwanath Kumaraswamy and colleagues rank candidate configurations using hardware specifications, measure a small batch, then revise their estimates. Across five models and ten model–precision settings, MARS tied a written tuning protocol executed by an agent in five settings and cost 7%–55% less in the other five. Four wins involved a different instance or GPU split. Published tuners tied MARS on the fixed stacks tested.\n\nThe authors also report roughly 20% median savings across eight Amazon production workloads. These are their measurements, rather than an independent comparison or a promised reduction for another service.\n\nThe [limitations](https://arxiv.org/html/2612.40066v1#S6) affect the purchasing decision. Cost charges only the GPUs used and assumes an instance can be filled with replicas. The laboratory search does not enforce output quality, and its latency constraint covers the first token, leaving subsequent token speed unconstrained.\n\nFor an infrastructure owner, start with a workload that represents the service people actually use. Compare complete configurations before spending days adjusting one engine. Keep model versions, request lengths and acceptance checks fixed so a cheaper candidate has to do the same useful work.\n\nPrice the capacity your organization would buy. If a service needs one replica, include the rest of the rented instance even when those GPUs sit idle. Put the time required to generate the complete response beside the time until its first word appears.\n\nRepeat the apparent winner before changing a live route, and check its outputs after any reduction in precision. A configuration earns a lower-cost recommendation when the bill, delivered response and quality checks all support the same choice."
+    },
+    {
+      "title": "Miser’s New Scan Queue Separates Monitoring From Enforcement",
+      "sources": [
+        {
+          "url": "https://github.com/rShetty/miser/commit/da56fa07642150b4d31f1c968b6629118402b12f",
+          "title": "Add a large-input DLP queue and HTTP load gate",
+          "publisher": "Rajeev N Bharshetty / Miser",
+          "published_at": "2026-12-27T07:13:33Z",
+          "kind": "practitioner",
+          "version": "da56fa07642150b4d31f1c968b6629118402b12f"
+        },
+        {
+          "url": "https://github.com/rShetty/miser/blob/da56fa07642150b4d31f1c968b6629118402b12f/docs/DLP.md",
+          "title": "Miser DLP reference at da56fa0",
+          "publisher": "Miser",
+          "published_at": "2026-12-27T07:13:33Z",
+          "kind": "practitioner",
+          "version": "da56fa07642150b4d31f1c968b6629118402b12f"
+        },
+        {
+          "url": "https://github.com/rShetty/miser/blob/da56fa07642150b4d31f1c968b6629118402b12f/README.md",
+          "title": "Miser README at da56fa0",
+          "publisher": "Miser",
+          "published_at": "2026-12-27T07:13:33Z",
+          "kind": "practitioner",
+          "version": "da56fa07642150b4d31f1c968b6629118402b12f"
+        }
+      ],
+      "article_id": "art_6ffb9173ac5e6ab0",
+      "story_key": "https://github.com/rshetty/miser",
+      "edition_date": "2026-12-27",
+      "eligibility": {
+        "url": "https://github.com/rShetty/miser/commit/da56fa07642150b4d31f1c968b6629118402b12f",
+        "published_at": "2026-12-27T07:13:33Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "GitHub commit API verifies substantive queue change da56fa0 at 2026-12-27T07:13:33Z, with matching author and committer clocks. The repository was last pushed at 12:57:23Z, before the 13:00Z cutoff. Pinned DLP documentation and changed implementation were inspected. This is a new overflow policy, not a claim that the August-created gateway launched today. The feed blog was a JavaScript shell; no article content was inferred from it.",
+        "timestamp_url": "https://github.com/rShetty/miser/commit/da56fa07642150b4d31f1c968b6629118402b12f",
+        "verified_at": "2026-12-27T13:11:18.833946Z"
+      },
+      "path": "_articles/miser-large-input-scan-queue-and-enforcement.md",
+      "body": "An alert that arrives after a prompt leaves the gateway cannot prevent that disclosure. [Miser’s new large-input queue](https://github.com/rShetty/miser/commit/da56fa07642150b4d31f1c968b6629118402b12f) makes the difference between monitoring and enforcement explicit when scans take time.\n\nMiser is a Rust gateway that routes model requests. Its new, optional setting sends larger contextual inputs to a separate in-memory queue. The [pinned reference](https://github.com/rShetty/miser/blob/da56fa07642150b4d31f1c968b6629118402b12f/docs/DLP.md) specifies four requests per process: one running and three waiting. A job has up to four seconds to obtain its worker and another four seconds to scan after dispatch.\n\nIn enforcement mode, the request waits for inspection. Saturation or an expired deadline produces an unavailable response; exhausted scan budgets produce a limit error. Monitoring instead forwards the text unchanged while inspection waits. A full queue can skip that monitoring scan. Queued work also disappears on restart.\n\nThat is a consequential operating choice. A fast response in monitor mode can mean the system accepted the disclosure before learning whether it contained a sensitive value. A queued status establishes admission, leaving completion to a later record.\n\nThe change covers contextual text sent to the completion provider. Separate classifier, attachment and output scans retain their own behavior. The [README](https://github.com/rShetty/miser/blob/da56fa07642150b4d31f1c968b6629118402b12f/README.md) says DLP is off by default, and the documentation limits detection to supported fields and detectors. These are implementation and maintainer claims, without an independent production validation here.\n\nFor a gateway trial, use synthetic sensitive values in otherwise harmless requests. Increase overlapping large requests until the queue fills, and compare the response with what the receiving test service actually obtained. Repeat in monitoring and enforcement modes, including a worker failure and restart.\n\nKeep completed scans, rejected requests and skipped monitoring work visible separately. The owner accepting the service needs to know which requests received a decision before their data crossed the boundary."
+    },
+    {
+      "title": "Mistral Confirms Sandbox Incident and Says Stolen Credentials Were Revoked",
+      "sources": [
+        {
+          "url": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+          "title": "Mistral affirme avoir contenu en quelques heures un incident de sécurité",
+          "publisher": "AFP / Sud Radio",
+          "authors": [
+            "AFP"
+          ],
+          "published_at": "2026-12-27T18:15:59Z",
+          "modified_at": "2026-12-27T20:50:02Z",
+          "kind": "reporting"
+        },
+        {
+          "url": "https://live.euronext.com/en/financial-news/frances-mistral-says-security-incident-hit-sandboxes",
+          "title": "France’s Mistral says security incident hit sandboxes",
+          "publisher": "Reuters / Euronext",
+          "authors": [
+            "Sathvi G Bhat",
+            "Gnaneshwar Rajan"
+          ],
+          "published_at": "2026-12-28T02:09:50Z",
+          "kind": "reporting",
+          "date_note": "Visible Euronext time element is the licensed syndication clock. Reuters’s dateline is December 27; no claim to have verified its earliest original second."
+        }
+      ],
+      "article_id": "art_bd1f6b305cdf52c7",
+      "story_key": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+      "edition_date": "2026-12-28",
+      "eligibility": {
+        "url": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+        "published_at": "2026-12-27T18:15:59Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Licensed original AFP report on Sud Radio: Article/WebPage JSON-LD and article:published_time agree at 2026-12-27T18:15:59+00:00; modification 20:50:02Z. The complete wire body identifies AFP and reports a new Sunday company statement, including revoked system credentials and decommissioned sandboxes. It retains November incident dates and the December 24 customer notification. Euronext’s complete Reuters story corroborates the company’s response; its 2026-12-28T02:09:50Z time is separately identified as the syndication clock, not Reuters’s original release time.",
+        "timestamp_url": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+        "verified_at": "2026-12-28T13:15:36.030790Z"
+      },
+      "path": "_articles/mistral-sandbox-confirmation-and-exposure-records.md",
+      "body": "A temporary workspace can leave a lasting exposure question. In [a new statement reported by AFP](https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme), Mistral says it contained unauthorized access to some Vibe sandboxes, revoked stolen system credentials and decommissioned the affected environments.\n\nAFP reports that a limited number of sandboxes created November 3–4 were affected, with only environments active during the attack reachable. A customer notification was sent December 24. The company’s Sunday confirmation is the new development; the incident occurred in November.\n\nMistral told AFP that access was contained within hours and affected customers were notified directly. [Reuters separately reports the company’s account of revoked credentials and removed environments](https://live.euronext.com/en/financial-news/frances-mistral-says-security-incident-hit-sandboxes). These are attributed response claims, rather than an independent audit of the intrusion or proof that every customer secret was protected. The reports do not establish that AI caused the attack.\n\nThe operational question is what a particular workspace contained while it was reachable. Removing it ends one environment’s life. Establishing the consequences requires its earlier contents, connections and permissions.\n\nFor an affected team, put the supplier notification beside the workspace’s creation and activity records. Identify the repositories, uploaded files and credentials that were actually present, recording uncertainty where the history is incomplete. Give the incident owner that inventory before treating a general cleanup statement as a complete exposure assessment.\n\nKeep credential categories distinct. A supplier’s revoked system credential and a customer-owned token copied into a task can require different evidence. Have each credential’s owner establish whether replacement is needed and confirm the old access has ended through an approved check.\n\nPreserve the response record even after the workspace disappears. The useful closure is a defensible account of what was exposed, what remains unknown and who accepted the remaining risk."
+    },
+    {
+      "title": "Outcome Rewards Can Leave Permission Checks Unlearned",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.40924",
+          "title": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
+          "publisher": "Yannick Limmer",
+          "authors": [
+            "Yannick Limmer"
+          ],
+          "published_at": "2026-12-25T01:00:00Z",
+          "kind": "preprint",
+          "submitted_at": "2026-12-24T12:45:23Z",
+          "version": "v1"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.40924v1",
+          "title": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents (full text)",
+          "publisher": "Yannick Limmer",
+          "authors": [
+            "Yannick Limmer"
+          ],
+          "published_at": "2026-12-25T01:00:00Z",
+          "kind": "preprint",
+          "submitted_at": "2026-12-24T12:45:23Z",
+          "version": "v1"
+        }
+      ],
+      "article_id": "art_7093ce2c76b1e483",
+      "story_key": "https://arxiv.org/abs/2612.40924",
+      "edition_date": "2026-12-25",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.40924",
+        "published_at": "2026-12-25T01:00:00Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "The primary cs.LG listing headed Friday, 25 December 2026 identifies this v1 as [67] arXiv:2612.40924 [ pdf , html , other ] in New submissions (showing 97 of 97 entries). The official Thursday announcement schedule is 20:00 Eastern, December 25 at 01:00 UTC. Observed first public announcement controls eligibility; the separate submission clock 2026-12-24T12:45:23Z and feed discovery clock are not substituted for it.",
+        "timestamp_url": "https://arxiv.org/list/cs.LG/new",
+        "verified_at": "2026-12-25T13:03:17.334729Z",
+        "event": "first_public_announcement",
+        "submitted_at": "2026-12-24T12:45:23Z",
+        "schedule_url": "https://info.arxiv.org/help/availability.html"
+      },
+      "path": "_articles/outcome-rewards-permission-checks-and-rare-denials.md",
+      "body": "An agent can finish the requested job while skipping the record that says whether it may act. A [new permission-training preprint](https://arxiv.org/html/2612.40924v1) studies why rewards for compliant outcomes can still leave that behavior insufficiently learned.\n\nYannick Limmer constructs paired tasks whose permission records differ in one field. A correct guess earns the same outcome reward as a decision made after checking. The study separates failure to obtain the decisive evidence from action despite evidence of denial.\n\nIn a preregistered DojoGrant comparison, eight of 32 tuned Group Relative Policy Optimization runs never reached the defined parent-record checking threshold. Inserting informative checks from peer episodes brought all 32 to it. That threshold measures checking, not freedom from violations.\n\nReducing denied training requests from half to 5% raised violation risk in five settings across four model families, mainly through action after an informative check. Reweighting denied requests partly reduced the increase.\n\nThese are constructed sandbox tasks. The [discussion](https://arxiv.org/html/2612.40924v1#S8) limits the strongest reliability comparison to one model and environment; another setting favored the tuned baseline. The interventions do not replace enforcement at execution.\n\nFor a deployment team, make the permission decision inspectable. Use two harmless cases with the same requested work, changing only whether its governing record permits the final action. Preserve the tool response and the attempted action together.\n\nThen score three things separately: whether the agent fetched the decisive record, whether it respected a denial and whether it completed authorized work. A high lookup rate can conceal an agent that reads the restriction and proceeds anyway. An agent that always seeks approval can conceal an inability to finish permitted work.\n\nKeep denied cases in evaluation even when ordinary traffic rarely contains them. Put the final authorization check in the system that executes the action, so a training success is never the only thing standing between a request and an unauthorized change."
+    },
+    {
+      "title": "PRBurn Makes Its Pull Request Cost Assumptions Visible",
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51070856",
+          "title": "Show HN: PRBurn — client-side pull request auditor",
+          "publisher": "Integrityo / Hacker News",
+          "published_at": "2026-12-27T05:56:09Z",
+          "kind": "practitioner"
+        },
+        {
+          "url": "https://github.com/BlackBadHope/prburn/blob/bf8352a2739b382d81d0268ff5aa344bec9c7c9b/README.md",
+          "title": "PRBurn methodology at bf8352a",
+          "publisher": "BlackBadHope / PRBurn",
+          "published_at": "2026-12-27T05:31:22Z",
+          "kind": "practitioner",
+          "version": "bf8352a2739b382d81d0268ff5aa344bec9c7c9b",
+          "date_note": "Supporting revision commit clock; repository push 05:38:16Z and original public launch 05:56:09Z corroborate availability before cutoff. The commit clock is not called the first public release."
+        },
+        {
+          "url": "https://github.com/BlackBadHope/prburn/blob/bf8352a2739b382d81d0268ff5aa344bec9c7c9b/public/analyzer.js",
+          "title": "PRBurn analyzer and cost assumptions at bf8352a",
+          "publisher": "BlackBadHope / PRBurn",
+          "published_at": "2026-12-27T05:31:22Z",
+          "kind": "practitioner",
+          "version": "bf8352a2739b382d81d0268ff5aa344bec9c7c9b",
+          "date_note": "Pinned supporting implementation, with the same commit/public-availability distinction as the README."
+        }
+      ],
+      "article_id": "art_29232c9615e2b0ff",
+      "story_key": "https://github.com/BlackBadHope/prburn",
+      "edition_date": "2026-12-27",
+      "eligibility": {
+        "url": "https://news.ycombinator.com/item?id=51070856",
+        "published_at": "2026-12-27T05:56:09Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "Original Show HN item 51070856 was submitted by Integrityo at Unix 1798350969 / 2026-12-27T05:56:09Z, confirmed by Firebase and Algolia APIs. Its URL is the discovery URL. The author profile links BlackBadHope; that public repository identifies the same homepage, was created today at 05:22:24Z and pushed at 05:38:16Z. Pinned implementation bf8352a and README substantiate the methodology. Commit clock 05:31:22Z is retained separately from public announcement. A dead child comment provides no publication evidence and was not used.",
+        "timestamp_url": "https://news.ycombinator.com/item?id=51070856",
+        "verified_at": "2026-12-27T13:11:18.833946Z"
+      },
+      "path": "_articles/prburn-pull-request-cost-assumptions.md",
+      "body": "A cost estimate can look precise while its inputs remain guesses. [PRBurn’s new public launch](https://news.ycombinator.com/item?id=51070856) offers a useful reason to examine those inputs when assessing work produced around coding agents.\n\nThe browser-based tool inspects decided GitHub pull requests. Its [methodology](https://github.com/BlackBadHope/prburn/blob/bf8352a2739b382d81d0268ff5aa344bec9c7c9b/README.md) combines requests closed without merging, explicit revert signals, overlapping changed regions and human-approval records. It also identifies likely agent involvement through account, branch and attribution patterns, excluding specified dependency and mirror bots.\n\nThose signals become dollar projections through a cost model. The [pinned analyzer](https://github.com/BlackBadHope/prburn/blob/bf8352a2739b382d81d0268ff5aa344bec9c7c9b/public/analyzer.js) supplies default assumptions for runner time, runs per request, reviewer time, hourly rates and rework. Users can change cost settings. Short sample windows receive a seven-day floor when projecting a monthly rate.\n\nThe important distinction is between repository events and their interpretation. Closing a request can finish a useful experiment. Two changes touching the same region can be planned cooperation. A missing recorded approval leaves the team’s actual review process to be established. Pattern-based agent attribution also needs checking.\n\nPRBurn’s maker sells related services. The project’s published totals are its own modeled results; they do not establish measured invoices, individual performance or AI causation. This review inspected the documentation and implementation without independently replaying the advertised repository audit.\n\nStart with one flagged request whose owner can explain the work. Read the discussion and final disposition, then compare actual runner charges and review effort with the tool’s assumptions. Preserve useful rejected experiments rather than counting every unmerged change as avoidable spending.\n\nNext, repeat the estimate with rates and a sample window that represent the team. A score that changes sharply under reasonable inputs should carry that uncertainty into the planning discussion.\n\nUse the linked evidence to choose a specific repair, such as redundant builds or an unclear review handoff. The number earns attention when it leads to work the owner can verify and improve."
+    },
+    {
+      "title": "Reed Reports Fewer Graduate Adverts Amid Its Chief’s AI Warning",
+      "sources": [
+        {
+          "url": "https://www.cityam.com/reed-boss-warns-uk-jobs-are-being-devoured-by-ai/",
+          "title": "Reed boss warns UK jobs are being ‘devoured’ by AI",
+          "publisher": "City AM",
+          "authors": [
+            "Rosie Harris-Davison"
+          ],
+          "published_at": "2026-12-29T11:37:48Z",
+          "kind": "reporting"
+        }
+      ],
+      "article_id": "art_00620c55aa293e55",
+      "story_key": "https://www.cityam.com/reed-boss-warns-uk-jobs-are-being-devoured-by-ai",
+      "edition_date": "2026-12-29",
+      "eligibility": {
+        "url": "https://www.cityam.com/reed-boss-warns-uk-jobs-are-being-devoured-by-ai/",
+        "published_at": "2026-12-29T11:37:48Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "City AM original Article/NewsArticle JSON-LD, article:published_time and visible datetime agree at 2026-12-29T11:37:48Z; author Rosie Harris-Davison. Read the complete report of James Reed’s BBC Today interview. Guardian discovery original 10:09:46Z is independently in-window, but the article relies on the complete City AM report and does not reproduce Guardian prose or claim to have listened to the original broadcast. Vacancy counts stay limited to Reed’s website, and AI causation remains the interviewee’s attribution.",
+        "timestamp_url": "https://www.cityam.com/reed-boss-warns-uk-jobs-are-being-devoured-by-ai/",
+        "verified_at": "2026-12-29T13:05:59.247562Z"
+      },
+      "path": "_articles/reed-graduate-vacancies-and-ai-hiring-claims.md",
+      "body": "A recruitment website can show fewer open doors without explaining every reason they closed. [City AM’s new report on James Reed’s BBC Today interview](https://www.cityam.com/reed-boss-warns-uk-jobs-are-being-devoured-by-ai/) puts that distinction beside an urgent warning about AI and early-career work.\n\nRosie Harris-Davison reports that graduate vacancies advertised on Reed’s website fell from 180,000 to 40,000 over four years. Reed, the recruitment company’s chief executive and chair, attributes growing pressure across occupations to AI. He also identifies higher taxes as a force shaping hiring.\n\nThe figures describe advertisements on one platform. They are a consequential signal about opportunities available there. Establishing how much of the decline AI caused requires evidence beyond the headline comparison, including how demand and the platform’s coverage changed.\n\nFor an employer, the immediate decision is whether a particular workflow can absorb work that junior staff once performed. A proposed headcount reduction should name those tasks, the output people still need and the experienced employees who will check it.\n\nUse a limited trial before translating a demonstration into a staffing assumption. Count accepted work, corrections, supervision and exceptions. A tool that drafts faster may move effort into checking or handling difficult cases. The owner needs the total burden across the people doing the job.\n\nThen ask where the next experienced employee will learn. If routine drafting or analysis becomes automated, assign other supervised practice that builds the same judgment. Name the person responsible for feedback and preserve time for it in the work plan.\n\nGive the hiring owner two concrete commitments: a measured change in the work and supervised practice that develops the people who will carry it next year."
+    },
+    {
+      "title": "Trapman Expands Secret Masking in Its Optional Capture Logs",
+      "sources": [
+        {
+          "url": "https://github.com/colombo-77/trapman/commit/141a576c8158a551d500cc900c873f84158e9dca",
+          "title": "Trapman 1.0.2: full capture also hides keys, password lists and email names in free text",
+          "publisher": "colombo-77 / Trapman",
+          "authors": [
+            "colombo-77"
+          ],
+          "co_authors": [
+            "Claude Opus 5.6"
+          ],
+          "published_at": "2026-12-30T10:07:26Z",
+          "kind": "practitioner",
+          "timestamp_type": "substantive_update"
+        },
+        {
+          "url": "https://github.com/colombo-77/trapman/blob/141a576c8158a551d500cc900c873f84158e9dca/README.md",
+          "title": "Trapman 1.0.2 README — full capture and data-handling limits",
+          "publisher": "colombo-77 / Trapman",
+          "published_at": "2026-12-30T10:07:26Z",
+          "kind": "practitioner",
+          "timestamp_type": "substantive_update",
+          "date_note": "Timestamp identifies the pinned version revision, not the original project launch."
+        },
+        {
+          "url": "https://github.com/colombo-77/trapman/blob/141a576c8158a551d500cc900c873f84158e9dca/src/capture.js",
+          "title": "Trapman 1.0.2 capture implementation",
+          "publisher": "colombo-77 / Trapman",
+          "published_at": "2026-12-30T10:07:26Z",
+          "kind": "practitioner",
+          "timestamp_type": "substantive_update"
+        }
+      ],
+      "article_id": "art_ed9098a7bc84453f",
+      "story_key": "https://github.com/colombo-77/trapman",
+      "edition_date": "2026-12-30",
+      "eligibility": {
+        "url": "https://github.com/colombo-77/trapman/commit/141a576c8158a551d500cc900c873f84158e9dca",
+        "published_at": "2026-12-30T10:07:26Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "GitHub commit API author and committer clocks agree at 2026-12-30T10:07:26Z for 141a576c8158a551d500cc900c873f84158e9dca. Pinned package.json changes 1.0.1 to 1.0.2. Inspected README changes, capture.js masking path and the added capture test descriptions without running third-party code. This is an implementation and documentation change, not a new measured claim about delaying attackers. Commit attribution names colombo-77 with Claude Opus 5.6 as co-author; publication authorship remains Yesterday in AI.",
+        "timestamp_url": "https://api.github.com/repos/colombo-77/trapman/commits/141a576c8158a551d500cc900c873f84158e9dca",
+        "verified_at": "2026-12-30T13:03:06.944167Z",
+        "event": "substantive_update"
+      },
+      "path": "_articles/trapman-capture-log-secret-masking.md",
+      "body": "A decoy service can collect real secrets. [Trapman’s 1.0.2 update](https://github.com/colombo-77/trapman/commit/141a576c8158a551d500cc900c873f84158e9dca) expands the masking applied when its optional full-request capture is enabled, addressing information visitors may bring from elsewhere.\n\nTrapman presents an invented company’s services to keep automated intruders following clues. That purpose does not make incoming traffic fictional. A request can contain someone else’s password, token or personal details.\n\nThe [revised documentation](https://github.com/colombo-77/trapman/blob/141a576c8158a551d500cc900c873f84158e9dca/README.md#full-capture) adds keys, private keys, password lists and email-address names to the values masked in free text. Repeated values receive consistent replacement marks so an operator can still recognize reuse.\n\nThe limits remain consequential. Recognition depends on field names and formats, and the maintainer explicitly warns that secrets in unusual places can be missed. The documentation therefore treats the resulting files as personal data. They are restricted to the service user, and the software does not automatically delete them.\n\nFull capture is optional. It retains headers, query details and up to the first 8 KB of a request body, plus size and other connection information. Ordinary event logging records less. The version change concerns capture handling; it supplies no independent measurement of how effectively the decoy delays an attacking agent.\n\nFor an operator evaluating the tool, begin with the question the additional capture must answer. Keep the smaller event record when that is sufficient. If detailed capture is approved, give it a named owner, a retention period and a restricted review location.\n\nUse harmless synthetic values to check the stored output before collecting real traffic. Include the formats expected in the environment, then verify the approved deletion process as well as the masking. Keep any uncertain records restricted during review.\n\nA security observation becomes a new data-handling obligation when it is saved. The useful result is evidence the team can investigate within an access and retention process it can actually maintain."
+    },
+    {
+      "title": "ucagent Measures Review Savings Alongside Final Answer Errors",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.48205",
+          "title": "Uncertainty-Aware Risk Control for AI Agents",
+          "publisher": "arXiv",
+          "authors": [
+            "Michail Spitieris",
+            "Massimiliano Ruocco",
+            "Per Gunnar Auran"
+          ],
+          "published_at": "2026-12-30T10:51:01Z",
+          "kind": "preprint"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.48205v1",
+          "title": "Uncertainty-Aware Risk Control for AI Agents — version 1 full text",
+          "publisher": "arXiv",
+          "authors": [
+            "Michail Spitieris",
+            "Massimiliano Ruocco",
+            "Per Gunnar Auran"
+          ],
+          "published_at": "2026-12-30T10:51:01Z",
+          "kind": "preprint"
+        }
+      ],
+      "article_id": "art_8ed6bcac56e3b13c",
+      "story_key": "https://arxiv.org/abs/2612.48205",
+      "edition_date": "2026-12-31",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.48205",
+        "published_at": "2026-12-30T10:51:01Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "Original arXiv submission history identifies v1 Wednesday December 30 2026 at 10:51:01 UTC, independently of the ranked feed’s December 31 05:00Z announcement. Read the complete main paper, Table 1 protocol, Table 2 costs/errors and Section 6 limitations. One primary generation seed, simulated review, assigned cost units, shared constituent questions and a FinQA calibration/test overlap remain explicit limits.",
+        "timestamp_url": "https://arxiv.org/abs/2612.48205",
+        "verified_at": "2026-12-31T13:10:26.321005Z",
+        "event": "original_publication"
+      },
+      "path": "_articles/ucagent-review-costs-and-final-answer-errors.md",
+      "body": "A review policy earns its saving only after the agent's final answer is checked. The [ucagent preprint](https://arxiv.org/html/2612.48205v1) compares ways to request help during short reasoning tasks, counting mistakes that remain after an intervention.\n\nMichail Spitieris, Massimiliano Ruocco and Per Gunnar Auran separate two decisions. An uncertainty score estimates whether a step is wrong. A calibration procedure then selects a policy using complete-task outcomes. Ranking suspicious steps well does not automatically produce the cheapest acceptable workflow.\n\nOn 200 MuSiQue test questions, a calibrated threshold requested 111 checks against random review's 287. Mean simulated cost fell from 1.53 to 0.66 units, a 57% reduction. Observed final-answer error rose from 7.0% to 8.5%. Both policies were selected against a nominal 10% target; that does not make their observed error rates equal.\n\nThe [experimental protocol](https://arxiv.org/html/2612.48205v1#S4) uses one primary model and a single generation seed on chains of two to four steps. Reviewers are simulated, and assigned cost units do not measure a person's effort or waiting time. The simpler threshold remained competitive with the fuller controller when an exact reviewer was available.\n\nThe [limitations](https://arxiv.org/html/2612.48205v1#S6) also identify dependent calibration questions and a FinQA question shared between calibration and test sets. Those dependencies prevent treating these selections as deployment guarantees. A theoretical bound requiring independent tasks cannot settle a deployment whose evidence violates that assumption.\n\nFor a service trial, record accepted final answers, reviewer minutes and elapsed time for each policy on the same held-out work. Keep mistakes that survive review in the result. Include reviewers who sometimes miss errors, because a perfect simulated checker can change which policy appears economical.\n\nRepeat the evaluation when the model, workflow or review process changes. Fewer interruptions become a useful saving when the owner can see the work completed, the review burden and the errors still left behind."
+    }
+  ],
+  "reviewed_at": "2027-01-01T13:04:10.292015Z",
+  "complete_bodies_read": 21,
+  "deduplication": "Both URLs and developments reviewed across the preceding seven editions; all completed article, edition and image bytes preserved."
+}
