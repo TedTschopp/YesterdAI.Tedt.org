@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2027-01-01T13:10:25.235947Z",
+  "outcome": "published_and_verified",
+  "contract_version": "2.0.3",
+  "source_sha": "f68407be92aa58843708882805f701b1d112ca00",
+  "prepared_at": "2027-01-01T13:04:10.292015Z",
+  "first_publicly_deployed_at": "2027-01-01T13:09:35Z",
+  "edition_url": "https://yesterdai.tedt.org/editions/2027-01-01/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/openai-desktop-diff-analytics-and-privacy-controls/",
+    "https://yesterdai.tedt.org/articles/river-1-base-open-weights-and-serving-footprint/",
+    "https://yesterdai.tedt.org/articles/new-york-raise-act-incident-reporting-clock/"
+  ],
+  "article_count": 3,
+  "article_shortfall": 0,
+  "workflow_run_id": 53142585356,
+  "workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/53142585356",
+  "deployment_id": 9005419019,
+  "public_checks": 1381,
+  "public_url_count": 71,
+  "required_action": "None",
+  "evidence_followup": "A single docs/runs follow-up is shipped through the same guard. Final exact-SHA deployment/public readback is recorded externally and in automation memory without another evidence-only loop."
+}
