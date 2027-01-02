@@ -1,0 +1,94 @@
+{
+  "started_at": "2027-01-02T13:09:50.229355Z",
+  "contract_version": "2.0.3",
+  "checkout": "/Users/tedtschopp/Developer/yesterdai-publisher",
+  "checks": [
+    {
+      "command": [
+        "/Users/tedtschopp/Developer/yesterdai-publisher/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests"
+      ],
+      "started_at": "2027-01-02T13:09:50.229484Z",
+      "completed_at": "2027-01-02T13:09:50.667407Z",
+      "exit_code": 0,
+      "passed": true,
+      "log": "/private/tmp/yesterdai-20270102/preflight-1.log",
+      "output": "................................................\n----------------------------------------------------------------------\nRan 48 tests in 0.342s\n\nOK\n{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T12:00:00Z\"}\n{\"curated\": 1, \"top\": 1, \"wire\": 1, \"checked_at\": \"2026-10-24T13:00:00Z\"}\n"
+    },
+    {
+      "command": [
+        "/Users/tedtschopp/Developer/yesterdai-publisher/.venv/bin/python",
+        "scripts/publish.py",
+        "validate"
+      ],
+      "started_at": "2027-01-02T13:09:50.667567Z",
+      "completed_at": "2027-01-02T13:09:51.056476Z",
+      "exit_code": 0,
+      "passed": true,
+      "log": "/private/tmp/yesterdai-20270102/preflight-2.log",
+      "output": "Validated 57 editions and 180 complete researched stories.\n"
+    },
+    {
+      "command": [
+        "ruby",
+        "-S",
+        "bundle",
+        "exec",
+        "jekyll",
+        "build",
+        "--strict_front_matter"
+      ],
+      "started_at": "2027-01-02T13:09:51.056664Z",
+      "completed_at": "2027-01-02T13:09:52.025878Z",
+      "exit_code": 0,
+      "passed": true,
+      "log": "/private/tmp/yesterdai-20270102/preflight-3.log",
+      "output": "Configuration file: /Users/tedtschopp/Developer/yesterdai-publisher/_config.yml\n            Source: /Users/tedtschopp/Developer/yesterdai-publisher\n       Destination: /Users/tedtschopp/Developer/yesterdai-publisher/_site\n Incremental build: disabled. Enable with --incremental\n      Generating... \n                    done in 0.633 seconds.\n Auto-regeneration: disabled. Use --watch to enable.\n"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "index"
+      ],
+      "started_at": "2027-01-02T13:09:52.026080Z",
+      "completed_at": "2027-01-02T13:09:52.295108Z",
+      "exit_code": 0,
+      "passed": true,
+      "log": "/private/tmp/yesterdai-20270102/preflight-4.log",
+      "output": "\n> index\n> pagefind --site _site --glob 'articles/**/index.html'\n\n\nRunning Pagefind v1.5.2 (Extended)\nRunning from: \"/Users/tedtschopp/Developer/yesterdai-publisher\"\nSource:       \"_site\"\nOutput:       \"_site/pagefind\"\n\n[Walking source directory]\nFound 180 files matching articles/**/index.html\n\n[Parsing files]\nFound a data-pagefind-body element on the site.\n↳ Ignoring pages without this tag.\n\n[Reading languages]\nDiscovered 1 language: en\n\n[Building search indexes]\nTotal: \n  Indexed 1 language\n  Indexed 180 pages\n  Indexed 5919 words\n  Indexed 2 filters\n  Indexed 0 sorts\n\nFinished in 0.117 seconds\n"
+    },
+    {
+      "command": [
+        "/Users/tedtschopp/Developer/yesterdai-publisher/.venv/bin/python",
+        "scripts/check_site.py"
+      ],
+      "started_at": "2027-01-02T13:09:52.295341Z",
+      "completed_at": "2027-01-02T13:09:53.911596Z",
+      "exit_code": 0,
+      "passed": true,
+      "log": "/private/tmp/yesterdai-20270102/preflight-5.log",
+      "output": "Checked 250 HTML pages, internal links, accessibility metadata, feeds, and sitemap; 7.3 MB.\n"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "test:smoke"
+      ],
+      "started_at": "2027-01-02T13:09:53.911790Z",
+      "completed_at": "2027-01-02T13:09:54.154994Z",
+      "exit_code": 0,
+      "passed": true,
+      "log": "/private/tmp/yesterdai-20270102/preflight-6.log",
+      "output": "\n> test:smoke\n> node --test tests/js/*.test.mjs && node scripts/publication-smoke.mjs\n\n✔ an untouched visit loads the shared runtime once, idle API true (1.355125ms)\n✔ an untouched visit loads the shared runtime once, idle API false (0.658666ms)\n✔ early interaction and navigation do not double-load analytics (0.721459ms)\n✔ interaction during the idle wait takes priority and runs only once (0.19075ms)\n✔ the current edition stays quiet and the prior one gets a grace period (32.491083ms)\n✔ the seven-am deadline follows both DST transitions (0.433666ms)\n✔ midnight does not warn about an edition that is not due yet (0.101208ms)\n✔ recent successful checks stay quiet even if the content was unchanged (0.138333ms)\nℹ tests 8\nℹ suites 0\nℹ pass 8\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 78.075542\nStatic publication smoke passed: client syntax, stable search identities, Pagefind bundle, and pinned fonts.\nInteractive browser, accessibility, and visual checks run as the GitHub deployment gate.\n"
+    }
+  ],
+  "complete": true,
+  "passed": true,
+  "completed_at": "2027-01-02T13:09:54.155231Z"
+}

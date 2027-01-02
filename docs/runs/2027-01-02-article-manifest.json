@@ -1,0 +1,49 @@
+{
+  "edition_date": "2027-01-02",
+  "prepared_at": "2027-01-02T13:09:07.503553Z",
+  "articles": [
+    {
+      "article_id": "art_866a936d2cbc0478",
+      "slug": "plaud-recording-breach-and-affected-file-notices",
+      "title": "Plaud Says Intruder Accessed Some Recordings, Transcripts and Summaries",
+      "section": "Security",
+      "format": "brief",
+      "word_count": 292,
+      "reading_minutes": 2,
+      "url": "https://yesterdai.tedt.org/articles/plaud-recording-breach-and-affected-file-notices/",
+      "hero": null
+    },
+    {
+      "article_id": "art_84992e71ae9fb144",
+      "slug": "anthropic-sift-confirmation-and-product-scope",
+      "title": "Anthropic Details Sift Data Sharing Across Claude Plans",
+      "section": "Security",
+      "format": "brief",
+      "word_count": 286,
+      "reading_minutes": 2,
+      "url": "https://yesterdai.tedt.org/articles/anthropic-sift-confirmation-and-product-scope/",
+      "hero": null
+    },
+    {
+      "article_id": "art_9af460939e6d4eb8",
+      "slug": "ai-deployment-jobs-and-domain-expertise",
+      "title": "AI Deployment Jobs Put Industry Judgment Beside Engineering Skills",
+      "section": "Enterprise Ops",
+      "format": "brief",
+      "word_count": 308,
+      "reading_minutes": 2,
+      "url": "https://yesterdai.tedt.org/articles/ai-deployment-jobs-and-domain-expertise/",
+      "hero": null
+    }
+  ],
+  "formats": {
+    "brief": 3,
+    "analysis": 0
+  },
+  "article_target": [
+    3,
+    5
+  ],
+  "article_shortfall": 0,
+  "hero_decision": "Three focused briefs selected before drafting; no new hero required or attempted. All attached existing heroes preserved."
+}

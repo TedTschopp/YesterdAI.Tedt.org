@@ -1,0 +1,132 @@
+{
+  "contract_version": "2.0.3",
+  "article_contract": 2,
+  "cutoff": "2027-01-02T05:00:00-08:00",
+  "window_start": "2027-01-01T01:00:00Z",
+  "checked_at": "2027-01-02T13:09:07.503553Z",
+  "feed_counts": {
+    "curated": 230,
+    "top": 200
+  },
+  "malformed_exclusions": {
+    "curated": [],
+    "top": []
+  },
+  "candidates_assessed": 15,
+  "decisions_by_status": {
+    "unavailable_original": 2,
+    "outside_window": 7,
+    "unselected_clock_incomplete": 2,
+    "selected": 3,
+    "duplicate_development": 1
+  },
+  "article_shortfall": 0,
+  "research_stopping_rule": "Three distinct supported stories selected. Both feeds and the six newest curated candidates were checked. No candidate-exhaustion or quiet-news claim.",
+  "supporting_source_limit": "Plaud support app returned a JavaScript shell; supplier statements are attributed through complete original reporting. Anthropic primary notice read in full. No inaccessible original was represented as independently verified.",
+  "decisions": [
+    {
+      "candidate": "curated-0",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "status": "unavailable_original",
+      "original_time_or_date": null,
+      "reason": "X returned a one-character shell; no complete original or independently verified source clock."
+    },
+    {
+      "candidate": "curated-1",
+      "url": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac",
+      "status": "unavailable_original",
+      "original_time_or_date": null,
+      "reason": "WSJ returned 401; discovery summary alone cannot support publication."
+    },
+    {
+      "candidate": "curated-2",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "status": "outside_window",
+      "original_time_or_date": "2026-12-28T22:03:09Z",
+      "reason": "Original metadata and visible publication are December 28; also overlaps the covered device-test development."
+    },
+    {
+      "candidate": "curated-3",
+      "url": "https://www.paradigm.xyz/writing/liquid-software",
+      "status": "outside_window",
+      "original_time_or_date": "2026-12-17T16:00:00Z",
+      "reason": "Original December 17 date; later modification is also outside the window."
+    },
+    {
+      "candidate": "curated-4",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "status": "outside_window",
+      "original_time_or_date": "2026-12-29T14:00:00Z",
+      "reason": "Official original December 29; already covered December 30."
+    },
+    {
+      "candidate": "curated-5",
+      "url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "status": "outside_window",
+      "original_time_or_date": "2026-12-16T12:00:00Z",
+      "reason": "Original article publication metadata is December 16; curated midnight placeholder is not fresh reporting."
+    },
+    {
+      "candidate": "vad",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "status": "outside_window",
+      "original_time_or_date": "2026-12-30T19:44:30Z",
+      "reason": "arXiv original v1 submission precedes window; January 1 feed announcement does not renew the original."
+    },
+    {
+      "candidate": "tracking-study",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "status": "outside_window",
+      "original_time_or_date": "2026-12-31T12:32:34.775Z",
+      "reason": "Original post time datetime is December 31 12:32:34.775 UTC. January 2 comment times and January 1 discovery do not establish a substantive post update."
+    },
+    {
+      "candidate": "grok",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "status": "outside_window",
+      "original_time_or_date": "2026-12-31 (date-only originals)",
+      "reason": "Decoder reporting is January 1, but the original vendor announcement and independent benchmark article are dated December 31. No verified later substantive development; date-only originals lack a timezone and cannot be wholly inside this window. Do not renew the launch through a later rewrite."
+    },
+    {
+      "candidate": "simon",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "status": "unselected_clock_incomplete",
+      "original_time_or_date": null,
+      "reason": "Broad annual review was fetched but not selected after three supported, more immediate reader decisions; original-clock verification and complete review were not finished. No claim of candidate exhaustion."
+    },
+    {
+      "candidate": "switchboard",
+      "url": "https://github.com/switchboard2027/switchboard",
+      "status": "unselected_clock_incomplete",
+      "original_time_or_date": null,
+      "reason": "README fetched but original-release or substantive-update clock not established. Not selected after three supported stories; no tool was installed or run."
+    },
+    {
+      "candidate": "plaud",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "status": "selected",
+      "original_time_or_date": "2027-01-01T21:08:31Z",
+      "reason": "Complete original reporting read; verified original clock and reader need. Anthropic additionally has a complete primary notice and documented update_of."
+    },
+    {
+      "candidate": "anthropic-response",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "status": "selected",
+      "original_time_or_date": "2027-01-01T16:56:47Z",
+      "reason": "Complete original reporting read; verified original clock and reader need. Anthropic additionally has a complete primary notice and documented update_of."
+    },
+    {
+      "candidate": "jobs",
+      "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "status": "selected",
+      "original_time_or_date": "2027-01-02T05:01:01Z",
+      "reason": "Complete original reporting read; verified original clock and reader need. Anthropic additionally has a complete primary notice and documented update_of."
+    },
+    {
+      "candidate": "river",
+      "url": "https://river.ai/river-1-base",
+      "status": "duplicate_development",
+      "reason": "The release and serving footprint were fully covered January 1; no new development researched or selected."
+    }
+  ]
+}

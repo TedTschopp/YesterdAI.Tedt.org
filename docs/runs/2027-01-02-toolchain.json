@@ -1,0 +1,35 @@
+{
+  "checked_at": "2027-01-02T13:10:35.711335+00:00",
+  "tools": [
+    {
+      "command": [
+        ".venv/bin/python",
+        "--version"
+      ],
+      "output": "Python 3.13.18"
+    },
+    {
+      "command": [
+        "ruby",
+        "--version"
+      ],
+      "output": "ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [arm64-darwin25]"
+    },
+    {
+      "command": [
+        "node",
+        "--version"
+      ],
+      "output": "v24.22.3"
+    },
+    {
+      "command": [
+        "npm",
+        "--version"
+      ],
+      "output": "11.13.0"
+    }
+  ],
+  "bundle_invocation": "ruby -S bundle exec jekyll build --strict_front_matter; external bundle shim preserves this invocation inside guarded ship",
+  "checkout": "/Users/tedtschopp/Developer/yesterdai-publisher"
+}

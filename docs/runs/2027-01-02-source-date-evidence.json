@@ -1,0 +1,46 @@
+{
+  "selected": [
+    {
+      "article_id": "art_866a936d2cbc0478",
+      "eligibility": {
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "published_at": "2027-01-01T21:08:31Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "The Verge original NewsArticle JSON-LD, article:published_time, parsely publication clock and visible time agree on January 1 at 21:08:31 UTC; modification matches. Read Sean Hollister’s complete original report, including his unanswered questions to Plaud. December 15 is the reported detection date, not the fresh publication date. The linked Plaud support app returned only a JavaScript shell, so the notice and remediation claims remain attributed through the report rather than presented as an independently read vendor statement.",
+        "timestamp_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "verified_at": "2027-01-02T13:09:07.503553Z",
+        "event": "original_reporting"
+      }
+    },
+    {
+      "article_id": "art_84992e71ae9fb144",
+      "eligibility": {
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "published_at": "2027-01-01T02:04:16Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Official Help Center Article JSON-LD dateModified and visible time datetime agree at January 1 02:04:16 UTC. This is an evidenced substantive notice revision, not an asserted creation time. The complete notice confirms fields, products, all-plan coverage, periods, excluded routes and corrective actions absent from the December 31 researcher report. Emma Roth’s complete January 1 report, original 16:56:47 UTC, independently identifies the new vendor admission. Both clocks are in-window; the notice revision follows the previously covered edition’s December 31 13:00 UTC cutoff.",
+        "timestamp_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "verified_at": "2027-01-02T13:09:07.503553Z",
+        "event": "substantive_update"
+      }
+    },
+    {
+      "article_id": "art_9af460939e6d4eb8",
+      "eligibility": {
+        "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+        "published_at": "2027-01-02T05:01:01Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "CNBC original NewsArticle JSON-LD, dateCreated, article:published_time and visible Published Sat, Jan 2 2027 12:01 AM EST agree at 05:01:01 UTC; modification matches. Read Lindsay Dodgson’s complete original interviews and job-role examples. The new report concerns domain-expert deployment and adoption responsibilities, distinct from December 26 coverage of interview questions and December 29 Reed vacancy counts. Examples are attributed to CNBC; no independent labor-market estimate, vacancy availability guarantee or Ted career experience is claimed.",
+        "timestamp_url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+        "verified_at": "2027-01-02T13:09:07.503553Z",
+        "event": "original_reporting"
+      }
+    }
+  ],
+  "anthropic_notice_revision": "2027-01-01T02:04:16Z",
+  "anthropic_reporting_original": "2027-01-01T16:56:47Z",
+  "note": "Notice revision is not an invented original-publication timestamp. Report publication is separate from the older underlying incident or collection periods."
+}

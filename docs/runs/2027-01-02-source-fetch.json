@@ -1,0 +1,684 @@
+{
+  "checked_at": "2027-01-02T13:09:07.503553Z",
+  "sources": [
+    {
+      "name": "curated-0",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "checked_at": "2027-01-02T13:04:14.578703+00:00",
+      "status": 200,
+      "final_url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "text_length": 1,
+      "date_author_metadata": [],
+      "times": [],
+      "structured_clocks": []
+    },
+    {
+      "name": "curated-1",
+      "url": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac",
+      "checked_at": "2027-01-02T13:04:14.579276+00:00",
+      "error": "HTTP Error 401: HTTP Forbidden",
+      "date_author_metadata": [],
+      "times": [],
+      "structured_clocks": []
+    },
+    {
+      "name": "curated-2",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "checked_at": "2027-01-02T13:04:14.579376+00:00",
+      "status": 200,
+      "final_url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "text_length": 4308,
+      "date_author_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-28T22:03:09.000Z"
+        },
+        {
+          "property": "article:modified_time",
+          "content": ""
+        },
+        {
+          "property": "article:author",
+          "content": "Tobias Mann"
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-28T22:03:09.000Z",
+          "text": "mon 28 Dec 2026 // 22:03 UTC"
+        },
+        {
+          "datetime": "9 days ago",
+          "class": [
+            "publishedTime",
+            "fi-clock"
+          ],
+          "text": "9 days ago"
+        }
+      ],
+      "structured_clocks": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Anthropic under fire for hoovering up metadata on Claude users",
+          "datePublished": "2026-12-28T22:03:09.000Z",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Tobias Mann",
+              "jobTitle": "SYSTEMS EDITOR",
+              "url": "https://www.theregister.com/author/tobias-mann",
+              "image": {
+                "@type": "ImageObject",
+                "url": "https://image.theregister.com/?imageId=2917960&width=250",
+                "width": 250,
+                "height": 250
+              },
+              "email": "tobias.mann@theregister.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "curated-3",
+      "url": "https://www.paradigm.xyz/writing/liquid-software",
+      "checked_at": "2027-01-02T13:04:14.579437+00:00",
+      "status": 200,
+      "final_url": "https://www.paradigm.xyz/writing/liquid-software",
+      "text_length": 6353,
+      "date_author_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-17T08:00:00-08:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-17T17:14:04.864Z"
+        },
+        {
+          "property": "article:author",
+          "content": "Georgios Konstantopoulos"
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-17T08:00:00-08:00",
+          "text": "12.17.2026"
+        }
+      ],
+      "structured_clocks": [
+        {
+          "@type": "Article",
+          "headline": "The Dawn of Liquid Software",
+          "datePublished": "2026-12-17T08:00:00-08:00",
+          "dateModified": "2026-12-17T17:14:04.864Z",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Georgios Konstantopoulos",
+              "url": "https://www.paradigm.xyz/team/georgios-konstantopoulos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "curated-4",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "checked_at": "2027-01-02T13:04:14.579545+00:00",
+      "status": 200,
+      "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "text_length": 1754,
+      "date_author_metadata": [
+        {
+          "name": "article-author",
+          "content": "Heather Adkins, Chris Betz"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-29"
+        },
+        {
+          "name": "published_time",
+          "content": "2026-12-29T14:00:00+00:00"
+        },
+        {
+          "name": "authors",
+          "content": "Heather Adkins,Chris Betz"
+        }
+      ],
+      "times": [],
+      "structured_clocks": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Unauthorized exfiltration from a testing environment",
+          "datePublished": "2026-12-29T14:00:00+00:00",
+          "dateModified": "2026-12-29T14:12:48.739206+00:00",
+          "author": {
+            "@type": "Person",
+            "name": "Heather Adkins"
+          }
+        }
+      ]
+    },
+    {
+      "name": "curated-5",
+      "url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "checked_at": "2027-01-02T13:04:14.579700+00:00",
+      "status": 200,
+      "final_url": "https://www.bain.com/insights/rethinking-work-holistically-is-key-to-unlocking-results-from-AI/",
+      "text_length": 7954,
+      "date_author_metadata": [
+        {
+          "property": "article:author",
+          "content": "https://www.bain.com/our-team/rebecca-russell/"
+        },
+        {
+          "property": "article:author",
+          "content": "https://www.bain.com/our-team/john-hazan/"
+        },
+        {
+          "property": "article:author",
+          "content": "https://www.bain.com/our-team/natalia-lejarraga-alumni/"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-12-16T12:00:00.0000000+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-12-16T13:42:12.0000000+00:00"
+        }
+      ],
+      "times": [],
+      "structured_clocks": [
+        {
+          "@type": "Article",
+          "headline": "Rethinking Work Holistically Is the Key to Unlocking Results from AI",
+          "datePublished": "2026-12-16",
+          "author": [
+            {
+              "@type": "Person",
+              "@id": "https://www.bain.com/our-team/rebecca-russell/",
+              "name": "Rebecca Russell",
+              "url": "https://www.bain.com/our-team/rebecca-russell/",
+              "jobTitle": "Partner",
+              "affiliation": {
+                "@type": "Organization",
+                "name": "Bain & Company"
+              }
+            },
+            {
+              "@type": "Person",
+              "@id": "https://www.bain.com/our-team/john-hazan/",
+              "name": "John Hazan",
+              "url": "https://www.bain.com/our-team/john-hazan/",
+              "jobTitle": "Partner",
+              "affiliation": {
+                "@type": "Organization",
+                "name": "Bain & Company"
+              }
+            },
+            {
+              "@type": "Person",
+              "@id": "https://www.bain.com/our-team/natalia-lejarraga-alumni/",
+              "name": "Natalia Lejarraga",
+              "url": "https://www.bain.com/our-team/natalia-lejarraga-alumni/",
+              "jobTitle": "Practice Director",
+              "affiliation": {
+                "@type": "Organization",
+                "name": "Bain & Company"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "simon",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "checked_at": "2027-01-02T13:04:14.688766+00:00",
+      "status": 200,
+      "final_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "text_length": 32706,
+      "date_author_metadata": [
+        {
+          "name": "author",
+          "content": "Simon Willison"
+        },
+        {
+          "property": "og:updated_time",
+          "content": "1798847898"
+        }
+      ],
+      "times": [],
+      "structured_clocks": []
+    },
+    {
+      "name": "vad",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "checked_at": "2027-01-02T13:04:14.688907+00:00",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.49265",
+      "text_length": 4852,
+      "date_author_metadata": [
+        {
+          "name": "citation_author",
+          "content": "Zhuang, Jiasheng"
+        },
+        {
+          "name": "citation_author",
+          "content": "Zhang, Yuan-Hang"
+        },
+        {
+          "name": "citation_author",
+          "content": "Chen, Xinghan"
+        },
+        {
+          "name": "citation_date",
+          "content": "2026/12/30"
+        },
+        {
+          "name": "citation_online_date",
+          "content": "2026/12/30"
+        }
+      ],
+      "times": [],
+      "structured_clocks": []
+    },
+    {
+      "name": "tracking-study",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "checked_at": "2027-01-02T13:04:14.696048+00:00",
+      "status": 200,
+      "final_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "text_length": 28539,
+      "date_author_metadata": [
+        {
+          "name": "citation_author",
+          "content": "Ziqian Zhong"
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2026-12-31T12:32:34.775Z",
+          "text": "31st Dec 2026"
+        },
+        {
+          "datetime": "2027-01-02T09:49:59.815Z",
+          "text": "Today at 9:49 AM"
+        }
+      ],
+      "structured_clocks": []
+    },
+    {
+      "name": "switchboard",
+      "url": "https://github.com/switchboard2027/switchboard",
+      "checked_at": "2027-01-02T13:04:14.735434+00:00",
+      "status": 200,
+      "final_url": "https://github.com/switchboard2027/switchboard",
+      "text_length": 4672,
+      "date_author_metadata": [],
+      "times": [],
+      "structured_clocks": []
+    },
+    {
+      "name": "plaud",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "checked_at": "2027-01-02T13:04:14.756758+00:00",
+      "status": 200,
+      "final_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "text_length": 5659,
+      "date_author_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2027-01-01T21:08:31+00:00",
+          "data-next-head": ""
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2027-01-01T21:08:31+00:00",
+          "data-next-head": ""
+        },
+        {
+          "name": "author",
+          "content": "Sean Hollister",
+          "data-next-head": ""
+        },
+        {
+          "name": "parsely-pub-date",
+          "content": "2027-01-01T21:08:31+00:00",
+          "data-next-head": ""
+        },
+        {
+          "name": "parsely-author",
+          "content": "Sean Hollister",
+          "data-next-head": ""
+        },
+        {
+          "name": "cse-authors",
+          "content": "Sean Hollister",
+          "data-next-head": ""
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2027-01-01T21:08:31+00:00",
+          "text": "Jan 1, 2027, 9:08 PM UTC"
+        },
+        {
+          "datetime": "2027-01-01T18:03:32+00:00",
+          "text": "Jan 1"
+        }
+      ],
+      "structured_clocks": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "datePublished": "2027-01-01T21:08:31+00:00",
+          "dateModified": "2027-01-01T21:08:31+00:00",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Sean Hollister",
+              "url": "https://www.theverge.com/authors/sean-hollister"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "anthropic-response",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "checked_at": "2027-01-02T13:04:14.818985+00:00",
+      "status": 200,
+      "final_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "text_length": 5030,
+      "date_author_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2027-01-01T16:56:47+00:00",
+          "data-next-head": ""
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2027-01-01T16:56:47+00:00",
+          "data-next-head": ""
+        },
+        {
+          "name": "author",
+          "content": "Emma Roth",
+          "data-next-head": ""
+        },
+        {
+          "name": "parsely-pub-date",
+          "content": "2027-01-01T16:56:47+00:00",
+          "data-next-head": ""
+        },
+        {
+          "name": "parsely-author",
+          "content": "Emma Roth",
+          "data-next-head": ""
+        },
+        {
+          "name": "cse-authors",
+          "content": "Emma Roth",
+          "data-next-head": ""
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2027-01-01T16:56:47+00:00",
+          "text": "Jan 1, 2027, 4:56 PM UTC"
+        },
+        {
+          "datetime": "2027-01-01T13:00:00+00:00",
+          "text": "Jan 1"
+        }
+      ],
+      "structured_clocks": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "datePublished": "2027-01-01T16:56:47+00:00",
+          "dateModified": "2027-01-01T16:56:47+00:00",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Emma Roth",
+              "url": "https://www.theverge.com/authors/emma-roth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jobs",
+      "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "checked_at": "2027-01-02T13:04:14.872905+00:00",
+      "status": 200,
+      "final_url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "text_length": 6997,
+      "date_author_metadata": [
+        {
+          "itemprop": "dateCreated",
+          "content": "2027-01-02T05:01:01+0000"
+        },
+        {
+          "itemprop": "dateModified",
+          "content": "2027-01-02T05:01:01+0000"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2027-01-02T05:01:01+0000"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2027-01-02T05:01:01+0000"
+        },
+        {
+          "property": "article:author",
+          "content": "Lindsay Dodgson"
+        },
+        {
+          "name": "author",
+          "content": "Lindsay Dodgson"
+        },
+        {
+          "itemprop": "foundingDate",
+          "content": "'1989-04-17'"
+        }
+      ],
+      "times": [
+        {
+          "data-testid": "published-timestamp",
+          "datetime": "2027-01-02T05:01:01+0000",
+          "itemprop": "datePublished",
+          "text": "Published Sat, Jan 2 2027 12:01 AM EST"
+        }
+      ],
+      "structured_clocks": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Domain experts: How industry experience can help you land your dream AI job",
+          "datePublished": "2027-01-02T05:01:01+0000",
+          "dateModified": "2027-01-02T05:01:01+0000",
+          "dateCreated": "2027-01-02T05:01:01+0000",
+          "author": [
+            "Lindsay Dodgson"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "grok",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "checked_at": "2027-01-02T13:04:14.887729+00:00",
+      "status": 200,
+      "final_url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "text_length": 9587,
+      "date_author_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2027-01-01T16:01:51+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2027-01-01T16:02:49+00:00"
+        },
+        {
+          "name": "author",
+          "content": "Matthias Bastian"
+        }
+      ],
+      "times": [
+        {
+          "datetime": "2027-01-01T17:01:51+01:00",
+          "data-feed-date": "",
+          "data-today": "Today",
+          "data-yesterday": "Yesterday",
+          "data-minutes": "{count} min",
+          "data-hours": "{count} h",
+          "data-days": "{count} days ago",
+          "text": "Jan 1, 2027"
+        },
+        {
+          "class": [
+            "feed-thread__meta"
+          ],
+          "datetime": "2026-09-21T18:56:36+02:00",
+          "text": "Sep 21, 2026"
+        }
+      ],
+      "structured_clocks": [
+        {
+          "@type": "NewsArticle",
+          "headline": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+          "datePublished": "2027-01-01T16:01:51+00:00",
+          "dateModified": "2027-01-01T16:02:49+00:00",
+          "author": {
+            "name": "Matthias Bastian",
+            "@id": "https://the-decoder.com/#/schema/person/f5278ecf79b4566467d86133ece0857c"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "datePublished": "2027-01-01T16:01:51+00:00",
+          "dateModified": "2027-01-01T16:02:49+00:00"
+        }
+      ]
+    },
+    {
+      "name": "plaud-notice",
+      "url": "https://web.plaud.ai/support-chat",
+      "checked_at": "2027-01-02T13:05:00.819141+00:00",
+      "status": 200,
+      "final_url": "https://web.plaud.ai/support-chat",
+      "text_length": 9,
+      "date_author_metadata": [],
+      "times": [],
+      "structured_clocks": []
+    },
+    {
+      "name": "anthropic-notice",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "checked_at": "2027-01-02T13:05:00.819868+00:00",
+      "status": 200,
+      "final_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "text_length": 2094,
+      "date_author_metadata": [],
+      "times": [
+        {
+          "datetime": "2027-01-01T02:04:16Z",
+          "title": "January 1, 2027",
+          "text": "Updated yesterday"
+        }
+      ],
+      "structured_clocks": [
+        {
+          "@type": "Article",
+          "headline": "Chat titles and location data erroneously shared with our fraud prevention provider",
+          "dateModified": "2027-01-01T02:04:16Z"
+        }
+      ]
+    },
+    {
+      "name": "grok-vendor",
+      "url": "https://spacexsi.com/news/grok-5",
+      "checked_at": "2027-01-02T13:05:00.819930+00:00",
+      "status": 200,
+      "final_url": "https://spacexsi.com/news/grok-5",
+      "text_length": 18770,
+      "date_author_metadata": [],
+      "times": [
+        {
+          "datetime": "2026-12-31",
+          "class": [
+            "text-eyebrow"
+          ],
+          "text": "Dec 31, 2026"
+        },
+        {
+          "datetime": "2026-10-22",
+          "text": "Oct 22, 2026"
+        }
+      ],
+      "structured_clocks": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Introducing Grok 5",
+          "datePublished": "2026-12-31T00:00:00Z",
+          "dateModified": "2026-12-31T00:00:00Z",
+          "author": [
+            {
+              "@type": "Organization",
+              "@id": "https://spacexsi.com/#organization",
+              "name": "SpaceX Super Intelligence",
+              "url": "https://spacexsi.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "grok-aa",
+      "url": "https://artificialanalysis.ai/articles/grok-5",
+      "checked_at": "2027-01-02T13:05:00.820001+00:00",
+      "status": 200,
+      "final_url": "https://artificialanalysis.ai/articles/grok-5",
+      "text_length": 3212,
+      "date_author_metadata": [
+        {
+          "property": "article:published_time",
+          "content": "2026-12-31"
+        }
+      ],
+      "times": [],
+      "structured_clocks": [
+        {
+          "@type": "NewsArticle",
+          "headline": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind only Anthropic and OpenAI models",
+          "datePublished": "2026-12-31",
+          "dateModified": "2026-12-31",
+          "author": {
+            "@type": "Organization",
+            "name": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai"
+          }
+        }
+      ]
+    },
+    {
+      "name": "grok-aa-model",
+      "url": "https://artificialanalysis.ai/models/grok-5",
+      "checked_at": "2027-01-02T13:05:00.820052+00:00",
+      "status": 200,
+      "final_url": "https://artificialanalysis.ai/models/grok-5",
+      "text_length": 19512,
+      "date_author_metadata": [],
+      "times": [],
+      "structured_clocks": []
+    }
+  ],
+  "note": "Short metadata/date receipts only; full source HTML and text remain outside the repository."
+}

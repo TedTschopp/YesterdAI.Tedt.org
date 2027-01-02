@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "mode": "technology/strategy",
+  "editing_pass_complete": true,
+  "reviewed_at": "2027-01-02T13:09:07.503553Z",
+  "title_policy": "Current explicit user AGENTS and versioned house policy: AP title case",
+  "publication_authorship": "Yesterday in AI",
+  "disclosures": "Preserved in footer and About",
+  "articles": [
+    {
+      "article_id": "art_866a936d2cbc0478",
+      "opening": "Concrete operational claim or clearly illustrative process failure",
+      "reasoning": "Source finding, meaningful limits, specific consequence and accountable next step",
+      "editing": "Reviewed against complete sources; removed template scaffolding and redundant advice, varied rhythm and endings, reviewed as continuous prose; no fabricated testimony, hands-on tests or Ted review",
+      "source_review": "Dates, attribution, scope and uncertainty remain beside the facts"
+    },
+    {
+      "article_id": "art_84992e71ae9fb144",
+      "opening": "Concrete operational claim or clearly illustrative process failure",
+      "reasoning": "Source finding, meaningful limits, specific consequence and accountable next step",
+      "editing": "Reviewed against complete sources; removed template scaffolding and redundant advice, varied rhythm and endings, reviewed as continuous prose; no fabricated testimony, hands-on tests or Ted review",
+      "source_review": "Dates, attribution, scope and uncertainty remain beside the facts"
+    },
+    {
+      "article_id": "art_9af460939e6d4eb8",
+      "opening": "Concrete operational claim or clearly illustrative process failure",
+      "reasoning": "Source finding, meaningful limits, specific consequence and accountable next step",
+      "editing": "Reviewed against complete sources; removed template scaffolding and redundant advice, varied rhythm and endings, reviewed as continuous prose; no fabricated testimony, hands-on tests or Ted review",
+      "source_review": "Dates, attribution, scope and uncertainty remain beside the facts"
+    }
+  ]
+}

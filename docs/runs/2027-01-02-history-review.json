@@ -1,0 +1,340 @@
+{
+  "editions": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "articles": [
+    {
+      "article_id": "art_b76ae20b5b799ec6",
+      "story_key": "https://arxiv.org/abs/2612.44916",
+      "title": "Agent Cache Study Measures Faster Restarts, Leaving Task Success Untested",
+      "edition_date": "2026-12-29",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.44916",
+        "published_at": "2026-12-28T14:28:35Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "Original arXiv submission history explicitly gives v1 Mon, 28 Dec 2026 14:28:35 UTC. Read full HTML methods, experiments, tables and limitations. This is a new single-call replay protocol and cache characterization, not a new release of an older serving tuner. Authors are Arya Raeesi, Isak Olav Sjøberg and Einar Nævdal; no independent replication or completed-task-success result is claimed.",
+        "timestamp_url": "https://arxiv.org/abs/2612.44916",
+        "verified_at": "2026-12-29T13:05:59.247562Z"
+      }
+    },
+    {
+      "article_id": "art_8ae9d19bb01e63ea",
+      "story_key": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "title": "AI Attack Reports Keep Identity Controls in View",
+      "edition_date": "2026-12-26",
+      "eligibility": {
+        "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "published_at": "2026-12-25T12:00:01Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original NewsArticle JSON-LD, article:published_time and visible time[datetime] all give 2026-12-25T12:00:01+0000. dateModified matches. Complete original report read; quoted supplier observations remain attributed and older incident disclosures are background, not redated announcements.",
+        "timestamp_url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "verified_at": "2026-12-26T13:03:51.099655+00:00"
+      }
+    },
+    {
+      "article_id": "art_1bb7eec51b988618",
+      "story_key": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
+      "title": "AI Discovery Puts Mobile Patch Delivery Under Pressure",
+      "edition_date": "2026-12-26",
+      "eligibility": {
+        "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+        "published_at": "2026-12-26T10:00:00Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original NewsArticle JSON-LD datePublished is 2026-12-26T05:00:00.000-05:00; article:published_time corroborates 2026-12-26T10:00:00.000Z. dateModified matches the original. Complete original report read. This is the reporting publication clock, not a claim that every advisory or quoted earlier announcement is new.",
+        "timestamp_url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+        "verified_at": "2026-12-26T13:03:04.735945+00:00"
+      }
+    },
+    {
+      "article_id": "art_d7c2e93309688447",
+      "story_key": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "title": "Hiring Leaders Ask How Candidates Caught an AI Mistake",
+      "edition_date": "2026-12-26",
+      "eligibility": {
+        "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+        "published_at": "2026-12-25T01:00:01Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original NewsArticle JSON-LD, article:published_time and time[datetime] independently agree on 2026-12-25T01:00:01+0000, one second inside the inclusive 36-hour boundary. dateModified matches. The URL contains December 24, but the explicit original publication clocks control. Complete original interviews read; no unverified survey statistics are imported.",
+        "timestamp_url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+        "verified_at": "2026-12-26T13:05:53.331277+00:00"
+      }
+    },
+    {
+      "article_id": "art_2438783306b65ed2",
+      "story_key": "https://autosheet.com/blog/autosheetbench-now-ranks-ai-models",
+      "title": "AutosheetBench Adds Model Rankings While Preserving the Agent Comparison",
+      "edition_date": "2026-12-28",
+      "eligibility": {
+        "url": "https://autosheet.com/blog/autosheetbench-now-ranks-ai-models",
+        "published_at": "2026-12-27T12:00:00Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original Talarian/Autosheet BlogPosting JSON-LD and article:published_time agree at 2026-12-27T12:00:00.000Z; dateModified is identical. Complete new post read. It announces a redesigned model-first benchmark page with agent comparisons and a unified frontier, while explicitly using the older December 22 AutosheetBench 2.0.2 run. The benchmark’s original October date and repository’s December 23 release commits are retained as older background, not renewed test clocks.",
+        "timestamp_url": "https://autosheet.com/blog/autosheetbench-now-ranks-ai-models",
+        "verified_at": "2026-12-28T13:15:36.030790Z"
+      }
+    },
+    {
+      "article_id": "art_5a965ee48e58b29e",
+      "story_key": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+      "title": "Trump Plans to Let Chip Export Bill Advance Without Signing",
+      "edition_date": "2026-12-28",
+      "eligibility": {
+        "url": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+        "published_at": "2026-12-27T21:26:13.867Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "Truth Social public status API /api/v1/statuses/117860386332225859 identifies realDonaldTrump and created_at 2026-12-27T21:26:13.867Z, with edited_at null. Complete original post read. Axios original JSON-LD/meta gives 21:49:17Z and later modification; Guardian original 2026-12-28T00:39:46Z corroborates. Official GovInfo enrolled S.6088, version ENR dated December 22, was inspected for section 2 license scope and congressional notice. The new development is the Sunday position, not the earlier vote or a claim of enacted law.",
+        "timestamp_url": "https://truthsocial.com/api/v1/statuses/117860386332225859",
+        "verified_at": "2026-12-28T13:15:36.030790Z"
+      }
+    },
+    {
+      "article_id": "art_5f7be6b405c87c77",
+      "story_key": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "title": "Claude Removes Device Test and Advises Desktop Updates",
+      "edition_date": "2026-12-29",
+      "eligibility": {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "published_at": "2026-12-29T11:11:29Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original Verge NewsArticle JSON-LD, article:published_time, parsely-pub-date and visible time agree at 2026-12-29T11:11:29+00:00; author Jess Weatherbed. Complete body reports the removal and links the official support explanation. The support page exposes only dateModified/time 2026-12-29T00:52:55Z, not an original publication clock. Its material account-scope, deletion and update details corroborate the new report; that update time is explicitly marked as an update in the source record.",
+        "timestamp_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "verified_at": "2026-12-29T13:05:59.247562Z"
+      }
+    },
+    {
+      "article_id": "art_d6da1f75ced86206",
+      "story_key": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Researcher Reports Claude Chat Titles in Sift Cache Evidence",
+      "edition_date": "2026-12-31",
+      "eligibility": {
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "published_at": "2026-12-31T04:38:23Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "GitHub repository API created_at is 2026-12-31T04:38:19Z and its sole initial pushed_at is 04:38:23Z. The only root commit d22d896800f39986a912138c5848a84500e1e9fe has author/committer clocks 04:36:50Z and no parents. Eligibility uses the initial repository push, separately from commit authorship and the older artifact clocks. Pinned README read in full. No raw cache identifiers, health-query wording or executable verification commands are reproduced; no independent traffic capture is claimed.",
+        "timestamp_url": "https://api.github.com/repos/DavidBellamy/claude-sift-beacon-evidence",
+        "verified_at": "2026-12-31T13:10:26.321005Z",
+        "event": "original_publication"
+      }
+    },
+    {
+      "article_id": "art_891f6ceccb79f09b",
+      "story_key": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+      "title": "Claude Widget Trials Put Personalization Beside Waiting and Limits",
+      "edition_date": "2026-12-27",
+      "eligibility": {
+        "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+        "published_at": "2026-12-27T10:30:00Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original WIRED NewsArticle JSON-LD and article:published_time agree at 2026-12-27T10:30:00.000Z; modification is identical. Complete original article and its structured articleBody read. Reece Rogers reports a new week of trials. The earlier December product launch is background, not redated as a new release, and his experiences are never assigned to Ted or the publication.",
+        "timestamp_url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+        "verified_at": "2026-12-27T13:11:18.833946Z"
+      }
+    },
+    {
+      "article_id": "art_f145f33b3a1e24a0",
+      "story_key": "https://arxiv.org/abs/2612.48915",
+      "title": "EviMap Tests Whether Agent Edits Earn Credit for a Fix",
+      "edition_date": "2026-12-31",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.48915",
+        "published_at": "2026-12-30T17:25:50Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "Original arXiv submission history identifies v1 Wednesday December 30 2026 at 17:25:50 UTC, not the feed’s next-day announcement. Read the full main text, Sections 4–5 and Section 7 limitations. The 31.9% figure is a mean across six new parent trials per case in 23 cases with all earlier failures, not the whole 63-case audit. Three searches, a fixed executor and post-OfficeQA setting selection remain explicit.",
+        "timestamp_url": "https://arxiv.org/abs/2612.48915",
+        "verified_at": "2026-12-31T13:10:26.321005Z",
+        "event": "original_publication"
+      }
+    },
+    {
+      "article_id": "art_a086fe2d2e529233",
+      "story_key": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "title": "Google Discloses Gemini Code Theft From a Testing Environment",
+      "edition_date": "2026-12-30",
+      "eligibility": {
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "published_at": "2026-12-29T14:00:00Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Original Google NewsArticle JSON-LD datePublished and published_time metadata agree on 2026-12-29T14:00:00+00:00. dateModified is separately 14:12:48.739206Z. Visible byline names Heather Adkins and Chris Betz. Complete disclosure read; original BBC reporting is 2026-12-30T01:21:01.001Z, with modification at 10:47:35.885Z. The December 24–25 incident is distinct from the December 29 public disclosure. No inferred model-weight theft, independent incident audit, attacker attribution or AI causation.",
+        "timestamp_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "verified_at": "2026-12-30T13:03:06.944167Z",
+        "event": "original_publication"
+      }
+    },
+    {
+      "article_id": "art_123a25d231950b96",
+      "story_key": "https://github.com/simeronAI/marlin",
+      "title": "Marlin Separates Benchmark Accuracy From Its Smaller Model Build",
+      "edition_date": "2026-12-30",
+      "eligibility": {
+        "url": "https://github.com/simeronAI/marlin/commit/cc6168c20e71a31c91f0e787e340873b0fd0fb56",
+        "published_at": "2026-12-30T12:25:32Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "GitHub commit API author and committer clocks agree at 2026-12-30T12:25:32Z for cc6168c20e71a31c91f0e787e340873b0fd0fb56. Inspected its README diff and exact pinned README: it adds BF16/H100 versus Q4_K_M build labels, sample-slice qualifications and the estimated-decode formula. This materially clarifies the comparison. The API also exposes an initial-release-labeled commit at 2026-12-29T15:21:24Z; the repository itself was created December 24. No assertion that the current documentation is a new model training run or that an authored commit alone establishes public launch time. No independently executed benchmark.",
+        "timestamp_url": "https://api.github.com/repos/simeronAI/marlin/commits/cc6168c20e71a31c91f0e787e340873b0fd0fb56",
+        "verified_at": "2026-12-30T13:03:06.944167Z",
+        "event": "substantive_update"
+      }
+    },
+    {
+      "article_id": "art_6ffb9173ac5e6ab0",
+      "story_key": "https://github.com/rshetty/miser",
+      "title": "Miser’s New Scan Queue Separates Monitoring From Enforcement",
+      "edition_date": "2026-12-27",
+      "eligibility": {
+        "url": "https://github.com/rShetty/miser/commit/da56fa07642150b4d31f1c968b6629118402b12f",
+        "published_at": "2026-12-27T07:13:33Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "GitHub commit API verifies substantive queue change da56fa0 at 2026-12-27T07:13:33Z, with matching author and committer clocks. The repository was last pushed at 12:57:23Z, before the 13:00Z cutoff. Pinned DLP documentation and changed implementation were inspected. This is a new overflow policy, not a claim that the August-created gateway launched today. The feed blog was a JavaScript shell; no article content was inferred from it.",
+        "timestamp_url": "https://github.com/rShetty/miser/commit/da56fa07642150b4d31f1c968b6629118402b12f",
+        "verified_at": "2026-12-27T13:11:18.833946Z"
+      }
+    },
+    {
+      "article_id": "art_bd1f6b305cdf52c7",
+      "story_key": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+      "title": "Mistral Confirms Sandbox Incident and Says Stolen Credentials Were Revoked",
+      "edition_date": "2026-12-28",
+      "eligibility": {
+        "url": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+        "published_at": "2026-12-27T18:15:59Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "Licensed original AFP report on Sud Radio: Article/WebPage JSON-LD and article:published_time agree at 2026-12-27T18:15:59+00:00; modification 20:50:02Z. The complete wire body identifies AFP and reports a new Sunday company statement, including revoked system credentials and decommissioned sandboxes. It retains November incident dates and the December 24 customer notification. Euronext’s complete Reuters story corroborates the company’s response; its 2026-12-28T02:09:50Z time is separately identified as the syndication clock, not Reuters’s original release time.",
+        "timestamp_url": "https://www.sudradio.fr/societe/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme",
+        "verified_at": "2026-12-28T13:15:36.030790Z"
+      }
+    },
+    {
+      "article_id": "art_8e5c763ac80654f0",
+      "story_key": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "title": "New York’s RAISE Act Starts Its AI Incident Reporting Clock",
+      "edition_date": "2027-01-01",
+      "eligibility": {
+        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "published_at": "2027-01-01T11:00:01Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "CNBC NewsArticle JSON-LD, article:published_time and visible January 1 06:00:01 EST agree on 11:00:01 UTC; original and modification clocks match. The new reporting concerns the January 1 effective date, independently confirmed by the official Attorney General November 17 statement and the Senate’s current section 1422 effective-date note. Read the entire statutory section, including imminent-danger and designated-federal-standard provisions. This is not a new enactment claim or an assertion that every enterprise buyer is regulated.",
+        "timestamp_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "verified_at": "2027-01-01T13:04:10.292015Z",
+        "event": "original_reporting_on_effective_date"
+      }
+    },
+    {
+      "article_id": "art_f496946944a8f02a",
+      "story_key": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+      "title": "OpenAI Says It Disabled Desktop Analytics That Bypassed Opt-Outs",
+      "edition_date": "2027-01-01",
+      "eligibility": {
+        "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+        "published_at": "2027-01-01T09:01:47Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "The Decoder NewsArticle JSON-LD, article:published_time and visible time agree on January 1 09:01:47 UTC. Modification is 09:03:40 UTC. Read the complete original report and the 9,540-character original GitHub issue, created December 31 08:33:54 UTC. The response is attributed through Matthias Bastian’s reporting; X itself supplies only a shell. No independent network test or actual credential exposure is claimed.",
+        "timestamp_url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+        "verified_at": "2027-01-01T13:04:10.292015Z",
+        "event": "original_publication"
+      }
+    },
+    {
+      "article_id": "art_29232c9615e2b0ff",
+      "story_key": "https://github.com/BlackBadHope/prburn",
+      "title": "PRBurn Makes Its Pull Request Cost Assumptions Visible",
+      "edition_date": "2026-12-27",
+      "eligibility": {
+        "url": "https://news.ycombinator.com/item?id=51070856",
+        "published_at": "2026-12-27T05:56:09Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "Original Show HN item 51070856 was submitted by Integrityo at Unix 1798350969 / 2026-12-27T05:56:09Z, confirmed by Firebase and Algolia APIs. Its URL is the discovery URL. The author profile links BlackBadHope; that public repository identifies the same homepage, was created today at 05:22:24Z and pushed at 05:38:16Z. Pinned implementation bf8352a and README substantiate the methodology. Commit clock 05:31:22Z is retained separately from public announcement. A dead child comment provides no publication evidence and was not used.",
+        "timestamp_url": "https://news.ycombinator.com/item?id=51070856",
+        "verified_at": "2026-12-27T13:11:18.833946Z"
+      }
+    },
+    {
+      "article_id": "art_00620c55aa293e55",
+      "story_key": "https://www.cityam.com/reed-boss-warns-uk-jobs-are-being-devoured-by-ai",
+      "title": "Reed Reports Fewer Graduate Adverts Amid Its Chief’s AI Warning",
+      "edition_date": "2026-12-29",
+      "eligibility": {
+        "url": "https://www.cityam.com/reed-boss-warns-uk-jobs-are-being-devoured-by-ai/",
+        "published_at": "2026-12-29T11:37:48Z",
+        "precision": "second",
+        "verification": "jsonld",
+        "evidence": "City AM original Article/NewsArticle JSON-LD, article:published_time and visible datetime agree at 2026-12-29T11:37:48Z; author Rosie Harris-Davison. Read the complete report of James Reed’s BBC Today interview. Guardian discovery original 10:09:46Z is independently in-window, but the article relies on the complete City AM report and does not reproduce Guardian prose or claim to have listened to the original broadcast. Vacancy counts stay limited to Reed’s website, and AI causation remains the interviewee’s attribution.",
+        "timestamp_url": "https://www.cityam.com/reed-boss-warns-uk-jobs-are-being-devoured-by-ai/",
+        "verified_at": "2026-12-29T13:05:59.247562Z"
+      }
+    },
+    {
+      "article_id": "art_37ed4be5160f9311",
+      "story_key": "https://river.ai/river-1-base",
+      "title": "River-1-Base Offers Open Weights With a Large Serving Footprint",
+      "edition_date": "2027-01-01",
+      "eligibility": {
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commit/5cda25dec1406aad29c73dbe2c087a0ec05225ba",
+        "published_at": "2026-12-31T12:30:05Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "The official Hugging Face commits API identifies 5cda25dec1406aad29c73dbe2c087a0ec05225ba as Initial release of River-1-Base at December 31 12:30:05 UTC. The blog supplies only a date and does not establish a timezone. Eligibility uses the release commit, not repository creation at 02:52:44 UTC. Model card and license were read at pinned revision 89ec1a28776df17cd27a4289a83b4ff00e93e298, published 22:41:14 UTC. The current naming condition says River, superseding the intermediate River-1 prefix. Vendor measurements remain attributed.",
+        "timestamp_url": "https://huggingface.co/api/models/riverai-org/River-1-Base/commits/main",
+        "verified_at": "2027-01-01T13:04:10.292015Z",
+        "event": "original_release"
+      }
+    },
+    {
+      "article_id": "art_ed9098a7bc84453f",
+      "story_key": "https://github.com/colombo-77/trapman",
+      "title": "Trapman Expands Secret Masking in Its Optional Capture Logs",
+      "edition_date": "2026-12-30",
+      "eligibility": {
+        "url": "https://github.com/colombo-77/trapman/commit/141a576c8158a551d500cc900c873f84158e9dca",
+        "published_at": "2026-12-30T10:07:26Z",
+        "precision": "second",
+        "verification": "publisher_api",
+        "evidence": "GitHub commit API author and committer clocks agree at 2026-12-30T10:07:26Z for 141a576c8158a551d500cc900c873f84158e9dca. Pinned package.json changes 1.0.1 to 1.0.2. Inspected README changes, capture.js masking path and the added capture test descriptions without running third-party code. This is an implementation and documentation change, not a new measured claim about delaying attackers. Commit attribution names colombo-77 with Claude Opus 5.6 as co-author; publication authorship remains Yesterday in AI.",
+        "timestamp_url": "https://api.github.com/repos/colombo-77/trapman/commits/141a576c8158a551d500cc900c873f84158e9dca",
+        "verified_at": "2026-12-30T13:03:06.944167Z",
+        "event": "substantive_update"
+      }
+    },
+    {
+      "article_id": "art_8ed6bcac56e3b13c",
+      "story_key": "https://arxiv.org/abs/2612.48205",
+      "title": "ucagent Measures Review Savings Alongside Final Answer Errors",
+      "edition_date": "2026-12-31",
+      "eligibility": {
+        "url": "https://arxiv.org/abs/2612.48205",
+        "published_at": "2026-12-30T10:51:01Z",
+        "precision": "second",
+        "verification": "visible",
+        "evidence": "Original arXiv submission history identifies v1 Wednesday December 30 2026 at 10:51:01 UTC, independently of the ranked feed’s December 31 05:00Z announcement. Read the complete main paper, Table 1 protocol, Table 2 costs/errors and Section 6 limitations. One primary generation seed, simulated review, assigned cost units, shared constituent questions and a FinQA calibration/test overlap remain explicit limits.",
+        "timestamp_url": "https://arxiv.org/abs/2612.48205",
+        "verified_at": "2026-12-31T13:10:26.321005Z",
+        "event": "original_publication"
+      }
+    }
+  ],
+  "reviewed_complete_bodies": true,
+  "reviewed_at": "2027-01-02T13:09:07.503553Z",
+  "deduplication_days": 7
+}
