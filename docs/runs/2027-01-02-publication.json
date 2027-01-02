@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2027-01-02T13:14:41.512573Z",
+  "outcome": "published_and_verified",
+  "contract_version": "2.0.3",
+  "source_sha": "8000110110d1826c63098308a3803bb1102184d6",
+  "prepared_at": "2027-01-02T13:09:07.503553Z",
+  "first_publicly_deployed_at": "2027-01-02T13:14:00Z",
+  "edition_url": "https://yesterdai.tedt.org/editions/2027-01-02/",
+  "article_urls": [
+    "https://yesterdai.tedt.org/articles/plaud-recording-breach-and-affected-file-notices/",
+    "https://yesterdai.tedt.org/articles/anthropic-sift-confirmation-and-product-scope/",
+    "https://yesterdai.tedt.org/articles/ai-deployment-jobs-and-domain-expertise/"
+  ],
+  "article_count": 3,
+  "article_shortfall": 0,
+  "workflow_run_id": 53301975904,
+  "workflow_url": "https://github.com/TedTschopp/YesterdAI.Tedt.org/actions/runs/53301975904",
+  "deployment_id": 9024431411,
+  "public_checks": 1383,
+  "public_url_count": 71,
+  "required_action": "None",
+  "evidence_followup": "One docs/runs evidence follow-up uses guarded ship. Its final exact-SHA deployment/public readback is retained externally and in automation memory without another evidence-only loop."
+}
